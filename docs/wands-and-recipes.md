@@ -28,6 +28,6 @@ Throw one core and one **stripped wood** onto the Wand Crafting Table.
 Nine woods and three cores make **27 wands**. Use stripped *wood*, made by using an axe on a wood block, not a stripped *log*. Bamboo, crimson and warped don't work.
 
 ## Field Guide
-You get one with your letter. If you lose it, craft another.
+You get one by opening your letter. If you lose it, craft another.
 
 ![Field Guide recipe](images/recipe-field-guide.png)

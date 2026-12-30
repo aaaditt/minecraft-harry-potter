@@ -20,6 +20,8 @@ You get the wizarding mod with its 1.21.11 bugs fixed, the Complementary Reimagi
 
 ## Guidebook
 
+**[Download the guidebook as a PDF](docs/Guidebook.pdf)**, or read it page by page below.
+
 Your first goal is this table. The guide shows how to get everything else.
 
 ![Wand Crafting Table recipe](docs/images/recipe-wand-crafting-table.png)

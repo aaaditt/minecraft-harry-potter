@@ -3,7 +3,7 @@
 For the 1.21.11 edition. New here? [Install it](install.md) first.
 
 ## 1. Read your letter
-The first time you join a world, a letter appears in your inventory. **Hold right click** on it to open it. You also get a **Field Guide**, the mod's own handbook.
+The first time you join a world, a letter appears in your inventory. **Hold right click** on it to open it. Opening it gives you a **Field Guide**, the mod's own handbook.
 
 No letter? See [problems and fixes](troubleshooting.md).
 
@@ -12,7 +12,7 @@ You need a Wand Crafting Table, one wand core and one piece of wood. The easiest
 
 - Table: 3 oak planks, 2 amethyst shards, 1 book, 1 diamond
 - Phoenix Feather: 4 honeycomb, 2 gold ingots, 2 amethyst shards, 1 feather
-- Wood: any **stripped wood** (the block with bark-side texture on all sides, not a stripped log)
+- Wood: any **stripped wood** (use an axe on a *wood* block, which has bark on all six sides. A stripped log doesn't work)
 
 Pictures of every recipe are in [wands and recipes](wands-and-recipes.md).
 
