@@ -1,0 +1,73 @@
+{
+ "name": "Harry Potter",
+ "folder": "HarryPotter",
+ "base": "Fabric 1.21.11",
+ "files": [
+  {
+   "path": "mods/harry-potter-wizarding-world-0.4-1.21.11.jar",
+   "url": "https://cdn.modrinth.com/data/rZTUf963/versions/kWBap0QV/harry-potter-wizarding-world-0.4-1.21.11.jar",
+   "sha512": "dea27980cee5045441c1c3661a7d55f68d42fcad9cc71a26ce9342a46ac8c68bb4de66f8da0c45573a5a6f9d030c7119542a023c334f4be287ed5cf664de7b02"
+  },
+  {
+   "path": "mods/fabric-api-0.141.7+1.21.11.jar",
+   "url": "https://cdn.modrinth.com/data/P7dR8mSH/versions/aBAd8A8F/fabric-api-0.141.7%2B1.21.11.jar",
+   "sha512": "23758d496268e905b228311dd61fe1c5409323f5ae703d618bce47f50553d1bd882aec218a831079ebf98702646a5f1e12a2c50746a6a1e04c0ddccd8f267487"
+  },
+  {
+   "path": "mods/lithium-fabric-0.21.4+mc1.21.11.jar",
+   "url": "https://cdn.modrinth.com/data/gvQqBUqZ/versions/Ow7wA0kG/lithium-fabric-0.21.4%2Bmc1.21.11.jar",
+   "sha512": "f14a5c3d2fad786347ca25083f902139694f618b7c103947f2fd067a7c5ee88a63e1ef8926f7d693ea79ed7d00f57317bae77ef9c2d630bf5ed01ac97a752b94"
+  },
+  {
+   "path": "mods/ferritecore-8.2.0-fabric.jar",
+   "url": "https://cdn.modrinth.com/data/uXXizFIs/versions/Ii0gP3D8/ferritecore-8.2.0-fabric.jar",
+   "sha512": "3210926a82eb32efd9bcebabe2f6c053daf5c4337eebc6d5bacba96d283510afbde646e7e195751de795ec70a2ea44fef77cb54bf22c8e57bb832d6217418869"
+  },
+  {
+   "path": "mods/sodium-fabric-0.8.14+mc1.21.11.jar",
+   "url": "https://cdn.modrinth.com/data/AANobbMI/versions/rkdTcxoT/sodium-fabric-0.8.14%2Bmc1.21.11.jar",
+   "sha512": "04c43f9e8534b87a52c42ffd51b0e344d4ef92dc9cc52da33d13af6a18bf74b05380d2027f1e0db982698d0aff274c42741c1e21b313b0cd75ed3af005fc98d9"
+  },
+  {
+   "path": "mods/iris-fabric-1.10.8+mc1.21.11.jar",
+   "url": "https://cdn.modrinth.com/data/YL57xq9U/versions/ka9PDlsN/iris-fabric-1.10.8%2Bmc1.21.11.jar",
+   "sha512": "f0cad4b6af593b6fc25738c4ef5a2b346125f9693d25a0d486858e54798d2ea87b24d1497e1bb4391729d7d9e490f42771f7fb468d4e1420e372d8643f9e2055"
+  },
+  {
+   "path": "mods/entityculling-fabric-1.12.3-mc1.21.11.jar",
+   "url": "https://cdn.modrinth.com/data/NNAgCjsB/versions/TEVSrwME/entityculling-fabric-1.12.3-mc1.21.11.jar",
+   "sha512": "9a69ae25c533997be328954819393c58ec33682f9d3d0eae5fe006753542e1708e8146298a800170a27c128444d434479e5d97963be66fee30131ed47e04dbdf"
+  },
+  {
+   "path": "mods/ImmediatelyFast-Fabric-1.14.5+1.21.11.jar",
+   "url": "https://cdn.modrinth.com/data/5ZwdcRci/versions/cXgZrUSN/ImmediatelyFast-Fabric-1.14.5%2B1.21.11.jar",
+   "sha512": "7fb7c978fc8323c85c65478ff97fc08bbe0b9e5db7333297dbbfd3d9a2347aca76ac575728ab1f6876964f1a7d08ac7de0d2309fab0127849c2a5e236e46c02c"
+  },
+  {
+   "path": "shaderpacks/ComplementaryReimagined_r5.10.1.zip",
+   "url": "https://cdn.modrinth.com/data/HVnmMxH1/versions/fokAwHpM/ComplementaryReimagined_r5.10.1.zip",
+   "sha512": "0dd864b05e7682b7321111ffce667b7599bf61f8e99a53790a5fd6911cd16809e4b8f381b5d6b316e930e14eafafe1eb8b6e69a99c51459f931078edb224321e"
+  },
+  {
+   "path": "mods/replaymod-1.21.11-2.6.28.jar",
+   "url": "https://cdn.modrinth.com/data/Nv2fQJo5/versions/KJkQjrpd/replaymod-1.21.11-2.6.28.jar",
+   "sha512": "a11abf7ca1d98db6194ffdf203677bf061e236af5f6dff56c62da28ed1b822b9c2ecf81dcaef65fcff7444a10047c9c749b63edcaeca53c4abc1e185d35e1465"
+  }
+ ],
+ "texts": [
+  {
+   "path": "config/iris.properties",
+   "text": "enableShaders=true\nshaderPack=ComplementaryReimagined_r5.10.1.zip\n"
+  }
+ ],
+ "embedded": [
+  {
+   "path": "mods/hpww-1.21.11-shader-fix-1.0.0.jar",
+   "base64": "UEsDBBQAAAAIAId1nl20y5fk6QAAAFgBAAAPAAAAZmFicmljLm1vZC5qc29uPY+xTsQwEET7fMXKJSJWjKjorrsG6QpEysjYm8SSvY7Wvhxw3L9jJxzdanbeaObagEhmxqDfkZOLJF5APRbR2XKJeblchjRrizyM7lPUz/pvFEp2sttE0gGrcjz1PSj5pKRSsINwBy0mw27Jf/DB2gR5Rkg6LB4H76Y5B73IyScPjow/WywGneGomb/gFHMucT9wIAtvBezdt2braII+srfQyWcgxBIbCV4doWE95nsduZVAWh1HCki5ljDe1WuvtyDZVNRrAyDCnd+HbhHVB2LUH+xMy5jimQ22PtaZ7dpV54No4NbcfgFQSwMEFAAAAAgAh3WeXcKot5J9AAAAsAAAADUAAABhc3NldHMvbWluZWNyYWZ0L3NoYWRlcnMvaW5jbHVkZS9zYW1wbGVfbGlnaHRtYXAuZ2xzbEWLQQrCMBBF9znFBzcJlpqmxo1bt55BQhk0kNaQpkEQ7+60CpnN8N682RVKs39O6HstRKHhiNmNMdAt+Psjjy7KHydzwaauLjbwXBosReEtwJMoL2lCphdvkjUcAn9LueZyzQ8w9tRqhT10axk7pgbbvQr1N52tSqmz+IgvUEsBAhQAFAAAAAgAh3WeXbTLl+TpAAAAWAEAAA8AAAAAAAAAAAAAAIABAAAAAGZhYnJpYy5tb2QuanNvblBLAQIUABQAAAAIAId1nl3CqLeSfQAAALAAAAA1AAAAAAAAAAAAAACAARYBAABhc3NldHMvbWluZWNyYWZ0L3NoYWRlcnMvaW5jbHVkZS9zYW1wbGVfbGlnaHRtYXAuZ2xzbFBLBQYAAAAAAgACAKAAAADmAQAAAAA="
+  }
+ ],
+ "dataFix": {
+  "source": "mods/harry-potter-wizarding-world-0.4-1.21.11.jar",
+  "target": "mods/hpww-1.21.11-data-fix-1.0.0.jar"
+ }
+}

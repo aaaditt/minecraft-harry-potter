@@ -1,0 +1,8 @@
+# internal working files (local paths, raw research)
+/CONTRACT.md
+/research/
+/tools/_smoke_reference.py
+__pycache__/
+*.pyc
+build/
+*.log
