@@ -1,0 +1,27 @@
+{
+ "subject": "transfiguration",
+ "room": "lesson.transfiguration.floor",
+ "face": "lesson.transfiguration.stand",
+ "radius": 16,
+ "lanes": 1,
+ "number": 3,
+ "exam": true,
+ "lives": 4,
+ "rounds": [
+  {
+   "game": "chess",
+   "piece": 0,
+   "blocks": 12
+  },
+  {
+   "game": "chess",
+   "piece": 1,
+   "blocks": 8
+  },
+  {
+   "game": "chess",
+   "piece": 2,
+   "blocks": 12
+  }
+ ]
+}

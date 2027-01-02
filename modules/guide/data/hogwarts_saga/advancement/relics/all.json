@@ -1,0 +1,45 @@
+{
+ "parent": "hogwarts_saga:relics/diadem",
+ "display": {
+  "icon": {
+   "id": "minecraft:nether_star"
+  },
+  "title": {
+   "translate": "advancement.hogwarts_saga.relics.all"
+  },
+  "description": {
+   "translate": "advancement.hogwarts_saga.relics.all.desc"
+  },
+  "frame": "challenge",
+  "show_toast": true,
+  "announce_to_chat": true
+ },
+ "criteria": {
+  "sword": {
+   "trigger": "minecraft:impossible"
+  },
+  "locket": {
+   "trigger": "minecraft:impossible"
+  },
+  "cup": {
+   "trigger": "minecraft:impossible"
+  },
+  "diadem": {
+   "trigger": "minecraft:impossible"
+  }
+ },
+ "requirements": [
+  [
+   "sword"
+  ],
+  [
+   "locket"
+  ],
+  [
+   "cup"
+  ],
+  [
+   "diadem"
+  ]
+ ]
+}

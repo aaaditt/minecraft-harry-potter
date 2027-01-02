@@ -1,0 +1,113 @@
+{
+ "multipart": [
+  {
+   "apply": {
+    "model": "hogwarts_saga:block/g/grave_railing_post"
+   }
+  },
+  {
+   "when": {
+    "north": "true"
+   },
+   "apply": [
+    {
+     "model": "hogwarts_saga:block/g/grave_railing_0",
+     "weight": 5
+    },
+    {
+     "model": "hogwarts_saga:block/g/grave_railing_1",
+     "weight": 3
+    },
+    {
+     "model": "hogwarts_saga:block/g/grave_railing_2",
+     "weight": 1
+    },
+    {
+     "model": "hogwarts_saga:block/g/grave_railing_3",
+     "weight": 1
+    }
+   ]
+  },
+  {
+   "when": {
+    "east": "true"
+   },
+   "apply": [
+    {
+     "model": "hogwarts_saga:block/g/grave_railing_0",
+     "weight": 5,
+     "y": 90
+    },
+    {
+     "model": "hogwarts_saga:block/g/grave_railing_1",
+     "weight": 3,
+     "y": 90
+    },
+    {
+     "model": "hogwarts_saga:block/g/grave_railing_2",
+     "weight": 1,
+     "y": 90
+    },
+    {
+     "model": "hogwarts_saga:block/g/grave_railing_3",
+     "weight": 1,
+     "y": 90
+    }
+   ]
+  },
+  {
+   "when": {
+    "south": "true"
+   },
+   "apply": [
+    {
+     "model": "hogwarts_saga:block/g/grave_railing_0",
+     "weight": 5,
+     "y": 180
+    },
+    {
+     "model": "hogwarts_saga:block/g/grave_railing_1",
+     "weight": 3,
+     "y": 180
+    },
+    {
+     "model": "hogwarts_saga:block/g/grave_railing_2",
+     "weight": 1,
+     "y": 180
+    },
+    {
+     "model": "hogwarts_saga:block/g/grave_railing_3",
+     "weight": 1,
+     "y": 180
+    }
+   ]
+  },
+  {
+   "when": {
+    "west": "true"
+   },
+   "apply": [
+    {
+     "model": "hogwarts_saga:block/g/grave_railing_0",
+     "weight": 5,
+     "y": 270
+    },
+    {
+     "model": "hogwarts_saga:block/g/grave_railing_1",
+     "weight": 3,
+     "y": 270
+    },
+    {
+     "model": "hogwarts_saga:block/g/grave_railing_2",
+     "weight": 1,
+     "y": 270
+    },
+    {
+     "model": "hogwarts_saga:block/g/grave_railing_3",
+     "weight": 1,
+     "y": 270
+    }
+   ]
+  }
+ ]
+}

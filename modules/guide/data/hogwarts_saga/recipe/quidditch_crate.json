@@ -1,0 +1,24 @@
+{
+ "fabric:load_conditions": [
+  {
+   "condition": "fabric:registry_contains",
+   "registry": "minecraft:item",
+   "values": [
+    "hogwarts_saga:quidditch_crate"
+   ]
+  }
+ ],
+ "type": "minecraft:crafting_shaped",
+ "key": {
+  "L": "minecraft:oak_log",
+  "Q": "minecraft:leather"
+ },
+ "pattern": [
+  "LLL",
+  "LQL",
+  "LLL"
+ ],
+ "result": {
+  "id": "hogwarts_saga:quidditch_crate"
+ }
+}

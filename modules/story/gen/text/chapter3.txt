@@ -1,0 +1,204 @@
+task.c3_match.way = Go to the Quidditch pitch
+task.c3_match.fred = Talk to Fred about the rules
+task.c3_match.match = Mount your broom, take the ball, throw it through the gold ring (attack)
+[c3_match.fred]
+fred/warm: Short game. First to thirty, or until Hooch gets bored. You fly, we hit things.
+george/warm: Fly into the ball to take it. Look at the gold ring. Throw. Try to miss Caspian.
+fred/neutral: Or try not to. We will not judge.
+[c3_match.caspian]
+caspian/cold: My father is in the stand. So I would be grateful if you lost quickly.
+[c3_match.goal_us10]
+lee/warm: TEN points! And the new ones have found the right end of the pitch!
+[c3_match.goal_us20]
+lee/warm: Twenty! Somebody check that broom, it is enjoying itself!
+[c3_match.goal_them10]
+lee/neutral: Ten for Rook. Boo. Sorry, Professor. A polite boo.
+[c3_match.goal_them20]
+lee/stern: Twenty for Rook, and I have run out of nice words, and I had four.
+[c3_match.won]
+lee/warm: That is it! They have done it! Drinks in Hogsmeade, and I am buying nothing!
+caspian/neutral: He left before the end. He did not even ... never mind. Well flown.
+[c3_match.lost]
+lee/neutral: Over! Rook's side has it. Lift your heads, that was a first match, not a funeral.
+caspian/neutral: He left before the end. We won, and he did not even ... never mind.
+
+task.c3_lights.way = Go to the Three Broomsticks in Hogsmeade
+task.c3_lights.rosmerta = Talk to Madam Rosmerta at the inn door
+task.c3_lights.braziers = Light the four braziers on the street: Incendio
+task.c3_lights.escort = Lead the four villagers to the inn door. Stay near them
+label.brazier1 = Cold brazier
+label.brazier2 = Cold brazier
+label.brazier3 = Cold brazier
+label.brazier4 = Cold brazier
+[c3_lights.butterbeer]
+ottilie/warm: It is like being hugged by a biscuit. Look, it is snowing into mine.
+glass/warm: Closer together. There. That is a good one.
+[c3_lights.dark]
+ottilie/afraid: The lamp at the end just went out. And the next. Why is it so cold?
+rosmerta/stern: Inside, everybody! Four are still out on the street!
+[c3_lights.rosmerta]
+rosmerta/stern: They do not come near a fire. Here, catch. The word is Incendio, and you say it as if you were angry.
+rosmerta/afraid: Four braziers, four people. They will not move in the dark, so give them something to walk by.
+[c3_lights.crane]
+crane/neutral: Take my cloak round your shoulders, madam. No, keep it. I am used to the cold.
+glass/neutral: He walks on without it, along the dark side of the street. Nothing touches him.
+[c3_lights.end]
+rosmerta/warm: Four in, door shut. You lot drink here for nothing until I am old, and I do not plan to be.
+ottilie/neutral: They went past Professor Crane as if he were a lamp post. Did you see?
+
+task.c3_patronus.lesson = Learn the Patronus from Professor Crane, first floor
+[c3_patronus.crane]
+crane/stern: This is not for your year. I do not care. They are at the gates, and they do not ask for your age.
+crane/neutral: Hold on to one memory. Not the biggest. The one that is still warm.
+[c3_patronus.end]
+crane/warm: Look at that. Look at it go. No, mine only makes smoke. I must have used it up.
+crane/afraid: Practise. Promise me. Every day.
+
+task.c3_map.way = At night: meet Ottilie at the entrance to Filch's corridor
+task.c3_map.ottilie = Talk to Ottilie
+task.c3_map.sneak_past = Get into Filch's office unseen. Keep behind him, and sneak
+task.c3_map.sneak_noise = Or ask Fred for a distraction
+task.c3_map.drawer = Open the drawer marked DANGEROUS
+task.c3_map.crane = Talk to Professor Crane
+[c3_map.ottilie]
+ottilie/neutral: Fred says there is a map in Filch's drawer. It shows everybody. Everybody, and where they are.
+ottilie/neutral: The twins lost it, or lent it. They do not agree. He walks in a circle. So does the cat.
+[c3_map.caught]
+filch/stern: HA! Five points, and back to the stairs with you! My cat smelled you before I did!
+[c3_map.fred]
+fred/warm: Filch's office? Tonight? And you come to ME. I am touched.
+fred/neutral: One of ours goes off in the other wing in ten, nine ... You will want to walk quickly, not run. Running looks guilty.
+[hint.c3_map.sneak_past]
+ottilie/neutral: Behind him! He never turns round before the corner. And bend your knees, you are loud.
+[c3_map.drawer]
+glass/neutral: DANGEROUS, says the label, twice. Inside lies one sheet of old parchment. Quite blank.
+[c3_map.filch]
+filch/stern: In my OFFICE! In my DRAWER! Chains! I still have the chains!
+crane/neutral: I sent them, Argus. I needed a piece of parchment. Blame me.
+filch/neutral: You. Always so polite, Professor. Hmph.
+[c3_map.crane]
+crane/warm: You need not thank me. Is it a good hiding place, that sheet? I knew somebody who drew one once.
+crane/neutral: Do not read it at night. One finds names one did not look for.
+[c3_map.name]
+ottilie/neutral: Ink! It draws itself! There is us. There is Filch. And who is walking into the forest?
+ottilie/afraid: Corvin Thale. I know that name. It is on a shield in the trophy room. He died, eleven years ago.
+
+task.c3_forest.lesson = Meet Hagrid at the edge of the forest and win Buckbeak's trust
+task.c3_forest.tracks = Follow the name on the map: footprints into the forest
+task.c3_forest.landing = Reach the clearing
+label.shield = An old school shield
+label.stone = A gravestone
+[c3_forest.hagrid]
+hagrid/warm: This is Buckbeak. Proud as a king, and he smells better than one. You bow first.
+hagrid/neutral: Low, and slow, and don't blink at him. If he bows back, you've a friend for life.
+[c3_forest.ride]
+hagrid/warm: He'd carry you, he would! Into the forest, though? After a name? Take a light, at least.
+[c3_forest.shield]
+glass/neutral: CORVIN THALE, for services to the school. The date below is eleven years old.
+[c3_forest.stone]
+glass/neutral: CORVIN THALE. HE WENT AHEAD. Somebody has laid fresh flowers here, and no name with them.
+[c3_forest.end_a]
+glass/cold: You are close, {name}. Lupin is his name, the one you want. He is under the tree that hits.
+glass/cold: Walk ahead of {friend}. One of you ought to be quick.
+[c3_forest.end_b]
+glass/cold: You are close, {name}. Lupin is his name, the one you want. He is under the tree that hits.
+glass/cold: {friend} will want to walk ahead. Let it happen. I shall keep you company.
+[c3_forest.end]
+glass/cold: You are close, {name}. Lupin is his name, the one you want. He is under the tree that hits.
+glass/cold: Go now. I promise you will not be alone there.
+
+task.c3_willow.way = Go to the Whomping Willow at the edge of the forest
+task.c3_willow.knot = Duck under the branches and press the knot at the foot of the willow
+task.c3_willow.tunnel = Go into the tunnel between the roots
+[c3_willow.see]
+hagrid/afraid: Fang's behind you. He'll tell you he's guarding your back. Don't get hit!
+hagrid/neutral: There's a knot, down at the foot. Watch the branches, then run between two of them.
+[c3_willow.still]
+hagrid/warm: Well, I never. Still as a post. In with you, before it remembers itself!
+
+task.c3_shack.way = Search the Shrieking Shack, upstairs
+task.c3_shack.lupin = Talk to the man in chains
+task.c3_shack.choice.lupin = Free Lupin, and tie Crane
+task.c3_shack.choice.crane = Believe Professor Crane, and leave Lupin in chains
+[c3_shack.lupin]
+lupin/neutral: Do not be afraid. The chains hold. I put them on myself, on certain nights. Not these.
+lupin/stern: I came for a dead man. The map saw him outside your library the night the girl was turned to stone.
+lupin/neutral: The marks on the wall? No. I will not explain those. You would stop listening.
+[c3_shack.enter]
+crane/afraid: Get away from him! That is the servant! He opened the Chamber, he is the one!
+lupin/stern: Hello, Corvin. You look well, for a grave.
+[c3_shack.crane]
+crane/afraid: You know me. I took the blame for you.
+[c3_shack.trust.lupin]
+lupin/neutral: You have a map in your pocket. It does not lie about names. Neither do I, today.
+? I believe you
+? Let me think
+[c3_shack.trust.crane]
+crane/afraid: Who taught you to defend yourself? Who gave you the mirror? Please. It is me.
+? I believe you
+? Let me think
+[c3_shack.lupin_free]
+lupin/warm: Thank you. That was not the easy one.
+lupin/afraid: Do you feel that? The frost on the window. They are coming. To the lake, quickly!
+[c3_shack.crane_free]
+crane/neutral: Thank you. You will ... thank you.
+crane/afraid: The frost. No. Not now, I did not call them. To the lake! Bring him along, chains and all!
+
+task.c3_lake.way = Get to the lake shore
+task.c3_lake.boss = Protect everybody on the shore. Your Patronus is the only thing that works
+[c3_lake.cold]
+ottilie/afraid: I have a lamp! I do not know what it is good for, but I have a lamp!
+glass/cold: You followed my directions beautifully.
+[hint.c3_lake.boss]
+ottilie/afraid: Stand by the lamps! Your light comes back faster there!
+[absent.dementors]
+ottilie/afraid: They came down over the water, all at once. And then something silver ran them down.
+[c3_lake.lupin]
+lupin/neutral: He is gone. Crane. The knots are still tied. He simply was not in them any more.
+ottilie/neutral: What was that? The silver one? It came from the other side. There is nobody on the other side.
+[c3_lake.crane]
+glass/neutral: When the last one came down, Crane stepped in front of you. It went through him like wind through a coat.
+lupin/neutral: And then he ran. Now you know which of us it was. I am not angry. Untie me.
+[c3_lake.laugh]
+glass/cold: Ha.
+
+task.c3_truth.way = Speak to Lupin in the hospital wing, first floor
+task.c3_truth.lupin = Talk to Lupin
+task.c3_truth.test = Try to get rid of the mirror: fire, water, window (use)
+task.c3_truth.hears = Talk to Lupin again
+task.c3_truth.dumbledore = Talk to Dumbledore
+label.fire = The stove
+label.water = A basin of water
+label.window = The open window
+[c3_truth.lupin]
+lupin/neutral: Corvin Thale. Dead for eleven years, on paper. Before that, and since, Voldemort's servant.
+lupin/stern: The cold ones came for him, not for you. You drove them off, and saved him with it.
+lupin/neutral: And that mirror was his gift. Give it here. Let us see what it can stand.
+[c3_truth.fire]
+glass/neutral: It lies in the coals and does not even grow warm.
+[c3_truth.water]
+glass/neutral: It floats. Glass does not float.
+[c3_truth.window]
+glass/neutral: You throw it as far as you can. When you turn round it lies on the pillow.
+[c3_truth.hears]
+lupin/afraid: Did you talk to it? About anything? Where you sleep, what you fear?
+lupin/neutral: It hears you. And whoever hears it knows. Do not hang your heads. It was made to be liked.
+[c3_truth.dumbledore]
+dumbledore/neutral: I shall keep the mirror for a while. You may keep this. Wound once, it gives back ninety seconds.
+dumbledore/neutral: Somebody is still missing at that lake. I counted. You were saved by someone who has not arrived.
+dumbledore/warm: The far shore. Do not be seen, it confuses people.
+
+task.c3_shore.way = Go to the far shore of the lake
+task.c3_shore.cast = Nobody else is coming. Cast your Patronus across the lake
+[c3_shore.watch]
+glass/neutral: On the other shore two lights are going out. Two small figures, in your colours.
+ottilie/afraid: Any moment now somebody will come. Any moment.
+[c3_shore.late]
+glass/neutral: The lights go out. The little wheel spins in your hand, and it is ninety seconds earlier.
+[hint.c3_shore.cast]
+glass/neutral: Nobody comes. Raise your wand towards the dark shapes. It was always you.
+[c3_shore.yours]
+glass/neutral: It runs over the water without breaking it. You know it before it turns its head. It is yours.
+[c3_shore.broken]
+glass/neutral: The Time-Turner gives a sigh, and its sand runs out over your fingers.
+dumbledore/warm: Ah, there you are. We were wondering who it was.

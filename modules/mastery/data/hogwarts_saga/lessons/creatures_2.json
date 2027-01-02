@@ -1,0 +1,24 @@
+{
+ "subject": "creatures",
+ "room": "lesson.creatures.pen",
+ "face": "",
+ "radius": 18,
+ "number": 2,
+ "rounds": [
+  {
+   "game": "niffler",
+   "nifflers": 2,
+   "coins": 6
+  },
+  {
+   "game": "niffler",
+   "nifflers": 3,
+   "coins": 6
+  },
+  {
+   "game": "niffler",
+   "nifflers": 4,
+   "coins": 6
+  }
+ ]
+}

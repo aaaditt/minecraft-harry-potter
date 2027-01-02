@@ -1,0 +1,86 @@
+{
+ "magic.whistle": {
+  "subtitle": "subtitles.hogwarts_saga.magic.whistle",
+  "sounds": [
+   {
+    "name": "hogwarts_saga:magic/whistle",
+    "volume": 0.55
+   }
+  ]
+ },
+ "magic.wind": {
+  "subtitle": "subtitles.hogwarts_saga.magic.wind",
+  "sounds": [
+   "hogwarts_saga:magic/wind"
+  ]
+ },
+ "magic.patronus": {
+  "subtitle": "subtitles.hogwarts_saga.magic.patronus",
+  "sounds": [
+   "hogwarts_saga:magic/patronus"
+  ]
+ },
+ "magic.ink": {
+  "subtitle": "subtitles.hogwarts_saga.magic.ink",
+  "sounds": [
+   "hogwarts_saga:magic/ink"
+  ]
+ },
+ "magic.howler": {
+  "subtitle": "subtitles.hogwarts_saga.magic.howler",
+  "sounds": [
+   {
+    "name": "hogwarts_saga:magic/howler",
+    "volume": 0.9
+   }
+  ]
+ },
+ "magic.frog": {
+  "subtitle": "subtitles.hogwarts_saga.magic.frog",
+  "sounds": [
+   "hogwarts_saga:magic/frog1",
+   "hogwarts_saga:magic/frog2",
+   "hogwarts_saga:magic/frog3"
+  ]
+ },
+ "magic.chess": {
+  "subtitle": "subtitles.hogwarts_saga.magic.chess",
+  "sounds": [
+   "hogwarts_saga:magic/chess"
+  ]
+ },
+ "magic.owl": {
+  "subtitle": "subtitles.hogwarts_saga.magic.owl",
+  "sounds": [
+   {
+    "name": "hogwarts_saga:magic/owl1",
+    "volume": 0.55
+   },
+   {
+    "name": "hogwarts_saga:magic/owl2",
+    "volume": 0.55
+   },
+   {
+    "name": "hogwarts_saga:magic/owl3",
+    "volume": 0.55
+   }
+  ]
+ },
+ "magic.sand": {
+  "subtitle": "subtitles.hogwarts_saga.magic.sand",
+  "sounds": [
+   "hogwarts_saga:magic/sand1",
+   "hogwarts_saga:magic/sand2",
+   "hogwarts_saga:magic/sand3"
+  ]
+ },
+ "magic.secret": {
+  "subtitle": "subtitles.hogwarts_saga.magic.secret",
+  "sounds": [
+   {
+    "name": "hogwarts_saga:magic/secret",
+    "volume": 0.8
+   }
+  ]
+ }
+}

@@ -1,0 +1,114 @@
+{
+ "module": "score",
+ "music": [
+  {
+   "id": "title",
+   "name": "A door opens",
+   "seconds": 114,
+   "where": "main menu, first arrival"
+  },
+  {
+   "id": "castle_day",
+   "name": "Lessons and sunlight",
+   "seconds": 93,
+   "where": "castle by day"
+  },
+  {
+   "id": "staircases",
+   "name": "A hundred staircases",
+   "seconds": 76,
+   "where": "staircases"
+  },
+  {
+   "id": "castle_night",
+   "name": "The castle sleeps",
+   "seconds": 118,
+   "where": "castle and grounds by night"
+  },
+  {
+   "id": "common_room",
+   "name": "By the fire",
+   "seconds": 104,
+   "where": "common rooms, library"
+  },
+  {
+   "id": "great_hall",
+   "name": "A feast is served",
+   "seconds": 113,
+   "where": "Great Hall"
+  },
+  {
+   "id": "hogsmeade",
+   "name": "Snow on the roofs",
+   "seconds": 67,
+   "where": "Hogsmeade, Diagon Alley, station"
+  },
+  {
+   "id": "forest",
+   "name": "Under old trees",
+   "seconds": 118,
+   "where": "Forbidden Forest"
+  },
+  {
+   "id": "grounds",
+   "name": "Wind over the lake",
+   "seconds": 100,
+   "where": "grounds and lake"
+  },
+  {
+   "id": "dungeon",
+   "name": "Below the water line",
+   "seconds": 95,
+   "where": "dungeons, Shrieking Shack"
+  },
+  {
+   "id": "chamber",
+   "name": "Something very old",
+   "seconds": 111,
+   "where": "Chamber of Secrets"
+  },
+  {
+   "id": "flying",
+   "name": "On a broom",
+   "seconds": 70,
+   "where": "on a broom"
+  },
+  {
+   "id": "quidditch",
+   "name": "The match",
+   "seconds": 73,
+   "where": "on a broom at the pitch"
+  },
+  {
+   "id": "sorrow",
+   "name": "An empty chair",
+   "seconds": 106,
+   "where": "graveyard and dark chapters"
+  },
+  {
+   "id": "hope",
+   "name": "First light",
+   "seconds": 111,
+   "where": "after great moments, grounds"
+  },
+  {
+   "id": "danger",
+   "name": "Wands out",
+   "seconds": 64,
+   "where": "when something is after you"
+  },
+  {
+   "id": "study",
+   "name": "Ink and candles",
+   "seconds": 94,
+   "where": "classrooms, library, castle"
+  }
+ ],
+ "sounds": 97,
+ "rules": [
+  "60 to 170 seconds of quiet between two pieces; the game option Music Frequency shortens it",
+  "fights, the ball and records stop the background music",
+  "no music in two farewell scenes of chapter 7",
+  "the sliders Music and Ambient/Environment control everything"
+ ]
+}

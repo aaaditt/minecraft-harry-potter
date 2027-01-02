@@ -1,0 +1,52 @@
+{
+ "fabric:load_conditions": [
+  {
+   "condition": "fabric:registry_contains",
+   "registry": "minecraft:item",
+   "values": [
+    "hogwarts_saga:broom_twigs"
+   ]
+  }
+ ],
+ "parent": "minecraft:recipes/root",
+ "criteria": {
+  "has_stick": {
+   "trigger": "minecraft:inventory_changed",
+   "conditions": {
+    "items": [
+     {
+      "items": "minecraft:stick"
+     }
+    ]
+   }
+  },
+  "has_string": {
+   "trigger": "minecraft:inventory_changed",
+   "conditions": {
+    "items": [
+     {
+      "items": "minecraft:string"
+     }
+    ]
+   }
+  },
+  "has_the_recipe": {
+   "trigger": "minecraft:recipe_unlocked",
+   "conditions": {
+    "recipes": "hogwarts_saga:broom_twigs"
+   }
+  }
+ },
+ "requirements": [
+  [
+   "has_stick",
+   "has_string",
+   "has_the_recipe"
+  ]
+ ],
+ "rewards": {
+  "recipes": [
+   "hogwarts_saga:broom_twigs"
+  ]
+ }
+}

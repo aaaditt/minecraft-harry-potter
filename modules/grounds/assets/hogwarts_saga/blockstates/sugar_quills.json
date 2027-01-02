@@ -1,0 +1,19 @@
+{
+ "variants": {
+  "facing=north": {
+   "model": "hogwarts_saga:block/g/sugar_quills"
+  },
+  "facing=east": {
+   "model": "hogwarts_saga:block/g/sugar_quills",
+   "y": 90
+  },
+  "facing=south": {
+   "model": "hogwarts_saga:block/g/sugar_quills",
+   "y": 180
+  },
+  "facing=west": {
+   "model": "hogwarts_saga:block/g/sugar_quills",
+   "y": 270
+  }
+ }
+}

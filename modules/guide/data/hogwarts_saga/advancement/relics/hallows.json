@@ -1,0 +1,48 @@
+{
+ "fabric:load_conditions": [
+  {
+   "condition": "fabric:registry_contains",
+   "registry": "minecraft:item",
+   "values": [
+    "four_houses:elder_wand"
+   ]
+  }
+ ],
+ "parent": "hogwarts_saga:story/c7_dawn",
+ "display": {
+  "icon": {
+   "id": "four_houses:elder_wand"
+  },
+  "title": {
+   "translate": "advancement.hogwarts_saga.relics.hallows"
+  },
+  "description": {
+   "translate": "advancement.hogwarts_saga.relics.hallows.desc"
+  },
+  "frame": "challenge",
+  "show_toast": true,
+  "announce_to_chat": true
+ },
+ "criteria": {
+  "cloak": {
+   "trigger": "minecraft:impossible"
+  },
+  "stone": {
+   "trigger": "minecraft:impossible"
+  },
+  "wand": {
+   "trigger": "minecraft:impossible"
+  }
+ },
+ "requirements": [
+  [
+   "cloak"
+  ],
+  [
+   "stone"
+  ],
+  [
+   "wand"
+  ]
+ ]
+}

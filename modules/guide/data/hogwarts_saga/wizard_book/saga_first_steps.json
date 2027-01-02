@@ -1,0 +1,45 @@
+{
+ "order": 11,
+ "icon": "hogwarts_saga:acceptance_letter",
+ "title": {
+  "en": "Hogwarts Saga"
+ },
+ "pages": [
+  {
+   "type": "text",
+   "title": {
+    "en": "Your story"
+   },
+   "text": {
+    "en": "It starts with a letter from an owl. Read it and say yes. From then on the line at the top left always tells you what to do next, where it is, and on which floor.\n\nLost the letter? Type /saga letter."
+   }
+  },
+  {
+   "type": "text",
+   "title": {
+    "en": "Finding the way"
+   },
+   "text": {
+    "en": "A small gold needle beside the task points to it. A gold mark hangs in the air at the place itself.\n\nPress H for the menu. There you can choose which task the needle follows, and travel to any place you have already visited."
+   }
+  },
+  {
+   "type": "text",
+   "title": {
+    "en": "Friends"
+   },
+   "text": {
+    "en": "Play the story alone, together, or each your own: H, With whom? One can be in chapter two while the others are in chapter five. Whoever joins later gets what the story has given so far.\n\nThe same page takes you to a friend, or to a friendly duel.\n\nPress Y to point at something. Everybody near sees the mark for eight seconds."
+   }
+  },
+  {
+   "type": "text",
+   "title": {
+    "en": "Going home"
+   },
+   "text": {
+    "en": "Leave Hogwarts from the menu (H) or type /hogwarts. You return to the exact place you came from. Nothing you carry is ever lost at school, not even when you fall."
+   }
+  }
+ ]
+}

@@ -1,0 +1,484 @@
+{
+ "variants": {
+  "facing=north,variant=0": {
+   "model": "hogwarts_saga:block/g/mossy_gravestone_0"
+  },
+  "facing=east,variant=0": {
+   "model": "hogwarts_saga:block/g/mossy_gravestone_0",
+   "y": 90
+  },
+  "facing=south,variant=0": {
+   "model": "hogwarts_saga:block/g/mossy_gravestone_0",
+   "y": 180
+  },
+  "facing=west,variant=0": {
+   "model": "hogwarts_saga:block/g/mossy_gravestone_0",
+   "y": 270
+  },
+  "facing=north,variant=1": {
+   "model": "hogwarts_saga:block/g/mossy_gravestone_1"
+  },
+  "facing=east,variant=1": {
+   "model": "hogwarts_saga:block/g/mossy_gravestone_1",
+   "y": 90
+  },
+  "facing=south,variant=1": {
+   "model": "hogwarts_saga:block/g/mossy_gravestone_1",
+   "y": 180
+  },
+  "facing=west,variant=1": {
+   "model": "hogwarts_saga:block/g/mossy_gravestone_1",
+   "y": 270
+  },
+  "facing=north,variant=2": {
+   "model": "hogwarts_saga:block/g/mossy_gravestone_2"
+  },
+  "facing=east,variant=2": {
+   "model": "hogwarts_saga:block/g/mossy_gravestone_2",
+   "y": 90
+  },
+  "facing=south,variant=2": {
+   "model": "hogwarts_saga:block/g/mossy_gravestone_2",
+   "y": 180
+  },
+  "facing=west,variant=2": {
+   "model": "hogwarts_saga:block/g/mossy_gravestone_2",
+   "y": 270
+  },
+  "facing=north,variant=3": {
+   "model": "hogwarts_saga:block/g/mossy_gravestone_3"
+  },
+  "facing=east,variant=3": {
+   "model": "hogwarts_saga:block/g/mossy_gravestone_3",
+   "y": 90
+  },
+  "facing=south,variant=3": {
+   "model": "hogwarts_saga:block/g/mossy_gravestone_3",
+   "y": 180
+  },
+  "facing=west,variant=3": {
+   "model": "hogwarts_saga:block/g/mossy_gravestone_3",
+   "y": 270
+  },
+  "facing=north,variant=4": {
+   "model": "hogwarts_saga:block/g/mossy_gravestone_4"
+  },
+  "facing=east,variant=4": {
+   "model": "hogwarts_saga:block/g/mossy_gravestone_4",
+   "y": 90
+  },
+  "facing=south,variant=4": {
+   "model": "hogwarts_saga:block/g/mossy_gravestone_4",
+   "y": 180
+  },
+  "facing=west,variant=4": {
+   "model": "hogwarts_saga:block/g/mossy_gravestone_4",
+   "y": 270
+  },
+  "facing=north,variant=5": {
+   "model": "hogwarts_saga:block/g/mossy_gravestone_5"
+  },
+  "facing=east,variant=5": {
+   "model": "hogwarts_saga:block/g/mossy_gravestone_5",
+   "y": 90
+  },
+  "facing=south,variant=5": {
+   "model": "hogwarts_saga:block/g/mossy_gravestone_5",
+   "y": 180
+  },
+  "facing=west,variant=5": {
+   "model": "hogwarts_saga:block/g/mossy_gravestone_5",
+   "y": 270
+  },
+  "facing=north,variant=6": {
+   "model": "hogwarts_saga:block/g/mossy_gravestone_6"
+  },
+  "facing=east,variant=6": {
+   "model": "hogwarts_saga:block/g/mossy_gravestone_6",
+   "y": 90
+  },
+  "facing=south,variant=6": {
+   "model": "hogwarts_saga:block/g/mossy_gravestone_6",
+   "y": 180
+  },
+  "facing=west,variant=6": {
+   "model": "hogwarts_saga:block/g/mossy_gravestone_6",
+   "y": 270
+  },
+  "facing=north,variant=7": {
+   "model": "hogwarts_saga:block/g/mossy_gravestone_7"
+  },
+  "facing=east,variant=7": {
+   "model": "hogwarts_saga:block/g/mossy_gravestone_7",
+   "y": 90
+  },
+  "facing=south,variant=7": {
+   "model": "hogwarts_saga:block/g/mossy_gravestone_7",
+   "y": 180
+  },
+  "facing=west,variant=7": {
+   "model": "hogwarts_saga:block/g/mossy_gravestone_7",
+   "y": 270
+  },
+  "facing=north,variant=8": {
+   "model": "hogwarts_saga:block/g/mossy_gravestone_8"
+  },
+  "facing=east,variant=8": {
+   "model": "hogwarts_saga:block/g/mossy_gravestone_8",
+   "y": 90
+  },
+  "facing=south,variant=8": {
+   "model": "hogwarts_saga:block/g/mossy_gravestone_8",
+   "y": 180
+  },
+  "facing=west,variant=8": {
+   "model": "hogwarts_saga:block/g/mossy_gravestone_8",
+   "y": 270
+  },
+  "facing=north,variant=9": {
+   "model": "hogwarts_saga:block/g/mossy_gravestone_9"
+  },
+  "facing=east,variant=9": {
+   "model": "hogwarts_saga:block/g/mossy_gravestone_9",
+   "y": 90
+  },
+  "facing=south,variant=9": {
+   "model": "hogwarts_saga:block/g/mossy_gravestone_9",
+   "y": 180
+  },
+  "facing=west,variant=9": {
+   "model": "hogwarts_saga:block/g/mossy_gravestone_9",
+   "y": 270
+  },
+  "facing=north,variant=10": {
+   "model": "hogwarts_saga:block/g/mossy_gravestone_10"
+  },
+  "facing=east,variant=10": {
+   "model": "hogwarts_saga:block/g/mossy_gravestone_10",
+   "y": 90
+  },
+  "facing=south,variant=10": {
+   "model": "hogwarts_saga:block/g/mossy_gravestone_10",
+   "y": 180
+  },
+  "facing=west,variant=10": {
+   "model": "hogwarts_saga:block/g/mossy_gravestone_10",
+   "y": 270
+  },
+  "facing=north,variant=11": {
+   "model": "hogwarts_saga:block/g/mossy_gravestone_11"
+  },
+  "facing=east,variant=11": {
+   "model": "hogwarts_saga:block/g/mossy_gravestone_11",
+   "y": 90
+  },
+  "facing=south,variant=11": {
+   "model": "hogwarts_saga:block/g/mossy_gravestone_11",
+   "y": 180
+  },
+  "facing=west,variant=11": {
+   "model": "hogwarts_saga:block/g/mossy_gravestone_11",
+   "y": 270
+  },
+  "facing=north,variant=12": {
+   "model": "hogwarts_saga:block/g/mossy_gravestone_12"
+  },
+  "facing=east,variant=12": {
+   "model": "hogwarts_saga:block/g/mossy_gravestone_12",
+   "y": 90
+  },
+  "facing=south,variant=12": {
+   "model": "hogwarts_saga:block/g/mossy_gravestone_12",
+   "y": 180
+  },
+  "facing=west,variant=12": {
+   "model": "hogwarts_saga:block/g/mossy_gravestone_12",
+   "y": 270
+  },
+  "facing=north,variant=13": {
+   "model": "hogwarts_saga:block/g/mossy_gravestone_13"
+  },
+  "facing=east,variant=13": {
+   "model": "hogwarts_saga:block/g/mossy_gravestone_13",
+   "y": 90
+  },
+  "facing=south,variant=13": {
+   "model": "hogwarts_saga:block/g/mossy_gravestone_13",
+   "y": 180
+  },
+  "facing=west,variant=13": {
+   "model": "hogwarts_saga:block/g/mossy_gravestone_13",
+   "y": 270
+  },
+  "facing=north,variant=14": {
+   "model": "hogwarts_saga:block/g/mossy_gravestone_14"
+  },
+  "facing=east,variant=14": {
+   "model": "hogwarts_saga:block/g/mossy_gravestone_14",
+   "y": 90
+  },
+  "facing=south,variant=14": {
+   "model": "hogwarts_saga:block/g/mossy_gravestone_14",
+   "y": 180
+  },
+  "facing=west,variant=14": {
+   "model": "hogwarts_saga:block/g/mossy_gravestone_14",
+   "y": 270
+  },
+  "facing=north,variant=15": {
+   "model": "hogwarts_saga:block/g/mossy_gravestone_15"
+  },
+  "facing=east,variant=15": {
+   "model": "hogwarts_saga:block/g/mossy_gravestone_15",
+   "y": 90
+  },
+  "facing=south,variant=15": {
+   "model": "hogwarts_saga:block/g/mossy_gravestone_15",
+   "y": 180
+  },
+  "facing=west,variant=15": {
+   "model": "hogwarts_saga:block/g/mossy_gravestone_15",
+   "y": 270
+  },
+  "facing=north,variant=16": {
+   "model": "hogwarts_saga:block/g/mossy_gravestone_16"
+  },
+  "facing=east,variant=16": {
+   "model": "hogwarts_saga:block/g/mossy_gravestone_16",
+   "y": 90
+  },
+  "facing=south,variant=16": {
+   "model": "hogwarts_saga:block/g/mossy_gravestone_16",
+   "y": 180
+  },
+  "facing=west,variant=16": {
+   "model": "hogwarts_saga:block/g/mossy_gravestone_16",
+   "y": 270
+  },
+  "facing=north,variant=17": {
+   "model": "hogwarts_saga:block/g/mossy_gravestone_17"
+  },
+  "facing=east,variant=17": {
+   "model": "hogwarts_saga:block/g/mossy_gravestone_17",
+   "y": 90
+  },
+  "facing=south,variant=17": {
+   "model": "hogwarts_saga:block/g/mossy_gravestone_17",
+   "y": 180
+  },
+  "facing=west,variant=17": {
+   "model": "hogwarts_saga:block/g/mossy_gravestone_17",
+   "y": 270
+  },
+  "facing=north,variant=18": {
+   "model": "hogwarts_saga:block/g/mossy_gravestone_18"
+  },
+  "facing=east,variant=18": {
+   "model": "hogwarts_saga:block/g/mossy_gravestone_18",
+   "y": 90
+  },
+  "facing=south,variant=18": {
+   "model": "hogwarts_saga:block/g/mossy_gravestone_18",
+   "y": 180
+  },
+  "facing=west,variant=18": {
+   "model": "hogwarts_saga:block/g/mossy_gravestone_18",
+   "y": 270
+  },
+  "facing=north,variant=19": {
+   "model": "hogwarts_saga:block/g/mossy_gravestone_19"
+  },
+  "facing=east,variant=19": {
+   "model": "hogwarts_saga:block/g/mossy_gravestone_19",
+   "y": 90
+  },
+  "facing=south,variant=19": {
+   "model": "hogwarts_saga:block/g/mossy_gravestone_19",
+   "y": 180
+  },
+  "facing=west,variant=19": {
+   "model": "hogwarts_saga:block/g/mossy_gravestone_19",
+   "y": 270
+  },
+  "facing=north,variant=20": {
+   "model": "hogwarts_saga:block/g/mossy_gravestone_20"
+  },
+  "facing=east,variant=20": {
+   "model": "hogwarts_saga:block/g/mossy_gravestone_20",
+   "y": 90
+  },
+  "facing=south,variant=20": {
+   "model": "hogwarts_saga:block/g/mossy_gravestone_20",
+   "y": 180
+  },
+  "facing=west,variant=20": {
+   "model": "hogwarts_saga:block/g/mossy_gravestone_20",
+   "y": 270
+  },
+  "facing=north,variant=21": {
+   "model": "hogwarts_saga:block/g/mossy_gravestone_21"
+  },
+  "facing=east,variant=21": {
+   "model": "hogwarts_saga:block/g/mossy_gravestone_21",
+   "y": 90
+  },
+  "facing=south,variant=21": {
+   "model": "hogwarts_saga:block/g/mossy_gravestone_21",
+   "y": 180
+  },
+  "facing=west,variant=21": {
+   "model": "hogwarts_saga:block/g/mossy_gravestone_21",
+   "y": 270
+  },
+  "facing=north,variant=22": {
+   "model": "hogwarts_saga:block/g/mossy_gravestone_22"
+  },
+  "facing=east,variant=22": {
+   "model": "hogwarts_saga:block/g/mossy_gravestone_22",
+   "y": 90
+  },
+  "facing=south,variant=22": {
+   "model": "hogwarts_saga:block/g/mossy_gravestone_22",
+   "y": 180
+  },
+  "facing=west,variant=22": {
+   "model": "hogwarts_saga:block/g/mossy_gravestone_22",
+   "y": 270
+  },
+  "facing=north,variant=23": {
+   "model": "hogwarts_saga:block/g/mossy_gravestone_23"
+  },
+  "facing=east,variant=23": {
+   "model": "hogwarts_saga:block/g/mossy_gravestone_23",
+   "y": 90
+  },
+  "facing=south,variant=23": {
+   "model": "hogwarts_saga:block/g/mossy_gravestone_23",
+   "y": 180
+  },
+  "facing=west,variant=23": {
+   "model": "hogwarts_saga:block/g/mossy_gravestone_23",
+   "y": 270
+  },
+  "facing=north,variant=24": {
+   "model": "hogwarts_saga:block/g/mossy_gravestone_24"
+  },
+  "facing=east,variant=24": {
+   "model": "hogwarts_saga:block/g/mossy_gravestone_24",
+   "y": 90
+  },
+  "facing=south,variant=24": {
+   "model": "hogwarts_saga:block/g/mossy_gravestone_24",
+   "y": 180
+  },
+  "facing=west,variant=24": {
+   "model": "hogwarts_saga:block/g/mossy_gravestone_24",
+   "y": 270
+  },
+  "facing=north,variant=25": {
+   "model": "hogwarts_saga:block/g/mossy_gravestone_25"
+  },
+  "facing=east,variant=25": {
+   "model": "hogwarts_saga:block/g/mossy_gravestone_25",
+   "y": 90
+  },
+  "facing=south,variant=25": {
+   "model": "hogwarts_saga:block/g/mossy_gravestone_25",
+   "y": 180
+  },
+  "facing=west,variant=25": {
+   "model": "hogwarts_saga:block/g/mossy_gravestone_25",
+   "y": 270
+  },
+  "facing=north,variant=26": {
+   "model": "hogwarts_saga:block/g/mossy_gravestone_26"
+  },
+  "facing=east,variant=26": {
+   "model": "hogwarts_saga:block/g/mossy_gravestone_26",
+   "y": 90
+  },
+  "facing=south,variant=26": {
+   "model": "hogwarts_saga:block/g/mossy_gravestone_26",
+   "y": 180
+  },
+  "facing=west,variant=26": {
+   "model": "hogwarts_saga:block/g/mossy_gravestone_26",
+   "y": 270
+  },
+  "facing=north,variant=27": {
+   "model": "hogwarts_saga:block/g/mossy_gravestone_27"
+  },
+  "facing=east,variant=27": {
+   "model": "hogwarts_saga:block/g/mossy_gravestone_27",
+   "y": 90
+  },
+  "facing=south,variant=27": {
+   "model": "hogwarts_saga:block/g/mossy_gravestone_27",
+   "y": 180
+  },
+  "facing=west,variant=27": {
+   "model": "hogwarts_saga:block/g/mossy_gravestone_27",
+   "y": 270
+  },
+  "facing=north,variant=28": {
+   "model": "hogwarts_saga:block/g/mossy_gravestone_28"
+  },
+  "facing=east,variant=28": {
+   "model": "hogwarts_saga:block/g/mossy_gravestone_28",
+   "y": 90
+  },
+  "facing=south,variant=28": {
+   "model": "hogwarts_saga:block/g/mossy_gravestone_28",
+   "y": 180
+  },
+  "facing=west,variant=28": {
+   "model": "hogwarts_saga:block/g/mossy_gravestone_28",
+   "y": 270
+  },
+  "facing=north,variant=29": {
+   "model": "hogwarts_saga:block/g/mossy_gravestone_29"
+  },
+  "facing=east,variant=29": {
+   "model": "hogwarts_saga:block/g/mossy_gravestone_29",
+   "y": 90
+  },
+  "facing=south,variant=29": {
+   "model": "hogwarts_saga:block/g/mossy_gravestone_29",
+   "y": 180
+  },
+  "facing=west,variant=29": {
+   "model": "hogwarts_saga:block/g/mossy_gravestone_29",
+   "y": 270
+  },
+  "facing=north,variant=30": {
+   "model": "hogwarts_saga:block/g/mossy_gravestone_30"
+  },
+  "facing=east,variant=30": {
+   "model": "hogwarts_saga:block/g/mossy_gravestone_30",
+   "y": 90
+  },
+  "facing=south,variant=30": {
+   "model": "hogwarts_saga:block/g/mossy_gravestone_30",
+   "y": 180
+  },
+  "facing=west,variant=30": {
+   "model": "hogwarts_saga:block/g/mossy_gravestone_30",
+   "y": 270
+  },
+  "facing=north,variant=31": {
+   "model": "hogwarts_saga:block/g/mossy_gravestone_31"
+  },
+  "facing=east,variant=31": {
+   "model": "hogwarts_saga:block/g/mossy_gravestone_31",
+   "y": 90
+  },
+  "facing=south,variant=31": {
+   "model": "hogwarts_saga:block/g/mossy_gravestone_31",
+   "y": 180
+  },
+  "facing=west,variant=31": {
+   "model": "hogwarts_saga:block/g/mossy_gravestone_31",
+   "y": 270
+  }
+ }
+}

@@ -1,0 +1,214 @@
+{
+ "variants": {
+  "facing=north,variant=0": {
+   "model": "hogwarts_saga:block/g/broken_tracery_0"
+  },
+  "facing=east,variant=0": {
+   "model": "hogwarts_saga:block/g/broken_tracery_0",
+   "y": 90
+  },
+  "facing=south,variant=0": {
+   "model": "hogwarts_saga:block/g/broken_tracery_0",
+   "y": 180
+  },
+  "facing=west,variant=0": {
+   "model": "hogwarts_saga:block/g/broken_tracery_0",
+   "y": 270
+  },
+  "facing=north,variant=1": {
+   "model": "hogwarts_saga:block/g/broken_tracery_1"
+  },
+  "facing=east,variant=1": {
+   "model": "hogwarts_saga:block/g/broken_tracery_1",
+   "y": 90
+  },
+  "facing=south,variant=1": {
+   "model": "hogwarts_saga:block/g/broken_tracery_1",
+   "y": 180
+  },
+  "facing=west,variant=1": {
+   "model": "hogwarts_saga:block/g/broken_tracery_1",
+   "y": 270
+  },
+  "facing=north,variant=2": {
+   "model": "hogwarts_saga:block/g/broken_tracery_2"
+  },
+  "facing=east,variant=2": {
+   "model": "hogwarts_saga:block/g/broken_tracery_2",
+   "y": 90
+  },
+  "facing=south,variant=2": {
+   "model": "hogwarts_saga:block/g/broken_tracery_2",
+   "y": 180
+  },
+  "facing=west,variant=2": {
+   "model": "hogwarts_saga:block/g/broken_tracery_2",
+   "y": 270
+  },
+  "facing=north,variant=3": {
+   "model": "hogwarts_saga:block/g/broken_tracery_3"
+  },
+  "facing=east,variant=3": {
+   "model": "hogwarts_saga:block/g/broken_tracery_3",
+   "y": 90
+  },
+  "facing=south,variant=3": {
+   "model": "hogwarts_saga:block/g/broken_tracery_3",
+   "y": 180
+  },
+  "facing=west,variant=3": {
+   "model": "hogwarts_saga:block/g/broken_tracery_3",
+   "y": 270
+  },
+  "facing=north,variant=4": {
+   "model": "hogwarts_saga:block/g/broken_tracery_4"
+  },
+  "facing=east,variant=4": {
+   "model": "hogwarts_saga:block/g/broken_tracery_4",
+   "y": 90
+  },
+  "facing=south,variant=4": {
+   "model": "hogwarts_saga:block/g/broken_tracery_4",
+   "y": 180
+  },
+  "facing=west,variant=4": {
+   "model": "hogwarts_saga:block/g/broken_tracery_4",
+   "y": 270
+  },
+  "facing=north,variant=5": {
+   "model": "hogwarts_saga:block/g/broken_tracery_5"
+  },
+  "facing=east,variant=5": {
+   "model": "hogwarts_saga:block/g/broken_tracery_5",
+   "y": 90
+  },
+  "facing=south,variant=5": {
+   "model": "hogwarts_saga:block/g/broken_tracery_5",
+   "y": 180
+  },
+  "facing=west,variant=5": {
+   "model": "hogwarts_saga:block/g/broken_tracery_5",
+   "y": 270
+  },
+  "facing=north,variant=6": {
+   "model": "hogwarts_saga:block/g/broken_tracery_6"
+  },
+  "facing=east,variant=6": {
+   "model": "hogwarts_saga:block/g/broken_tracery_6",
+   "y": 90
+  },
+  "facing=south,variant=6": {
+   "model": "hogwarts_saga:block/g/broken_tracery_6",
+   "y": 180
+  },
+  "facing=west,variant=6": {
+   "model": "hogwarts_saga:block/g/broken_tracery_6",
+   "y": 270
+  },
+  "facing=north,variant=7": {
+   "model": "hogwarts_saga:block/g/broken_tracery_7"
+  },
+  "facing=east,variant=7": {
+   "model": "hogwarts_saga:block/g/broken_tracery_7",
+   "y": 90
+  },
+  "facing=south,variant=7": {
+   "model": "hogwarts_saga:block/g/broken_tracery_7",
+   "y": 180
+  },
+  "facing=west,variant=7": {
+   "model": "hogwarts_saga:block/g/broken_tracery_7",
+   "y": 270
+  },
+  "facing=north,variant=8": {
+   "model": "hogwarts_saga:block/g/broken_tracery_8"
+  },
+  "facing=east,variant=8": {
+   "model": "hogwarts_saga:block/g/broken_tracery_8",
+   "y": 90
+  },
+  "facing=south,variant=8": {
+   "model": "hogwarts_saga:block/g/broken_tracery_8",
+   "y": 180
+  },
+  "facing=west,variant=8": {
+   "model": "hogwarts_saga:block/g/broken_tracery_8",
+   "y": 270
+  },
+  "facing=north,variant=9": {
+   "model": "hogwarts_saga:block/g/broken_tracery_9"
+  },
+  "facing=east,variant=9": {
+   "model": "hogwarts_saga:block/g/broken_tracery_9",
+   "y": 90
+  },
+  "facing=south,variant=9": {
+   "model": "hogwarts_saga:block/g/broken_tracery_9",
+   "y": 180
+  },
+  "facing=west,variant=9": {
+   "model": "hogwarts_saga:block/g/broken_tracery_9",
+   "y": 270
+  },
+  "facing=north,variant=10": {
+   "model": "hogwarts_saga:block/g/broken_tracery_10"
+  },
+  "facing=east,variant=10": {
+   "model": "hogwarts_saga:block/g/broken_tracery_10",
+   "y": 90
+  },
+  "facing=south,variant=10": {
+   "model": "hogwarts_saga:block/g/broken_tracery_10",
+   "y": 180
+  },
+  "facing=west,variant=10": {
+   "model": "hogwarts_saga:block/g/broken_tracery_10",
+   "y": 270
+  },
+  "facing=north,variant=11": {
+   "model": "hogwarts_saga:block/g/broken_tracery_11"
+  },
+  "facing=east,variant=11": {
+   "model": "hogwarts_saga:block/g/broken_tracery_11",
+   "y": 90
+  },
+  "facing=south,variant=11": {
+   "model": "hogwarts_saga:block/g/broken_tracery_11",
+   "y": 180
+  },
+  "facing=west,variant=11": {
+   "model": "hogwarts_saga:block/g/broken_tracery_11",
+   "y": 270
+  },
+  "facing=north,variant=12": {
+   "model": "hogwarts_saga:block/g/broken_tracery_12"
+  },
+  "facing=east,variant=12": {
+   "model": "hogwarts_saga:block/g/broken_tracery_12",
+   "y": 90
+  },
+  "facing=south,variant=12": {
+   "model": "hogwarts_saga:block/g/broken_tracery_12",
+   "y": 180
+  },
+  "facing=west,variant=12": {
+   "model": "hogwarts_saga:block/g/broken_tracery_12",
+   "y": 270
+  },
+  "facing=north,variant=13": {
+   "model": "hogwarts_saga:block/g/broken_tracery_13"
+  },
+  "facing=east,variant=13": {
+   "model": "hogwarts_saga:block/g/broken_tracery_13",
+   "y": 90
+  },
+  "facing=south,variant=13": {
+   "model": "hogwarts_saga:block/g/broken_tracery_13",
+   "y": 180
+  },
+  "facing=west,variant=13": {
+   "model": "hogwarts_saga:block/g/broken_tracery_13",
+   "y": 270
+  }
+ }
+}

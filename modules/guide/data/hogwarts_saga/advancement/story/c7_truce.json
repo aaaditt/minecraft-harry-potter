@@ -1,0 +1,27 @@
+{
+ "parent": "hogwarts_saga:story/c7_gates",
+ "display": {
+  "icon": {
+   "id": "minecraft:soul_lantern"
+  },
+  "title": {
+   "translate": "advancement.hogwarts_saga.story.c7_truce"
+  },
+  "description": {
+   "translate": "advancement.hogwarts_saga.story.c7_truce.desc"
+  },
+  "frame": "task",
+  "show_toast": false,
+  "announce_to_chat": false
+ },
+ "criteria": {
+  "done": {
+   "trigger": "minecraft:impossible"
+  }
+ },
+ "requirements": [
+  [
+   "done"
+  ]
+ ]
+}

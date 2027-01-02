@@ -1,0 +1,28 @@
+{
+ "subject": "defence",
+ "room": "lesson.defence.floor",
+ "face": "lesson.defence.wardrobe",
+ "radius": 16,
+ "lanes": 1,
+ "number": 3,
+ "exam": true,
+ "lives": 4,
+ "teach": [
+  "bombarda"
+ ],
+ "rounds": [
+  {
+   "game": "guard",
+   "tells": 20,
+   "window": 34,
+   "gap": 18,
+   "look": "eater"
+  },
+  {
+   "game": "motes",
+   "motes": 2,
+   "window": 32,
+   "gap": 40
+  }
+ ]
+}

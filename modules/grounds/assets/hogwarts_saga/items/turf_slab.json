@@ -1,0 +1,13 @@
+{
+ "model": {
+  "type": "minecraft:model",
+  "model": "hogwarts_saga:block/g/turf_slab_0",
+  "tints": [
+   {
+    "type": "minecraft:grass",
+    "downfall": 1.0,
+    "temperature": 0.5
+   }
+  ]
+ }
+}

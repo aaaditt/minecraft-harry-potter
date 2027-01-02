@@ -1,0 +1,16 @@
+{
+ "subject": "creatures",
+ "room": "story.forest_tracks",
+ "face": "",
+ "radius": 600,
+ "number": 4,
+ "exam": true,
+ "lives": 3,
+ "rounds": [
+  {
+   "game": "lure",
+   "path": "story.forest_tracks",
+   "time": 240
+  }
+ ]
+}

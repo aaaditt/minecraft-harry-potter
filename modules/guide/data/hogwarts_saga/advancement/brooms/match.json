@@ -1,0 +1,36 @@
+{
+ "fabric:load_conditions": [
+  {
+   "condition": "fabric:registry_contains",
+   "registry": "minecraft:item",
+   "values": [
+    "hogwarts_saga:quaffle"
+   ]
+  }
+ ],
+ "parent": "hogwarts_saga:brooms/dive",
+ "display": {
+  "icon": {
+   "id": "hogwarts_saga:quaffle"
+  },
+  "title": {
+   "translate": "advancement.hogwarts_saga.brooms.match"
+  },
+  "description": {
+   "translate": "advancement.hogwarts_saga.brooms.match.desc"
+  },
+  "frame": "task",
+  "show_toast": true,
+  "announce_to_chat": false
+ },
+ "criteria": {
+  "done": {
+   "trigger": "minecraft:impossible"
+  }
+ },
+ "requirements": [
+  [
+   "done"
+  ]
+ ]
+}

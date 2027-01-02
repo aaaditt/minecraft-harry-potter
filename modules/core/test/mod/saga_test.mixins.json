@@ -1,0 +1,1 @@
+{"required": true, "package": "dev.sagatest.mixin", "compatibilityLevel": "JAVA_25", "server": ["GameTestServerMixin", "GameTestMainUtilMixin"], "injectors": {"defaultRequire": 1}}

@@ -1,0 +1,17 @@
+{
+ "subject": "flying",
+ "room": "quidditch.centre",
+ "face": "",
+ "radius": 130,
+ "number": 3,
+ "rounds": [
+  {
+   "game": "snitch",
+   "catches": 1
+  },
+  {
+   "game": "snitch",
+   "catches": 2
+  }
+ ]
+}

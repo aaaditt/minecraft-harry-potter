@@ -1,0 +1,34 @@
+{
+ "subject": "charms",
+ "room": "lesson.charms.floor",
+ "face": "lesson.charms.board",
+ "radius": 16,
+ "lanes": 2,
+ "number": 3,
+ "teach": [
+  "avis"
+ ],
+ "rounds": [
+  {
+   "game": "trace",
+   "points": 6,
+   "beat": 16,
+   "cushions": 40,
+   "board": true
+  },
+  {
+   "game": "trace",
+   "points": 6,
+   "beat": 15,
+   "cushions": 30,
+   "board": true
+  },
+  {
+   "game": "trace",
+   "points": 7,
+   "beat": 14,
+   "cushions": 24,
+   "board": true
+  }
+ ]
+}

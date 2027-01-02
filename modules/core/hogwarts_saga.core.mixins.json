@@ -1,0 +1,7 @@
+{
+ "required": true,
+ "package": "dev.saga.core.mixin",
+ "compatibilityLevel": "JAVA_25",
+ "mixins": ["PendingRegistrationMixin", "ServerFunctionLibraryMixin", "ServerExplosionMixin", "FireBlockMixin", "FarmlandBlockMixin", "ServerLevelMixin", "LevelMixin", "BlockAttachedEntityMixin", "ItemFrameMixin", "WizardBookMixin"],
+ "injectors": { "defaultRequire": 1 }
+}

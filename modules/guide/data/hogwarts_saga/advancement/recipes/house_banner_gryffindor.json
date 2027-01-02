@@ -1,0 +1,52 @@
+{
+ "fabric:load_conditions": [
+  {
+   "condition": "fabric:registry_contains",
+   "registry": "minecraft:item",
+   "values": [
+    "hogwarts_saga:house_banner_gryffindor"
+   ]
+  }
+ ],
+ "parent": "minecraft:recipes/root",
+ "criteria": {
+  "has_red_wool": {
+   "trigger": "minecraft:inventory_changed",
+   "conditions": {
+    "items": [
+     {
+      "items": "minecraft:red_wool"
+     }
+    ]
+   }
+  },
+  "has_gold_nugget": {
+   "trigger": "minecraft:inventory_changed",
+   "conditions": {
+    "items": [
+     {
+      "items": "minecraft:gold_nugget"
+     }
+    ]
+   }
+  },
+  "has_the_recipe": {
+   "trigger": "minecraft:recipe_unlocked",
+   "conditions": {
+    "recipes": "hogwarts_saga:house_banner_gryffindor"
+   }
+  }
+ },
+ "requirements": [
+  [
+   "has_red_wool",
+   "has_gold_nugget",
+   "has_the_recipe"
+  ]
+ ],
+ "rewards": {
+  "recipes": [
+   "hogwarts_saga:house_banner_gryffindor"
+  ]
+ }
+}

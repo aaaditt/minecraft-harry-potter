@@ -1,0 +1,36 @@
+{
+ "fabric:load_conditions": [
+  {
+   "condition": "fabric:registry_contains",
+   "registry": "minecraft:item",
+   "values": [
+    "four_houses:slytherin_locket"
+   ]
+  }
+ ],
+ "parent": "hogwarts_saga:story/c6_doe",
+ "display": {
+  "icon": {
+   "id": "four_houses:slytherin_locket"
+  },
+  "title": {
+   "translate": "advancement.hogwarts_saga.story.c6_relics"
+  },
+  "description": {
+   "translate": "advancement.hogwarts_saga.story.c6_relics.desc"
+  },
+  "frame": "task",
+  "show_toast": false,
+  "announce_to_chat": false
+ },
+ "criteria": {
+  "done": {
+   "trigger": "minecraft:impossible"
+  }
+ },
+ "requirements": [
+  [
+   "done"
+  ]
+ ]
+}

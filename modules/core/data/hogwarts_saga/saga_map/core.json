@@ -1,0 +1,134 @@
+{
+ "biomes": [
+  {
+   "biome": "hogwarts_saga:forest_edge",
+   "from": [
+    -190,
+    -64,
+    -200
+   ],
+   "to": [
+    -150,
+    319,
+    200
+   ]
+  },
+  {
+   "biome": "hogwarts_saga:forest_middle",
+   "from": [
+    -280,
+    -64,
+    -200
+   ],
+   "to": [
+    -191,
+    319,
+    200
+   ]
+  },
+  {
+   "biome": "hogwarts_saga:forest_deep",
+   "from": [
+    -384,
+    -64,
+    -200
+   ],
+   "to": [
+    -281,
+    319,
+    200
+   ]
+  },
+  {
+   "biome": "hogwarts_saga:village",
+   "from": [
+    -80,
+    40,
+    250
+   ],
+   "to": [
+    130,
+    319,
+    360
+   ]
+  },
+  {
+   "biome": "hogwarts_saga:graveyard",
+   "from": [
+    -290,
+    40,
+    220
+   ],
+   "to": [
+    -210,
+    319,
+    300
+   ]
+  },
+  {
+   "biome": "hogwarts_saga:indoors",
+   "from": [
+    -36,
+    -64,
+    190
+   ],
+   "to": [
+    36,
+    39,
+    250
+   ]
+  },
+  {
+   "biome": "hogwarts_saga:indoors",
+   "from": [
+    68,
+    -64,
+    190
+   ],
+   "to": [
+    100,
+    39,
+    240
+   ]
+  },
+  {
+   "biome": "hogwarts_saga:indoors",
+   "from": [
+    126,
+    -64,
+    314
+   ],
+   "to": [
+    156,
+    39,
+    346
+   ]
+  },
+  {
+   "biome": "hogwarts_saga:indoors",
+   "from": [
+    -44,
+    24,
+    -64
+   ],
+   "to": [
+    44,
+    58,
+    24
+   ]
+  },
+  {
+   "biome": "hogwarts_saga:white",
+   "from": [
+    72,
+    -64,
+    316
+   ],
+   "to": [
+    110,
+    39,
+    344
+   ]
+  }
+ ]
+}

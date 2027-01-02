@@ -1,0 +1,15 @@
+{
+ "subject": "creatures",
+ "room": "lesson.creatures.pen",
+ "face": "",
+ "radius": 18,
+ "number": 1,
+ "repeat": true,
+ "rounds": [
+  {
+   "game": "bow",
+   "feed": true,
+   "frights": 3
+  }
+ ]
+}

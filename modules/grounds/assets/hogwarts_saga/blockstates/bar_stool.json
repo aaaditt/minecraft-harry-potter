@@ -1,0 +1,19 @@
+{
+ "variants": {
+  "facing=north": {
+   "model": "hogwarts_saga:block/g/bar_stool"
+  },
+  "facing=east": {
+   "model": "hogwarts_saga:block/g/bar_stool",
+   "y": 90
+  },
+  "facing=south": {
+   "model": "hogwarts_saga:block/g/bar_stool",
+   "y": 180
+  },
+  "facing=west": {
+   "model": "hogwarts_saga:block/g/bar_stool",
+   "y": 270
+  }
+ }
+}

@@ -1,0 +1,7 @@
+{
+ "providers": [
+  {"type": "space", "advances": {" ": 4}},
+  {"type": "ttf", "file": "hogwarts_saga:im_fell_english.ttf", "size": 11, "oversample": 6, "shift": [0, 0], "skip": " "},
+  {"type": "reference", "id": "minecraft:default"}
+ ]
+}

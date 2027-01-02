@@ -1,0 +1,603 @@
+{
+ "creatures.thestral": {
+  "subtitle": "subtitles.hogwarts_saga.creatures.thestral",
+  "sounds": [
+   {
+    "name": "hogwarts_saga:creatures/thestral1",
+    "attenuation_distance": 24
+   },
+   {
+    "name": "hogwarts_saga:creatures/thestral2",
+    "attenuation_distance": 24
+   },
+   {
+    "name": "hogwarts_saga:creatures/thestral3",
+    "attenuation_distance": 24
+   }
+  ]
+ },
+ "creatures.thestral_flap": {
+  "subtitle": "subtitles.hogwarts_saga.creatures.thestral_flap",
+  "sounds": [
+   {
+    "name": "hogwarts_saga:creatures/thestral_flap1",
+    "attenuation_distance": 32
+   },
+   {
+    "name": "hogwarts_saga:creatures/thestral_flap2",
+    "attenuation_distance": 32
+   },
+   {
+    "name": "hogwarts_saga:creatures/thestral_flap3",
+    "attenuation_distance": 32
+   }
+  ]
+ },
+ "creatures.snort": {
+  "subtitle": "subtitles.hogwarts_saga.creatures.snort",
+  "sounds": [
+   {
+    "name": "hogwarts_saga:creatures/snort1",
+    "attenuation_distance": 16
+   },
+   {
+    "name": "hogwarts_saga:creatures/snort2",
+    "attenuation_distance": 16
+   },
+   {
+    "name": "hogwarts_saga:creatures/snort3",
+    "attenuation_distance": 16
+   }
+  ]
+ },
+ "creatures.unicorn": {
+  "subtitle": "subtitles.hogwarts_saga.creatures.unicorn",
+  "sounds": [
+   {
+    "name": "hogwarts_saga:creatures/unicorn1",
+    "attenuation_distance": 24
+   },
+   {
+    "name": "hogwarts_saga:creatures/unicorn2",
+    "attenuation_distance": 24
+   },
+   {
+    "name": "hogwarts_saga:creatures/unicorn3",
+    "attenuation_distance": 24
+   }
+  ]
+ },
+ "creatures.centaur": {
+  "subtitle": "subtitles.hogwarts_saga.creatures.centaur",
+  "sounds": [
+   {
+    "name": "hogwarts_saga:creatures/centaur1",
+    "attenuation_distance": 16
+   },
+   {
+    "name": "hogwarts_saga:creatures/centaur2",
+    "attenuation_distance": 16
+   },
+   {
+    "name": "hogwarts_saga:creatures/centaur3",
+    "attenuation_distance": 16
+   }
+  ]
+ },
+ "creatures.centaur_bow": {
+  "subtitle": "subtitles.hogwarts_saga.creatures.centaur_bow",
+  "sounds": [
+   {
+    "name": "hogwarts_saga:creatures/centaur_bow1",
+    "attenuation_distance": 24
+   },
+   {
+    "name": "hogwarts_saga:creatures/centaur_bow2",
+    "attenuation_distance": 24
+   }
+  ]
+ },
+ "creatures.bowtruckle": {
+  "subtitle": "subtitles.hogwarts_saga.creatures.bowtruckle",
+  "sounds": [
+   {
+    "name": "hogwarts_saga:creatures/bowtruckle1",
+    "attenuation_distance": 10
+   },
+   {
+    "name": "hogwarts_saga:creatures/bowtruckle2",
+    "attenuation_distance": 10
+   },
+   {
+    "name": "hogwarts_saga:creatures/bowtruckle3",
+    "attenuation_distance": 10
+   }
+  ]
+ },
+ "creatures.pixie": {
+  "subtitle": "subtitles.hogwarts_saga.creatures.pixie",
+  "sounds": [
+   {
+    "name": "hogwarts_saga:creatures/pixie1",
+    "attenuation_distance": 16
+   },
+   {
+    "name": "hogwarts_saga:creatures/pixie2",
+    "attenuation_distance": 16
+   },
+   {
+    "name": "hogwarts_saga:creatures/pixie3",
+    "attenuation_distance": 16
+   }
+  ]
+ },
+ "creatures.pixie_buzz": {
+  "subtitle": "subtitles.hogwarts_saga.creatures.pixie_buzz",
+  "sounds": [
+   {
+    "name": "hogwarts_saga:creatures/pixie_buzz",
+    "attenuation_distance": 8
+   }
+  ]
+ },
+ "creatures.boggart": {
+  "subtitle": "subtitles.hogwarts_saga.creatures.boggart",
+  "sounds": [
+   {
+    "name": "hogwarts_saga:creatures/boggart1",
+    "attenuation_distance": 24
+   },
+   {
+    "name": "hogwarts_saga:creatures/boggart2",
+    "attenuation_distance": 24
+   },
+   {
+    "name": "hogwarts_saga:creatures/boggart3",
+    "attenuation_distance": 24
+   }
+  ]
+ },
+ "creatures.boggart_change": {
+  "subtitle": "subtitles.hogwarts_saga.creatures.boggart_change",
+  "sounds": [
+   {
+    "name": "hogwarts_saga:creatures/boggart_change1",
+    "attenuation_distance": 24,
+    "volume": 0.85
+   },
+   {
+    "name": "hogwarts_saga:creatures/boggart_change2",
+    "attenuation_distance": 24,
+    "volume": 0.85
+   }
+  ]
+ },
+ "creatures.boggart_pop": {
+  "subtitle": "subtitles.hogwarts_saga.creatures.boggart_pop",
+  "sounds": [
+   {
+    "name": "hogwarts_saga:creatures/boggart_pop",
+    "attenuation_distance": 32
+   }
+  ]
+ },
+ "creatures.phoenix_song": {
+  "subtitle": "subtitles.hogwarts_saga.creatures.phoenix_song",
+  "sounds": [
+   {
+    "name": "hogwarts_saga:creatures/phoenix_song1",
+    "attenuation_distance": 32
+   },
+   {
+    "name": "hogwarts_saga:creatures/phoenix_song2",
+    "attenuation_distance": 32
+   },
+   {
+    "name": "hogwarts_saga:creatures/phoenix_song3",
+    "attenuation_distance": 32
+   }
+  ]
+ },
+ "creatures.phoenix": {
+  "subtitle": "subtitles.hogwarts_saga.creatures.phoenix",
+  "sounds": [
+   {
+    "name": "hogwarts_saga:creatures/phoenix1",
+    "attenuation_distance": 16
+   },
+   {
+    "name": "hogwarts_saga:creatures/phoenix2",
+    "attenuation_distance": 16
+   }
+  ]
+ },
+ "creatures.house_elf": {
+  "subtitle": "subtitles.hogwarts_saga.creatures.house_elf",
+  "sounds": [
+   {
+    "name": "hogwarts_saga:creatures/house_elf1",
+    "attenuation_distance": 12
+   },
+   {
+    "name": "hogwarts_saga:creatures/house_elf2",
+    "attenuation_distance": 12
+   },
+   {
+    "name": "hogwarts_saga:creatures/house_elf3",
+    "attenuation_distance": 12
+   },
+   {
+    "name": "hogwarts_saga:creatures/house_elf4",
+    "attenuation_distance": 12
+   }
+  ]
+ },
+ "creatures.elf_snap": {
+  "subtitle": "subtitles.hogwarts_saga.creatures.elf_snap",
+  "sounds": [
+   {
+    "name": "hogwarts_saga:creatures/elf_snap",
+    "attenuation_distance": 20
+   }
+  ]
+ },
+ "creatures.ghost": {
+  "subtitle": "subtitles.hogwarts_saga.creatures.ghost",
+  "sounds": [
+   {
+    "name": "hogwarts_saga:creatures/ghost1",
+    "attenuation_distance": 14
+   },
+   {
+    "name": "hogwarts_saga:creatures/ghost2",
+    "attenuation_distance": 14
+   },
+   {
+    "name": "hogwarts_saga:creatures/ghost3",
+    "attenuation_distance": 14
+   }
+  ]
+ },
+ "creatures.myrtle_sob": {
+  "subtitle": "subtitles.hogwarts_saga.creatures.myrtle_sob",
+  "sounds": [
+   {
+    "name": "hogwarts_saga:creatures/myrtle_sob1",
+    "attenuation_distance": 16
+   },
+   {
+    "name": "hogwarts_saga:creatures/myrtle_sob2",
+    "attenuation_distance": 16
+   }
+  ]
+ },
+ "creatures.owl": {
+  "subtitle": "subtitles.hogwarts_saga.creatures.owl",
+  "sounds": [
+   {
+    "name": "hogwarts_saga:creatures/owl1",
+    "attenuation_distance": 28,
+    "volume": 0.8
+   },
+   {
+    "name": "hogwarts_saga:creatures/owl2",
+    "attenuation_distance": 28,
+    "volume": 0.8
+   },
+   {
+    "name": "hogwarts_saga:creatures/owl3",
+    "attenuation_distance": 28,
+    "volume": 0.8
+   }
+  ]
+ },
+ "creatures.owl_screech": {
+  "subtitle": "subtitles.hogwarts_saga.creatures.owl_screech",
+  "sounds": [
+   {
+    "name": "hogwarts_saga:creatures/owl_screech1",
+    "attenuation_distance": 24,
+    "volume": 0.8
+   },
+   {
+    "name": "hogwarts_saga:creatures/owl_screech2",
+    "attenuation_distance": 24,
+    "volume": 0.8
+   }
+  ]
+ },
+ "creatures.student": {
+  "subtitle": "subtitles.hogwarts_saga.creatures.student",
+  "sounds": [
+   {
+    "name": "hogwarts_saga:creatures/student1",
+    "attenuation_distance": 10
+   },
+   {
+    "name": "hogwarts_saga:creatures/student2",
+    "attenuation_distance": 10
+   },
+   {
+    "name": "hogwarts_saga:creatures/student3",
+    "attenuation_distance": 10
+   },
+   {
+    "name": "hogwarts_saga:creatures/student4",
+    "attenuation_distance": 10
+   },
+   {
+    "name": "hogwarts_saga:creatures/student5",
+    "attenuation_distance": 10
+   }
+  ]
+ },
+ "creatures.merperson": {
+  "subtitle": "subtitles.hogwarts_saga.creatures.merperson",
+  "sounds": [
+   {
+    "name": "hogwarts_saga:creatures/merperson1",
+    "attenuation_distance": 24
+   },
+   {
+    "name": "hogwarts_saga:creatures/merperson2",
+    "attenuation_distance": 24
+   },
+   {
+    "name": "hogwarts_saga:creatures/merperson3",
+    "attenuation_distance": 24
+   }
+  ]
+ },
+ "creatures.grindylow": {
+  "subtitle": "subtitles.hogwarts_saga.creatures.grindylow",
+  "sounds": [
+   {
+    "name": "hogwarts_saga:creatures/grindylow1",
+    "attenuation_distance": 16
+   },
+   {
+    "name": "hogwarts_saga:creatures/grindylow2",
+    "attenuation_distance": 16
+   },
+   {
+    "name": "hogwarts_saga:creatures/grindylow3",
+    "attenuation_distance": 16
+   }
+  ]
+ },
+ "creatures.fuse": {
+  "subtitle": "subtitles.hogwarts_saga.creatures.fuse",
+  "sounds": [
+   {
+    "name": "hogwarts_saga:creatures/fuse1",
+    "attenuation_distance": 16
+   },
+   {
+    "name": "hogwarts_saga:creatures/fuse2",
+    "attenuation_distance": 16
+   }
+  ]
+ },
+ "creatures.blast": {
+  "subtitle": "subtitles.hogwarts_saga.creatures.blast",
+  "sounds": [
+   {
+    "name": "hogwarts_saga:creatures/blast1",
+    "attenuation_distance": 40,
+    "volume": 0.65
+   },
+   {
+    "name": "hogwarts_saga:creatures/blast2",
+    "attenuation_distance": 40,
+    "volume": 0.65
+   }
+  ]
+ },
+ "creatures.fluffy_growl": {
+  "subtitle": "subtitles.hogwarts_saga.creatures.fluffy_growl",
+  "sounds": [
+   {
+    "name": "hogwarts_saga:creatures/fluffy_growl1",
+    "attenuation_distance": 32
+   },
+   {
+    "name": "hogwarts_saga:creatures/fluffy_growl2",
+    "attenuation_distance": 32
+   }
+  ]
+ },
+ "creatures.fluffy_bark": {
+  "subtitle": "subtitles.hogwarts_saga.creatures.fluffy_bark",
+  "sounds": [
+   {
+    "name": "hogwarts_saga:creatures/fluffy_bark1",
+    "attenuation_distance": 48
+   },
+   {
+    "name": "hogwarts_saga:creatures/fluffy_bark2",
+    "attenuation_distance": 48
+   }
+  ]
+ },
+ "creatures.fluffy_snore": {
+  "subtitle": "subtitles.hogwarts_saga.creatures.fluffy_snore",
+  "sounds": [
+   {
+    "name": "hogwarts_saga:creatures/fluffy_snore",
+    "attenuation_distance": 24
+   }
+  ]
+ },
+ "creatures.fluffy_yawn": {
+  "subtitle": "subtitles.hogwarts_saga.creatures.fluffy_yawn",
+  "sounds": [
+   {
+    "name": "hogwarts_saga:creatures/fluffy_yawn1",
+    "attenuation_distance": 24
+   },
+   {
+    "name": "hogwarts_saga:creatures/fluffy_yawn2",
+    "attenuation_distance": 24
+   }
+  ]
+ },
+ "creatures.fang": {
+  "subtitle": "subtitles.hogwarts_saga.creatures.fang",
+  "sounds": [
+   {
+    "name": "hogwarts_saga:creatures/fang1",
+    "attenuation_distance": 24
+   },
+   {
+    "name": "hogwarts_saga:creatures/fang2",
+    "attenuation_distance": 24
+   },
+   {
+    "name": "hogwarts_saga:creatures/fang3",
+    "attenuation_distance": 24
+   }
+  ]
+ },
+ "creatures.fang_whine": {
+  "subtitle": "subtitles.hogwarts_saga.creatures.fang_whine",
+  "sounds": [
+   {
+    "name": "hogwarts_saga:creatures/fang_whine1",
+    "attenuation_distance": 16,
+    "volume": 0.75
+   },
+   {
+    "name": "hogwarts_saga:creatures/fang_whine2",
+    "attenuation_distance": 16,
+    "volume": 0.75
+   }
+  ]
+ },
+ "creatures.squid": {
+  "subtitle": "subtitles.hogwarts_saga.creatures.squid",
+  "sounds": [
+   {
+    "name": "hogwarts_saga:creatures/squid1",
+    "attenuation_distance": 48
+   },
+   {
+    "name": "hogwarts_saga:creatures/squid2",
+    "attenuation_distance": 48
+   }
+  ]
+ },
+ "creatures.squid_splash": {
+  "subtitle": "subtitles.hogwarts_saga.creatures.squid_splash",
+  "sounds": [
+   {
+    "name": "hogwarts_saga:creatures/squid_splash1",
+    "attenuation_distance": 40
+   },
+   {
+    "name": "hogwarts_saga:creatures/squid_splash2",
+    "attenuation_distance": 40
+   }
+  ]
+ },
+ "creatures.peeves": {
+  "subtitle": "subtitles.hogwarts_saga.creatures.peeves",
+  "sounds": [
+   {
+    "name": "hogwarts_saga:creatures/peeves1",
+    "attenuation_distance": 28
+   },
+   {
+    "name": "hogwarts_saga:creatures/peeves2",
+    "attenuation_distance": 28
+   },
+   {
+    "name": "hogwarts_saga:creatures/peeves3",
+    "attenuation_distance": 28
+   }
+  ]
+ },
+ "creatures.peeves_raspberry": {
+  "subtitle": "subtitles.hogwarts_saga.creatures.peeves_raspberry",
+  "sounds": [
+   {
+    "name": "hogwarts_saga:creatures/peeves_raspberry",
+    "attenuation_distance": 28
+   }
+  ]
+ },
+ "creatures.skrewt": {
+  "subtitle": "subtitles.hogwarts_saga.creatures.skrewt",
+  "sounds": [
+   {
+    "name": "hogwarts_saga:creatures/skrewt1",
+    "attenuation_distance": 16
+   },
+   {
+    "name": "hogwarts_saga:creatures/skrewt2",
+    "attenuation_distance": 16
+   },
+   {
+    "name": "hogwarts_saga:creatures/skrewt3",
+    "attenuation_distance": 16
+   }
+  ]
+ },
+ "creatures.aragog": {
+  "subtitle": "subtitles.hogwarts_saga.creatures.aragog",
+  "sounds": [
+   {
+    "name": "hogwarts_saga:creatures/aragog1",
+    "attenuation_distance": 32
+   },
+   {
+    "name": "hogwarts_saga:creatures/aragog2",
+    "attenuation_distance": 32
+   },
+   {
+    "name": "hogwarts_saga:creatures/aragog3",
+    "attenuation_distance": 32
+   }
+  ]
+ },
+ "creatures.whistle": {
+  "subtitle": "subtitles.hogwarts_saga.creatures.whistle",
+  "sounds": [
+   {
+    "name": "hogwarts_saga:creatures/whistle",
+    "attenuation_distance": 48,
+    "volume": 0.5
+   }
+  ]
+ },
+ "creatures.button": {
+  "subtitle": "subtitles.hogwarts_saga.creatures.button",
+  "sounds": [
+   {
+    "name": "hogwarts_saga:creatures/button",
+    "attenuation_distance": 20
+   }
+  ]
+ },
+ "creatures.sketch": {
+  "subtitle": "subtitles.hogwarts_saga.creatures.sketch",
+  "sounds": [
+   {
+    "name": "hogwarts_saga:creatures/sketch1",
+    "attenuation_distance": 8
+   },
+   {
+    "name": "hogwarts_saga:creatures/sketch2",
+    "attenuation_distance": 8
+   }
+  ]
+ },
+ "creatures.friend": {
+  "subtitle": "subtitles.hogwarts_saga.creatures.friend",
+  "sounds": [
+   {
+    "name": "hogwarts_saga:creatures/friend",
+    "attenuation_distance": 16
+   }
+  ]
+ }
+}

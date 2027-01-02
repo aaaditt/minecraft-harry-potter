@@ -1,0 +1,322 @@
+# Lines people say when nothing else is going on. idle.<who> for all chapters, idle.<who>.<chapter> from that chapter on; more headings with _2, _3 take turns.
+ask.skip = Move on with the story? Nothing is lost.
+ask.side = Your friend helps somebody here. Join in?
+ask.go = It is far. Shall we take you there?
+ask.join = {friend} calls you with the club coin. Join?
+where.far = far away
+task.back = The scene waits for you: go back when you like
+label.door.yard = To the yard behind the inn, and Ollivander's
+label.door.yard_back = Up to Hogsmeade
+label.door.platform = To the hidden platform
+label.door.platform_back = Up to Hogsmeade station
+label.door.train = Into the train
+label.door.train_back = Out of the train
+label.door.chamber = Down the pipe
+label.door.chamber_back = Up the pipe
+label.door.memory = Back into the memory
+label.door.memory_back = Out of the memory
+label.door.vault = Down to the vault
+label.door.vault_back = Up to the bank
+label.door.white = Into the white
+label.door.white_back = Back to the forest
+# One line over the hotbar when a click does nothing yet. {name} = the spell
+tell.no_wand = This needs a wand. Ollivander in Hogsmeade has one for you: ask him
+tell.take_wand = Take your wand in your hand, look at it and cast {name}
+tell.wrong = That was not the right spell. Cast {name}
+tell.any_spell = any spell
+tell.carried = A friend is carrying it already
+tell.wait = You have done your part. Wait for the others
+tell.lent_broom = Here is a broom to borrow. It is yours until you get off
+tell.not_yet = Not yet: the story will bring you here
+tell.riddle = Nothing happens. Perhaps another answer
+scene.busy = Not now: something is going on.
+task.late.wand = You have no wand yet: talk to Ollivander, in his shop in Hogsmeade
+task.late.house = You have no house yet: talk to the Sorting Hat in the Great Hall
+task.late.mirror = Ottilie has something for you: talk to her in the library
+ui.both = {name} and {friend}
+mode.with = With {name} (chapter {friend})
+mode.many = {name} and {friend} others
+mode.others = With other friends
+mode.own = A story of my own
+mode.go_on = Follow my story (chapter {name})
+mode.explore = Explore freely
+mode.begin = From the first day
+mode.from_here = From here (chapter {name})
+mode.more = More
+mode.meet = Meet a friend
+mode.visit = Go there
+mode.duel = A friendly duel
+mode.back = Back
+way.north = to the north
+way.south = to the south
+way.east = to the east
+way.west = to the west
+ui.hold = Not now. You are in the middle of something.
+mirror.near = The glass is warm. {friend} is close by.
+mirror.far = The glass shows {friend}: {names}
+mirror.away = The glass shows only fog. Nobody is on the other side today.
+mirror.dead = It is only a mirror. It shows you, and that is enough.
+mirror.blocks = {name} steps, {friend}
+egg.air = The egg screams. Everybody within three floors now knows that you opened it.
+coin.nobody = The coin stays cold. There is nobody to call.
+coin.called = The coin is hot. {friend} feels it too.
+snitch.cold = It does not open. It is a little warm, as if somebody had just let go of it.
+snitch.wood = So close to the trees it trembles in your hand.
+snitch.open = There is a line where it opened. You need no words for it now.
+stone.tomorrow = The stone is quiet. Once a day is all that it gives.
+turner.whole = The sand waits. It wants a reason.
+turner.broken = Broken sand runs both ways. Nothing more happens.
+[egg.water]
+merfolk/neutral: Come where the light is green and slow. We hold the two you cannot spare.
+merfolk/neutral: One hour of our time. Bring breath, and bring something that cuts.
+[stone.figure]
+narrator/neutral: Somebody stands beside you. Nobody you could name. You are not alone for ten breaths.
+[idle.anybody]
+nobody/neutral: Good day to you. Mind the stairs, they have opinions.
+[absent.lesson]
+narrator/neutral: The lesson cannot take place today. You learn what you need from the board, and from each other.
+[idle.ottilie]
+ottilie/warm: I have a list of all the things I have not asked yet. It is on page four now.
+[idle.ottilie.2]
+ottilie/neutral: Everybody is so careful with me since I was a statue. I got two puddings. I am not complaining.
+[idle.ottilie.3]
+ottilie/warm: The toad has learned to open the window. Not to close it. We are working on that.
+[idle.ottilie.5]
+ottilie/stern: She has forbidden whistling now. Whistling! So I hum. Humming is not on the list yet.
+[idle.ottilie.6]
+ottilie/neutral: I sleep better when I have a plan. I have eleven plans. None of them is very good.
+[idle.ottilie.8]
+ottilie/warm: I am going to write it all down, before somebody else does it wrong.
+[idle.caspian]
+caspian/cold: Did you want something? No? Then we agree.
+[idle.caspian.4]
+caspian/neutral: You swim badly. I have been meaning to say. ... Come down to the boathouse on Friday, I will show you.
+[idle.caspian.6]
+caspian/neutral: At home I read to my mother in the evening. It is quiet there. It is not a good quiet.
+[idle.caspian.8]
+caspian/warm: I live in the west tower now. There is a draught. It is wonderful.
+[idle.bram]
+bram/neutral: Busy. Throwing. Catching. That is the whole trick.
+[idle.bram.5]
+bram/warm: Oi! Same team! I still cannot get used to it. It is good, though.
+[idle.bram.8]
+bram/warm: They offered me a place in a real team. Reserve. I said yes before he had finished the word.
+[idle.crane]
+crane/warm: Do sit. You look tired. It is a large castle for small legs.
+[idle.crane.2]
+crane/neutral: Be careful in the corridors. I say that to everybody. I mean it for you.
+[idle.imogen]
+imogen/neutral: Bed. By ten. You may guess why I say it now.
+[idle.imogen.2]
+imogen/neutral: Seven stairs, four of them moving, two hundred first-years. I have not sat down since September.
+[idle.hagrid]
+hagrid/warm: All right? Kettle's on. The rock cakes are fresh. Well, they're from this month.
+[idle.hagrid_2]
+hagrid/neutral: If you meet something in the forest with more eyes than you, bow and walk backwards.
+[idle.flitwick]
+flitwick/warm: Swish, not swat! If you remember one thing from me, let it be that.
+[idle.mcgonagall]
+mcgonagall/stern: Is there a reason why you are standing still? No? Then there is a reason to move.
+[idle.mcgonagall_2]
+mcgonagall/neutral: I have confiscated eleven frogs today. Four of them were pupils.
+[idle.dumbledore]
+dumbledore/warm: I come here to think. Usually about cake, and then something important slips in behind it.
+[idle.dumbledore.6]
+dumbledore/neutral: I am only paint. But it is very good paint.
+[idle.snape]
+snape/cold: You are standing in my light.
+[idle.snape.4]
+snape/cold: Heroes. How tiresome for the furniture.
+[idle.lupin]
+lupin/warm: Chocolate? It does not solve anything. It is just very good at waiting with you.
+[idle.umbridge]
+umbridge/neutral: Hem. Are your shoes always like that, dear?
+[idle.luna]
+luna/warm: Hello. There is something very friendly standing behind you. No, do not turn round, it is shy.
+[idle.luna_2]
+luna/neutral: I do not lose things. I only put them where I will be later.
+[idle.neville]
+neville/neutral: I came down here for something. It will come back to me. It usually comes back to me in bed.
+[idle.fred]
+fred/warm: Want to buy something that goes bang? No? Something that goes bang later?
+[idle.george]
+george/warm: Do not listen to him. It goes bang whenever it likes.
+[idle.sprout]
+sprout/warm: Mind the pot. And the other pot. And that one is not a pot, it only sits like one.
+[idle.hooch]
+hooch/stern: Have you flown today? Then why are you walking?
+[idle.sinistra]
+sinistra/neutral: It is all still there by day. One only has to believe it until the evening.
+[idle.filch]
+filch/stern: I know that face. It has mud on it. Or it will.
+[idle.pomfrey]
+pomfrey/stern: If you can walk in, you can walk out. If you cannot, lie down.
+[idle.rosmerta]
+rosmerta/warm: Sit anywhere, love. Not there. That one belongs to a hag, and she is only at the bar.
+[idle.flume]
+flume/warm: The green ones taste of green. The rest you must find out for yourself.
+[idle.wendeline]
+wendeline/neutral: Two hundred owls and one of me. That one has your eyebrows. Sorry. Long day.
+[idle.ollivander]
+ollivander/warm: Does it still suit you? They change, you know. So do you. One hopes it is in the same direction.
+[idle.hat]
+hat/neutral: I only sort once. After that you have to do it yourself.
+[idle.myrtle]
+myrtle/neutral: Oh, it is you. You may cry here, if you like. There is always room by the third sink.
+[idle.aberforth]
+aberforth/neutral: Drink or door. The goat was here first.
+[idle.lee]
+lee/warm: And there they are, ladies and gentlemen, standing about as nobody has ever stood about before!
+[idle.trolley]
+trolley/warm: Off the train I am just a woman with sore feet, dear.
+[idle.villager_a]
+villager_a/warm: It is you! From the night with the braziers! My wife knits you a hat every winter. We hide them.
+[idle.villager_b]
+villager_b/neutral: I leave one lamp on now. Just the one.
+[idle.villager_c]
+villager_c/warm: Mind the ice, love. I say it to everybody, and then I fall.
+[idle.villager_d]
+villager_d/neutral: You learn who your neighbours are when it goes dark.
+[idle.stationmaster]
+stationmaster/neutral: The train is on time. It is the rest of the world that is a bit off.
+[idle.gladrags]
+gladrags/warm: That hem! Who did that hem? No, do not tell me, I have to work with these people.
+[idle.orivane]
+orivane/neutral: You look up too seldom. Most of what is coming can be seen from here.
+[idle.tansy]
+tansy/warm: Is miss or mister hungry? Tansy sees it in the elbows.
+[idle.pim]
+pim/neutral: I assist the caretaker. That means I hold the bucket. It is a good bucket.
+[idle.toby]
+toby/warm: Did you really hit a dragon? Bram says you hit a rock. Which one was it?
+[idle.grey_lady]
+grey_lady/neutral: People walk through me and say excuse me to the wall.
+[idle.cadmus]
+cadmus/stern: I was the better swordsman. Write that down. Nobody writes it down.
+[idle.flitwick.5]
+flitwick/neutral: Officially I am not in this room, and nor are you. Unofficially: swish!
+[idle.flitwick.6]
+flitwick/warm: Still here. Somebody has to teach the small ones what a feather is for.
+[idle.hagrid.5]
+hagrid/neutral: Officially there's no class. So if anybody asks, you came about the pumpkins.
+[idle.hagrid.6]
+hagrid/warm: Buckbeak asks after you. Well, he looks at the path. It's the same thing with him.
+[idle.lupin.6]
+lupin/neutral: If you cannot sleep, come by. I seldom can, and I make bad tea at all hours.
+[idle.osric]
+osric/stern: The light here is dreadful. I was painted for evenings.
+
+# ---- on arrival, once for each player; the menu changes it at any time
+[mode.ask]
+narrator/warm: You have arrived at Hogwarts. The castle, the village, the lake and the forest are open to you, in any order you like.
+narrator/neutral: There is also a story, and it begins with a brick wall. Shall it show you the way? The menu changes this whenever you want, and nothing is lost either way.
+? Follow the story
+? Explore freely
+[mode.friends]
+narrator/warm: You have arrived at Hogwarts. The castle, the village, the lake and the forest are open to you, in any order you like.
+narrator/neutral: There is also a story. You can play it with friends or by yourself, or leave it alone. The menu changes this whenever you want.
+[mode.again]
+narrator/neutral: How do you want to go on? What you own, know and have earned stays yours.
+[mode.which]
+narrator/neutral: Whose story? You come in where they are now, and get what it has given them so far.
+[mode.meet_whom]
+narrator/neutral: Whom would you like to meet?
+[mode.with_friend]
+narrator/neutral: They will be asked first, of course.
+[mode.which_own]
+narrator/neutral: A story of your own waits for nobody but you. The others keep theirs.
+# ---- a lesson the story asks for and the player has had already
+[lesson.known]
+narrator/warm: You know this lesson already. It counts.
+? Take it again, with something new in it
+? Go straight on
+
+# ---- small things beside the way (script/Encounters.java)
+label.enc.letter = A letter without an owl
+label.enc.frog = A chocolate frog on the run
+label.enc.page = A page of somebody's homework
+label.enc.coins = Something that glitters
+label.enc.toad = Somebody's toad
+label.enc.feather = A feather that floats
+label.enc.lantern = A lantern, still lit
+label.enc.quill = A dropped ink pot
+label.enc.flower = A flower in the wrong season
+label.enc.bottle = A bottle with a note
+[enc.letter]
+narrator/warm: To an aunt in Cornwall. You put it into the next owl box, and the change from the stamp is yours.
+[enc.frog]
+narrator/warm: Got it. It gives one last indignant kick, and then it is only chocolate.
+[enc.page]
+narrator/neutral: "The moon is made of" and then a large blot. You leave it where its owner will find it. Somebody saw that.
+[enc.coins]
+narrator/neutral: Five Sickles in the grass, in a neat row. A niffler has been interrupted.
+[enc.toad]
+narrator/warm: It sits on your hand, looks at you, and decides to go home by itself after all.
+[enc.feather]
+narrator/neutral: An owl far above takes no notice. A good feather makes a good quill.
+[enc.lantern]
+narrator/neutral: Whoever put it down came back for it: a small hand reaches out of the bushes, and a voice says thank you.
+[enc.quill]
+narrator/neutral: Still half full. It writes "finders keepers" on your sleeve, without being asked.
+[enc.flower]
+narrator/warm: It should not be out for months. It does not seem to know that, and you do not tell it.
+[enc.bottle]
+narrator/neutral: "If you can read this, I owe you two Sickles." There are two Sickles in it.
+label.enc.hover = A book that will not come down
+label.enc.firework = A rocket with a damp fuse
+[riddle.chamber]
+narrator/neutral: One tap in this washroom has never run. On its side there is a small scratched snake, and the scratches are warm.
+narrator/neutral: The snake would like to be asked. In which voice?
+? In the loudest one you have
+? In verse, and very politely
+? In a whisper, all S and no hurry
+? In the voice of a plumber
+[riddle.vault]
+narrator/neutral: A brass plate beside the lift. "Vault of curiosities. Empty at present. May be looked at."
+narrator/neutral: And smaller, below: "One question first. It is the rule. What grows when you take from it?"
+? A debt to a goblin
+? A family
+? A hole
+? A dragon
+[enc.hover.ask]
+student_3/afraid: It went up. It was meant to go up! Nobody told me the word for down. Could you point at it? With anything?
+[enc.hover]
+student_3/warm: Got it! It is a library book. If she had seen that ... You have never been here, and I have never been here.
+[enc.firework.ask]
+student_4/neutral: It is from the twins. It says "light it and stand well back". I have stood well back for ten minutes.
+[enc.firework]
+student_4/warm: It worked! It spells something! ... Oh. It spells "FILCH". We should both be somewhere else.
+[enc.lost.ask]
+student_6/afraid: Excuse me. I have passed that suit of armour four times, and the last time it waved. Where is the Great Hall?
+? Follow the smell of dinner, always downhill
+? Ask a portrait, and then do the opposite
+? You are doing well. It took me a year
+[enc.lost.0]
+student_6/warm: Downhill. Of course. Food is always downhill. Thank you!
+[enc.lost.1]
+student_6/neutral: The opposite. That explains Tuesday. And most of Wednesday.
+[enc.lost.2]
+student_6/warm: A YEAR? Then I am early! I am never early!
+[enc.asleep.ask]
+student_10/neutral: Zzz ... two feet of parchment ... on the uses of ... zzz ...
+? Wake him gently
+? Write "The End" under his essay
+? Put a coat over him
+[enc.asleep.0]
+student_10/afraid: I was reading! With my eyes shut! It is a method! ... Here, have my frog. You saw nothing.
+[enc.asleep.1]
+narrator/warm: He wakes, reads it, and beams. He has finished! He gives you the frog he had kept for it.
+[enc.asleep.2]
+narrator/warm: He does not wake. A chocolate frog slides out of his sleeve, straight into your hand. It seems only fair.
+[enc.quarrel.ask]
+student_8/stern: You there! You saw that! Whose spell was better? Mine had more red in it.
+student_9/stern: Mine went where I meant it to.
+? The red one
+? The one that hit something
+? The lamp won, clearly
+[enc.quarrel.0]
+student_8/warm: HA! Red! I said so! Here, that was the stake. I do not need money, I have style.
+[enc.quarrel.1]
+student_9/warm: Thank you. Accuracy. Write that down, somebody. Here, half the stake is yours.
+[enc.quarrel.2]
+student_8/neutral: ... It is still smoking. Fine. A draw. You keep the stake, and we will say it was Peeves.

@@ -1,0 +1,27 @@
+{
+ "parent": "hogwarts_saga:creatures/root",
+ "display": {
+  "icon": {
+   "id": "minecraft:lead"
+  },
+  "title": {
+   "translate": "advancement.hogwarts_saga.creatures.hippogriff"
+  },
+  "description": {
+   "translate": "advancement.hogwarts_saga.creatures.hippogriff.desc"
+  },
+  "frame": "task",
+  "show_toast": true,
+  "announce_to_chat": false
+ },
+ "criteria": {
+  "done": {
+   "trigger": "minecraft:impossible"
+  }
+ },
+ "requirements": [
+  [
+   "done"
+  ]
+ ]
+}

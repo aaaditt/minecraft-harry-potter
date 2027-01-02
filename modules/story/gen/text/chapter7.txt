@@ -1,0 +1,377 @@
+task.c7_bell.way = Answer the bell: go to the Great Hall
+task.c7_bell.mcgonagall = Talk to Professor McGonagall
+task.c7_bell.voice = Wake the castle: cast Sonorus at the courtyard bell
+label.voice = The old bell
+[c7_bell.mcgonagall]
+mcgonagall/stern: He is at the gates. He asks for you by name, and he shall not have you.
+mcgonagall/neutral: I need the whole castle awake, and I have no voice left. Sonorus. Speak to the bell.
+[c7_bell.wake]
+glass/neutral: Your voice runs through every corridor. Doors open. Somewhere a suit of armour drops its helmet.
+mcgonagall/warm: That will do. That will do very well.
+[c7_bell.hagrid_back]
+hagrid/warm: Did somebody shout? Sorry about the window. And the wall. There's a giant outside, he's with me.
+[c7_bell.flitwick_back]
+flitwick/warm: Good evening! I came in through the window. Somebody had locked the door, and I have never liked that door.
+[c7_bell.missing]
+imogen/neutral: I have counted three times. Some went home. Some could not come. Everybody who is here is here on purpose.
+[c7_bell.his]
+voldemort/cold: {names}. You have one hour. Come out to me, and I shall let the others sleep.
+[c7_bell.his_quiet]
+voldemort/cold: {names}. One of you once took three galleons from me and never said so. Which one? Come out. One hour.
+[c7_bell.ottilie]
+ottilie/neutral: I made lists. Who is where, who needs what. If I stop making lists I will start to shake.
+[c7_bell.luna]
+luna/warm: I brought my good shoes. Both of them. It seemed the evening for it.
+[c7_bell.bram]
+bram/neutral: Toby is in the kitchens with the elves. So nothing gets past me tonight. Nothing.
+[c7_bell.lupin]
+lupin/neutral: It is a new moon. For once the sky is on our side.
+[c7_bell.neville]
+neville/neutral: Nobody has sent me home. So I thought, I will stay.
+[c7_bell.fred]
+fred/warm: Every stair has a surprise on it. Remind us tomorrow which ones.
+[c7_bell.caspian]
+caspian/neutral: My father is out there. I would like to be the one who does not open the door.
+[c7_bell.rosmerta]
+rosmerta/stern: I closed the inn. First time in thirty years. He owes me for a very good evening.
+
+task.c7_prepare.way = Go to the courtyard
+task.c7_prepare.choose = Choose three of the nine defences in the cloister
+task.c7_prepare.bell = Ring the courtyard bell when you are ready
+label.def_charms = Charms: lamps that show the enemy
+label.def_defence = Defence: a ward on the gates
+label.def_flying = Flying: scouts in the air
+label.def_potions = Potions: a table of bottles
+label.def_herbology = Herbology: Neville's snares
+label.def_creatures = Creatures: Buckbeak
+label.def_astronomy = Astronomy: a warning from the tower
+label.def_transfiguration = Transfiguration: walls that mend
+label.def_duelling = Duelling: the club stands with you
+label.c7_prepare.bell = Ring to begin
+label.chest = A hidden chest
+[c7_prepare.charms]
+flitwick/warm: Lamps! They shine through walls, if one asks them nicely.
+[c7_prepare.defence]
+lupin/neutral: A ward on each gate. They will come through it slower, and sorer.
+[c7_prepare.flying]
+hooch/stern: My best six, in the air, now! You will know where they are before they do!
+[c7_prepare.potions]
+sprout/neutral: Six bottles, all labelled. In his handwriting. I did not ask where they came from.
+[c7_prepare.herbology]
+neville/warm: Snares! They like ankles! Please do not walk on the left. Or the right.
+[c7_prepare.creatures]
+hagrid/warm: Buckbeak! See those masks? They were very rude about you.
+[c7_prepare.astronomy]
+sinistra/neutral: I see the whole valley from up there. I shall ring before each wave.
+[c7_prepare.transfiguration]
+mcgonagall/stern: If a wall falls, Reparo. If the wall falls on somebody, apologise afterwards.
+[c7_prepare.duelling]
+ottilie/stern: The club is here. All of it. We voted, and it took four seconds.
+[c7_prepare.rung]
+mcgonagall/stern: Bridge gate and west gate! Hold them! Statues, off your stands, please. Yes, all of you!
+[c7_prepare.chest_flitwick]
+flitwick/neutral: I hid that on the day you warned me. I hoped it would only ever be a silly thing to have done.
+[c7_prepare.chest_hagrid]
+hagrid/neutral: Put that there the day you warned me. Didn't know what for. There's rock cakes as well.
+
+label.reparo = Broken. Cast Reparo
+task.c7_gates_bridge.wave1_fight = Bridge gate, first wave
+task.c7_gates_bridge.wave2_fight = Bridge gate, second wave
+task.c7_gates_bridge.wave3_fight = Bridge gate, third wave
+task.c7_gates_west.wave1_fight = West gate, first wave
+task.c7_gates_west.wave2_fight = West gate, second wave
+task.c7_gates_west.wave3_fight = West gate, third wave
+[c7_gates.start]
+imogen/stern: I take the bridge. Somebody take the west. I do not say it twice.
+[c7_gates.wave1]
+bram/stern: Here they come! Masks! Aim for the masks!
+[c7_gates.def_herbology]
+neville/warm: The snares are down. They are the green things. Step over, please, not on.
+[c7_gates.def_transfiguration]
+mcgonagall/stern: Three barricades to each gate. When one breaks: Reparo, and quickly.
+[c7_gates.def_charms]
+flitwick/warm: The lamps are lit! You will see them through the wall!
+[c7_gates.def_flying]
+hooch/stern: Scouts are up! Watch the yellow lights, that is where they land!
+[c7_gates.def_potions]
+sprout/neutral: One bottle each before every wave. Drink it, do not admire it.
+[c7_gates.def_creatures]
+hagrid/warm: Buckbeak's circling! Keep your heads down when you hear him!
+[c7_gates.def_astronomy]
+sinistra/neutral: The tower bell rings before each wave. You will have a little time.
+[c7_gates.def_defence]
+lupin/neutral: The wards hold. They are weaker once they are through.
+[c7_gates.def_duelling]
+ottilie/stern: The club has both gates covered. Go where you are needed!
+[c7_gates.reparo]
+mcgonagall/stern: A barricade is giving way! Reparo!
+[c7_gates.peeves_them]
+glass/neutral: Something green falls from the gatehouse roof. Above it somebody cackles and begins to sing.
+[c7_gates.peeves_us]
+glass/neutral: Something green falls from the gatehouse roof, on exactly the wrong head. Peeves takes no sides. He takes requests.
+[c7_gates.wave2]
+ottilie/stern: More of them! They are at both gates! If nobody holds the west, we hold it badly!
+[c7_gates.wave3]
+lucan/cold: Good evening. My name is Rook. I have come to fetch my son.
+[hint.c7_gates_bridge.wave1_fight]
+imogen/stern: Stay behind the pillars! Let them come through one by one!
+[c7_gates.caspian_gate]
+caspian/neutral: Hello, Father. You taught me to mend things. I have mended the gate.
+glass/neutral: The west gate falls shut a hand's breadth from Lucan Rook's face.
+[c7_gates.caspian_bridge]
+caspian/neutral: I was at home. I was nearly asleep. And then I thought of the gate, and I ran. Am I late?
+glass/neutral: He puts his shoulder to it. On the other side somebody says his name, quite softly, and he pushes.
+[c7_gates.imogen]
+glass/neutral: The bridge is quiet. Her lamp stands on the wall and still burns. Imogen Vale does not come back.
+[c7_gates.truce]
+voldemort/cold: You have fought well. Bury your dead. I shall wait one hour, in the forest.
+
+task.c7_truce.way = Somebody left a light in the boathouse below the castle
+task.c7_truce.snape = Talk to Snape
+task.c7_truce.pour = Pour the silver thread into the dark water
+[c7_truce.snape]
+snape/neutral: He thinks the wand obeyed me. He was always ... bad at counting.
+snape/neutral: Take this. Not a bottle, there is no time for a bottle. Water will do.
+snape/cold: And stop looking at me like that. I have been in worse company.
+[c7_truce.pour]
+glass/neutral: The thread sinks, and the water lights up from below. A corridor. Yours. The door of your common room.
+[c7_truce.nights]
+glass/neutral: A man in black stands in the corridor, every night since your first. He never knocks.
+glass/neutral: You see him turn Crane away from your door. Twice. Without a word.
+glass/neutral: You see a doe between the trees, and who sent her.
+snape/neutral: They were eleven. Somebody had to.
+[c7_truce.shore]
+glass/neutral: The last picture is the oldest: a boy with bad shoes, on a swing, waiting for one particular person.
+[c7_truce.gone]
+glass/neutral: When you look up, the lamp has burnt down. He had already closed his own eyes.
+
+task.c7_goodbye.door = Slip out of the Great Hall. You may stop on the way
+task.c7_goodbye.ottilie = Ottilie stands at the gate
+[c7_goodbye.message]
+voldemort/cold: The two with the mirror. Nobody else need be hurt. You know the way.
+glass/neutral: Nobody else seems to have heard it. The door is not far.
+[c7_goodbye.mcgonagall]
+mcgonagall/neutral: Hold this bandage. Thank you. ... You have been no trouble at all. That is a lie. Go and sleep.
+[c7_goodbye.bram]
+bram/warm: Is it over? Toby wants to know. I said you would know.
+[c7_goodbye.lupin]
+lupin/neutral: Going for some air? Yes. I used to say that too.
+[c7_goodbye.luna]
+luna/warm: If you meet anybody nice there, say hello from me.
+[c7_goodbye.hagrid]
+hagrid/neutral: All right? You look like you did in the boat. First night. All eyes.
+[c7_goodbye.flitwick]
+flitwick/neutral: I always start with the feather, you know. Because it is easy to be kind to a feather.
+[c7_goodbye.sprout]
+sprout/neutral: It grows back. That is what I tell them. Nearly everything grows back.
+[c7_goodbye.hooch]
+hooch/neutral: Straight back, eyes up. Whatever it is.
+[c7_goodbye.neville]
+neville/neutral: I held the gate. Me. You will not forget that, will you? If anybody asks?
+[c7_goodbye.caspian]
+caspian/neutral: You are doing something stupid. I know the face. I have one just like it.
+[c7_goodbye.toad]
+ottilie/afraid: I counted. One door, no coats. I am not going to shout. I want to shout.
+ottilie/neutral: Take him. He likes to be where the noise is. He found you first, remember?
+ottilie/neutral: Bring him back. I mean it. I only lend him.
+[c7_goodbye.lamp]
+ottilie/afraid: I counted. One door, no coats. I am not going to shout. I want to shout.
+ottilie/neutral: I will leave a lamp here. I will sit next to it. That is all I can think of.
+[c7_goodbye.with_you]
+ottilie/stern: No. Do not say it. The other half was mine for a year. I am coming with you.
+ottilie/afraid: And do not walk so fast, or I shall start to think.
+
+task.c7_forest.way = Walk to the edge of the forest
+task.c7_forest.snitch = Hold the Snitch
+task.c7_forest.walk = Walk. They walk with you
+task.c7_forest.clearing = Step into the clearing
+task.c7_forest.picture = Give the glass one of your pictures. Choose alone
+label.c7_forest.snitch = It is quite warm now
+label.give = The mirror waits
+[c7_forest.snitch]
+glass/neutral: You hold it to your lips and say, very quietly, that you are afraid. It opens.
+glass/neutral: A small black stone lies in it, with a crack down the middle.
+[c7_forest.walk1]
+ghost_dumbledore/warm: Good evening. I am so glad to see you, and so sorry about the occasion.
+[c7_forest.walk2]
+ghost_snape/neutral: Mind the root.
+[c7_forest.walk3]
+ghost_imogen/warm: It is long past ten. I shall make an exception.
+[c7_forest.offer]
+voldemort/cold: You came. Good. I do keep my word, now and then. {friend} may go home. You need only say so.
+glass/neutral: You look at each other. Neither of you says anything.
+voldemort/cold: Then the glass, please. It is mine.
+[picture.1]
+glass/cold: I gave you so much. Give me one thing back. Which picture shall I keep?
+? The first night, two halves of a mirror
+? The first flight, round the towers
+? Butterbeer in the snow
+? Show me the others ...
+[picture.2]
+glass/cold: These, then. Choose. I shall know if you cheat, and so will you.
+? The silver animal over the lake
+? The winter ball
+? The club, all of them, even the tall one
+? Show me the first ones again
+[picture.given]
+glass/neutral: The picture goes white. You know that something was there. You could not say what was in it.
+[c7_forest.breaks]
+glass/afraid: What is this? This was not taken. This was GIVEN. I do not know how to hold it. I ...
+glass/neutral: The seventh crack is quite small, and it is the last one. The glass breaks, and takes you with it.
+[c7_forest.kneel]
+voldemort/cold: Look at them, Corvin. Are they dead?
+glass/neutral: A glove comes off. A hand with an old scar lies on your chest. It feels your heart beat, twice.
+crane/neutral: Nothing left here.
+
+task.c7_station.boy = Sit down with the boy on the bench
+task.c7_station.frame = Talk to the boy: the empty frame is in your hand
+task.c7_station.dumbledore = Somebody waits at the way out
+[c7_station.fog]
+glass/neutral: White fog. A platform without trains. On a bench sits a boy of eleven with half a mirror.
+glass/neutral: Across the rails stands another boy, and looks for somebody in the fog.
+[c7_station.boy]
+boy/neutral: I am waiting for a friend. I told him to wait here. I said I would be right back.
+boy/neutral: That was a lie. I wanted to see whether he would wait. He did. Isn't that stupid?
+boy/afraid: I do not think he can hear me from here.
+[c7_station.boy_a]
+boy/neutral: I am waiting for a friend. I told him to wait here. I said I would be right back.
+boy/neutral: The other one of you knows the rest. I said it to them. I cannot say all of it to one person.
+[c7_station.boy_b]
+boy/neutral: It was a lie. I wanted to see whether he would wait. He waited all his life.
+boy/afraid: Do not tell him I said so. Or do. Tell him.
+[c7_station.thale]
+friend_thale/neutral: Is he there? I can only see white. He said he would be right back.
+[c7_station.frame]
+boy/neutral: What is that? It is empty. It used to have us in it.
+? Give him the frame
+? Keep it
+[c7_station.given]
+glass/neutral: He holds it up like a window. On the other side of the rails somebody waves. The boy looks up.
+[c7_station.kept]
+glass/neutral: He nods, as if he had expected that. He goes on looking down the line where no train comes.
+[c7_station.fear0]
+ghost_dumbledore/warm: There you are. You were asked once what frightened you, and nobody waited for the answer.
+ghost_dumbledore/neutral: There is a way back. It hurts more than the way on. I thought you would like to know both.
+[c7_station.fear1]
+ghost_dumbledore/warm: On your first night you feared that nobody would sit with you. Look how crowded that bench got.
+ghost_dumbledore/neutral: There is a way back. It hurts more than the way on. I thought you would like to know both.
+[c7_station.fear2]
+ghost_dumbledore/warm: On your first night you feared the dark water. You have been to the bottom of it since.
+ghost_dumbledore/neutral: There is a way back. It hurts more than the way on. I thought you would like to know both.
+[c7_station.fear3]
+ghost_dumbledore/warm: On your first night you feared there had been a mistake. There had not. I signed that letter twice.
+ghost_dumbledore/neutral: There is a way back. It hurts more than the way on. I thought you would like to know both.
+[c7_station.fear4]
+ghost_dumbledore/warm: On your first night you said you feared nothing. I am so relieved that you have learned better.
+ghost_dumbledore/neutral: There is a way back. It hurts more than the way on. I thought you would like to know both.
+
+task.c7_final.way = Finish it, in the courtyard
+task.c7_final.boss = Defeat Voldemort. He is only a man now, and his wand hesitates
+[c7_final.learns]
+voldemort/cold: They BREATHE. You knelt there, and you lied to me. You.
+crane/neutral: Yes. It was not even difficult. I waited for you all my life, Tom. I am done waiting.
+glass/neutral: The curse is meant for you. Crane takes one step to the left. It is the only brave step he ever needed.
+[hint.c7_final.boss]
+ottilie/stern: When it is the green one, get behind something! The rest you can ward!
+[absent.voldemort_final]
+glass/neutral: He raises the wand. It remembers who took it from Caspian, who took it from Dumbledore. It turns round.
+[c7_final.end]
+glass/neutral: He falls like anybody else.
+[c7_final.end_frame]
+voldemort/neutral: ... Is he still waiting?
+glass/neutral: He falls like anybody else.
+
+task.c7_dawn.way = Go in to breakfast
+task.c7_dawn.people = Talk to the people you fought for
+task.c7_dawn.badge = An empty chair with a badge on it. Carry it to the memorial in the cloister
+task.c7_dawn.stone = There is room for one more name on the stone
+label.c7_dawn.badge = Head Girl
+label.c7_dawn.stone = The stone
+[c7_dawn.breakfast]
+glass/neutral: The roof is open, and for once the sky in the ceiling is only the sky. Somebody has made toast.
+[c7_dawn.ottilie]
+ottilie/warm: I sat next to the lamp. All night. When you came round the corner I had a speech ready.
+ottilie/afraid: I have forgotten it. It was mostly your names.
+[c7_dawn.ottilie_toad]
+ottilie/warm: He is back! He smells of forest! You kept him in your POCKET?
+ottilie/neutral: I had a speech ready. I have forgotten it. It was mostly your names, and his.
+[c7_dawn.ottilie_after]
+george/neutral: Snape would have hated this breakfast. Too many people being kind at once.
+[c7_dawn.bram]
+bram/neutral: I should have said it after the maze. You would have come back for me. I know that now.
+[c7_dawn.bram_helped]
+bram/warm: The west gate held. I kept thinking of the shoe. You could have run past me, and you did not.
+[c7_dawn.bram_sorry]
+bram/warm: I said it. To her face. "I am sorry." Then I ran into a door, but I SAID it.
+[c7_dawn.mcgonagall]
+mcgonagall/warm: The west gate was held by nine children and a hatstand. I shall mention it to everybody I ever meet.
+[c7_dawn.mcgonagall_west]
+mcgonagall/warm: The bridge was held by one lamp and Miss Vale, until you came. She counted you in. I saw her do it.
+[c7_dawn.lupin]
+lupin/neutral: You did not believe me in the shack. I would not have believed me either. Pass the butter.
+[c7_dawn.lupin_trusted]
+lupin/warm: You believed me when it would have been easier not to. I have dined on that for a year.
+[c7_dawn.lupin_potion]
+lupin/warm: You sat on the other side of a door once, and talked about nothing. It was the best night of that month.
+[c7_dawn.hagrid]
+hagrid/warm: They let me come back in by the front door. Well. There isn't one. But they said.
+[c7_dawn.hagrid_warned]
+hagrid/warm: I never got thrown out, thanks to you. So I was here. So Buckbeak was. Think about that.
+[c7_dawn.flitwick]
+flitwick/warm: The Charms carpet survived. It is the only thing on that floor which did. We start on Monday.
+[c7_dawn.flitwick_warned]
+flitwick/warm: You warned me, and I stayed, and that lamp by the bridge did not go out. I made it that week.
+[c7_dawn.caspian]
+caspian/neutral: He looked at me through the bars. My father. I thought it would feel like winning.
+[c7_dawn.caspian_trusted]
+caspian/neutral: You never asked me to choose. Everybody else did. So when I had to, it was easy.
+[c7_dawn.luna]
+luna/warm: It is so quiet in your pocket now. Do you miss it? One may, you know. It was very polite.
+[c7_dawn.rosmerta]
+rosmerta/warm: First round is on the house. There is no house, but there is a barrel.
+[c7_dawn.sprout]
+sprout/warm: Something is growing through the rubble already. I did not plant it. I love it.
+[c7_dawn.hooch]
+hooch/neutral: Two brooms back out of six, and all six riders. I can live with that sum.
+[c7_dawn.filch]
+filch/neutral: Rubble. On my floor. ... My cat is sitting on your bench. She does not sit on everybody's bench.
+[c7_dawn.pomfrey]
+pomfrey/stern: You have a cut there. And there. Sit down. Heroes sit down like anybody else.
+[c7_dawn.sinistra]
+sinistra/neutral: All the stars were in the right place tonight. I checked. It helped me.
+[c7_dawn.neville]
+neville/warm: Nobody sent me home! And now I do not want to go!
+[c7_dawn.fred]
+fred/warm: Somebody has to clean this up. George and I vote for somebody.
+[c7_dawn.imogen]
+mcgonagall/neutral: Imogen Vale. Everybody was in bed by ten, at last. She would have checked.
+[c7_dawn.stone]
+glass/neutral: There is room for one more line. Corvin Thale has a stone already, with the wrong date on it.
+? Carve: CORVIN THALE, WHO CAME BACK
+? Leave the space blank
+[c7_dawn.named]
+ottilie/neutral: "Who came back." Yes. In the end.
+[c7_dawn.blank]
+ottilie/neutral: Nobody has to decide today. A blank space is also something to stop in front of.
+[c7_dawn.cup]
+mcgonagall/warm: And there is the matter of the House Cup. I have done the sum four times, because my eyes were wet.
+[c7_dawn.spear]
+glass/neutral: At the edge of the forest a centaur walks past, very slowly. On his spear hangs a pink bow.
+ottilie/warm: Decree number ninety-nine. No comment.
+
+card.last = Before anything else
+card.last_title = There is always a train
+task.last.letter = A new first-year stands alone with a letter: talk to them
+[last.platform]
+ottilie/warm: Look at them. Were we that small? We were NOT that small.
+hagrid/warm: First-years! First-years to me! Mind the step, and mind the gap under the train!
+[last.letter]
+firstyear/afraid: I got this. I did not open it. What if it is a mistake? What if it is for somebody else?
+? Hand it over: "It has your name on it. Look."
+? Sit down on the trunk next to them
+[last.open]
+firstyear/neutral: It does. It has my name on it. Somebody wrote my name.
+[last.sit]
+firstyear/neutral: You are not saying anything. ... That is all right. I think I can do it if you stay there.
+[last.end]
+firstyear/warm: "We are pleased to ..." Is it far? Is it dark? Is there anybody to sit with?

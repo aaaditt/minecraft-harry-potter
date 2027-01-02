@@ -1,0 +1,34 @@
+{
+ "type": "hogwarts_saga:hogwarts",
+ "generator": {
+  "type": "minecraft:flat",
+  "settings": {
+   "biome": "hogwarts_saga:grounds",
+   "features": false,
+   "lakes": false,
+   "structure_overrides": [],
+   "layers": [
+    {
+     "block": "minecraft:bedrock",
+     "height": 1
+    },
+    {
+     "block": "minecraft:deepslate",
+     "height": 63
+    },
+    {
+     "block": "minecraft:stone",
+     "height": 60
+    },
+    {
+     "block": "minecraft:dirt",
+     "height": 3
+    },
+    {
+     "block": "minecraft:grass_block",
+     "height": 1
+    }
+   ]
+  }
+ }
+}

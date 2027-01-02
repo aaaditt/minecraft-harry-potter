@@ -1,0 +1,19 @@
+{
+ "variants": {
+  "facing=north": {
+   "model": "hogwarts_saga:block/house_banner_ravenclaw"
+  },
+  "facing=east": {
+   "model": "hogwarts_saga:block/house_banner_ravenclaw",
+   "y": 90
+  },
+  "facing=south": {
+   "model": "hogwarts_saga:block/house_banner_ravenclaw",
+   "y": 180
+  },
+  "facing=west": {
+   "model": "hogwarts_saga:block/house_banner_ravenclaw",
+   "y": 270
+  }
+ }
+}

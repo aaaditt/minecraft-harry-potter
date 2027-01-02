@@ -1,0 +1,39 @@
+{
+ "subject": "duelling",
+ "room": "duelling",
+ "face": "",
+ "radius": 18,
+ "lanes": 1,
+ "number": 3,
+ "exam": true,
+ "lives": 5,
+ "teach": [
+  "serpensortia"
+ ],
+ "rounds": [
+  {
+   "game": "bout",
+   "to": 3,
+   "wind": 26,
+   "quiet": true,
+   "habit": "striker",
+   "rival": "student1"
+  },
+  {
+   "game": "bout",
+   "to": 3,
+   "wind": 25,
+   "quiet": true,
+   "habit": "guarder",
+   "rival": "student2"
+  },
+  {
+   "game": "bout",
+   "to": 3,
+   "wind": 24,
+   "quiet": true,
+   "habit": "feinter",
+   "rival": "student0"
+  }
+ ]
+}

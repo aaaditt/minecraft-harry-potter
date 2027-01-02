@@ -1,0 +1,248 @@
+task.c5_decree.way = Read the decree on the Great Hall door
+task.c5_decree.read = Read the decree (use)
+task.c5_decree.ottilie = Talk to Ottilie
+task.c5_decree.warn.flitwick = Warn Flitwick in the Charms classroom ...
+task.c5_decree.warn.hagrid = ... or warn Hagrid at the castle gate. There is time for one
+task.c5_decree.hall = Return to the Great Hall door
+label.c5_decree.read = Decree number one
+[c5_decree.read]
+umbridge/neutral: DECREE NUMBER ONE. No wands in class. Wands make noise, light and ideas.
+umbridge/neutral: Teachers who wave them regardless will be helped to find other work.
+[c5_decree.umbridge]
+umbridge/warm: Hem. Good morning, children. Order is only kindness with a ruler in its hand.
+umbridge/neutral: I shall visit two lessons before lunch. One never knows which.
+[c5_decree.ottilie]
+ottilie/afraid: Two lessons! That is Charms, and Hagrid. Flitwick levitates his own tea. And Hagrid ... is Hagrid.
+ottilie/neutral: She walks slowly, but there are two of them. We reach one in time. Which one?
+[c5_decree.warn.flitwick]
+flitwick/afraid: Before lunch? Oh, my. The feathers! The cushions! The tea!
+? Hide everything, she is coming!
+? Never mind, Professor
+[c5_decree.warn.hagrid]
+hagrid/afraid: Today? But I've the skrewts out! Quick, help me look boring!
+? Hide everything, she is coming!
+? Never mind, Hagrid
+[c5_decree.hagrid_out]
+umbridge/neutral: A flying cow, Mr Hagrid. In a lesson. You will collect your coat.
+hagrid/neutral: He's not a cow. Tell Buckbeak ... no. I'll tell him myself. Somehow.
+[c5_decree.flitwick_out]
+umbridge/neutral: A teapot, Professor. In the air. Without a permit. The door is that way.
+flitwick/neutral: Roll up the carpet for me, would you? It does not like the damp.
+[c5_decree.night]
+glass/neutral: At midnight there is a click in your pocket. A second crack, from nowhere. Nobody touched it.
+glass/cold: ... That was not you, {name}. Who was it?
+[c5_decree.hand]
+ottilie/afraid: Dumbledore came in late, very late. His right hand is black. He held his cup with the left and hummed.
+
+label.decree_1 = Decree number one
+label.decree_2 = Decree number two
+label.decree_3 = Decree number three
+label.decree_4 = Decree number four
+label.decree_5 = Decree number five
+label.decree_6 = Decree number six
+label.decree_7 = Decree number seven
+label.decree_8 = Decree number eight
+[decree.1]
+glass/neutral: DECREE NUMBER ONE. No wands in class.
+[decree.2]
+glass/neutral: DECREE NUMBER TWO. Teachers shall not teach anything that a pupil might one day use.
+[decree.3]
+glass/neutral: DECREE NUMBER THREE. No cats on desks. This includes teachers.
+[decree.4]
+glass/neutral: DECREE NUMBER FOUR. A wall may be walked past once. Three times is loitering.
+[decree.5]
+glass/neutral: DECREE NUMBER FIVE. No notes, no coins, no brooms on loan. Doilies are to be left as found.
+[decree.6]
+glass/neutral: DECREE NUMBER SIX. Three pupils are a crowd. Six pupils with a timetable are a plot.
+[decree.7]
+glass/neutral: DECREE NUMBER SEVEN. Nobody may know a thing before it has been announced.
+[decree.8]
+glass/neutral: DECREE NUMBER EIGHT. No cheering on the seventh floor, where, as stated, there is nothing.
+
+task.c5_lesson.lesson = Go to Transfiguration, ground floor. There is a cat on the desk
+[c5_lesson.mcgonagall]
+mcgonagall/stern: You may close your mouths. The door is locked, and the curtains are thick.
+mcgonagall/neutral: Decree number two says I may not teach you this. I read it with great interest. Wands out.
+[c5_lesson.end]
+umbridge/neutral: Hem. How very quiet. How very ... dull.
+mcgonagall/neutral: Thank you, Dolores. We do our best.
+umbridge/neutral: DECREE NUMBER THREE. No cats on desks.
+
+task.c5_room.way = Go to the blank wall, seventh floor
+task.c5_room.walk = Walk past the blank wall three times, from end to end
+[c5_room.think]
+ottilie/neutral: The house-elves say it gives you what you need. Not what you want. What do we need?
+ottilie/warm: A place she cannot find. Think of that, and walk. End to end.
+[c5_room.pass1]
+glass/neutral: The wall is a wall. Perhaps the stones have moved a little closer to hear.
+[c5_room.pass2]
+glass/neutral: There is a draught now, and it smells of beeswax and dust.
+[c5_room.door]
+ottilie/warm: That was not there! That was NOT there! It has a handle!
+glass/cold: How interesting. A room I never found.
+
+task.c5_recruit_ottilie.ask = Ottilie, library: talk to her
+task.c5_recruit_ottilie.sneak = Carry her note past Umbridge to the hospital wing, unseen
+task.c5_recruit_bram.ask = Bram, beside the Great Hall door: talk to him
+task.c5_recruit_bram.broom_office = Take Bram's broom from the pink office, first floor, and bring it to him
+task.c5_recruit_bram.broom_lend = Or lend Bram your own broom
+task.c5_recruit_luna.ask = Luna, owlery: talk to her
+task.c5_recruit_luna.find = Look for Luna's things in the seventh-floor gallery: Revelio
+task.c5_recruit_luna.back = Bring them back to Luna
+task.c5_recruit_caspian.ask = Caspian, seventh floor: talk to him
+label.shoe = One shoe
+label.earring = An earring, or a radish
+label.magazine = A magazine, upside down
+[c5_recruit.ottilie]
+ottilie/neutral: Imogen will come if I ask on paper. She files paper. She is with Pomfrey, and the toad is in between.
+ottilie/neutral: The pink one, I mean. Mine is asleep. Take the note, and do not let her smile at you.
+[c5_recruit.caught]
+umbridge/warm: Hem. Notes, dear? In a corridor? Back you go, and we shall forget it until Thursday.
+[hint.c5_recruit_ottilie.sneak]
+ottilie/neutral: She stops to admire her own decrees. Go when she has turned her back.
+[c5_recruit.ottilie_done]
+imogen/neutral: A secret club. With a list, I hope? No list? Then I shall have to keep it. And hide it.
+[c5_recruit.bram]
+bram/neutral: She took my broom. "Until further notice." It is in her office, on a doily. On a DOILY.
+bram/neutral: Get it out of there and I will learn anything you like. I will learn knitting.
+[c5_recruit.lend]
+bram/neutral: Yours? You would let me? After the goblet, and everything I said?
+bram/warm: One round over the lawn. ... Here. I wiped the handle.
+[c5_recruit.bram_lent]
+bram/warm: Mine can stay on its doily. I will get her back myself, with whatever you teach me.
+bram/neutral: Right. When and where?
+[c5_recruit.bram_done]
+bram/warm: Hello, girl. Did she put a bow on you? I am so sorry.
+bram/neutral: Right. When and where?
+[c5_recruit.luna]
+luna/neutral: My things walk off sometimes. I think they like to see the gallery. Two of them, and a magazine.
+luna/warm: You may keep the magazine, once you have read it the right way round.
+[c5_recruit.luna_done]
+luna/warm: Oh, you found the left one. The left one is shy.
+luna/neutral: I shall come. Your pocket whispers, by the way. I thought you knew. It says it is lonely. It is lying.
+[c5_recruit.caspian]
+caspian/neutral: I know what you are building. I will come. On one condition: my father does not hear of it.
+? He will not hear it from us
+? Why would he care?
+? We cannot promise that
+[c5_recruit.caspian_yes]
+caspian/neutral: You did not even ask why. ... All right. All right.
+[c5_recruit.caspian_no]
+caspian/cold: Forget it. I will come all the same. Somebody has to show you how to hold a wand.
+[c5_recruit.coin]
+ottilie/warm: One coin each. When it grows warm, we meet. I tested it in the soup. Do not test it in the soup.
+
+task.c5_club.door = One of you needs any subject at Adept: take a lesson or an exam
+task.c5_club.way = Go to the hidden room, seventh floor
+task.c5_club.lesson = Teach the club: talk to Caspian on the duelling strip
+[hint.c5_club.door]
+ottilie/neutral: They will only listen to somebody who is really good at something. Anything! What do you like best?
+ottilie/neutral: One more lesson or the exam in it should do. Your list says where.
+[c5_club.caspian]
+caspian/neutral: You are the ones who fought him. So you call the moves, and we do them. Slowly, for Longbottom.
+neville/neutral: I heard that. I agree with it, but I heard it.
+[c5_club.ottilie]
+ottilie/warm: I have made a timetable. It is in code. I have forgotten the code.
+[c5_club.neville]
+neville/warm: I knocked Bram over! He said he let me! He did not look as if he let me!
+[c5_club.picture]
+glass/warm: All of you, closer. Even the tall one. There.
+luna/neutral: You should not let it keep that one.
+
+task.c5_vision.ottilie = Talk to Ottilie
+task.c5_vision.way = Go to the dungeon corridor
+task.c5_vision.fight = Get Lupin out: beat the Death Eaters
+task.c5_vision.lupin = Talk to Lupin
+[c5_vision.start]
+glass/neutral: The glass goes black, and you are not where you are. A low corridor. Water. Somebody on his knees.
+glass/neutral: You are looking through eyes that are not yours, and they are enjoying it.
+[c5_vision.two]
+ottilie/afraid: You went stiff as a plank! Who? Lupin? In the dungeon?
+ottilie/stern: Then one of you keeps watching and says what comes, and the other one fights. Go, go!
+[c5_vision.one]
+ottilie/afraid: You went stiff as a plank! Who? Lupin? In the dungeon? Then run!
+ottilie/neutral: If it comes again, use it. He sees them, so you see them.
+[c5_vision.see1]
+glass/neutral: You see a mask, close, and beyond it your own friend's back.
+[c5_vision.see2]
+glass/neutral: You see a hand pointing left, behind the pillar. That is where the next one stands.
+[c5_vision.see3]
+glass/neutral: You see all of them from above, small as chessmen. Two in front. One far back.
+[c5_vision.lupin]
+lupin/neutral: Three of them for one old jumper. I should feel flattered.
+lupin/afraid: How did you know? ... Through the glass. Then listen: a window you look out of, he looks in at.
+[c5_vision.back_a]
+voldemort/cold: There you are, {name}. Turn round for me. Is that a door? On the seventh floor?
+[c5_vision.back_b]
+voldemort/cold: {friend} is looking at a wall, {name}. Why at a wall? Ah. Not a wall.
+[c5_vision.back]
+voldemort/cold: There you are, {name}. Turn round for me. Is that a door? On the seventh floor?
+
+task.c5_tournament.way = Go to the hidden room, seventh floor
+task.c5_tournament.luna = Talk to Luna, who keeps the score
+task.c5_tournament.duel = Win five touches against Caspian and Imogen. Step aside when they raise the wand
+[c5_tournament.luna]
+luna/warm: The final! Touches only, five wins. I keep the score. I have already given everybody seven.
+luna/neutral: Caspian fights with Imogen. They have not spoken all evening. I think they are very good.
+[c5_tournament.ottilie]
+ottilie/warm: He lifts his elbow before he casts! You did not hear that from me!
+[c5_tournament.won]
+luna/warm: Forty to a Thursday! The new ones win!
+caspian/warm: Again. Tomorrow. And this time I ... what? Why are you all smiling like that?
+[c5_tournament.lost]
+luna/warm: It is a draw, or a fish. Everybody gets a medal, I made too many.
+caspian/warm: You nearly had me at the end. Again tomorrow?
+
+task.c5_breach.way = Hurry to the hidden room, seventh floor
+task.c5_breach.ready_time = Get ready. They are coming through the wall
+task.c5_breach.hold = Hold the room until everybody is out
+[c5_breach.caspian]
+caspian/afraid: There is a cabinet. My father made me mend it. It opens tonight. It opens now. I should have said.
+[c5_breach.caspian_early]
+caspian/afraid: You kept your word, so. There is a cabinet. My father made me mend it, and it opens tonight.
+caspian/neutral: There is a little time, because I am telling you now. Get them out. I will show them the back stair.
+[c5_breach.burst]
+imogen/stern: Out! By twos! Leave the list, I have eaten it!
+voldemort/cold: Thank you for the address.
+[hint.c5_breach.hold]
+bram/stern: They come in one after the other! Stay by the hole and hit whoever sticks his head in!
+[c5_breach.lawn]
+fred/warm: Ladies and gentlemen: decree number thirty, no fireworks!
+george/warm: And decree number thirty-one, NO, NOT THE BIG ONE! Light it, Fred!
+umbridge/afraid: This is not permitted! This is not ... what is that sound?
+[c5_breach.hooves]
+glass/neutral: She runs from the sparks into the trees. From the trees comes the sound of hooves, a great many.
+hagrid/neutral: They don't like being told where to stand, the centaurs. Somebody ought to have said.
+
+task.c5_tower.way = The dark mark is over the Astronomy Tower. Climb
+task.c5_tower.first = First landing: clear the way
+task.c5_tower.second = Second landing: protect Dumbledore
+task.c5_tower.third = Third landing: two of the best
+task.c5_tower.top = Up to the top of the tower
+task.c5_tower.foot = Go down to the lawn below the tower
+task.c5_tower.light = Raise your wand towards the green light: Lumos
+label.light1 = The mark
+label.light2 = The mark
+label.light3 = The mark
+[c5_tower.mark]
+dumbledore/neutral: Ah, company. I went to fetch something, and I am not as young as I was this morning.
+dumbledore/warm: Would you walk in front of me? It would look better the other way round, but there it is.
+[c5_tower.lean]
+dumbledore/neutral: One moment. The stairs are quite still, are they not? It must be me.
+[c5_tower.saved]
+glass/neutral: A curse comes round the corner. Dumbledore turns it into a moth without looking up.
+dumbledore/neutral: There. That was yours. I still have one or two in me.
+[c5_tower.disarm]
+dumbledore/stern: Behind the curtain. Forgive me. You will not be able to move, and you will want to.
+caspian/afraid: Expelliarmus! ... I did it. I did it. They said if I did not, my mother ...
+dumbledore/warm: I know, Caspian. You are not a killer. That was a very good Expelliarmus.
+[c5_tower.order]
+crane/afraid: He wants me to do it. He says it is my turn. I cannot. I cannot lift my arm.
+snape/cold: Step aside.
+glass/neutral: Crane looks past him, at the curtain. He sees your shoes. He reaches out, and closes it.
+[c5_tower.fall]
+dumbledore/neutral: Severus. Please.
+glass/neutral: A green light, and then the parapet is empty.
+[c5_tower.out]
+glass/neutral: One wand, and then another, and then the whole lawn. Light by light the green goes out above you.
+mcgonagall/neutral: He would have said something about potatoes.

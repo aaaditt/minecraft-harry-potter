@@ -1,0 +1,26 @@
+{
+ "subject": "herbology",
+ "room": "lesson.herbology.start",
+ "face": "lesson.herbology.pods",
+ "radius": 36,
+ "number": 1,
+ "teach": [
+  "herbivicus"
+ ],
+ "rounds": [
+  {
+   "game": "creep",
+   "pods_wanted": 3
+  },
+  {
+   "game": "creep",
+   "pods_wanted": 4,
+   "skip": 1,
+   "move": 42
+  },
+  {
+   "game": "mandrake",
+   "pods_wanted": 1
+  }
+ ]
+}

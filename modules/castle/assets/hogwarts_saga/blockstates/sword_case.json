@@ -1,0 +1,19 @@
+{
+ "variants": {
+  "facing=north": {
+   "model": "hogwarts_saga:block/sword_case"
+  },
+  "facing=east": {
+   "model": "hogwarts_saga:block/sword_case",
+   "y": 90
+  },
+  "facing=south": {
+   "model": "hogwarts_saga:block/sword_case",
+   "y": 180
+  },
+  "facing=west": {
+   "model": "hogwarts_saga:block/sword_case",
+   "y": 270
+  }
+ }
+}

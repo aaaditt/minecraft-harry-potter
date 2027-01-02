@@ -1,0 +1,1347 @@
+{
+ "module": "vfx",
+ "spell_looks": [
+  {
+   "spell": "flipendo",
+   "name": "Flipendo",
+   "colour": "#FF9A3C",
+   "shape": "short hoop",
+   "motion": "tumbles end over end",
+   "impact": "shockring",
+   "stays": "dust ring 10 ticks"
+  },
+  {
+   "spell": "diffindo",
+   "name": "Diffindo",
+   "colour": "#F4F6FF",
+   "shape": "crescent",
+   "motion": "spins flat",
+   "impact": "cut_strokes",
+   "stays": "thin cut mark 20 ticks"
+  },
+  {
+   "spell": "expelliarmus",
+   "name": "Expelliarmus",
+   "colour": "#E0203A",
+   "shape": "two strands",
+   "motion": "corkscrew",
+   "impact": "sparkle",
+   "stays": "item arcs with a scarlet thread"
+  },
+  {
+   "spell": "desmaius",
+   "name": "Stupefy",
+   "colour": "#F23B2E",
+   "shape": "thick comet",
+   "motion": "straight, heavy",
+   "impact": "impact",
+   "stays": "red haze 15 ticks"
+  },
+  {
+   "spell": "protego",
+   "name": "Protego",
+   "colour": "#9CCBFF",
+   "shape": "hex plates on a dome",
+   "motion": "light only where hit",
+   "impact": "hex_flash",
+   "stays": "crack lines show time left"
+  },
+  {
+   "spell": "petrificus_totalus",
+   "name": "Petrificus Totalus",
+   "colour": "#A9D8F2",
+   "shape": "narrow bar",
+   "motion": "snaps straight",
+   "impact": "stone_creep",
+   "stays": "grey-blue from the feet up"
+  },
+  {
+   "spell": "patronus",
+   "name": "Expecto Patronum",
+   "colour": "#DDE8F5",
+   "shape": "your animal",
+   "motion": "runs, then circles",
+   "impact": "heal",
+   "stays": "silver mist 40 ticks"
+  },
+  {
+   "spell": "incendio",
+   "name": "Incendio",
+   "colour": "#FF7A1F",
+   "shape": "ribbon",
+   "motion": "licks and curls",
+   "impact": "web_burn",
+   "stays": "embers 60 ticks"
+  },
+  {
+   "spell": "confringo",
+   "name": "Confringo",
+   "colour": "#FFB020",
+   "shape": "bright seed",
+   "motion": "sinks slightly",
+   "impact": "explosion",
+   "stays": "smoke column 30 ticks"
+  },
+  {
+   "spell": "sectumsempra",
+   "name": "Sectumsempra",
+   "colour": "#8E0F1E",
+   "shape": "none, strokes appear",
+   "motion": "three slashes on the target",
+   "impact": "cut_strokes",
+   "stays": "dark drops 60 ticks"
+  },
+  {
+   "spell": "crucio",
+   "name": "Crucio",
+   "colour": "#C2183A",
+   "shape": "jagged line",
+   "motion": "flickers",
+   "impact": "shock_web",
+   "stays": "none"
+  },
+  {
+   "spell": "imperio",
+   "name": "Imperio",
+   "colour": "#C9C13A",
+   "shape": "thin smoke",
+   "motion": "drifts to the head",
+   "impact": "mist_ring",
+   "stays": "yellow-green eyes"
+  },
+  {
+   "spell": "avada_kedavra",
+   "name": "Avada Kedavra",
+   "colour": "#38E05A",
+   "shape": "full-width flash",
+   "motion": "instant",
+   "impact": "green_flash",
+   "stays": "silence for 1 s"
+  },
+  {
+   "spell": "lumos",
+   "name": "Lumos",
+   "colour": "#FFE9B0",
+   "shape": "star at the tip",
+   "motion": "hangs, breathes",
+   "impact": "sparkle",
+   "stays": "none"
+  },
+  {
+   "spell": "wingardium_leviosa",
+   "name": "Wingardium Leviosa",
+   "colour": "#F2C14E",
+   "shape": "thread and motes",
+   "motion": "sways",
+   "impact": "feather_light",
+   "stays": "motes under the object"
+  },
+  {
+   "spell": "depulso",
+   "name": "Depulso",
+   "colour": "#E8E8E8",
+   "shape": "flat disc",
+   "motion": "widens as it goes",
+   "impact": "shockring",
+   "stays": "grass bends 10 ticks"
+  },
+  {
+   "spell": "accio",
+   "name": "Accio",
+   "colour": "#5AA0F0",
+   "shape": "streaks towards you",
+   "motion": "inward",
+   "impact": "sparkle",
+   "stays": "none"
+  },
+  {
+   "spell": "revelio",
+   "name": "Revelio",
+   "colour": "#3FD7DE",
+   "shape": "sphere line",
+   "motion": "expands from you",
+   "impact": "revelio_wave",
+   "stays": "outlines 5 s"
+  },
+  {
+   "spell": "alohomora",
+   "name": "Alohomora",
+   "colour": "#D9A441",
+   "shape": "small key",
+   "motion": "turns once",
+   "impact": "key_click",
+   "stays": "none"
+  },
+  {
+   "spell": "colloportus",
+   "name": "Colloportus",
+   "colour": "#B98032",
+   "shape": "bars",
+   "motion": "slam across the door",
+   "impact": "dust",
+   "stays": "bars stay with the spell"
+  },
+  {
+   "spell": "silencio",
+   "name": "Silencio",
+   "colour": "#9AA0A8",
+   "shape": "band",
+   "motion": "closes at the mouth",
+   "impact": "mist_ring",
+   "stays": "band stays with the spell"
+  },
+  {
+   "spell": "finite_incantatem",
+   "name": "Finite Incantatem",
+   "colour": "#F5F5EE",
+   "shape": "coil",
+   "motion": "unwinds outwards",
+   "impact": "runes",
+   "stays": "threads fall 15 ticks"
+  },
+  {
+   "spell": "aguamenti",
+   "name": "Aguamenti",
+   "colour": "#4FA9D6",
+   "shape": "water ribbon",
+   "motion": "arcs and drops",
+   "impact": "water",
+   "stays": "drips 40 ticks"
+  },
+  {
+   "spell": "glacius",
+   "name": "Glacius",
+   "colour": "#BFEFFF",
+   "shape": "cone of shards",
+   "motion": "spreads low",
+   "impact": "frost",
+   "stays": "frost on blocks 60 ticks"
+  },
+  {
+   "spell": "lumos_solem",
+   "name": "Lumos Solem",
+   "colour": "#FFD34D",
+   "shape": "dome",
+   "motion": "bursts upward",
+   "impact": "sun",
+   "stays": "warm light 40 ticks"
+  },
+  {
+   "spell": "herbivicus",
+   "name": "Herbivicus",
+   "colour": "#6FCF4F",
+   "shape": "runners",
+   "motion": "creep along the ground",
+   "impact": "petals",
+   "stays": "flowers"
+  },
+  {
+   "spell": "orchideous",
+   "name": "Orchideous",
+   "colour": "#F08BB4",
+   "shape": "petal spiral",
+   "motion": "opens at the tip",
+   "impact": "petals",
+   "stays": "bouquet"
+  },
+  {
+   "spell": "scourgify",
+   "name": "Scourgify",
+   "colour": "#D6F3F7",
+   "shape": "foam",
+   "motion": "rolls outward",
+   "impact": "bubbles",
+   "stays": "shine 20 ticks"
+  },
+  {
+   "spell": "muffliato",
+   "name": "Muffliato",
+   "colour": "#B7A8C9",
+   "shape": "ripples at head height",
+   "motion": "slow, even",
+   "impact": "mist_ring",
+   "stays": "ripples stay with the spell"
+  },
+  {
+   "spell": "arresto_momentum",
+   "name": "Arresto Momentum",
+   "colour": "#A66BE0",
+   "shape": "dial on the ground",
+   "motion": "hands slow down",
+   "impact": "dial",
+   "stays": "slow motes"
+  },
+  {
+   "spell": "ascendio",
+   "name": "Ascendio",
+   "colour": "#C8D2DC",
+   "shape": "spiral",
+   "motion": "rises under you",
+   "impact": "dust",
+   "stays": "ring on the ground"
+  },
+  {
+   "spell": "carpe_retractum",
+   "name": "Carpe Retractum",
+   "colour": "#FF8A2B",
+   "shape": "whip",
+   "motion": "cracks, then tightens",
+   "impact": "sparkle",
+   "stays": "rope of light"
+  },
+  {
+   "spell": "disillusionment",
+   "name": "Disillusionment",
+   "colour": "#C9E3D8",
+   "shape": "egg-white film",
+   "motion": "runs down from the head",
+   "impact": "glass_ripple",
+   "stays": "shimmer"
+  },
+  {
+   "spell": "apparate",
+   "name": "Apparate",
+   "colour": "#5B3A8C",
+   "shape": "twist",
+   "motion": "folds inward",
+   "impact": "smoke_apparate",
+   "stays": "smoke at both ends 20 ticks"
+  },
+  {
+   "spell": "point_me",
+   "name": "Point Me",
+   "colour": "#4C7BE0",
+   "shape": "needle",
+   "motion": "swings and settles",
+   "impact": "none",
+   "stays": "needle hovers 5 s"
+  },
+  {
+   "spell": "reparo",
+   "name": "Reparo",
+   "colour": "#45B8AE",
+   "shape": "shards",
+   "motion": "fly back in order",
+   "impact": "runes",
+   "stays": "seams glow 20 ticks"
+  },
+  {
+   "spell": "vera_verto",
+   "name": "Vera Verto",
+   "colour": "#2FB59A",
+   "shape": "cube net",
+   "motion": "turns inside out",
+   "impact": "cube_turn",
+   "stays": "none"
+  },
+  {
+   "spell": "duro",
+   "name": "Duro",
+   "colour": "#9A9A92",
+   "shape": "stone teeth",
+   "motion": "push up from below",
+   "impact": "rubble",
+   "stays": "dust 20 ticks"
+  },
+  {
+   "spell": "geminio",
+   "name": "Geminio",
+   "colour": "#CFD6E2",
+   "shape": "second outline",
+   "motion": "peels off sideways",
+   "impact": "glass_ripple",
+   "stays": "none"
+  },
+  {
+   "spell": "engorgio",
+   "name": "Engorgio",
+   "colour": "#F27AC0",
+   "shape": "swelling bubble",
+   "motion": "grows, pops",
+   "impact": "bubble_pop",
+   "stays": "none"
+  },
+  {
+   "spell": "reducio",
+   "name": "Reducio",
+   "colour": "#C45FA0",
+   "shape": "shrinking frame",
+   "motion": "corners pull in",
+   "impact": "bubble_pop",
+   "stays": "none"
+  },
+  {
+   "spell": "bombarda",
+   "name": "Bombarda",
+   "colour": "#C98A4A",
+   "shape": "heavy ball",
+   "motion": "bounces once",
+   "impact": "rubble",
+   "stays": "dust cloud 60 ticks"
+  },
+  {
+   "spell": "reducto",
+   "name": "Reducto",
+   "colour": "#3C7BFF",
+   "shape": "needle, three chevrons",
+   "motion": "very fast, straight",
+   "impact": "chevrons",
+   "stays": "sparks 10 ticks"
+  },
+  {
+   "spell": "impedimenta",
+   "name": "Impedimenta",
+   "colour": "#2FC9C0",
+   "shape": "glyph line",
+   "motion": "writes itself on the ground",
+   "impact": "glyph_line",
+   "stays": "line stays with the spell"
+  },
+  {
+   "spell": "incarcerous",
+   "name": "Incarcerous",
+   "colour": "#B08A56",
+   "shape": "ropes",
+   "motion": "wrap from three sides",
+   "impact": "rope_wrap",
+   "stays": "ropes stay with the spell"
+  },
+  {
+   "spell": "relashio",
+   "name": "Relashio",
+   "colour": "#9A3FD0",
+   "shape": "sparks",
+   "motion": "snap outwards",
+   "impact": "shock_web",
+   "stays": "none"
+  },
+  {
+   "spell": "riddikulus",
+   "name": "Riddikulus",
+   "colour": "#FF6FB0",
+   "shape": "party streamer",
+   "motion": "loops",
+   "impact": "confetti",
+   "stays": "confetti 60 ticks"
+  },
+  {
+   "spell": "obliviate",
+   "name": "Obliviate",
+   "colour": "#F2F4F0",
+   "shape": "soft fog",
+   "motion": "rolls over the head",
+   "impact": "mist_ring",
+   "stays": "fog 30 ticks"
+  },
+  {
+   "spell": "levicorpus",
+   "name": "Levicorpus",
+   "colour": "#8FE3A0",
+   "shape": "hook",
+   "motion": "jerks the ankle up",
+   "impact": "impact",
+   "stays": "dangling thread"
+  },
+  {
+   "spell": "tarantallegra",
+   "name": "Tarantallegra",
+   "colour": "#F0C030",
+   "shape": "notes",
+   "motion": "hop along the ground",
+   "impact": "note_sparks",
+   "stays": "notes with the dance"
+  },
+  {
+   "spell": "serpensortia",
+   "name": "Serpensortia",
+   "colour": "#3F8F4A",
+   "shape": "coil of smoke",
+   "motion": "lands and rises",
+   "impact": "smoke_apparate",
+   "stays": "green smoke 20 ticks"
+  },
+  {
+   "spell": "protego_maxima",
+   "name": "Protego Maxima",
+   "colour": "#5F8FE8",
+   "shape": "lattice",
+   "motion": "grows from the ground up",
+   "impact": "hex_flash",
+   "stays": "lattice stays with the spell"
+  },
+  {
+   "spell": "piertotum_locomotor",
+   "name": "Piertotum Locomotor",
+   "colour": "#C9A548",
+   "shape": "cracks of light",
+   "motion": "run up the statue",
+   "impact": "rubble",
+   "stays": "gold seams stay"
+  },
+  {
+   "spell": "episkey",
+   "name": "Episkey",
+   "colour": "#F6A15B",
+   "shape": "single thread",
+   "motion": "sews",
+   "impact": "heal",
+   "stays": "stitch glint"
+  },
+  {
+   "spell": "vulnera_sanentur",
+   "name": "Vulnera Sanentur",
+   "colour": "#E9C46A",
+   "shape": "script lines",
+   "motion": "circle the wound",
+   "impact": "heal",
+   "stays": "letters fade 40 ticks"
+  },
+  {
+   "spell": "rennervate",
+   "name": "Rennervate",
+   "colour": "#F0525A",
+   "shape": "double ring",
+   "motion": "beats like a heart",
+   "impact": "pulse",
+   "stays": "warm glow 20 ticks"
+  },
+  {
+   "spell": "immobulus",
+   "name": "Immobulus",
+   "colour": "#6F86D8",
+   "shape": "dotted sphere",
+   "motion": "stops everything inside it",
+   "impact": "dial",
+   "stays": "hanging dust 5 s"
+  },
+  {
+   "spell": "avis",
+   "name": "Avis",
+   "colour": "#F3E3B3",
+   "shape": "six birds",
+   "motion": "orbit, then dart",
+   "impact": "feather_light",
+   "stays": "feathers 40 ticks"
+  },
+  {
+   "spell": "flagrate",
+   "name": "Flagrate",
+   "colour": "#FF5A2A",
+   "shape": "drawn line",
+   "motion": "follows the wand tip",
+   "impact": "web_burn",
+   "stays": "the mark, 5 min"
+  },
+  {
+   "spell": "sonorus",
+   "name": "Sonorus",
+   "colour": "#E7C66B",
+   "shape": "three arcs",
+   "motion": "swell from the throat",
+   "impact": "note_sparks",
+   "stays": "none"
+  },
+  {
+   "spell": "evanesco",
+   "name": "Evanesco",
+   "colour": "#7F8FA3",
+   "shape": "grid of holes",
+   "motion": "eats inward",
+   "impact": "hole_grid",
+   "stays": "empty outline 10 ticks"
+  }
+ ],
+ "effects": {
+  "burst": [
+   "impact",
+   "sparkle",
+   "shockring",
+   "explosion",
+   "frost",
+   "water",
+   "petals",
+   "bubbles",
+   "smoke_apparate",
+   "dust",
+   "runes",
+   "heal",
+   "revelio_wave",
+   "sun",
+   "confetti",
+   "web_burn",
+   "feather_light",
+   "rank_up",
+   "points",
+   "relic_scream",
+   "mirror_crack",
+   "cut_strokes",
+   "hex_flash",
+   "stone_creep",
+   "shock_web",
+   "mist_ring",
+   "green_flash",
+   "key_click",
+   "dial",
+   "note_sparks",
+   "glass_ripple",
+   "pulse",
+   "bubble_pop",
+   "rubble",
+   "cube_turn",
+   "hole_grid",
+   "chevrons",
+   "glyph_line",
+   "rope_wrap",
+   "firework",
+   "clang",
+   "tell_step",
+   "tell_ward",
+   "tell_open",
+   "ward_return",
+   "dark_arrival",
+   "dark_step",
+   "dark_surge",
+   "dread_end",
+   "none"
+  ],
+  "beam": [
+   "spell",
+   "struggle",
+   "rope",
+   "thread",
+   "lightning",
+   "patronus_link",
+   "look_trace"
+  ],
+  "attach": [
+   "lumos",
+   "patronus_glow",
+   "shield",
+   "frozen",
+   "bleeding",
+   "shimmer",
+   "levitate",
+   "dance",
+   "silence",
+   "dark_carrier",
+   "companion_heart",
+   "boss_stagger",
+   "ward",
+   "birds",
+   "seams",
+   "pale",
+   "breath",
+   "late_mirror"
+  ],
+  "screen": [
+   "cold",
+   "dream",
+   "fade",
+   "felix",
+   "frost_edge",
+   "green_light",
+   "hurt_magic",
+   "hush",
+   "low_light",
+   "memory",
+   "mirror_break",
+   "omen",
+   "petrify",
+   "shock",
+   "victory",
+   "vision"
+  ]
+ },
+ "moods": [
+  {
+   "id": "clear",
+   "sky": "78A7FF",
+   "fog": "C0D8FF",
+   "air": "-",
+   "sound": "birds, bell every hour"
+  },
+  {
+   "id": "lamplight",
+   "sky": "141A3C",
+   "fog": "1E2446",
+   "air": "fireflies near lamps",
+   "sound": "water, far owls"
+  },
+  {
+   "id": "damp",
+   "sky": "5C6B62",
+   "fog": "7C897C",
+   "air": "mist over grass",
+   "sound": "drips, pipes"
+  },
+  {
+   "id": "cold",
+   "sky": "8FA3B5",
+   "fog": "B4C4D2",
+   "air": "snow in the village, breath",
+   "sound": "wind, no birds"
+  },
+  {
+   "id": "festival",
+   "sky": "6FA0F0",
+   "fog": "F0DCA8",
+   "air": "paper streamers",
+   "sound": "crowd far away"
+  },
+  {
+   "id": "grave",
+   "sky": "24352B",
+   "fog": "3A5140",
+   "air": "low green mist",
+   "sound": "one crow, silence"
+  },
+  {
+   "id": "decree",
+   "sky": "A9B4C0",
+   "fog": "C9D0D6",
+   "air": "dust in light shafts",
+   "sound": "clock ticking"
+  },
+  {
+   "id": "storm",
+   "sky": "2A3040",
+   "fog": "3C4454",
+   "air": "rain on glass, silent lightning",
+   "sound": "thunder"
+  },
+  {
+   "id": "dark_mark",
+   "sky": "16241C",
+   "fog": "20382A",
+   "air": "the mark (section 14)",
+   "sound": "low choir of wind"
+  },
+  {
+   "id": "rust",
+   "sky": "7A4A34",
+   "fog": "A06A4C",
+   "air": "ash",
+   "sound": "empty street, a loose shutter"
+  },
+  {
+   "id": "battle",
+   "sky": "2B1712",
+   "fog": "5C2A1A",
+   "air": "embers, smoke columns",
+   "sound": "far impacts"
+  },
+  {
+   "id": "truce",
+   "sky": "1A1C24",
+   "fog": "2A2D36",
+   "air": "ash that falls slowly",
+   "sound": "footsteps only"
+  },
+  {
+   "id": "white",
+   "sky": "FFFFFF",
+   "fog": "FFFFFF",
+   "air": "nothing",
+   "sound": "one held note"
+  },
+  {
+   "id": "dawn",
+   "sky": "F2A27C",
+   "fog": "FFD9B0",
+   "air": "dust in the sun",
+   "sound": "first birds"
+  }
+ ],
+ "sounds": [
+  {
+   "id": "hogwarts_saga:vfx.dread.drone",
+   "subtitle": "",
+   "files": 1
+  },
+  {
+   "id": "hogwarts_saga:vfx.dread.whisper",
+   "subtitle": "Something whispers behind you",
+   "files": 5
+  },
+  {
+   "id": "hogwarts_saga:vfx.dread.breath",
+   "subtitle": "Cold breath",
+   "files": 3
+  },
+  {
+   "id": "hogwarts_saga:vfx.dread.heart",
+   "subtitle": "",
+   "files": 1
+  },
+  {
+   "id": "hogwarts_saga:vfx.dread.candle",
+   "subtitle": "A candle goes out",
+   "files": 2
+  },
+  {
+   "id": "hogwarts_saga:vfx.burst.dark_arrival",
+   "subtitle": "Darkness gathers",
+   "files": 1
+  },
+  {
+   "id": "hogwarts_saga:vfx.burst.dark_step",
+   "subtitle": "Smoke rushes past",
+   "files": 2
+  },
+  {
+   "id": "hogwarts_saga:vfx.burst.dark_surge",
+   "subtitle": "Darkness tears free",
+   "files": 1
+  },
+  {
+   "id": "hogwarts_saga:vfx.burst.dread_end",
+   "subtitle": "The darkness lets go",
+   "files": 1
+  },
+  {
+   "id": "hogwarts_saga:vfx.cast.bolt",
+   "subtitle": "Spell flies",
+   "files": 3
+  },
+  {
+   "id": "hogwarts_saga:vfx.cast.heavy",
+   "subtitle": "Spell roars",
+   "files": 3
+  },
+  {
+   "id": "hogwarts_saga:vfx.cast.charm",
+   "subtitle": "Charm rings",
+   "files": 3
+  },
+  {
+   "id": "hogwarts_saga:vfx.cast.blade",
+   "subtitle": "Spell cuts the air",
+   "files": 3
+  },
+  {
+   "id": "hogwarts_saga:vfx.cast.fire",
+   "subtitle": "Flames leap",
+   "files": 3
+  },
+  {
+   "id": "hogwarts_saga:vfx.cast.water",
+   "subtitle": "Water jets",
+   "files": 3
+  },
+  {
+   "id": "hogwarts_saga:vfx.cast.ice",
+   "subtitle": "Frost hisses",
+   "files": 3
+  },
+  {
+   "id": "hogwarts_saga:vfx.cast.nature",
+   "subtitle": "Leaves rustle",
+   "files": 3
+  },
+  {
+   "id": "hogwarts_saga:vfx.cast.shield",
+   "subtitle": "Shield rises",
+   "files": 3
+  },
+  {
+   "id": "hogwarts_saga:vfx.cast.dark",
+   "subtitle": "Dark spell whispers",
+   "files": 3
+  },
+  {
+   "id": "hogwarts_saga:vfx.cast.mind",
+   "subtitle": "Spell murmurs",
+   "files": 3
+  },
+  {
+   "id": "hogwarts_saga:vfx.cast.music",
+   "subtitle": "Spell sings",
+   "files": 3
+  },
+  {
+   "id": "hogwarts_saga:vfx.cast.door",
+   "subtitle": "Lock turns",
+   "files": 3
+  },
+  {
+   "id": "hogwarts_saga:vfx.cast.heal",
+   "subtitle": "Healing spell glows",
+   "files": 3
+  },
+  {
+   "id": "hogwarts_saga:vfx.cast.change",
+   "subtitle": "Shape shifts",
+   "files": 3
+  },
+  {
+   "id": "hogwarts_saga:vfx.cast.light",
+   "subtitle": "Wand lights up",
+   "files": 3
+  },
+  {
+   "id": "hogwarts_saga:vfx.cast.avada_kedavra",
+   "subtitle": "The Killing Curse rushes",
+   "files": 3
+  },
+  {
+   "id": "hogwarts_saga:vfx.cast.crucio",
+   "subtitle": "The Torture Curse tears",
+   "files": 3
+  },
+  {
+   "id": "hogwarts_saga:vfx.cast.patronus",
+   "subtitle": "A Patronus breaks forth",
+   "files": 3
+  },
+  {
+   "id": "hogwarts_saga:vfx.cast.expelliarmus",
+   "subtitle": "The Disarming Charm cracks",
+   "files": 3
+  },
+  {
+   "id": "hogwarts_saga:vfx.cast.desmaius",
+   "subtitle": "The Stunning Spell flies",
+   "files": 3
+  },
+  {
+   "id": "hogwarts_saga:vfx.cast.incendio",
+   "subtitle": "A jet of fire roars",
+   "files": 3
+  },
+  {
+   "id": "hogwarts_saga:vfx.cast.lumos",
+   "subtitle": "Wand lights up",
+   "files": 3
+  },
+  {
+   "id": "hogwarts_saga:vfx.cast.nox",
+   "subtitle": "Wand goes dark",
+   "files": 3
+  },
+  {
+   "id": "hogwarts_saga:vfx.cast.apparate",
+   "subtitle": "Someone twists away",
+   "files": 3
+  },
+  {
+   "id": "hogwarts_saga:vfx.cast.protego",
+   "subtitle": "A shield springs up",
+   "files": 3
+  },
+  {
+   "id": "hogwarts_saga:vfx.cast.sectumsempra",
+   "subtitle": "Invisible blades",
+   "files": 3
+  },
+  {
+   "id": "hogwarts_saga:vfx.cast.reducto",
+   "subtitle": "The Reductor Curse hammers",
+   "files": 3
+  },
+  {
+   "id": "hogwarts_saga:vfx.burst.impact",
+   "subtitle": "Spell hits",
+   "files": 3
+  },
+  {
+   "id": "hogwarts_saga:vfx.burst.sparkle",
+   "subtitle": "Magic sparkles",
+   "files": 3
+  },
+  {
+   "id": "hogwarts_saga:vfx.burst.shockring",
+   "subtitle": "Shock wave",
+   "files": 3
+  },
+  {
+   "id": "hogwarts_saga:vfx.burst.explosion",
+   "subtitle": "Explosion",
+   "files": 3
+  },
+  {
+   "id": "hogwarts_saga:vfx.burst.frost",
+   "subtitle": "Frost spreads",
+   "files": 3
+  },
+  {
+   "id": "hogwarts_saga:vfx.burst.water",
+   "subtitle": "Water splashes",
+   "files": 3
+  },
+  {
+   "id": "hogwarts_saga:vfx.burst.petals",
+   "subtitle": "Flowers open",
+   "files": 3
+  },
+  {
+   "id": "hogwarts_saga:vfx.burst.bubbles",
+   "subtitle": "Bubbles foam",
+   "files": 3
+  },
+  {
+   "id": "hogwarts_saga:vfx.burst.smoke_apparate",
+   "subtitle": "Someone apparates",
+   "files": 3
+  },
+  {
+   "id": "hogwarts_saga:vfx.burst.dust",
+   "subtitle": "Dust settles",
+   "files": 3
+  },
+  {
+   "id": "hogwarts_saga:vfx.burst.runes",
+   "subtitle": "Runes hum",
+   "files": 3
+  },
+  {
+   "id": "hogwarts_saga:vfx.burst.heal",
+   "subtitle": "Wounds close",
+   "files": 3
+  },
+  {
+   "id": "hogwarts_saga:vfx.burst.revelio_wave",
+   "subtitle": "Something is revealed",
+   "files": 3
+  },
+  {
+   "id": "hogwarts_saga:vfx.burst.sun",
+   "subtitle": "Sunlight bursts",
+   "files": 3
+  },
+  {
+   "id": "hogwarts_saga:vfx.burst.confetti",
+   "subtitle": "Confetti pops",
+   "files": 3
+  },
+  {
+   "id": "hogwarts_saga:vfx.burst.web_burn",
+   "subtitle": "Fire catches",
+   "files": 3
+  },
+  {
+   "id": "hogwarts_saga:vfx.burst.feather_light",
+   "subtitle": "Something floats",
+   "files": 3
+  },
+  {
+   "id": "hogwarts_saga:vfx.burst.rank_up",
+   "subtitle": "Rank rises",
+   "files": 1
+  },
+  {
+   "id": "hogwarts_saga:vfx.burst.points",
+   "subtitle": "House points fall",
+   "files": 3
+  },
+  {
+   "id": "hogwarts_saga:vfx.burst.relic_scream",
+   "subtitle": "A relic screams",
+   "files": 1
+  },
+  {
+   "id": "hogwarts_saga:vfx.burst.mirror_crack",
+   "subtitle": "Glass cracks",
+   "files": 3
+  },
+  {
+   "id": "hogwarts_saga:vfx.burst.cut_strokes",
+   "subtitle": "Slash",
+   "files": 3
+  },
+  {
+   "id": "hogwarts_saga:vfx.burst.hex_flash",
+   "subtitle": "Ward holds",
+   "files": 3
+  },
+  {
+   "id": "hogwarts_saga:vfx.burst.stone_creep",
+   "subtitle": "Limbs turn to stone",
+   "files": 3
+  },
+  {
+   "id": "hogwarts_saga:vfx.burst.shock_web",
+   "subtitle": "Sparks jump",
+   "files": 3
+  },
+  {
+   "id": "hogwarts_saga:vfx.burst.mist_ring",
+   "subtitle": "Mist rolls",
+   "files": 3
+  },
+  {
+   "id": "hogwarts_saga:vfx.burst.green_flash",
+   "subtitle": "Green flash",
+   "files": 3
+  },
+  {
+   "id": "hogwarts_saga:vfx.burst.key_click",
+   "subtitle": "Lock clicks",
+   "files": 3
+  },
+  {
+   "id": "hogwarts_saga:vfx.burst.dial",
+   "subtitle": "Time slows",
+   "files": 3
+  },
+  {
+   "id": "hogwarts_saga:vfx.burst.note_sparks",
+   "subtitle": "Notes jingle",
+   "files": 3
+  },
+  {
+   "id": "hogwarts_saga:vfx.burst.glass_ripple",
+   "subtitle": "Air shimmers",
+   "files": 3
+  },
+  {
+   "id": "hogwarts_saga:vfx.burst.pulse",
+   "subtitle": "Heart beats",
+   "files": 3
+  },
+  {
+   "id": "hogwarts_saga:vfx.burst.bubble_pop",
+   "subtitle": "Bubble pops",
+   "files": 3
+  },
+  {
+   "id": "hogwarts_saga:vfx.burst.rubble",
+   "subtitle": "Stone breaks",
+   "files": 3
+  },
+  {
+   "id": "hogwarts_saga:vfx.burst.cube_turn",
+   "subtitle": "Shape turns inside out",
+   "files": 3
+  },
+  {
+   "id": "hogwarts_saga:vfx.burst.hole_grid",
+   "subtitle": "Matter vanishes",
+   "files": 3
+  },
+  {
+   "id": "hogwarts_saga:vfx.burst.chevrons",
+   "subtitle": "Force strikes",
+   "files": 3
+  },
+  {
+   "id": "hogwarts_saga:vfx.burst.glyph_line",
+   "subtitle": "A line is written",
+   "files": 3
+  },
+  {
+   "id": "hogwarts_saga:vfx.burst.rope_wrap",
+   "subtitle": "Ropes tighten",
+   "files": 3
+  },
+  {
+   "id": "hogwarts_saga:vfx.burst.firework",
+   "subtitle": "Firework",
+   "files": 3
+  },
+  {
+   "id": "hogwarts_saga:vfx.burst.clang",
+   "subtitle": "Metal clangs",
+   "files": 3
+  },
+  {
+   "id": "hogwarts_saga:vfx.burst.ward_return",
+   "subtitle": "Ward throws the spell back",
+   "files": 3
+  },
+  {
+   "id": "hogwarts_saga:vfx.tell.step",
+   "subtitle": "Low creak: step aside",
+   "files": 1
+  },
+  {
+   "id": "hogwarts_saga:vfx.tell.ward",
+   "subtitle": "Rising hum: ward now",
+   "files": 1
+  },
+  {
+   "id": "hogwarts_saga:vfx.tell.open",
+   "subtitle": "Bell: strike now",
+   "files": 1
+  },
+  {
+   "id": "hogwarts_saga:vfx.struggle.loop",
+   "subtitle": "Spells wrestle",
+   "files": 1
+  },
+  {
+   "id": "hogwarts_saga:vfx.struggle.win",
+   "subtitle": "",
+   "files": 1
+  },
+  {
+   "id": "hogwarts_saga:vfx.struggle.lose",
+   "subtitle": "",
+   "files": 1
+  },
+  {
+   "id": "hogwarts_saga:vfx.struggle.end",
+   "subtitle": "The knot bursts",
+   "files": 1
+  },
+  {
+   "id": "hogwarts_saga:vfx.screen.shock",
+   "subtitle": "A jolt",
+   "files": 1
+  },
+  {
+   "id": "hogwarts_saga:vfx.screen.vision",
+   "subtitle": "A foreign memory",
+   "files": 1
+  },
+  {
+   "id": "hogwarts_saga:vfx.screen.mirror_break",
+   "subtitle": "A mirror shatters",
+   "files": 1
+  },
+  {
+   "id": "hogwarts_saga:vfx.mark.rise",
+   "subtitle": "A dark sign rises",
+   "files": 1
+  },
+  {
+   "id": "hogwarts_saga:vfx.mark.piece",
+   "subtitle": "The dark sign tears",
+   "files": 1
+  },
+  {
+   "id": "hogwarts_saga:vfx.place.castle",
+   "subtitle": "",
+   "files": 1
+  },
+  {
+   "id": "hogwarts_saga:vfx.place.dungeon",
+   "subtitle": "",
+   "files": 1
+  },
+  {
+   "id": "hogwarts_saga:vfx.place.forest",
+   "subtitle": "",
+   "files": 1
+  },
+  {
+   "id": "hogwarts_saga:vfx.place.lake",
+   "subtitle": "",
+   "files": 1
+  },
+  {
+   "id": "hogwarts_saga:vfx.place.chamber",
+   "subtitle": "",
+   "files": 1
+  },
+  {
+   "id": "hogwarts_saga:vfx.place.village",
+   "subtitle": "",
+   "files": 1
+  },
+  {
+   "id": "hogwarts_saga:vfx.mood.wind",
+   "subtitle": "",
+   "files": 1
+  },
+  {
+   "id": "hogwarts_saga:vfx.mood.choir",
+   "subtitle": "",
+   "files": 1
+  },
+  {
+   "id": "hogwarts_saga:vfx.mood.clock",
+   "subtitle": "",
+   "files": 1
+  },
+  {
+   "id": "hogwarts_saga:vfx.mood.crowd",
+   "subtitle": "",
+   "files": 1
+  },
+  {
+   "id": "hogwarts_saga:vfx.mood.note",
+   "subtitle": "",
+   "files": 1
+  },
+  {
+   "id": "hogwarts_saga:vfx.mood.birds",
+   "subtitle": "Birds sing",
+   "files": 4
+  },
+  {
+   "id": "hogwarts_saga:vfx.mood.owl",
+   "subtitle": "Owl calls",
+   "files": 2
+  },
+  {
+   "id": "hogwarts_saga:vfx.mood.crow",
+   "subtitle": "Crow caws",
+   "files": 1
+  },
+  {
+   "id": "hogwarts_saga:vfx.mood.bell",
+   "subtitle": "Tower bell tolls",
+   "files": 1
+  },
+  {
+   "id": "hogwarts_saga:vfx.mood.thunder",
+   "subtitle": "Thunder rolls",
+   "files": 2
+  },
+  {
+   "id": "hogwarts_saga:vfx.mood.shutter",
+   "subtitle": "A shutter bangs",
+   "files": 1
+  },
+  {
+   "id": "hogwarts_saga:vfx.mood.far_impact",
+   "subtitle": "Distant impact",
+   "files": 2
+  },
+  {
+   "id": "hogwarts_saga:vfx.mood.drip",
+   "subtitle": "Water drips",
+   "files": 3
+  },
+  {
+   "id": "hogwarts_saga:vfx.place.stairs",
+   "subtitle": "A staircase grinds",
+   "files": 3
+  },
+  {
+   "id": "hogwarts_saga:vfx.place.portraits",
+   "subtitle": "Portraits murmur",
+   "files": 4
+  },
+  {
+   "id": "hogwarts_saga:vfx.place.choir",
+   "subtitle": "A choir practises far away",
+   "files": 2
+  },
+  {
+   "id": "hogwarts_saga:vfx.place.step",
+   "subtitle": "Footsteps echo",
+   "files": 3
+  },
+  {
+   "id": "hogwarts_saga:vfx.place.lap",
+   "subtitle": "Water laps at the shore",
+   "files": 3
+  },
+  {
+   "id": "hogwarts_saga:vfx.place.twig",
+   "subtitle": "Something moves in the trees",
+   "files": 3
+  },
+  {
+   "id": "hogwarts_saga:vfx.place.stone",
+   "subtitle": "Something stirs deep down",
+   "files": 3
+  },
+  {
+   "id": "hogwarts_saga:vfx.place.door",
+   "subtitle": "A shop bell rings",
+   "files": 2
+  }
+ ]
+}

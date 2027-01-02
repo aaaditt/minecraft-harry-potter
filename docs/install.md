@@ -1,7 +1,9 @@
-# Install and server setup
+# Install and server setup (1.21.11 edition)
+
+For the newer story edition see [Hogwarts Saga: install and server](saga/install-and-server.md).
 
 ## Windows + TLauncher
-Follow the four steps in the [README](../README.md#install-windows--tlauncher). To update later, download the project again and run `SETUP.bat` with the game closed. Replaced mods are moved to an `old-mods` folder, not deleted.
+Follow the four steps in the [1.21.11 edition](../editions/1.21.11/README.md). To update later, download the project again and run `SETUP.bat` with the game closed. Replaced mods are moved to an `old-mods` folder, not deleted.
 
 Windows may warn about an unknown file. The installer is plain text, so you can open `SETUP.bat` and `setup.ps1` in Notepad and read them first.
 

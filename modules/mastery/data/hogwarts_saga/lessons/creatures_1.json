@@ -1,0 +1,20 @@
+{
+ "subject": "creatures",
+ "room": "lesson.creatures.pen",
+ "face": "",
+ "radius": 18,
+ "number": 1,
+ "rounds": [
+  {
+   "game": "bow"
+  },
+  {
+   "game": "bow",
+   "feed": true
+  },
+  {
+   "game": "bow",
+   "lap": true
+  }
+ ]
+}

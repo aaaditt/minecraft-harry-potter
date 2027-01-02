@@ -1,0 +1,27 @@
+{
+ "parent": "hogwarts_saga:story/c3_lights",
+ "display": {
+  "icon": {
+   "id": "minecraft:end_rod"
+  },
+  "title": {
+   "translate": "advancement.hogwarts_saga.story.c3_patronus"
+  },
+  "description": {
+   "translate": "advancement.hogwarts_saga.story.c3_patronus.desc"
+  },
+  "frame": "task",
+  "show_toast": false,
+  "announce_to_chat": false
+ },
+ "criteria": {
+  "done": {
+   "trigger": "minecraft:impossible"
+  }
+ },
+ "requirements": [
+  [
+   "done"
+  ]
+ ]
+}

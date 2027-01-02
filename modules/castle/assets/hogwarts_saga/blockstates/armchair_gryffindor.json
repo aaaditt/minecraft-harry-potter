@@ -1,0 +1,19 @@
+{
+ "variants": {
+  "facing=north": {
+   "model": "hogwarts_saga:block/armchair_gryffindor"
+  },
+  "facing=east": {
+   "model": "hogwarts_saga:block/armchair_gryffindor",
+   "y": 90
+  },
+  "facing=south": {
+   "model": "hogwarts_saga:block/armchair_gryffindor",
+   "y": 180
+  },
+  "facing=west": {
+   "model": "hogwarts_saga:block/armchair_gryffindor",
+   "y": 270
+  }
+ }
+}

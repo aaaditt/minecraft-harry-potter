@@ -1,0 +1,74 @@
+[
+ {
+  "id": "Great Hall",
+  "centre": "40 -10",
+  "size": "28x44",
+  "wall": "100",
+  "tip": "112",
+  "roof": "gable 2:1, six thin pinnacles"
+ },
+ {
+  "id": "Clock tower",
+  "centre": "0 24",
+  "size": "13",
+  "wall": "120",
+  "tip": "138",
+  "roof": "pyramid, copper cap, clock faces south"
+ },
+ {
+  "id": "Headmaster's tower",
+  "centre": "0 -70",
+  "size": "r17",
+  "wall": "134",
+  "tip": "158",
+  "roof": "cone, three corbelled side turrets"
+ },
+ {
+  "id": "Gryffindor Tower",
+  "centre": "70 -60",
+  "size": "r19",
+  "wall": "128",
+  "tip": "150",
+  "roof": "cone, one turret with an outside stair"
+ },
+ {
+  "id": "Ravenclaw Tower",
+  "centre": "-70 -60",
+  "size": "r17",
+  "wall": "134",
+  "tip": "154",
+  "roof": "slim cone, tall lancets"
+ },
+ {
+  "id": "Owlery",
+  "centre": "-95 20",
+  "size": "11",
+  "wall": "122",
+  "tip": "132",
+  "roof": "open sides, pointed hat"
+ },
+ {
+  "id": "Astronomy Tower",
+  "centre": "90 0",
+  "size": "r19",
+  "wall": "141",
+  "tip": "168",
+  "roof": "flat parapet, open iron crown to the tip, violet lamp"
+ },
+ {
+  "id": "Library wing",
+  "centre": "45 40",
+  "size": "26x30",
+  "wall": "104",
+  "tip": "116",
+  "roof": "hipped, dormers"
+ },
+ {
+  "id": "West wing",
+  "centre": "-45 20",
+  "size": "24x34",
+  "wall": "104",
+  "tip": "114",
+  "roof": "gable, chimneys"
+ }
+]

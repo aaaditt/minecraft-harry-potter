@@ -1,0 +1,79 @@
+{
+ "variants": {
+  "facing=north,variant=0": {
+   "model": "hogwarts_saga:block/g/dragon_nest_0"
+  },
+  "facing=east,variant=0": {
+   "model": "hogwarts_saga:block/g/dragon_nest_0",
+   "y": 90
+  },
+  "facing=south,variant=0": {
+   "model": "hogwarts_saga:block/g/dragon_nest_0",
+   "y": 180
+  },
+  "facing=west,variant=0": {
+   "model": "hogwarts_saga:block/g/dragon_nest_0",
+   "y": 270
+  },
+  "facing=north,variant=1": {
+   "model": "hogwarts_saga:block/g/dragon_nest_1"
+  },
+  "facing=east,variant=1": {
+   "model": "hogwarts_saga:block/g/dragon_nest_1",
+   "y": 90
+  },
+  "facing=south,variant=1": {
+   "model": "hogwarts_saga:block/g/dragon_nest_1",
+   "y": 180
+  },
+  "facing=west,variant=1": {
+   "model": "hogwarts_saga:block/g/dragon_nest_1",
+   "y": 270
+  },
+  "facing=north,variant=2": {
+   "model": "hogwarts_saga:block/g/dragon_nest_2"
+  },
+  "facing=east,variant=2": {
+   "model": "hogwarts_saga:block/g/dragon_nest_2",
+   "y": 90
+  },
+  "facing=south,variant=2": {
+   "model": "hogwarts_saga:block/g/dragon_nest_2",
+   "y": 180
+  },
+  "facing=west,variant=2": {
+   "model": "hogwarts_saga:block/g/dragon_nest_2",
+   "y": 270
+  },
+  "facing=north,variant=3": {
+   "model": "hogwarts_saga:block/g/dragon_nest_3"
+  },
+  "facing=east,variant=3": {
+   "model": "hogwarts_saga:block/g/dragon_nest_3",
+   "y": 90
+  },
+  "facing=south,variant=3": {
+   "model": "hogwarts_saga:block/g/dragon_nest_3",
+   "y": 180
+  },
+  "facing=west,variant=3": {
+   "model": "hogwarts_saga:block/g/dragon_nest_3",
+   "y": 270
+  },
+  "facing=north,variant=4": {
+   "model": "hogwarts_saga:block/g/dragon_nest_4"
+  },
+  "facing=east,variant=4": {
+   "model": "hogwarts_saga:block/g/dragon_nest_4",
+   "y": 90
+  },
+  "facing=south,variant=4": {
+   "model": "hogwarts_saga:block/g/dragon_nest_4",
+   "y": 180
+  },
+  "facing=west,variant=4": {
+   "model": "hogwarts_saga:block/g/dragon_nest_4",
+   "y": 270
+  }
+ }
+}

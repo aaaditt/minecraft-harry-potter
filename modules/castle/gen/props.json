@@ -1,0 +1,1858 @@
+{
+"armchair_gryffindor": {
+"name": "Gryffindor Armchair",
+"n": 1,
+"shape": [
+0,
+0,
+1,
+16,
+10,
+16
+],
+"light": 0,
+"high": 2,
+"solid": true,
+"sound": "wool"
+},
+"sofa_gryffindor": {
+"name": "Gryffindor Sofa",
+"n": 3,
+"shape": [
+0,
+0,
+1,
+16,
+10,
+16
+],
+"light": 0,
+"high": 2,
+"solid": true,
+"sound": "wool"
+},
+"armchair_hufflepuff": {
+"name": "Hufflepuff Armchair",
+"n": 1,
+"shape": [
+0,
+0,
+1,
+16,
+10,
+16
+],
+"light": 0,
+"high": 2,
+"solid": true,
+"sound": "wool"
+},
+"sofa_hufflepuff": {
+"name": "Hufflepuff Sofa",
+"n": 3,
+"shape": [
+0,
+0,
+1,
+16,
+10,
+16
+],
+"light": 0,
+"high": 2,
+"solid": true,
+"sound": "wool"
+},
+"armchair_ravenclaw": {
+"name": "Ravenclaw Armchair",
+"n": 1,
+"shape": [
+0,
+0,
+1,
+16,
+10,
+16
+],
+"light": 0,
+"high": 2,
+"solid": true,
+"sound": "wool"
+},
+"sofa_ravenclaw": {
+"name": "Ravenclaw Sofa",
+"n": 3,
+"shape": [
+0,
+0,
+1,
+16,
+10,
+16
+],
+"light": 0,
+"high": 2,
+"solid": true,
+"sound": "wool"
+},
+"armchair_slytherin": {
+"name": "Slytherin Armchair",
+"n": 1,
+"shape": [
+0,
+0,
+1,
+16,
+10,
+16
+],
+"light": 0,
+"high": 2,
+"solid": true,
+"sound": "wool"
+},
+"sofa_slytherin": {
+"name": "Slytherin Sofa",
+"n": 3,
+"shape": [
+0,
+0,
+1,
+16,
+10,
+16
+],
+"light": 0,
+"high": 2,
+"solid": true,
+"sound": "wool"
+},
+"chair": {
+"name": "Carved Chair",
+"n": 5,
+"shape": [
+2,
+0,
+2,
+14,
+10,
+14
+],
+"light": 0,
+"high": 2,
+"solid": true,
+"sound": "wood"
+},
+"teacher_chair": {
+"name": "Teacher's Chair",
+"n": 5,
+"shape": [
+2,
+0,
+2,
+14,
+10,
+14
+],
+"light": 0,
+"high": 2,
+"solid": true,
+"sound": "wood"
+},
+"headmaster_throne": {
+"name": "Headmaster's Golden Chair",
+"n": 1,
+"shape": [
+0,
+0,
+1,
+16,
+11,
+16
+],
+"light": 0,
+"high": 2,
+"solid": true,
+"sound": "metal"
+},
+"bench": {
+"name": "Long Bench",
+"n": 2,
+"shape": [
+0,
+0,
+4,
+16,
+9,
+12
+],
+"light": 0,
+"high": 2,
+"solid": true,
+"sound": "wood"
+},
+"stool": {
+"name": "Stool",
+"n": 1,
+"shape": [
+3,
+0,
+3,
+13,
+10,
+13
+],
+"light": 0,
+"high": 2,
+"solid": true,
+"sound": "wood"
+},
+"hall_table": {
+"name": "Great Hall Table",
+"n": 10,
+"shape": [
+0,
+12,
+1,
+16,
+15,
+16
+],
+"light": 0,
+"high": 2,
+"solid": true,
+"sound": "wood"
+},
+"round_table": {
+"name": "Round Table",
+"n": 5,
+"shape": [
+1,
+0,
+1,
+15,
+15,
+15
+],
+"light": 0,
+"high": 2,
+"solid": true,
+"sound": "wood"
+},
+"spindly_table": {
+"name": "Spindle-Legged Table",
+"n": 1,
+"shape": [
+2,
+0,
+2,
+14,
+15,
+14
+],
+"light": 0,
+"high": 2,
+"solid": true,
+"sound": "wood"
+},
+"school_desk": {
+"name": "School Desk",
+"n": 6,
+"shape": [
+0,
+0,
+0,
+16,
+14,
+16
+],
+"light": 0,
+"high": 2,
+"solid": true,
+"sound": "wood"
+},
+"headmaster_desk": {
+"name": "Headmaster's Desk",
+"n": 1,
+"shape": [
+0,
+0,
+0,
+16,
+15.4,
+16
+],
+"light": 0,
+"high": 2,
+"solid": true,
+"sound": "wood"
+},
+"jar_shelf": {
+"name": "Shelf of Jars",
+"n": 6,
+"shape": [
+0,
+0,
+10,
+16,
+16,
+16
+],
+"light": 0,
+"high": 2,
+"solid": true,
+"sound": "wood"
+},
+"potion_rack": {
+"name": "Potion Rack",
+"n": 4,
+"shape": [
+1,
+0,
+5,
+15,
+8,
+12
+],
+"light": 0,
+"high": 0,
+"solid": true,
+"sound": "glass"
+},
+"blackboard": {
+"name": "Blackboard",
+"n": 4,
+"shape": [
+0,
+0,
+13,
+16,
+16,
+16
+],
+"light": 0,
+"high": 2,
+"solid": true,
+"sound": "wood"
+},
+"notice_board": {
+"name": "Notice Board",
+"n": 4,
+"shape": [
+0,
+0,
+13,
+16,
+16,
+16
+],
+"light": 0,
+"high": 2,
+"solid": true,
+"sound": "wood"
+},
+"glass_cabinet": {
+"name": "Glass Cabinet",
+"n": 4,
+"shape": [
+0,
+0,
+4,
+16,
+16,
+16
+],
+"light": 0,
+"high": 2,
+"solid": true,
+"sound": "wood"
+},
+"trophy_cup": {
+"name": "Trophy Cup",
+"n": 3,
+"shape": [
+4,
+0,
+4,
+12,
+12,
+12
+],
+"light": 0,
+"high": 0,
+"solid": true,
+"sound": "metal"
+},
+"silver_instrument": {
+"name": "Silver Instrument",
+"n": 3,
+"shape": [
+4,
+0,
+4,
+12,
+13,
+12
+],
+"light": 0,
+"high": 0,
+"solid": true,
+"sound": "metal"
+},
+"wardrobe": {
+"name": "Wardrobe",
+"n": 2,
+"shape": [
+0,
+0,
+2,
+16,
+16,
+16
+],
+"light": 0,
+"high": 2,
+"solid": true,
+"sound": "wood"
+},
+"file_drawers": {
+"name": "Filing Drawers",
+"n": 1,
+"shape": [
+0,
+0,
+2,
+16,
+16,
+16
+],
+"light": 0,
+"high": 2,
+"solid": true,
+"sound": "wood"
+},
+"bed_canopy_gryffindor": {
+"name": "Gryffindor Four-Poster Canopy",
+"n": 1,
+"shape": [
+0,
+0,
+14,
+16,
+16,
+16
+],
+"light": 0,
+"high": 0,
+"solid": false,
+"sound": "wool"
+},
+"bed_canopy_hufflepuff": {
+"name": "Hufflepuff Four-Poster Canopy",
+"n": 1,
+"shape": [
+0,
+0,
+14,
+16,
+16,
+16
+],
+"light": 0,
+"high": 0,
+"solid": false,
+"sound": "wool"
+},
+"bed_canopy_ravenclaw": {
+"name": "Ravenclaw Four-Poster Canopy",
+"n": 1,
+"shape": [
+0,
+0,
+14,
+16,
+16,
+16
+],
+"light": 0,
+"high": 0,
+"solid": false,
+"sound": "wool"
+},
+"bed_canopy_slytherin": {
+"name": "Slytherin Four-Poster Canopy",
+"n": 1,
+"shape": [
+0,
+0,
+14,
+16,
+16,
+16
+],
+"light": 0,
+"high": 0,
+"solid": false,
+"sound": "wool"
+},
+"iron_bed_frame": {
+"name": "Hospital Bed Frame",
+"n": 1,
+"shape": [
+0,
+0,
+14,
+16,
+4,
+16
+],
+"light": 0,
+"high": 0,
+"solid": false,
+"sound": "metal"
+},
+"folding_screen": {
+"name": "Folding Screen",
+"n": 1,
+"shape": [
+0,
+0,
+5,
+16,
+16,
+11
+],
+"light": 0,
+"high": 2,
+"solid": true,
+"sound": "wool"
+},
+"window_curtain": {
+"name": "Window Curtain",
+"n": 8,
+"shape": [
+0,
+12,
+13,
+16,
+16,
+16
+],
+"light": 0,
+"high": 0,
+"solid": false,
+"sound": "wool"
+},
+"robe_hook": {
+"name": "Robes on a Hook",
+"n": 4,
+"shape": [
+1,
+0,
+12,
+14,
+14,
+16
+],
+"light": 0,
+"high": 0,
+"solid": false,
+"sound": "wool"
+},
+"place_setting": {
+"name": "Place Setting",
+"n": 3,
+"shape": [
+2,
+0,
+1,
+15,
+4,
+9
+],
+"light": 0,
+"high": 0,
+"solid": false,
+"sound": "metal"
+},
+"platter": {
+"name": "Feast Platter",
+"n": 8,
+"shape": [
+2,
+0,
+2,
+14,
+6,
+14
+],
+"light": 0,
+"high": 0,
+"solid": false,
+"sound": "metal"
+},
+"jug": {
+"name": "Pumpkin Juice Jug",
+"n": 1,
+"shape": [
+4,
+0,
+4,
+12,
+8,
+12
+],
+"light": 0,
+"high": 0,
+"solid": false,
+"sound": "metal"
+},
+"candelabra": {
+"name": "Candelabra",
+"n": 3,
+"shape": [
+3,
+0,
+3,
+13,
+14,
+13
+],
+"light": 14,
+"high": 0,
+"solid": false,
+"sound": "metal"
+},
+"tea_set": {
+"name": "Tea and Biscuits",
+"n": 1,
+"shape": [
+1,
+0,
+2,
+14,
+4,
+14
+],
+"light": 0,
+"high": 0,
+"solid": false,
+"sound": "glass"
+},
+"open_book": {
+"name": "Open Book",
+"n": 3,
+"shape": [
+1,
+0,
+3,
+15,
+2,
+13
+],
+"light": 0,
+"high": 0,
+"solid": false,
+"sound": "wool"
+},
+"book_pile": {
+"name": "Pile of Books",
+"n": 4,
+"shape": [
+3,
+0,
+3,
+13,
+10,
+13
+],
+"light": 0,
+"high": 0,
+"solid": false,
+"sound": "wool"
+},
+"parchment": {
+"name": "Parchment",
+"n": 4,
+"shape": [
+2,
+0,
+2,
+14,
+2,
+14
+],
+"light": 0,
+"high": 0,
+"solid": false,
+"sound": "wool"
+},
+"globe": {
+"name": "Globe",
+"n": 1,
+"shape": [
+3,
+0,
+4,
+13,
+12,
+12
+],
+"light": 0,
+"high": 0,
+"solid": true,
+"sound": "metal"
+},
+"scales": {
+"name": "Brass Scales",
+"n": 1,
+"shape": [
+1,
+0,
+6,
+15,
+11,
+10
+],
+"light": 0,
+"high": 0,
+"solid": false,
+"sound": "metal"
+},
+"crystal_ball": {
+"name": "Crystal Ball",
+"n": 1,
+"shape": [
+4,
+0,
+4,
+12,
+8,
+12
+],
+"light": 6,
+"high": 0,
+"solid": true,
+"sound": "glass"
+},
+"candle_skull": {
+"name": "Skull with a Candle",
+"n": 1,
+"shape": [
+5,
+0,
+5,
+11,
+8,
+12
+],
+"light": 9,
+"high": 0,
+"solid": true,
+"sound": "stone"
+},
+"desk_lamp": {
+"name": "Desk Lamp",
+"n": 4,
+"shape": [
+3,
+0,
+5,
+13,
+11,
+11
+],
+"light": 14,
+"high": 0,
+"solid": false,
+"sound": "glass"
+},
+"flower_vase": {
+"name": "Vase of Flowers",
+"n": 4,
+"shape": [
+5,
+0,
+5,
+11,
+10,
+11
+],
+"light": 0,
+"high": 0,
+"solid": false,
+"sound": "glass"
+},
+"mortar": {
+"name": "Mortar and Knife",
+"n": 1,
+"shape": [
+4,
+0,
+3,
+15,
+5,
+13
+],
+"light": 0,
+"high": 0,
+"solid": false,
+"sound": "stone"
+},
+"chess_board": {
+"name": "Wizard Chess Board",
+"n": 1,
+"shape": [
+1,
+0,
+1,
+15,
+3,
+15
+],
+"light": 0,
+"high": 0,
+"solid": false,
+"sound": "wood"
+},
+"telescope": {
+"name": "Brass Telescope",
+"n": 1,
+"shape": [
+3,
+0,
+3,
+13,
+16,
+13
+],
+"light": 0,
+"high": 2,
+"solid": true,
+"sound": "metal"
+},
+"candle_ring": {
+"name": "Candle Ring",
+"n": 5,
+"shape": [
+2,
+0,
+2,
+14,
+14,
+14
+],
+"light": 15,
+"high": 0,
+"solid": false,
+"sound": "metal"
+},
+"wall_sconce": {
+"name": "Wall Sconce",
+"n": 3,
+"shape": [
+5,
+2,
+8,
+11,
+16,
+16
+],
+"light": 14,
+"high": 0,
+"solid": false,
+"sound": "metal"
+},
+"hanging_lamp": {
+"name": "Hanging Lamp",
+"n": 4,
+"shape": [
+4,
+0,
+4,
+12,
+12,
+12
+],
+"light": 15,
+"high": 0,
+"solid": false,
+"sound": "metal"
+},
+"brazier": {
+"name": "Tall Brazier",
+"n": 1,
+"shape": [
+2,
+0,
+2,
+14,
+16,
+14
+],
+"light": 15,
+"high": 2,
+"solid": true,
+"sound": "metal"
+},
+"wing_plaque": {
+"name": "Carved Wing Sign",
+"n": 7,
+"shape": [
+1,
+1,
+14,
+15,
+15,
+16
+],
+"light": 0,
+"high": 0,
+"solid": false,
+"sound": "stone"
+},
+"stone_bust": {
+"name": "Stone Bust",
+"n": 4,
+"shape": [
+2,
+0,
+2,
+14,
+16,
+14
+],
+"light": 0,
+"high": 2,
+"solid": true,
+"sound": "stone"
+},
+"founder_statue": {
+"name": "Stone Statue",
+"n": 6,
+"shape": [
+1,
+0,
+1,
+15,
+16,
+15
+],
+"light": 0,
+"high": 2,
+"solid": true,
+"sound": "stone"
+},
+"stone_gargoyle": {
+"name": "Stone Gargoyle",
+"n": 1,
+"shape": [
+0,
+0,
+0,
+16,
+16,
+16
+],
+"light": 0,
+"high": 2,
+"solid": true,
+"sound": "stone"
+},
+"balustrade": {
+"name": "Balustrade",
+"n": 4,
+"shape": [
+0,
+0,
+5,
+16,
+24,
+11
+],
+"light": 0,
+"high": 3,
+"solid": true,
+"sound": "stone"
+},
+"sundial": {
+"name": "Sundial",
+"n": 1,
+"shape": [
+2,
+0,
+2,
+14,
+15,
+14
+],
+"light": 0,
+"high": 2,
+"solid": true,
+"sound": "stone"
+},
+"winged_statue": {
+"name": "Winged Statue",
+"n": 2,
+"shape": [
+3,
+0,
+3,
+13,
+16,
+13
+],
+"light": 0,
+"high": 2,
+"solid": true,
+"sound": "stone"
+},
+"chess_piece": {
+"name": "Stone Chess Piece",
+"n": 15,
+"shape": [
+1,
+0,
+1,
+15,
+16,
+15
+],
+"light": 0,
+"high": 2,
+"solid": true,
+"sound": "stone"
+},
+"birdcage": {
+"name": "Brass Cage",
+"n": 4,
+"shape": [
+2,
+0,
+2,
+14,
+16,
+14
+],
+"light": 0,
+"high": 2,
+"solid": true,
+"sound": "metal"
+},
+"golden_perch": {
+"name": "Golden Perch",
+"n": 1,
+"shape": [
+0,
+0,
+5,
+16,
+15,
+11
+],
+"light": 0,
+"high": 2,
+"solid": true,
+"sound": "metal"
+},
+"cushion": {
+"name": "Cushion",
+"n": 8,
+"shape": [
+1,
+0,
+1,
+15,
+4,
+15
+],
+"light": 0,
+"high": 0,
+"solid": false,
+"sound": "wool"
+},
+"house_hourglass": {
+"name": "House Hourglass",
+"n": 28,
+"shape": [
+0,
+0,
+0,
+16,
+16,
+16
+],
+"light": 0,
+"high": 2,
+"solid": true,
+"sound": "glass"
+},
+"house_hourglass_top": {
+"name": "House Hourglass (Top)",
+"n": 28,
+"shape": [
+0,
+0,
+0,
+16,
+16,
+16
+],
+"light": 0,
+"high": 2,
+"solid": true,
+"sound": "glass"
+},
+"orrery": {
+"name": "Orrery",
+"n": 4,
+"shape": [
+2,
+0,
+2,
+14,
+14,
+14
+],
+"light": 10,
+"high": 2,
+"solid": true,
+"sound": "metal"
+},
+"tall_mirror": {
+"name": "Tall Mirror",
+"n": 2,
+"shape": [
+0,
+0,
+5,
+16,
+16,
+11
+],
+"light": 0,
+"high": 2,
+"solid": true,
+"sound": "glass"
+},
+"seven_lock_trunk": {
+"name": "Trunk with Seven Locks",
+"n": 1,
+"shape": [
+0,
+0,
+1,
+16,
+15,
+15
+],
+"light": 0,
+"high": 2,
+"solid": true,
+"sound": "wood"
+},
+"dark_detector": {
+"name": "Dark Detector",
+"n": 3,
+"shape": [
+2,
+0,
+5,
+14,
+13,
+11
+],
+"light": 0,
+"high": 0,
+"solid": false,
+"sound": "metal"
+},
+"dragon_bones": {
+"name": "Dragon Skeleton",
+"n": 7,
+"shape": [
+4,
+4,
+0,
+12,
+12,
+16
+],
+"light": 0,
+"high": 0,
+"solid": false,
+"sound": "stone"
+},
+"bone_pile": {
+"name": "Heap of Bones",
+"n": 3,
+"shape": [
+2,
+0,
+2,
+14,
+4,
+14
+],
+"light": 0,
+"high": 0,
+"solid": false,
+"sound": "stone"
+},
+"serpent_head": {
+"name": "Stone Serpent Head",
+"n": 1,
+"shape": [
+0,
+0,
+0,
+16,
+16,
+16
+],
+"light": 5,
+"high": 2,
+"solid": true,
+"sound": "stone"
+},
+"shed_skin": {
+"name": "Shed Snake Skin",
+"n": 2,
+"shape": [
+1,
+0,
+0,
+15,
+5,
+16
+],
+"light": 0,
+"high": 0,
+"solid": false,
+"sound": "wool"
+},
+"great_barrel": {
+"name": "Great Barrel",
+"n": 3,
+"shape": [
+0,
+0,
+0,
+16,
+16,
+16
+],
+"light": 0,
+"high": 2,
+"solid": true,
+"sound": "wood"
+},
+"pan_rack": {
+"name": "Copper Pans",
+"n": 2,
+"shape": [
+0,
+4,
+10,
+16,
+15,
+16
+],
+"light": 0,
+"high": 0,
+"solid": false,
+"sound": "metal"
+},
+"hanging_herbs": {
+"name": "Hanging Herbs",
+"n": 3,
+"shape": [
+0,
+6,
+5,
+16,
+16,
+11
+],
+"light": 0,
+"high": 0,
+"solid": false,
+"sound": "wool"
+},
+"magic_plant": {
+"name": "Potted Magical Plant",
+"n": 5,
+"shape": [
+4,
+0,
+4,
+12,
+14,
+12
+],
+"light": 0,
+"high": 2,
+"solid": true,
+"sound": "wool"
+},
+"plant_shelf": {
+"name": "Plant Shelf",
+"n": 1,
+"shape": [
+0,
+2,
+8,
+16,
+12,
+16
+],
+"light": 0,
+"high": 0,
+"solid": false,
+"sound": "wood"
+},
+"owl_lectern": {
+"name": "Speaker's Owl Stand",
+"n": 1,
+"shape": [
+2,
+0,
+2,
+14,
+16,
+14
+],
+"light": 0,
+"high": 2,
+"solid": true,
+"sound": "metal"
+},
+"harp": {
+"name": "Harp",
+"n": 1,
+"shape": [
+0,
+0,
+4,
+16,
+16,
+12
+],
+"light": 0,
+"high": 2,
+"solid": true,
+"sound": "wood"
+},
+"kitten_plate": {
+"name": "Kitten Plate",
+"n": 4,
+"shape": [
+2,
+2,
+13,
+14,
+14,
+16
+],
+"light": 0,
+"high": 0,
+"solid": false,
+"sound": "glass"
+},
+"training_dummy": {
+"name": "Training Dummy",
+"n": 1,
+"shape": [
+3,
+0,
+3,
+13,
+16,
+13
+],
+"light": 0,
+"high": 2,
+"solid": true,
+"sound": "wood"
+},
+"fancy_tap": {
+"name": "Ornate Tap",
+"n": 2,
+"shape": [
+3,
+0,
+3,
+13,
+12,
+16
+],
+"light": 0,
+"high": 0,
+"solid": false,
+"sound": "metal"
+},
+"junk_heap": {
+"name": "Heap of Lost Things",
+"n": 6,
+"shape": [
+1,
+0,
+1,
+15,
+14,
+15
+],
+"light": 0,
+"high": 2,
+"solid": true,
+"sound": "wood"
+},
+"old_hat": {
+"name": "Very Old Hat on a Shelf",
+"n": 1,
+"shape": [
+0,
+0,
+6,
+16,
+14,
+16
+],
+"light": 0,
+"high": 0,
+"solid": false,
+"sound": "wool"
+},
+"sword_case": {
+"name": "Sword in a Glass Case",
+"n": 1,
+"shape": [
+0,
+2,
+11,
+16,
+14,
+16
+],
+"light": 0,
+"high": 0,
+"solid": false,
+"sound": "glass"
+},
+"lion_rug": {
+"name": "Lion Skin Rug",
+"n": 2,
+"shape": [
+0,
+0,
+0,
+16,
+1,
+16
+],
+"light": 0,
+"high": 0,
+"solid": false,
+"sound": "wool"
+},
+"barrel_lid": {
+"name": "Barrel-Lid Door",
+"n": 1,
+"shape": [
+0,
+0,
+11,
+16,
+16,
+16
+],
+"light": 0,
+"high": 2,
+"solid": true,
+"sound": "wood"
+},
+"round_stove": {
+"name": "Round Stove",
+"n": 1,
+"shape": [
+1,
+0,
+1,
+15,
+16,
+15
+],
+"light": 12,
+"high": 2,
+"solid": true,
+"sound": "metal"
+},
+"tapestry": {
+"name": "Tapestry",
+"n": 6,
+"shape": [
+0,
+0,
+13,
+16,
+16,
+16
+],
+"light": 0,
+"high": 0,
+"solid": false,
+"sound": "wool"
+},
+"leaded_window": {
+"name": "Leaded Window",
+"n": 3,
+"shape": [
+0,
+0,
+7,
+16,
+16,
+9
+],
+"light": 0,
+"high": 2,
+"solid": true,
+"sound": "glass"
+},
+"lit_window": {
+"name": "Lit Leaded Window",
+"n": 1,
+"shape": [
+0,
+0,
+7,
+16,
+16,
+9
+],
+"light": 13,
+"high": 2,
+"solid": true,
+"sound": "glass"
+},
+"leaded_glass": {
+"name": "Leaded Glass",
+"n": 1,
+"shape": [
+0,
+0,
+0,
+16,
+16,
+16
+],
+"light": 0,
+"high": 2,
+"solid": true,
+"sound": "glass"
+},
+"lit_leaded_glass": {
+"name": "Lit Leaded Glass",
+"n": 1,
+"shape": [
+0,
+0,
+0,
+16,
+16,
+16
+],
+"light": 13,
+"high": 2,
+"solid": true,
+"sound": "glass"
+},
+"great_banner_gryffindor": {
+"name": "Great Gryffindor Banner",
+"n": 2,
+"shape": [
+0,
+0,
+13,
+16,
+16,
+16
+],
+"light": 0,
+"high": 0,
+"solid": false,
+"sound": "wool"
+},
+"great_banner_hufflepuff": {
+"name": "Great Hufflepuff Banner",
+"n": 2,
+"shape": [
+0,
+0,
+13,
+16,
+16,
+16
+],
+"light": 0,
+"high": 0,
+"solid": false,
+"sound": "wool"
+},
+"great_banner_ravenclaw": {
+"name": "Great Ravenclaw Banner",
+"n": 2,
+"shape": [
+0,
+0,
+13,
+16,
+16,
+16
+],
+"light": 0,
+"high": 0,
+"solid": false,
+"sound": "wool"
+},
+"great_banner_slytherin": {
+"name": "Great Slytherin Banner",
+"n": 2,
+"shape": [
+0,
+0,
+13,
+16,
+16,
+16
+],
+"light": 0,
+"high": 0,
+"solid": false,
+"sound": "wool"
+},
+"serpent_sign": {
+"name": "Serpent Sign",
+"n": 1,
+"shape": [
+0,
+0,
+0,
+16,
+16,
+2
+],
+"light": 6,
+"high": 0,
+"solid": false,
+"sound": "stone"
+},
+"window_three": {
+"name": "Pointed Window",
+"n": 15,
+"shape": [
+0,
+0,
+5,
+16,
+16,
+11
+],
+"light": 0,
+"high": 2,
+"solid": true,
+"sound": "glass"
+},
+"window_five": {
+"name": "Wide Pointed Window",
+"n": 35,
+"shape": [
+0,
+0,
+5,
+16,
+16,
+11
+],
+"light": 0,
+"high": 2,
+"solid": true,
+"sound": "glass"
+},
+"window_nine": {
+"name": "Great Hall Window",
+"n": 90,
+"shape": [
+0,
+0,
+5,
+16,
+16,
+11
+],
+"light": 0,
+"high": 2,
+"solid": true,
+"sound": "glass"
+},
+"rose_window": {
+"name": "Rose Window",
+"n": 49,
+"shape": [
+0,
+0,
+5,
+16,
+16,
+11
+],
+"light": 0,
+"high": 2,
+"solid": true,
+"sound": "glass"
+},
+"round_rug": {
+"name": "Round Woven Rug (quarter)",
+"n": 6,
+"shape": [
+0,
+0,
+0,
+16,
+1,
+16
+],
+"light": 0,
+"high": 0,
+"solid": false,
+"sound": "wool"
+},
+"night_ceiling": {
+"name": "Night Ceiling",
+"n": 5,
+"shape": [
+0,
+0,
+0,
+16,
+16,
+16
+],
+"light": 3,
+"high": 2,
+"solid": true,
+"sound": "stone"
+},
+"honey_window": {
+"name": "Round Honey Window",
+"n": 1,
+"shape": [
+0,
+0,
+12,
+16,
+16,
+16
+],
+"light": 12,
+"high": 0,
+"solid": false,
+"sound": "glass"
+},
+"serpent_runner": {
+"name": "Green Runner",
+"n": 2,
+"shape": [
+0,
+0,
+0,
+16,
+1,
+16
+],
+"light": 0,
+"high": 0,
+"solid": false,
+"sound": "wool"
+},
+"giant_chess_piece": {
+"name": "Giant Chess Piece",
+"n": 15,
+"shape": [
+0,
+0,
+0,
+16,
+16,
+16
+],
+"light": 0,
+"high": 2,
+"solid": true,
+"sound": "stone"
+},
+"hammock": {
+"name": "Hammock",
+"n": 1,
+"shape": [
+0,
+2,
+3,
+16,
+10,
+13
+],
+"light": 0,
+"high": 0,
+"solid": false,
+"sound": "wool"
+},
+"mermaid_window": {
+"name": "Mermaid Window",
+"n": 1,
+"shape": [
+0,
+0,
+9,
+16,
+16,
+14
+],
+"light": 10,
+"high": 0,
+"solid": false,
+"sound": "glass"
+},
+"bath_foam": {
+"name": "Bath Foam",
+"n": 2,
+"shape": [
+0,
+0,
+0,
+16,
+3,
+16
+],
+"light": 0,
+"high": 0,
+"solid": false,
+"sound": "wool"
+},
+"stair_runner": {
+"name": "Red Stair Runner",
+"n": 3,
+"shape": [
+0,
+0,
+0,
+16,
+1,
+9
+],
+"light": 0,
+"high": 0,
+"solid": false,
+"sound": "wool"
+}
+}

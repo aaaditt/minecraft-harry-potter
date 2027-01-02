@@ -1,0 +1,35 @@
+{
+ "subject": "defence",
+ "room": "lesson.defence.floor",
+ "face": "lesson.defence.wardrobe",
+ "radius": 16,
+ "lanes": 2,
+ "number": 3,
+ "rounds": [
+  {
+   "game": "tell",
+   "tells": 8,
+   "window": 28,
+   "lies": 50,
+   "open": true
+  },
+  {
+   "game": "tell",
+   "tells": 10,
+   "window": 26,
+   "lies": 35,
+   "overlap": 2,
+   "gap": 22,
+   "open": true
+  },
+  {
+   "game": "tell",
+   "tells": 12,
+   "window": 24,
+   "lies": 40,
+   "overlap": 2,
+   "gap": 18,
+   "open": true
+  }
+ ]
+}

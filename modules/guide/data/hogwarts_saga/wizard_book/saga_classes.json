@@ -1,0 +1,27 @@
+{
+ "order": 13,
+ "icon": "minecraft:lectern",
+ "title": {
+  "en": "Classes"
+ },
+ "pages": [
+  {
+   "type": "text",
+   "title": {
+    "en": "Getting better"
+   },
+   "text": {
+    "en": "Nine subjects, each with three lessons and an exam for every rank: Student, Adept, Expert, Master.\n\nLearn it in class, use it outside, prove it in the exam. Every rank gives you something new to do."
+   }
+  },
+  {
+   "type": "text",
+   "title": {
+    "en": "What now?"
+   },
+   "text": {
+    "en": "Open the menu (H), then Skills. The page of a subject says which lesson comes next, who teaches it and where.\n\nThe story asks for a rank only twice. Any subject will do, and one of you is enough."
+   }
+  }
+ ]
+}

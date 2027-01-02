@@ -1,0 +1,27 @@
+{
+ "parent": "hogwarts_saga:explore/fifteen",
+ "display": {
+  "icon": {
+   "id": "minecraft:recovery_compass"
+  },
+  "title": {
+   "translate": "advancement.hogwarts_saga.explore.all"
+  },
+  "description": {
+   "translate": "advancement.hogwarts_saga.explore.all.desc"
+  },
+  "frame": "goal",
+  "show_toast": true,
+  "announce_to_chat": true
+ },
+ "criteria": {
+  "done": {
+   "trigger": "minecraft:impossible"
+  }
+ },
+ "requirements": [
+  [
+   "done"
+  ]
+ ]
+}

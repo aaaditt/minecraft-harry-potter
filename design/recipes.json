@@ -1,0 +1,338 @@
+{
+ "portkey": {
+  "type": "minecraft:crafting_shaped",
+  "key": {
+   "L": "minecraft:leather",
+   "E": "minecraft:ender_pearl"
+  },
+  "pattern": [
+   "L L",
+   "LEL",
+   "LLL"
+  ],
+  "result": {
+   "id": "hogwarts_saga:portkey"
+  }
+ },
+ "wandmakers_bench": {
+  "type": "minecraft:crafting_shaped",
+  "key": {
+   "S": "minecraft:stick",
+   "A": "minecraft:amethyst_shard",
+   "W": "#minecraft:planks",
+   "P": "minecraft:dark_oak_log"
+  },
+  "pattern": [
+   "SAS",
+   "WWW",
+   "P P"
+  ],
+  "result": {
+   "id": "hogwarts_saga:wandmakers_bench"
+  }
+ },
+ "wand_core_unicorn_hair": {
+  "type": "minecraft:crafting_shaped",
+  "key": {
+   "S": "minecraft:string",
+   "G": "minecraft:ghast_tear"
+  },
+  "pattern": [
+   " S ",
+   "SGS",
+   " S "
+  ],
+  "result": {
+   "id": "hogwarts_saga:wand_core_unicorn_hair"
+  }
+ },
+ "wand_core_dragon_heartstring": {
+  "type": "minecraft:crafting_shaped",
+  "key": {
+   "B": "minecraft:blaze_powder",
+   "M": "minecraft:magma_cream"
+  },
+  "pattern": [
+   " B ",
+   "BMB",
+   " B "
+  ],
+  "result": {
+   "id": "hogwarts_saga:wand_core_dragon_heartstring"
+  }
+ },
+ "wand_core_phoenix_feather": {
+  "type": "minecraft:crafting_shaped",
+  "key": {
+   "G": "minecraft:gold_nugget",
+   "F": "minecraft:feather"
+  },
+  "pattern": [
+   " G ",
+   "GFG",
+   " G "
+  ],
+  "result": {
+   "id": "hogwarts_saga:wand_core_phoenix_feather"
+  }
+ },
+ "broom_twigs": {
+  "type": "minecraft:crafting_shaped",
+  "key": {
+   "T": "minecraft:stick",
+   "S": "minecraft:string"
+  },
+  "pattern": [
+   "TTT",
+   "TST"
+  ],
+  "result": {
+   "id": "hogwarts_saga:broom_twigs"
+  }
+ },
+ "broom_kit": {
+  "type": "minecraft:crafting_shaped",
+  "key": {
+   "H": "minecraft:honeycomb",
+   "L": "minecraft:leather",
+   "T": "hogwarts_saga:broom_twigs"
+  },
+  "pattern": [
+   " H ",
+   "LTL"
+  ],
+  "result": {
+   "id": "hogwarts_saga:broom_kit"
+  }
+ },
+ "house_scarf": {
+  "type": "minecraft:crafting_shaped",
+  "key": {
+   "W": "#minecraft:wool"
+  },
+  "pattern": [
+   "WWW",
+   "W W"
+  ],
+  "result": {
+   "id": "hogwarts_saga:house_scarf"
+  }
+ },
+ "school_robe": {
+  "type": "minecraft:crafting_shaped",
+  "key": {
+   "B": "minecraft:black_wool",
+   "W": "#minecraft:wool"
+  },
+  "pattern": [
+   "B B",
+   "BWB",
+   "BBB"
+  ],
+  "result": {
+   "id": "hogwarts_saga:school_robe"
+  }
+ },
+ "pumpkin_juice": {
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+   "minecraft:pumpkin",
+   "minecraft:sugar",
+   "minecraft:glass_bottle"
+  ],
+  "result": {
+   "id": "hogwarts_saga:pumpkin_juice"
+  }
+ },
+ "earmuffs": {
+  "type": "minecraft:crafting_shaped",
+  "key": {
+   "W": "minecraft:pink_wool",
+   "I": "minecraft:iron_ingot"
+  },
+  "pattern": [
+   "WIW",
+   "W W"
+  ],
+  "result": {
+   "id": "hogwarts_saga:earmuffs"
+  }
+ },
+ "quidditch_crate": {
+  "type": "minecraft:crafting_shaped",
+  "key": {
+   "L": "minecraft:oak_log",
+   "Q": "minecraft:leather"
+  },
+  "pattern": [
+   "LLL",
+   "LQL",
+   "LLL"
+  ],
+  "result": {
+   "id": "hogwarts_saga:quidditch_crate"
+  }
+ },
+ "owl_post_box": {
+  "type": "minecraft:crafting_shaped",
+  "key": {
+   "F": "minecraft:feather",
+   "P": "#minecraft:planks",
+   "C": "minecraft:chest"
+  },
+  "pattern": [
+   " F ",
+   "PCP",
+   "PPP"
+  ],
+  "result": {
+   "id": "hogwarts_saga:owl_post_box"
+  }
+ },
+ "enchanted_letter": {
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+   "minecraft:paper",
+   "minecraft:feather",
+   "minecraft:ink_sac"
+  ],
+  "result": {
+   "id": "hogwarts_saga:enchanted_letter"
+  }
+ },
+ "dragonhide_coat": {
+  "type": "minecraft:crafting_shaped",
+  "key": {
+   "S": "hogwarts_saga:dragon_scale",
+   "L": "minecraft:leather_chestplate"
+  },
+  "pattern": [
+   "SLS"
+  ],
+  "result": {
+   "id": "hogwarts_saga:dragonhide_coat"
+  }
+ },
+ "floating_candle": {
+  "type": "minecraft:crafting_shaped",
+  "key": {
+   "C": "minecraft:candle",
+   "G": "minecraft:glowstone_dust"
+  },
+  "pattern": [
+   " C ",
+   " G "
+  ],
+  "result": {
+   "id": "hogwarts_saga:floating_candle",
+   "count": 8
+  }
+ },
+ "house_banner_gryffindor": {
+  "type": "minecraft:crafting_shaped",
+  "key": {
+   "W": "minecraft:red_wool",
+   "G": "minecraft:gold_nugget",
+   "S": "minecraft:stick"
+  },
+  "pattern": [
+   "WWW",
+   "WGW",
+   " S "
+  ],
+  "result": {
+   "id": "hogwarts_saga:house_banner_gryffindor"
+  }
+ },
+ "house_banner_hufflepuff": {
+  "type": "minecraft:crafting_shaped",
+  "key": {
+   "W": "minecraft:yellow_wool",
+   "G": "minecraft:gold_nugget",
+   "S": "minecraft:stick"
+  },
+  "pattern": [
+   "WWW",
+   "WGW",
+   " S "
+  ],
+  "result": {
+   "id": "hogwarts_saga:house_banner_hufflepuff"
+  }
+ },
+ "house_banner_ravenclaw": {
+  "type": "minecraft:crafting_shaped",
+  "key": {
+   "W": "minecraft:blue_wool",
+   "G": "minecraft:gold_nugget",
+   "S": "minecraft:stick"
+  },
+  "pattern": [
+   "WWW",
+   "WGW",
+   " S "
+  ],
+  "result": {
+   "id": "hogwarts_saga:house_banner_ravenclaw"
+  }
+ },
+ "house_banner_slytherin": {
+  "type": "minecraft:crafting_shaped",
+  "key": {
+   "W": "minecraft:green_wool",
+   "G": "minecraft:gold_nugget",
+   "S": "minecraft:stick"
+  },
+  "pattern": [
+   "WWW",
+   "WGW",
+   " S "
+  ],
+  "result": {
+   "id": "hogwarts_saga:house_banner_slytherin"
+  }
+ },
+ "niffler_treat": {
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+   "minecraft:gold_nugget",
+   "minecraft:iron_nugget"
+  ],
+  "result": {
+   "id": "hogwarts_saga:niffler_treat",
+   "count": 4
+  }
+ },
+ "enchanted_ceiling": {
+  "type": "minecraft:crafting_shaped",
+  "key": {
+   "G": "minecraft:glass",
+   "E": "minecraft:ender_eye"
+  },
+  "pattern": [
+   "GGG",
+   "GEG",
+   "GGG"
+  ],
+  "result": {
+   "id": "hogwarts_saga:enchanted_ceiling",
+   "count": 8
+  }
+ },
+ "school_trunk": {
+  "type": "minecraft:crafting_shaped",
+  "key": {
+   "L": "minecraft:leather",
+   "C": "minecraft:chest",
+   "I": "minecraft:iron_ingot"
+  },
+  "pattern": [
+   "LLL",
+   "LCL",
+   "III"
+  ],
+  "result": {
+   "id": "hogwarts_saga:school_trunk"
+  }
+ }
+}

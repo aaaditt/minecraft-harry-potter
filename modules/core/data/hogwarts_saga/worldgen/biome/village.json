@@ -1,0 +1,33 @@
+{
+ "attributes": {
+  "minecraft:gameplay/natural_mob_spawns": {
+   "modifier": "overlay",
+   "argument": {
+    "spawn_costs": {},
+    "spawns_by_category": {}
+   }
+  },
+  "minecraft:visual/sky_color": "#a9bccd",
+  "minecraft:visual/fog_color": "#d8dee6",
+  "minecraft:visual/fog_start_distance": 30.0,
+  "minecraft:visual/fog_end_distance": 170.0,
+  "minecraft:visual/ambient_particles": [
+   {
+    "particle": {
+     "type": "minecraft:snowflake"
+    },
+    "probability": 0.004
+   }
+  ]
+ },
+ "downfall": 0.4,
+ "has_precipitation": true,
+ "temperature": 0.0,
+ "carvers": [],
+ "effects": {
+  "water_color": "#3f5f78",
+  "grass_color": "#8a9c86",
+  "foliage_color": "#7d8f7a"
+ },
+ "features": []
+}

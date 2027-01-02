@@ -1,0 +1,69 @@
+{
+ "parent": "hogwarts_saga:classes/charms/student",
+ "display": {
+  "icon": {
+   "id": "minecraft:writable_book"
+  },
+  "title": {
+   "translate": "advancement.hogwarts_saga.classes.charms.notes"
+  },
+  "description": {
+   "translate": "advancement.hogwarts_saga.classes.charms.notes.desc"
+  },
+  "frame": "goal",
+  "show_toast": true,
+  "announce_to_chat": true
+ },
+ "criteria": {
+  "lumos_chamber": {
+   "trigger": "minecraft:impossible"
+  },
+  "float_troll": {
+   "trigger": "minecraft:impossible"
+  },
+  "push_ledge": {
+   "trigger": "minecraft:impossible"
+  },
+  "candles": {
+   "trigger": "minecraft:impossible"
+  },
+  "hidden_sign": {
+   "trigger": "minecraft:impossible"
+  },
+  "lift_friend": {
+   "trigger": "minecraft:impossible"
+  },
+  "push_two": {
+   "trigger": "minecraft:impossible"
+  },
+  "old_locks": {
+   "trigger": "minecraft:impossible"
+  }
+ },
+ "requirements": [
+  [
+   "lumos_chamber"
+  ],
+  [
+   "float_troll"
+  ],
+  [
+   "push_ledge"
+  ],
+  [
+   "candles"
+  ],
+  [
+   "hidden_sign"
+  ],
+  [
+   "lift_friend"
+  ],
+  [
+   "push_two"
+  ],
+  [
+   "old_locks"
+  ]
+ ]
+}

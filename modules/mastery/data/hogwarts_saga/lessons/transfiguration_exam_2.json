@@ -1,0 +1,19 @@
+{
+ "subject": "transfiguration",
+ "room": "exam.gallery",
+ "face": "",
+ "radius": 600,
+ "lanes": 1,
+ "number": 2,
+ "exam": true,
+ "teach": [
+  "geminio"
+ ],
+ "rounds": [
+  {
+   "game": "gallery",
+   "path": "exam.gallery",
+   "limit": 120
+  }
+ ]
+}

@@ -1,0 +1,416 @@
+{
+ "module": "forest",
+ "blocks": [
+  {
+   "id": "hogwarts_saga:pale_mushroom",
+   "name": "Pale Mushroom",
+   "light": 13,
+   "text": "Marks the safe path, every 7 to 10 blocks",
+   "item": true
+  },
+  {
+   "id": "hogwarts_saga:moon_bloom",
+   "name": "Moon Bloom",
+   "light": 7,
+   "text": "Silver flower of the glade and the pool",
+   "item": true
+  },
+  {
+   "id": "hogwarts_saga:gloom_fern",
+   "name": "Gloom Fern",
+   "light": 4,
+   "text": "Glows a little where nothing else does",
+   "item": true
+  },
+  {
+   "id": "hogwarts_saga:lantern_moss",
+   "name": "Lantern Moss",
+   "light": 9,
+   "text": "Hangs from branches; the last piece carries the light",
+   "item": true
+  },
+  {
+   "id": "hogwarts_saga:burnt_rune",
+   "name": "Burnt Rune",
+   "light": 4,
+   "text": "Six signs; a trail of them leads to the hermit",
+   "item": true
+  },
+  {
+   "id": "hogwarts_saga:web_lamp",
+   "name": "Webbed Lamp",
+   "light": 11,
+   "text": "Something in a cocoon still glows",
+   "item": true
+  },
+  {
+   "id": "hogwarts_saga:bracken",
+   "name": "Bracken",
+   "light": 0,
+   "text": "Arched fronds, green or dry; grows all over the forest",
+   "item": true
+  },
+  {
+   "id": "hogwarts_saga:root_tangle",
+   "name": "Root Tangle",
+   "light": 0,
+   "text": "Roots that come up and dive back into the soil",
+   "item": true
+  },
+  {
+   "id": "hogwarts_saga:shelf_fungus",
+   "name": "Shelf Fungus",
+   "light": 0,
+   "text": "Grows on old trunks",
+   "item": true
+  },
+  {
+   "id": "hogwarts_saga:broken_broom",
+   "name": "Broken Broom",
+   "light": 0,
+   "text": "What the willow leaves of a broom",
+   "item": true
+  },
+  {
+   "id": "hogwarts_saga:egg_sac",
+   "name": "Egg Sac",
+   "light": 3,
+   "text": "Spider eggs, whole or torn open",
+   "item": true
+  },
+  {
+   "id": "hogwarts_saga:cocoon",
+   "name": "Cocoon",
+   "light": 0,
+   "text": "Something wrapped in silk: a person, or a deer",
+   "item": true
+  },
+  {
+   "id": "hogwarts_saga:old_bones",
+   "name": "Old Bones",
+   "light": 0,
+   "text": "Ribs, a back, a long horned skull",
+   "item": true
+  },
+  {
+   "id": "hogwarts_saga:giant_marble",
+   "name": "Giant's Marble",
+   "light": 0,
+   "text": "A giant plays with these",
+   "item": true
+  },
+  {
+   "id": "hogwarts_saga:hermit_scraps",
+   "name": "Hermit's Scraps",
+   "light": 12,
+   "text": "Pages, drawings, a bed, and a candle in a jar; only the candle shines",
+   "item": true
+  },
+  {
+   "id": "hogwarts_saga:forest_trace",
+   "name": "Forest Trace",
+   "light": 0,
+   "text": "Hoof prints, claw marks and other signs",
+   "item": true
+  },
+  {
+   "id": "hogwarts_saga:star_line",
+   "name": "Star Inlay",
+   "light": 5,
+   "text": "Floor of the centaur circle; shines once the circle is solved",
+   "item": false
+  },
+  {
+   "id": "hogwarts_saga:moonbeam",
+   "name": "Moonbeam",
+   "light": 13,
+   "text": "Moonlight that reaches the ground; cannot be touched",
+   "item": false
+  },
+  {
+   "id": "hogwarts_saga:star_stone",
+   "name": "Star Stone",
+   "light": 9,
+   "text": "Right-click to turn it through four signs",
+   "item": true
+  },
+  {
+   "id": "hogwarts_saga:willow_knot",
+   "name": "Willow Knot",
+   "light": 7,
+   "text": "Press it and the Whomping Willow stands still for 20 seconds",
+   "item": false
+  },
+  {
+   "id": "hogwarts_saga:unseen_bridge",
+   "name": "Unseen Bridge",
+   "light": 0,
+   "text": "Seen only in the water below it",
+   "item": false
+  }
+ ],
+ "entities": [
+  {
+   "id": "hogwarts_saga:whomping_willow",
+   "name": "Whomping Willow",
+   "immortal": true,
+   "damage": 3.0,
+   "reach": 13.4,
+   "branches": 9,
+   "warning_ticks": {
+    "slam": 20,
+    "sweep": 18,
+    "tremble": 24,
+    "swat": 10
+   },
+   "frozen_ticks": 400,
+   "avoid": {
+    "slam": "step aside",
+    "sweep": "crouch in a furrow, or be above it",
+    "tremble": "jump, or be 7 blocks away",
+    "swat": "only for brooms; no damage"
+   }
+  },
+  {
+   "id": "hogwarts_saga:flying_car",
+   "name": "Flying Car",
+   "food": "anything a furnace burns",
+   "awake_ticks": 2400
+  }
+ ],
+ "locations": [
+  {
+   "id": "secret.flying_car",
+   "name": "The Flying Car",
+   "pos": [
+    -219,
+    64,
+    64
+   ],
+   "how": "Feed it anything that burns in a furnace. Its headlights follow you, and it fetches you out of the spiders' hollow once"
+  },
+  {
+   "id": "secret.centaur_circle",
+   "name": "The Centaur Circle",
+   "pos": [
+    -230,
+    64,
+    -90
+   ],
+   "how": "Turn the three low stones until each shows the sign on the tall stone behind it"
+  },
+  {
+   "id": "secret.unicorn_glade",
+   "name": "The Unicorn Glade",
+   "pos": [
+    -280,
+    64,
+    90
+   ],
+   "how": "Walk in. If you ran or rode, go out of sight and come again"
+  },
+  {
+   "id": "secret.thestral_clearing",
+   "name": "The Thestral Clearing",
+   "pos": [
+    -240,
+    64,
+    -40
+   ],
+   "how": "Go there from the night on the Astronomy Tower on"
+  },
+  {
+   "id": "secret.bowtruckle_tree",
+   "name": "The Bowtruckle Tree",
+   "pos": [
+    -200,
+    64,
+    -30
+   ],
+   "how": "Offer the trunk a stick"
+  },
+  {
+   "id": "secret.webbed_hollow",
+   "name": "The Webbed Hollow",
+   "pos": [
+    -324,
+    64,
+    -60
+   ],
+   "how": "From the search in the library on: follow the webs to the bottom of the hollow"
+  },
+  {
+   "id": "secret.still_pool",
+   "name": "The Still Pool",
+   "pos": [
+    -304,
+    65,
+    38
+   ],
+   "how": "The water shows a bridge that is not there. Walk on it to the islet"
+  },
+  {
+   "id": "secret.hermit_camp",
+   "name": "The Hermit's Camp",
+   "pos": [
+    -350,
+    64,
+    117
+   ],
+   "how": "Follow the burnt runes and read the notes on the lectern. They change with the story"
+  },
+  {
+   "id": "secret.giant_nest",
+   "name": "The Giant's Nest",
+   "pos": [
+    -360,
+    71,
+    -139
+   ],
+   "how": "Climb the torn trees"
+  },
+  {
+   "id": "secret.hollow_oak",
+   "name": "The Hollow Oak",
+   "pos": [
+    -190,
+    64,
+    130
+   ],
+   "how": "Shrink, or crawl through the gap between the roots"
+  },
+  {
+   "id": "abbey",
+   "name": "The Drowned Abbey",
+   "pos": [
+    -300,
+    64,
+    155
+   ],
+   "how": "Ruins with a crypt below"
+  },
+  {
+   "id": "watchtower",
+   "name": "The Watchtower",
+   "pos": [
+    -197,
+    76,
+    -159
+   ],
+   "how": "A broken tower above the trees"
+  },
+  {
+   "id": "mushroom_ring",
+   "name": "The Mushroom Ring",
+   "pos": [
+    -240,
+    64,
+    150
+   ],
+   "how": "A ring of pale mushrooms"
+  },
+  {
+   "id": "willow_trunk",
+   "name": "The Whomping Willow",
+   "pos": [
+    -150,
+    66,
+    -120
+   ],
+   "how": "Press the knot at its foot, then go down between the roots"
+  }
+ ],
+ "loot": [
+  {
+   "table": "hogwarts_saga:chests/forest_feed",
+   "where": "Feed barrel in the thestral clearing",
+   "items": [
+    "minecraft:beef",
+    "minecraft:mutton",
+    "minecraft:bone",
+    "minecraft:coal",
+    "minecraft:leather"
+   ]
+  },
+  {
+   "table": "hogwarts_saga:chests/forest_hermit",
+   "where": "Barrel in the hermit's camp",
+   "items": [
+    "minecraft:dried_kelp",
+    "minecraft:candle",
+    "minecraft:paper",
+    "minecraft:ink_sac",
+    "minecraft:mushroom_stew",
+    "minecraft:charcoal"
+   ]
+  },
+  {
+   "table": "hogwarts_saga:chests/forest_oak",
+   "where": "Barrel in the hollow oak",
+   "items": [
+    "minecraft:glow_berries",
+    "minecraft:sweet_berries",
+    "minecraft:honeycomb",
+    "minecraft:stick",
+    "hogwarts_saga:pale_mushroom"
+   ]
+  },
+  {
+   "table": "hogwarts_saga:chests/forest_crypt",
+   "where": "Barrel in the abbey crypt",
+   "items": [
+    "minecraft:gold_nugget",
+    "minecraft:candle",
+    "minecraft:amethyst_shard",
+    "minecraft:bone",
+    "minecraft:experience_bottle",
+    "minecraft:golden_apple"
+   ]
+  },
+  {
+   "table": "hogwarts_saga:chests/forest_watchtower",
+   "where": "Barrel on top of the watchtower",
+   "items": [
+    "minecraft:arrow",
+    "minecraft:spyglass",
+    "minecraft:bread",
+    "minecraft:torch",
+    "minecraft:map"
+   ]
+  }
+ ],
+ "events": [
+  "willow.frozen",
+  "forest.tunnel",
+  "forest.flying_car",
+  "forest.centaur_circle",
+  "forest.unicorn_glade",
+  "forest.thestral_clearing",
+  "forest.bowtruckle_tree",
+  "forest.webbed_hollow",
+  "forest.still_pool",
+  "forest.hermit_camp",
+  "forest.giant_nest",
+  "forest.hollow_oak",
+  "forest.hermit_page.1",
+  "forest.hermit_page.2",
+  "forest.hermit_page.3"
+ ],
+ "sounds": [
+  "hogwarts_saga:forest.willow_groan",
+  "hogwarts_saga:forest.willow_creak",
+  "hogwarts_saga:forest.willow_whoosh",
+  "hogwarts_saga:forest.willow_slam",
+  "hogwarts_saga:forest.willow_rumble",
+  "hogwarts_saga:forest.willow_knot",
+  "hogwarts_saga:forest.star_turn",
+  "hogwarts_saga:forest.star_solve",
+  "hogwarts_saga:forest.car_cough",
+  "hogwarts_saga:forest.car_engine",
+  "hogwarts_saga:forest.car_horn"
+ ],
+ "map": {
+  "templates": 717,
+  "markers": 54
+ }
+}

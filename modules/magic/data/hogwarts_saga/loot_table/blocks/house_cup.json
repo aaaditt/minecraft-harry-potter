@@ -1,0 +1,91 @@
+{
+ "type": "minecraft:block",
+ "pools": [
+  {
+   "condition": {
+    "type": "minecraft:survives_explosion"
+   },
+   "entries": [
+    {
+     "type": "minecraft:item",
+     "modifier": [
+      {
+       "type": "minecraft:copy_state",
+       "block": "hogwarts_saga:house_cup",
+       "properties": [
+        "house"
+       ]
+      },
+      {
+       "type": "minecraft:set_custom_model_data",
+       "condition": {
+        "type": "minecraft:match_block",
+        "blocks": "hogwarts_saga:house_cup",
+        "state": {
+         "house": "1"
+        }
+       },
+       "floats": {
+        "mode": "replace_all",
+        "values": [
+         1
+        ]
+       }
+      },
+      {
+       "type": "minecraft:set_custom_model_data",
+       "condition": {
+        "type": "minecraft:match_block",
+        "blocks": "hogwarts_saga:house_cup",
+        "state": {
+         "house": "2"
+        }
+       },
+       "floats": {
+        "mode": "replace_all",
+        "values": [
+         2
+        ]
+       }
+      },
+      {
+       "type": "minecraft:set_custom_model_data",
+       "condition": {
+        "type": "minecraft:match_block",
+        "blocks": "hogwarts_saga:house_cup",
+        "state": {
+         "house": "3"
+        }
+       },
+       "floats": {
+        "mode": "replace_all",
+        "values": [
+         3
+        ]
+       }
+      },
+      {
+       "type": "minecraft:set_custom_model_data",
+       "condition": {
+        "type": "minecraft:match_block",
+        "blocks": "hogwarts_saga:house_cup",
+        "state": {
+         "house": "4"
+        }
+       },
+       "floats": {
+        "mode": "replace_all",
+        "values": [
+         4
+        ]
+       }
+      }
+     ],
+     "name": "hogwarts_saga:house_cup"
+    }
+   ],
+   "rolls": 1
+  }
+ ],
+ "random_sequence": "hogwarts_saga:blocks/house_cup"
+}

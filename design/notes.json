@@ -1,0 +1,380 @@
+{
+ "charms": {
+  "lumos_chamber": {
+   "text": "light the bottom of the Chamber",
+   "by": "mastery",
+   "when": "Lumos lit and position within 6 of story.diary"
+  },
+  "float_troll": {
+   "text": "float a troll or its club",
+   "by": "mastery",
+   "when": "SPELL_HIT wingardium_leviosa on a troll, or HAPPENED troll.club_lifted"
+  },
+  "push_ledge": {
+   "text": "push an enemy off a ledge",
+   "by": "magic",
+   "when": "SPELL_HIT flipendo or depulso, target falls 3 blocks within 60 ticks"
+  },
+  "candles": {
+   "text": "light 10 candles with Incendio",
+   "by": "magic",
+   "when": "tenth candle lit by Incendio, counted in player stats"
+  },
+  "hidden_sign": {
+   "text": "find a hidden sign with Lumos",
+   "by": "magic",
+   "when": "a marked sign first shown by Lumos"
+  },
+  "lift_friend": {
+   "text": "lift a friend or a student over a wall",
+   "by": "magic",
+   "when": "Leviosa target is a player or student and ends 2 blocks higher"
+  },
+  "push_two": {
+   "text": "push two enemies at once",
+   "by": "magic",
+   "when": "one Depulso cast hits two targets"
+  },
+  "old_locks": {
+   "text": "open three old locks in the castle",
+   "by": "magic",
+   "when": "third saga lock opened, counted in player stats"
+  }
+ },
+ "defence": {
+  "drive_dementor": {
+   "text": "drive off a dementor",
+   "by": "magic",
+   "when": "HAPPENED dementor.fled"
+  },
+  "reflect": {
+   "text": "reflect a projectile",
+   "by": "magic",
+   "when": "HAPPENED ward.return"
+  },
+  "clean_duel": {
+   "text": "beat a Death Eater unhurt",
+   "by": "mastery",
+   "when": "Death Eater killed by the player, no damage taken for 10 s before it and since its first hit"
+  },
+  "sidestep_slam": {
+   "text": "step out of a troll slam",
+   "by": "bosses",
+   "when": "troll slam mark contained the player 10 ticks before the hit and not at the hit"
+  },
+  "patronus_save": {
+   "text": "save someone with a Patronus",
+   "by": "magic",
+   "when": "a dementor flees that was within 5 blocks of another player or saga person"
+  },
+  "into_water": {
+   "text": "knock an enemy into water",
+   "by": "magic",
+   "when": "SPELL_HIT with knockback, target in water within 60 ticks"
+  },
+  "block_curse": {
+   "text": "stop the Killing Curse with Protego",
+   "by": "magic",
+   "when": "Protego stops avada_kedavra"
+  },
+  "shack_night": {
+   "text": "search the shack at night",
+   "by": "mastery",
+   "when": "ANCHOR_REACHED shack while SchoolTime is 13000 to 23000"
+  }
+ },
+ "flying": {
+  "under_bridge": {
+   "text": "fly under the bridge",
+   "by": "mastery",
+   "when": "on a broom through the bridge gate of path.flying.circuit"
+  },
+  "tower_landing": {
+   "text": "land on the Astronomy Tower",
+   "by": "mastery",
+   "when": "dismount within 8 of astronomy"
+  },
+  "big_dive": {
+   "text": "dive 60 blocks and pull up",
+   "by": "mastery",
+   "when": "broom loses 60 blocks of height without climbing, then climbs 5"
+  },
+  "win_match": {
+   "text": "win a Quidditch match",
+   "by": "mastery",
+   "when": "HAPPENED quidditch.win.<house>"
+  },
+  "snitch": {
+   "text": "catch the Snitch",
+   "by": "mastery",
+   "when": "HAPPENED quidditch.snitch"
+  },
+  "shack_flight": {
+   "text": "fly to the shack",
+   "by": "mastery",
+   "when": "ANCHOR_REACHED shack on a broom"
+  },
+  "lake_skim": {
+   "text": "cross the lake within 3 blocks of the water",
+   "by": "mastery",
+   "when": "60 blocks on a broom, never more than 3 above water"
+  },
+  "wingman": {
+   "text": "fly beside a friend or Hooch for 30 s",
+   "by": "mastery",
+   "when": "30 s on brooms within 8 blocks of a player or Hooch"
+  }
+ },
+ "potions": {
+  "brew_4": {
+   "text": "brew 4 kinds",
+   "by": "mastery",
+   "when": "POTION_BREWED, fourth kind"
+  },
+  "brew_8": {
+   "text": "brew 8 kinds",
+   "by": "mastery",
+   "when": "POTION_BREWED, eighth kind"
+  },
+  "brew_all": {
+   "text": "brew all 15 kinds",
+   "by": "mastery",
+   "when": "POTION_BREWED, fifteenth kind"
+  },
+  "heal_friend": {
+   "text": "heal a friend or an NPC with a bottle",
+   "by": "magic",
+   "when": "a healing bottle or splash restores health of another player or saga person"
+  },
+  "cure_fight": {
+   "text": "cure a poison in a fight",
+   "by": "magic",
+   "when": "a potion removes poison within 10 s of taking damage"
+  },
+  "double_blast": {
+   "text": "hit two enemies with one Exploding Fluid",
+   "by": "magic",
+   "when": "one Exploding Fluid damages two enemies"
+  },
+  "own_herbs": {
+   "text": "brew with herbs you grew",
+   "by": "mastery",
+   "when": "POTION_BREWED while a bed harvest is newer than the last brew"
+  },
+  "hidden_page": {
+   "text": "find Snape's hidden page",
+   "by": "mastery",
+   "when": "HAPPENED secret.half_blood_page"
+  }
+ },
+ "herbology": {
+  "harvest": {
+   "text": "harvest your bed",
+   "by": "mastery",
+   "when": "own bed harvested"
+  },
+  "three_herbs": {
+   "text": "grow fern, berries and poppy",
+   "by": "mastery",
+   "when": "third kind grown"
+  },
+  "free_creature": {
+   "text": "free a creature from vines",
+   "by": "magic",
+   "when": "Relashio or Diffindo frees a creature marked as caught"
+  },
+  "willow": {
+   "text": "freeze the willow",
+   "by": "mastery",
+   "when": "HAPPENED willow.frozen"
+  },
+  "mandrake_stun": {
+   "text": "stun with a mandrake",
+   "by": "mastery",
+   "when": "thrown mandrake stuns an enemy"
+  },
+  "bowtruckle": {
+   "text": "find the bowtruckle tree",
+   "by": "mastery",
+   "when": "HAPPENED secret.bowtruckle_tree"
+  },
+  "share_herb": {
+   "text": "feed a friend or a student a herb",
+   "by": "mastery",
+   "when": "herb used on a player or student"
+  },
+  "save_web": {
+   "text": "burn a web to free someone",
+   "by": "magic",
+   "when": "Incendio burns a web within 2 blocks of a player or saga person"
+  }
+ },
+ "creatures": {
+  "wild_trust": {
+   "text": "earn a wild hippogriff's trust",
+   "by": "mastery",
+   "when": "HAPPENED creature.hippogriff.friend in the forest"
+  },
+  "niffler_back": {
+   "text": "get loot back from a niffler",
+   "by": "mastery",
+   "when": "HAPPENED niffler.returned"
+  },
+  "feed_three": {
+   "text": "feed three kinds",
+   "by": "mastery",
+   "when": "third kind fed, HAPPENED creature.<id>.fed"
+  },
+  "thestral": {
+   "text": "see a thestral",
+   "by": "mastery",
+   "when": "HAPPENED creature.seen.thestral"
+  },
+  "unicorn": {
+   "text": "meet the unicorn without running",
+   "by": "mastery",
+   "when": "HAPPENED creature.unicorn.friend"
+  },
+  "sketch_six": {
+   "text": "sketch six kinds",
+   "by": "mastery",
+   "when": "sixth sketch, HAPPENED sketch.<id>"
+  },
+  "ride_together": {
+   "text": "ride beside a friend or Hagrid",
+   "by": "mastery",
+   "when": "mounted 20 s within 10 blocks of a mounted player or Hagrid"
+  },
+  "spare_spider": {
+   "text": "let a fleeing acromantula go",
+   "by": "mastery",
+   "when": "acromantula below 30% health leaves the fight and the player does not hit it for 10 s"
+  }
+ },
+ "astronomy": {
+  "full_night": {
+   "text": "watch the sky from the tower for a minute",
+   "by": "mastery",
+   "when": "60 s within astronomy, looking 30 degrees up, night"
+  },
+  "star_marks": {
+   "text": "find 3 star marks",
+   "by": "magic",
+   "when": "third marked star shown by Revelio or Lumos"
+  },
+  "shack_by_stars": {
+   "text": "find the shack from the forest by stars",
+   "by": "mastery",
+   "when": "from forest to shack at night with the compass switched off"
+  },
+  "dark_mark": {
+   "text": "trace the dark mark",
+   "by": "mastery",
+   "when": "crosshair on the mark 5 s during mood dark_mark"
+  },
+  "prophecy": {
+   "text": "hear the centaur's prophecy",
+   "by": "mastery",
+   "when": "HAPPENED secret.centaur_circle"
+  },
+  "cache": {
+   "text": "open a hidden cache",
+   "by": "mastery",
+   "when": "any secret found with the star chart active"
+  },
+  "chart": {
+   "text": "correct the wrong chart in the library",
+   "by": "mastery",
+   "when": "wrong chart in the library corrected"
+  },
+  "stargaze": {
+   "text": "stargaze with a friend or Luna",
+   "by": "mastery",
+   "when": "10 s beside a player or Luna on the tower, both looking up"
+  }
+ },
+ "transfiguration": {
+  "bridge": {
+   "text": "mend a broken bridge",
+   "by": "magic",
+   "when": "Reparo on a marked bridge"
+  },
+  "cut_rope": {
+   "text": "drop something by cutting its rope",
+   "by": "magic",
+   "when": "Diffindo cuts a marked rope"
+  },
+  "five_creatures": {
+   "text": "transform 5 kinds",
+   "by": "magic",
+   "when": "fifth kind changed by Vera Verto"
+  },
+  "stone_cover": {
+   "text": "hide from a spell behind stone",
+   "by": "magic",
+   "when": "a Duro screen stops a spell aimed at its caster"
+  },
+  "fix_gear": {
+   "text": "repair a friend's or student's gear",
+   "by": "magic",
+   "when": "Reparo on an item of another player or student"
+  },
+  "living_statue": {
+   "text": "find the statue that was once alive",
+   "by": "mastery",
+   "when": "HAPPENED secret.statue_alive"
+  },
+  "gallery": {
+   "text": "mend the gallery portraits",
+   "by": "mastery",
+   "when": "exam.gallery finished"
+  },
+  "passage": {
+   "text": "open the caved-in passage",
+   "by": "mastery",
+   "when": "HAPPENED passage.mirror"
+  }
+ },
+ "duelling": {
+  "disarm_eater": {
+   "text": "disarm a Death Eater",
+   "by": "mastery",
+   "when": "SPELL_HIT expelliarmus on a Death Eater"
+  },
+  "return_spell": {
+   "text": "return a spell in a real fight",
+   "by": "mastery",
+   "when": "HAPPENED ward.return on a hostile caster's spell"
+  },
+  "beam": {
+   "text": "win a beam lock",
+   "by": "mastery",
+   "when": "HAPPENED beam.won"
+  },
+  "only_disarm": {
+   "text": "win with only Expelliarmus",
+   "by": "mastery",
+   "when": "bout or duel won with Expelliarmus alone"
+  },
+  "friend_duel": {
+   "text": "duel a friend or the club champion",
+   "by": "mastery",
+   "when": "bout finished against a player or the club champion, or HAPPENED duel.friend"
+  },
+  "comeback": {
+   "text": "beat a rival after losing first",
+   "by": "mastery",
+   "when": "bout won against a rival who won before"
+  },
+  "petrify_cast": {
+   "text": "petrify an enemy in mid-cast",
+   "by": "magic",
+   "when": "Petrificus hits during a cast tell"
+  },
+  "untouched": {
+   "text": "win without being touched",
+   "by": "mastery",
+   "when": "bout won 3 to 0"
+  }
+ }
+}

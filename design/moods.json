@@ -1,0 +1,128 @@
+[
+ {
+  "id": "clear",
+  "sky": "78A7FF",
+  "fog": "C0D8FF",
+  "stars": "1.0",
+  "air": "-",
+  "sound": "birds, bell every hour",
+  "use": "chapter 1 by day, free play"
+ },
+ {
+  "id": "lamplight",
+  "sky": "141A3C",
+  "fog": "1E2446",
+  "stars": "1.0",
+  "air": "fireflies near lamps",
+  "sound": "water, far owls",
+  "use": "chapter 1 nights: indigo with amber"
+ },
+ {
+  "id": "damp",
+  "sky": "5C6B62",
+  "fog": "7C897C",
+  "stars": "0.3",
+  "air": "mist over grass",
+  "sound": "drips, pipes",
+  "use": "chapter 2: green-grey"
+ },
+ {
+  "id": "cold",
+  "sky": "8FA3B5",
+  "fog": "B4C4D2",
+  "stars": "0.5",
+  "air": "snow in the village, breath",
+  "sound": "wind, no birds",
+  "use": "chapter 3: desaturated ice"
+ },
+ {
+  "id": "festival",
+  "sky": "6FA0F0",
+  "fog": "F0DCA8",
+  "stars": "1.0",
+  "air": "paper streamers",
+  "sound": "crowd far away",
+  "use": "chapter 4 and the first flight: gold"
+ },
+ {
+  "id": "grave",
+  "sky": "24352B",
+  "fog": "3A5140",
+  "stars": "0.1",
+  "air": "low green mist",
+  "sound": "one crow, silence",
+  "use": "the graveyard and the morning after"
+ },
+ {
+  "id": "decree",
+  "sky": "A9B4C0",
+  "fog": "C9D0D6",
+  "stars": "0.4",
+  "air": "dust in light shafts",
+  "sound": "clock ticking",
+  "use": "chapter 5: cold white and candles"
+ },
+ {
+  "id": "storm",
+  "sky": "2A3040",
+  "fog": "3C4454",
+  "stars": "0.0",
+  "air": "rain on glass, silent lightning",
+  "sound": "thunder",
+  "use": "the feast, the breach"
+ },
+ {
+  "id": "dark_mark",
+  "sky": "16241C",
+  "fog": "20382A",
+  "stars": "0.0",
+  "air": "the mark (section 14)",
+  "sound": "low choir of wind",
+  "use": "the tower"
+ },
+ {
+  "id": "rust",
+  "sky": "7A4A34",
+  "fog": "A06A4C",
+  "stars": "0.2",
+  "air": "ash",
+  "sound": "empty street, a loose shutter",
+  "use": "chapter 6"
+ },
+ {
+  "id": "battle",
+  "sky": "2B1712",
+  "fog": "5C2A1A",
+  "stars": "0.0",
+  "air": "embers, smoke columns",
+  "sound": "far impacts",
+  "use": "chapter 7 fights"
+ },
+ {
+  "id": "truce",
+  "sky": "1A1C24",
+  "fog": "2A2D36",
+  "stars": "0.6",
+  "air": "ash that falls slowly",
+  "sound": "footsteps only",
+  "use": "after the gates, the walk"
+ },
+ {
+  "id": "white",
+  "sky": "FFFFFF",
+  "fog": "FFFFFF",
+  "stars": "0.0",
+  "air": "nothing",
+  "sound": "one held note",
+  "use": "the station between"
+ },
+ {
+  "id": "dawn",
+  "sky": "F2A27C",
+  "fog": "FFD9B0",
+  "stars": "0.2",
+  "air": "dust in the sun",
+  "sound": "first birds",
+  "use": "the last morning; the only fully saturated sky"
+ }
+]

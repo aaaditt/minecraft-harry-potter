@@ -1,0 +1,20 @@
+{
+ "subject": "charms",
+ "room": "lesson.charms.floor",
+ "face": "lesson.charms.board",
+ "radius": 16,
+ "lanes": 1,
+ "number": 4,
+ "exam": true,
+ "lives": 3,
+ "rounds": [
+  {
+   "game": "trace",
+   "points": 4,
+   "beat": 15,
+   "shapes": 6,
+   "stations": 6,
+   "time": 180
+  }
+ ]
+}

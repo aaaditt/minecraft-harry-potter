@@ -1,0 +1,4 @@
+{"textures": {"star_lit": "hogwarts_saga:block/star_lit", "particle": "hogwarts_saga:block/star_lit"}, 
+ "elements": [
+  {"from": [7.3, 0.0, 0.0], "to": [8.7, 0.35, 10.0], "faces": {"north": {"texture": "#star_lit", "uv": [7, 12, 8.4, 12.5]}, "south": {"texture": "#star_lit", "uv": [11, 14, 12.4, 14.5]}, "east": {"texture": "#star_lit", "uv": [1, 13, 11.0, 13.5]}, "west": {"texture": "#star_lit", "uv": [5, 15, 15.0, 15.5]}, "up": {"texture": "#star_lit", "uv": [1, 2, 2.4, 12.0]}}, "light_emission": 13},
+  {"from": [7.3, 0.0, 12.0], "to": [8.7, 0.35, 16.0], "faces": {"north": {"texture": "#star_lit", "uv": [3, 14, 4.4, 14.5]}, "south": {"texture": "#star_lit", "uv": [6, 7, 7.4, 7.5]}, "east": {"texture": "#star_lit", "uv": [8, 5, 12.0, 5.5]}, "west": {"texture": "#star_lit", "uv": [4, 3, 8.0, 3.5]}, "up": {"texture": "#star_lit", "uv": [7, 5, 8.4, 9.0]}}, "light_emission": 13}]}

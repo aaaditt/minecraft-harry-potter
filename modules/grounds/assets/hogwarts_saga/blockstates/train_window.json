@@ -1,0 +1,116 @@
+{
+ "variants": {
+  "phase=0,south=false,upper=false": {
+   "model": "hogwarts_saga:block/train_window/nl0",
+   "y": 180
+  },
+  "phase=1,south=false,upper=false": {
+   "model": "hogwarts_saga:block/train_window/nl1",
+   "y": 180
+  },
+  "phase=2,south=false,upper=false": {
+   "model": "hogwarts_saga:block/train_window/nl2",
+   "y": 180
+  },
+  "phase=3,south=false,upper=false": {
+   "model": "hogwarts_saga:block/train_window/nl3",
+   "y": 180
+  },
+  "phase=4,south=false,upper=false": {
+   "model": "hogwarts_saga:block/train_window/nl4",
+   "y": 180
+  },
+  "phase=5,south=false,upper=false": {
+   "model": "hogwarts_saga:block/train_window/nl5",
+   "y": 180
+  },
+  "phase=6,south=false,upper=false": {
+   "model": "hogwarts_saga:block/train_window/nl6",
+   "y": 180
+  },
+  "phase=7,south=false,upper=false": {
+   "model": "hogwarts_saga:block/train_window/nl7",
+   "y": 180
+  },
+  "phase=0,south=false,upper=true": {
+   "model": "hogwarts_saga:block/train_window/nu0",
+   "y": 180
+  },
+  "phase=1,south=false,upper=true": {
+   "model": "hogwarts_saga:block/train_window/nu1",
+   "y": 180
+  },
+  "phase=2,south=false,upper=true": {
+   "model": "hogwarts_saga:block/train_window/nu2",
+   "y": 180
+  },
+  "phase=3,south=false,upper=true": {
+   "model": "hogwarts_saga:block/train_window/nu3",
+   "y": 180
+  },
+  "phase=4,south=false,upper=true": {
+   "model": "hogwarts_saga:block/train_window/nu4",
+   "y": 180
+  },
+  "phase=5,south=false,upper=true": {
+   "model": "hogwarts_saga:block/train_window/nu5",
+   "y": 180
+  },
+  "phase=6,south=false,upper=true": {
+   "model": "hogwarts_saga:block/train_window/nu6",
+   "y": 180
+  },
+  "phase=7,south=false,upper=true": {
+   "model": "hogwarts_saga:block/train_window/nu7",
+   "y": 180
+  },
+  "phase=0,south=true,upper=false": {
+   "model": "hogwarts_saga:block/train_window/sl0"
+  },
+  "phase=1,south=true,upper=false": {
+   "model": "hogwarts_saga:block/train_window/sl1"
+  },
+  "phase=2,south=true,upper=false": {
+   "model": "hogwarts_saga:block/train_window/sl2"
+  },
+  "phase=3,south=true,upper=false": {
+   "model": "hogwarts_saga:block/train_window/sl3"
+  },
+  "phase=4,south=true,upper=false": {
+   "model": "hogwarts_saga:block/train_window/sl4"
+  },
+  "phase=5,south=true,upper=false": {
+   "model": "hogwarts_saga:block/train_window/sl5"
+  },
+  "phase=6,south=true,upper=false": {
+   "model": "hogwarts_saga:block/train_window/sl6"
+  },
+  "phase=7,south=true,upper=false": {
+   "model": "hogwarts_saga:block/train_window/sl7"
+  },
+  "phase=0,south=true,upper=true": {
+   "model": "hogwarts_saga:block/train_window/su0"
+  },
+  "phase=1,south=true,upper=true": {
+   "model": "hogwarts_saga:block/train_window/su1"
+  },
+  "phase=2,south=true,upper=true": {
+   "model": "hogwarts_saga:block/train_window/su2"
+  },
+  "phase=3,south=true,upper=true": {
+   "model": "hogwarts_saga:block/train_window/su3"
+  },
+  "phase=4,south=true,upper=true": {
+   "model": "hogwarts_saga:block/train_window/su4"
+  },
+  "phase=5,south=true,upper=true": {
+   "model": "hogwarts_saga:block/train_window/su5"
+  },
+  "phase=6,south=true,upper=true": {
+   "model": "hogwarts_saga:block/train_window/su6"
+  },
+  "phase=7,south=true,upper=true": {
+   "model": "hogwarts_saga:block/train_window/su7"
+  }
+ }
+}

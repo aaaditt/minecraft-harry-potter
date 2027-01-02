@@ -1,0 +1,224 @@
+task.c6_bequest.way = Go up to the headmaster's office: behind the gargoyle, seventh floor
+task.c6_bequest.disarm = Disarm Caspian: Expelliarmus
+task.c6_bequest.up = Go up to the headmaster's office
+task.c6_bequest.things = Look at what he left you
+task.c6_bequest.portrait = Wake the portrait behind the desk
+label.ring = A cracked ring
+label.parcel = A parcel
+label.snitch = A golden ball
+label.list = A list in thin handwriting
+[c6_bequest.caspian]
+caspian/afraid: Do not come closer. Or do. Take it from me. Please. Before he makes me use it.
+caspian/stern: I mean it! I do not know how to put it down by myself!
+[c6_bequest.thanks]
+caspian/neutral: Good. Good. It took it from him, you know. My stupid spell. So now it is ... yours, I suppose.
+caspian/neutral: I am going home. My mother needs somebody in that house who is not afraid. I will try to be.
+[c6_bequest.ring]
+glass/neutral: The stone is gone and the gold is split. This is what cost him his hand.
+[c6_bequest.parcel]
+glass/neutral: A small silver lighter. "He wanted you to have it." The handwriting is Snape's.
+[c6_bequest.snitch]
+glass/neutral: Your names are scratched into the wing. It will not open. It is warm, like something asleep.
+[c6_bequest.list]
+glass/neutral: Diary. Ring. Locket. Cup. Diadem. The snake. The first two are ticked.
+glass/neutral: There was a seventh line. He crossed it out so hard that the pen went through the paper.
+[c6_bequest.portrait]
+dumbledore/warm: Oh. Is it morning? One sleeps so well in oil.
+dumbledore/neutral: The wand you took from Caspian, Caspian took from me. Such wands follow whoever won them last.
+dumbledore/neutral: He hid pieces of himself. You have broken one, and I one. Find the rest.
+[c6_bequest.end]
+dumbledore/neutral: And the line I crossed out? I hoped I was wrong. Good night.
+
+task.c6_doe.way = Go to the edge of the forest after dark
+task.c6_doe.follow = Follow the silver doe. Put out your light
+task.c6_doe.ice = Break the ice on the still pool: Incendio or Diffindo
+task.c6_doe.sword = Dive, and take the Sword
+label.ice = Black ice
+label.c6_doe.sword = Something shines on the ground of the pool
+[c6_doe.see]
+glass/neutral: A doe stands between the trees, made of moonlight. She looks at you as if you were late.
+[hint.c6_doe.follow]
+glass/neutral: She shies from your light. Leave it dark. She is light enough for both.
+[c6_doe.pool]
+glass/neutral: The doe walks out over the ice, bends her head, and is gone. Under the ice something shines.
+[c6_doe.end]
+glass/neutral: The Sword is heavier than it looks, and not wet at all.
+glass/neutral: Between the trees a black cloak turns, a little late, and nobody is there.
+
+task.c6_relics_locket.way = The locket: into the deep forest, to Aragog
+task.c6_relics_locket.aragog = Answer Aragog. He knows a lie when he hears one
+task.c6_relics_locket.near = Go to the webbed hollow
+task.c6_relics_locket.patrol_fight = A patrol is waiting: beat it
+task.c6_relics_locket.ways = Choose your way to the locket. The bright one suits you best
+task.c6_relics_locket.middle_defence = Three times: touch the shade that moves out of step with the others
+task.c6_relics_locket.middle_herbology = Walk round between the vines. Stand still while they glow
+task.c6_relics_locket.middle_duelling = Touch your own reflection four times
+task.c6_relics_locket.relic = Take the locket. Do not stand still while it talks
+task.c6_relics_cup.way = The cup: to the bank in Hogsmeade, after hours
+task.c6_relics_cup.patrol_fight = A patrol is waiting: beat it
+task.c6_relics_cup.clerk = Talk to the night clerk
+task.c6_relics_cup.ways = Choose your way through the door. The bright one suits you best
+task.c6_relics_cup.middle_potions = Brew a stranger's face: touch the bottles in the order in which they bubble
+task.c6_relics_cup.middle_charms = Lift gold onto the scale until the pointer stands in the middle
+task.c6_relics_cup.middle_transfiguration = Mend the broken cart track: Reparo
+task.c6_relics_cup.vault = Go into the vault
+task.c6_relics_cup.copies = Everything burns and doubles. Three times: touch the cup that is out of step
+task.c6_relics_cup.relic = Take the cup. Do not stand still while it talks
+task.c6_relics_diadem.way = The diadem: through the hidden door on the seventh floor
+task.c6_relics_diadem.lady = Talk to the Grey Lady
+task.c6_relics_diadem.patrol_fight = A patrol is waiting: beat it
+task.c6_relics_diadem.ways = Choose your way through the hall. The bright one suits you best
+task.c6_relics_diadem.middle_astronomy = The lamps are a constellation: look at each star in turn
+task.c6_relics_diadem.middle_flying = Climb through the falling furniture, from light to light
+task.c6_relics_diadem.middle_creatures = Follow the niffler. Its taste is excellent
+task.c6_relics_diadem.relic = Take the diadem. Do not stand still while it talks
+task.c6_relics_diadem.escape = Fire! Out of the hall, 45 seconds
+task.relic.shade = A shade steps out of it: beat it
+task.relic.strike = Take the Sword and strike
+card.relic = Destroyed
+card.locket = The Locket
+card.cup = The Cup
+card.diadem = The Diadem
+label.locket_defence = Defence: which shade is lying?
+label.locket_herbology = Herbology: between the vines
+label.locket_duelling = Duelling: your reflection
+label.cup_potions = Potions: a stranger's face
+label.cup_charms = Charms: the weight of gold
+label.cup_transfiguration = Transfiguration: the broken track
+label.diadem_astronomy = Astronomy: the lamps are stars
+label.diadem_flying = Flying: up through the wreckage
+label.diadem_creatures = Creatures: ask a niffler
+label.rail1 = Broken rail
+label.rail2 = Broken rail
+label.rail3 = Broken rail
+label.rail4 = Broken rail
+[c6_relics.plan]
+ottilie/neutral: Three left, and the snake. A locket in the forest, a cup in the bank, and a diadem somewhere up here.
+ottilie/neutral: He listens through your pocket. So tell him something. Hold the mirror and whisper a wrong place.
+glass/neutral: Use the mirror to name a false place. The patrol at the next relic will be gone.
+[whisper.ask]
+glass/cold: You are quiet today. Where are we going?
+? To the forest
+? To the bank
+? To the seventh floor
+? Nowhere
+[whisper.done]
+glass/cold: Thank you, {name}. I shall send somebody to help you.
+[c6_relics.fooled]
+glass/neutral: Fresh footprints, and nobody here. They were called away in a hurry. Your whisper worked.
+[c6_relics.aragog]
+aragog/neutral: Small feet. Hagrid's friends? I am old, and my children are hungry. Why do you come?
+? To destroy something of Voldemort's
+? Hagrid sent us with a present
+? We are lost
+[c6_relics.aragog_true]
+aragog/neutral: True. It tastes bitter, that thing. My children do not hang their webs near it. Pass.
+[c6_relics.aragog_lie]
+aragog/neutral: A lie, but a frightened one. I shall count to a hundred, slowly. I am old. Pass.
+[hint.vines]
+glass/neutral: The vines hear feet. When they glow they are awake. Stand, or crouch, and wait.
+[c6_relics.locket_twist]
+glass/cold: Your friend is laughing about you. Look. Oh, you cannot see it from there.
+glass/neutral: In the water you see your friend's back, walking away. It is only water.
+[relic.locket.offer]
+glass/cold: You are tired. Stand still for a moment. I pay well for a moment: three galleons, here, in your hand.
+? Take the gold and stand still
+? Keep moving
+[relic.cup.offer]
+glass/cold: So thirsty, after all that gold. Rest. It costs you nothing, and I pay three galleons.
+? Take the gold and rest
+? Keep moving
+[relic.diadem.offer]
+glass/cold: You were always the clever one. The others only follow. Wait here with me. Three galleons.
+? Take the gold and wait
+? Keep moving
+[relic.kept_quiet]
+glass/neutral: Your friend stands quite still, and does not say why.
+[relic.strike]
+glass/neutral: The shade is gone. For a moment the thing lies open, and it is afraid.
+[c6_relics.clerk]
+clerk/neutral: The bank is closed. The bank is always closed, for people who ask.
+clerk/neutral: You have a sword in your coat that belongs to my grandmother's people. ... The cart is on the left.
+clerk/stern: I saw nobody. I was counting.
+[c6_relics.door]
+glass/neutral: The cart stops hard. The door in front of you breathes, warm, on the back of your hand.
+[c6_relics.lady]
+grey_lady/cold: They all want it. None of them asks whose it was. Somewhere in this hall. Look for yourselves.
+[c6_relics.lady_friend]
+grey_lady/warm: You listened to me once, and you did not take a side. The bust with the chipped ear. He put it there.
+[c6_relics.fire]
+ottilie/afraid: Somebody set fire to the hall! It has faces! The fire has FACES! Run!
+[c6_relics.answer1]
+voldemort/cold: One. Then one for me. Look at your village, {name}. The sweet shop, I think.
+[c6_relics.answer2]
+voldemort/cold: Two. I am not angry. The post office is dark now. Nobody will hear of it by owl.
+[c6_relics.answer3]
+voldemort/cold: Three. The inn, then. They were singing in there. You did that.
+[c6_relics.end]
+rosmerta/neutral: Nobody is dead. We are in the cellar, forty of us. It takes more than a dark street. Go on. Finish it.
+
+task.c6_memory.way = Go to the pensieve in the headmaster's office
+task.c6_memory.pour = Pour the silver memory into the pensieve
+task.c6_memory.wrong = Three things in this memory are false. Find them
+label.clock = The clock on the wall
+label.shadow = The boy's shadow
+label.candle = A candle
+label.name = The name on the trunk
+label.window2 = The window
+label.scarf = A scarf
+[c6_memory.pour]
+dumbledore/neutral: I took that from an old teacher who was ashamed of it. He changed it before he gave it away.
+dumbledore/neutral: Whoever mends a memory sews badly. Look for the seams.
+[c6_memory.hall]
+boy/neutral: It is only a mirror, Corvin. Half for you, half for me. Then we will always know where the other one is.
+young_thale/warm: Like brothers?
+[c6_memory.clock]
+glass/neutral: It runs backwards. This happened in the morning, not at night. He did it in daylight.
+[c6_memory.shadow]
+glass/neutral: His shadow holds a wand. He does not. So he had it in his hand the whole time.
+[c6_memory.name]
+glass/neutral: The trunk says T. RIDDLE. Somebody had painted over it. He had a name once, and it was a short one.
+[c6_memory.no]
+glass/neutral: That is as it was.
+[c6_memory.promise]
+boy/neutral: Hold it tight. It will not hurt much. Not me.
+young_thale/afraid: What are you putting in the glass? Tom? What are you ...
+[c6_memory.torn]
+glass/neutral: The rest is torn out. The basin is only water again.
+dumbledore/neutral: A gift to a friend. So that was the line I crossed out.
+
+task.c6_nagini.way = Someone is calling from the Shrieking Shack
+task.c6_nagini.boss = Defeat Nagini. Listen to the walls, and use light
+task.c6_nagini.ottilie = Talk to the real Ottilie
+[c6_nagini.voice]
+glass/neutral: Ottilie sits in the dark with her back to you. "There you are," she says. "Come closer. A little closer."
+glass/neutral: She says it slowly. Ottilie never says anything slowly.
+[hint.c6_nagini.boss]
+ottilie/stern: Dust comes out of the hole before she does! Light! She hates light!
+[absent.nagini]
+ottilie/stern: THAT IS NOT MY VOICE! GIVE IT BACK! ... Oh. She is gone. I think I shouted her to death.
+[c6_nagini.line]
+nagini/cold: He is in the glass. What he put in the glass, he gave to two children. You carry him.
+[c6_nagini.ottilie]
+ottilie/stern: I do not sound like that. Do I sound like that?
+ottilie/afraid: Two children. The mirror. He was in there the whole time. I had it on my windowsill.
+
+task.c6_mirror.way = Go to the courtyard
+task.c6_mirror.look = Every window shows him. Look
+task.c6_mirror.join = Bring the two halves together in the middle of the courtyard
+task.c6_mirror.ottilie = Talk to Ottilie
+label.pane1 = The water
+label.pane2 = The other fountain
+label.pane3 = The polished bell
+[c6_mirror.pane1]
+voldemort/cold: I have been good to you. Who told you about the troll? Who counted the taps?
+[c6_mirror.pane2]
+voldemort/cold: I know what you dream about. I never told anybody. Is that not what a friend is?
+[c6_mirror.pane3]
+voldemort/cold: Put the halves together, then. I have wanted to be whole for so long.
+[c6_mirror.mark]
+glass/neutral: The halves close without a seam. Six cracks run together, and the cracks draw a skull and a snake.
+glass/neutral: One stroke is missing. The Sword glances off. Fire does nothing. It does not break.
+[c6_mirror.ottilie]
+ottilie/neutral: It gave you things. All year. The way, the tune, the pictures.
+ottilie/afraid: What if it wants something back for everything it gave?

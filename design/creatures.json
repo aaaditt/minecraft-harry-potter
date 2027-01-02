@@ -1,0 +1,347 @@
+[
+ {
+  "id": "thestral",
+  "module": "creatures",
+  "stats": "40 hp, tame",
+  "where": "forest thestral clearing",
+  "idea": "nobody sees it before c5_tower; then second flying mount",
+  "body": {
+   "size": "2.6 x 3.2",
+   "shape": "horse of bones under a tent of leather wings",
+   "colours": "1C1A20 3A343C E8E8E0",
+   "idle": "tail flicks at flies that are not there",
+   "move": "folds its wings like an umbrella",
+   "voice": "dry breath, no neigh"
+  }
+ },
+ {
+  "id": "centaur",
+  "module": "creatures",
+  "stats": "60 hp, neutral",
+  "where": "centaur circle",
+  "idea": "answers in riddles, shoots a warning arrow first",
+  "body": {
+   "size": "2.8 x 2.6",
+   "shape": "wide chest, bow taller than you",
+   "colours": "5A3A26 8C6A48 C9B28A 2A2F3A",
+   "idle": "looks up, not at you",
+   "move": "nocks an arrow without looking",
+   "voice": "low hum, hooves on moss"
+  }
+ },
+ {
+  "id": "unicorn",
+  "module": "creatures",
+  "stats": "50 hp, shy",
+  "where": "unicorn glade",
+  "idea": "flees sprinting players; gives a tail hair once per player",
+  "body": {
+   "size": "2.2 x 2.6",
+   "shape": "narrow deer-horse, one straight horn",
+   "colours": "F4F2EA D8D4E8 B9C7D8",
+   "idle": "lights the grass it stands on",
+   "move": "turns one ear to you, then all of itself",
+   "voice": "glass chime"
+  }
+ },
+ {
+  "id": "bowtruckle",
+  "module": "creatures",
+  "stats": "6 hp",
+  "where": "bowtruckle tree, wand-wood trees",
+  "idea": "sits on your shoulder, picks one lock per 10 min",
+  "body": {
+   "size": "0.4 x 0.2",
+   "shape": "twig with elbows",
+   "colours": "6B7A3A 8FA04E 3E2C1C",
+   "idle": "pretends to be a twig, badly",
+   "move": "picks a lock with both arms",
+   "voice": "tiny creak"
+  }
+ },
+ {
+  "id": "cornish_pixie",
+  "module": "creatures",
+  "stats": "6 hp",
+  "where": "Defence class, tower eaves",
+  "idea": "steals hats, lifts items; swarm of 5; Immobulus",
+  "body": {
+   "size": "0.5 x 0.6",
+   "shape": "all ears and wings",
+   "colours": "2F6FD6 6FA8F5 F5D24A",
+   "idle": "hangs upside down from lamps",
+   "move": "pulls hats",
+   "voice": "giggle, too fast"
+  }
+ },
+ {
+  "id": "boggart",
+  "module": "creatures",
+  "stats": "30 hp",
+  "where": "wardrobes, maze",
+  "idea": "takes the shape of the last boss that beat you; Riddikulus",
+  "body": {
+   "size": "2.2 x 1.2",
+   "shape": "cupboard smoke with joints that bend the wrong way",
+   "colours": "14121A 3B3346 8A7FA0",
+   "idle": "rattles its door",
+   "move": "folds into a shape",
+   "voice": "wood knocking"
+  }
+ },
+ {
+  "id": "phoenix",
+  "module": "creatures",
+  "stats": "immortal",
+  "where": "headmaster office",
+  "idea": "heals once a day; song in c6",
+  "body": {
+   "size": "1.0 x 1.8",
+   "shape": "long tail, small head",
+   "colours": "D8341C F59A23 FFE08A 6E1010",
+   "idle": "burns a feather and watches it",
+   "move": "sings; light rises",
+   "voice": "three falling notes"
+  }
+ },
+ {
+  "id": "house_elf",
+  "module": "creatures",
+  "stats": "20 hp",
+  "where": "kitchens",
+  "idea": "cooks, gives food, clean lines",
+  "body": {
+   "size": "1.0 x 0.5",
+   "shape": "ears like sails, tea towel",
+   "colours": "B99B7E E6D9C0 6B5140",
+   "idle": "polishes what is already clean",
+   "move": "vanishes with a snap",
+   "voice": "squeaky courtesy"
+  }
+ },
+ {
+  "id": "ghost",
+  "module": "creatures",
+  "stats": "immortal",
+  "where": "castle corridors",
+  "idea": "Nearly Headless Nick, the Bloody Baron, the Fat Friar, the Grey Lady, Myrtle: each two lines per chapter, set paths through walls",
+  "body": {
+   "size": "1.9 x 0.6",
+   "shape": "the person, slightly tilted",
+   "colours": "C9D6E6 8FA4BF",
+   "idle": "drifts through the same wall every hour",
+   "move": "bows with the head in its hand (one of them)",
+   "voice": "voice from another room"
+  }
+ },
+ {
+  "id": "owl",
+  "module": "creatures",
+  "stats": "6 hp",
+  "where": "owlery, post",
+  "idea": "carries letters, lands on the arm",
+  "body": {
+   "size": "0.6 x 0.5",
+   "shape": "round, neckless",
+   "colours": "8A6A48 E9DCC0 3A2A1C F0B030",
+   "idle": "turns its head too far",
+   "move": "lands on your arm",
+   "voice": "soft hoot"
+  }
+ },
+ {
+  "id": "student",
+  "module": "creatures",
+  "stats": "20 hp, immortal",
+  "where": "corridors, halls",
+  "idea": "12 looks, walk timetables, react to spells and house points",
+  "body": {
+   "size": "1.7 x 0.6",
+   "shape": "robe, scarf, one odd thing each",
+   "colours": "house colours",
+   "idle": "reads while walking",
+   "move": "waves at house friends",
+   "voice": "murmurs"
+  }
+ },
+ {
+  "id": "merperson",
+  "module": "creatures",
+  "stats": "30 hp",
+  "where": "lake",
+  "idea": "guards in c4_lake",
+  "body": {
+   "size": "2.4 x 2.8",
+   "shape": "spear, long hair, eel tail",
+   "colours": "4F6B5C 8FA58C C9B98A",
+   "idle": "combs a weed",
+   "move": "circles, then points down",
+   "voice": "whale-like click"
+  }
+ },
+ {
+  "id": "grindylow",
+  "module": "creatures",
+  "stats": "10 hp",
+  "where": "lake",
+  "idea": "grabs ankles, Relashio",
+  "body": {
+   "size": "0.8 x 1.0",
+   "shape": "horns and long fingers",
+   "colours": "6F9A5A B8C88A 2E4A34",
+   "idle": "peers over an edge",
+   "move": "grabs an ankle",
+   "voice": "bubbles"
+  }
+ },
+ {
+  "id": "fire_crab",
+  "module": "creatures",
+  "stats": "24 hp",
+  "where": "Hagrid's pen, rocky forest edge",
+  "idea": "jumps back by its own blast",
+  "body": {
+   "size": "0.9 x 1.2",
+   "shape": "jewelled tortoise shell",
+   "colours": "2F8C7A D0A030 E0503A",
+   "idle": "basks",
+   "move": "turns its back on you: run",
+   "voice": "pilot light"
+  }
+ },
+ {
+  "id": "fluffy",
+  "module": "creatures",
+  "stats": "150 hp",
+  "where": "locked third-floor corridor (secret)",
+  "idea": "sleeps to music",
+  "body": {
+   "size": "3.4 x 4.0",
+   "shape": "three heads that disagree",
+   "colours": "3A2C24 6E5440 B03A2A",
+   "idle": "two sleep, one listens",
+   "move": "all three yawn in turn",
+   "voice": "three growls, one lullaby"
+  }
+ },
+ {
+  "id": "giant_squid",
+  "module": "creatures",
+  "stats": "scenery",
+  "where": "lake",
+  "idea": "lifts the boat at c1_crossing; passes the Slytherin windows; rescues who drowns",
+  "body": {
+   "size": "3 x 14",
+   "shape": "a shadow, then one arm",
+   "colours": "5A3440 8C5A60 F0E0C8",
+   "idle": "drifts past the green windows",
+   "move": "lifts a boat gently",
+   "voice": "pressure, no voice"
+  }
+ },
+ {
+  "id": "whomping_willow",
+  "module": "forest",
+  "stats": "immortal",
+  "where": "willow",
+  "idea": "see section 5.5",
+  "body": {
+   "size": "14 x 9",
+   "shape": "fists on a post",
+   "colours": "5A4A38 7C8A4A 2E241A",
+   "idle": "shakes off a bird",
+   "move": "slams",
+   "voice": "wood groan, whip crack"
+  }
+ },
+ {
+  "id": "knight_statue",
+  "module": "magic",
+  "stats": "40 hp",
+  "where": "Piertotum Locomotor, castle niches",
+  "idea": "allied construct",
+  "body": {
+   "size": "2.3 x 0.9",
+   "shape": "full plate, chipped nose",
+   "colours": "8A8A84 5C5C58 C9A548",
+   "idle": "stands",
+   "move": "salutes, then walks",
+   "voice": "stone on stone"
+  }
+ },
+ {
+  "id": "conjured_serpent",
+  "module": "magic",
+  "stats": "12 hp",
+  "where": "Serpensortia",
+  "idea": "allied or enemy",
+  "body": {
+   "size": "0.5 x 2.4",
+   "shape": "S-curve, raised head",
+   "colours": "2F5A34 A8C070",
+   "idle": "tastes the air",
+   "move": "strikes from the coil",
+   "voice": "hiss"
+  }
+ },
+ {
+  "id": "peeves",
+  "module": "creatures",
+  "stats": "immortal",
+  "where": "corridors, at most once in 10 min",
+  "idea": "drops water and chalk, sings a new rude couplet about your last failure; flees from the Baron, Riddikulus or Silencio; fights for you in c7",
+  "body": {
+   "size": "1.3 x 0.7",
+   "shape": "upside-down jester with a bell tie",
+   "colours": "E8E2F0 E05A3C F2C14E 4A3A6A",
+   "idle": "sits on chandeliers",
+   "move": "throws what is nearest",
+   "voice": "raspberry"
+  }
+ },
+ {
+  "id": "fang",
+  "module": "creatures",
+  "stats": "40 hp, immortal",
+  "where": "Hagrid's hut, forest",
+  "idea": "drools, hides behind you; shows where not to go",
+  "body": {
+   "size": "1.2 x 1.7",
+   "shape": "huge, loose, sorry",
+   "colours": "4A3A30 7A6450 1E1814",
+   "idle": "drools",
+   "move": "hides behind you",
+   "voice": "one deep bark"
+  }
+ },
+ {
+  "id": "blast_ended_skrewt",
+  "module": "creatures",
+  "stats": "40 hp",
+  "where": "maze, Hagrid's pen later",
+  "idea": "fires backwards, flies forwards; only its underside is soft",
+  "body": {
+   "size": "1.0 x 2.6",
+   "shape": "armoured, eyeless, too many legs",
+   "colours": "8C8478 4A4238 FF7A2A",
+   "idle": "drags itself in the wrong direction",
+   "move": "fires from the back, flies forward",
+   "voice": "hiss, bang"
+  }
+ },
+ {
+  "id": "aragog",
+  "module": "creatures",
+  "stats": "cannot be fought",
+  "where": "webbed hollow",
+  "idea": "blind; answers two questions, then allows his children to eat you",
+  "body": {
+   "size": "3.2 x 5.5",
+   "shape": "blind white eyes, legs over the edge of the light",
+   "colours": "2A221C 5C4A38 D8D8D0",
+   "idle": "does not move at all",
+   "move": "speaks; the web trembles",
+   "voice": "slow, dry, polite"
+  }
+ }
+]

@@ -1,0 +1,2255 @@
+{
+ "module": "mastery",
+ "xp": {
+  "needed_for_rank": {
+   "novice": 0,
+   "student": 100,
+   "adept": 220,
+   "expert": 370,
+   "master": 520
+  },
+  "lesson_1_2_3": [
+   100,
+   100,
+   120
+  ],
+  "bonus_by_grade_from_lesson_2": {
+   "Acceptable": 0,
+   "Exceeds Expectations": 15,
+   "Outstanding": 30
+  },
+  "field_note": 25,
+  "practice_cap_per_rank": 30,
+  "masteries_before_the_story_ends": 3,
+  "lost_on_failure": 0
+ },
+ "factors_by_rank": {
+  "cooldown": [
+   1,
+   0.95,
+   0.9,
+   0.8,
+   0.7
+  ],
+  "power": [
+   1,
+   1.05,
+   1.1,
+   1.2,
+   1.3
+  ],
+  "sidestep_cooldown": [
+   1,
+   1,
+   0.875,
+   0.75,
+   0.625
+  ],
+  "broom_speed": [
+   1,
+   1.03,
+   1.06,
+   1.1,
+   1.15
+  ],
+  "broom_turning": [
+   1,
+   1.056,
+   1.111,
+   1.167,
+   1.222
+  ],
+  "boost_length": [
+   1,
+   1,
+   1,
+   1,
+   1.667
+  ],
+  "boost_refill": [
+   1,
+   0.75,
+   0.75,
+   0.75,
+   0.75
+  ],
+  "potion_time": [
+   1,
+   1,
+   1.25,
+   1.25,
+   1.5
+  ],
+  "potion_healing": [
+   1,
+   1,
+   1.15,
+   1.15,
+   1.3
+  ],
+  "curse_time": [
+   1,
+   0.9,
+   0.8,
+   0.65,
+   0.5
+  ],
+  "bow_time": [
+   1,
+   0.8,
+   0.7,
+   0.6,
+   0.5
+  ]
+ },
+ "subjects": [
+  {
+   "id": "charms",
+   "name": "Charms",
+   "opens": "on the first visit to the teacher",
+   "teachers": [
+    "Professor Flitwick"
+   ],
+   "ranks": {
+    "student": "Lumos and Wingardium Leviosa are yours. Lift something, right now",
+    "adept": "Lumos shows secrets within 8 blocks. Try it in a dark corridor",
+    "expert": "Spiders keep away from your Lumos, and a floating target takes more damage",
+    "master": "Your charms reach further targets: lift two things with one spell"
+   },
+   "paths": [
+    {
+     "name": "Lightbringer",
+     "expert": "You and friends within 8 blocks of your Lumos take 10% less damage",
+     "master": "it is 20% less"
+    },
+    {
+     "name": "Conductor",
+     "expert": "Wingardium Leviosa and Depulso follow each other without a pause",
+     "master": "the push also stuns for a second"
+    }
+   ],
+   "field_notes": [
+    {
+     "id": "lumos_chamber",
+     "text": "Light the bottom of the Chamber",
+     "counted_by": "mastery"
+    },
+    {
+     "id": "float_troll",
+     "text": "Float a troll or its club",
+     "counted_by": "mastery"
+    },
+    {
+     "id": "push_ledge",
+     "text": "Push an enemy off a ledge",
+     "counted_by": "magic"
+    },
+    {
+     "id": "candles",
+     "text": "Light 10 candles with Incendio",
+     "counted_by": "magic"
+    },
+    {
+     "id": "hidden_sign",
+     "text": "Find a hidden sign with Lumos",
+     "counted_by": "magic"
+    },
+    {
+     "id": "lift_friend",
+     "text": "Lift a friend or a student over a wall",
+     "counted_by": "magic"
+    },
+    {
+     "id": "push_two",
+     "text": "Push two enemies at once",
+     "counted_by": "magic"
+    },
+    {
+     "id": "old_locks",
+     "text": "Open three old locks in the castle",
+     "counted_by": "magic"
+    }
+   ],
+   "spells": [
+    "incendio",
+    "lumos",
+    "wingardium_leviosa",
+    "depulso",
+    "accio",
+    "revelio",
+    "alohomora",
+    "colloportus",
+    "silencio",
+    "finite_incantatem",
+    "aguamenti",
+    "glacius",
+    "scourgify",
+    "muffliato",
+    "arresto_momentum",
+    "ascendio",
+    "carpe_retractum",
+    "disillusionment",
+    "apparate",
+    "engorgio",
+    "reducio",
+    "obliviate",
+    "immobulus",
+    "avis",
+    "flagrate",
+    "sonorus"
+   ]
+  },
+  {
+   "id": "defence",
+   "name": "Defence",
+   "opens": "on the first visit to the teacher",
+   "teachers": [
+    "Professor Crane",
+    "Professor Lupin"
+   ],
+   "ranks": {
+    "student": "You know the three poses. Step aside, ward, or strike",
+    "adept": "Your Patronus lasts longer and reaches further",
+    "expert": "A Protego at the last moment sends the spell back",
+    "master": "Your Protego covers a friend beside you"
+   },
+   "paths": [
+    {
+     "name": "Guardian",
+     "expert": "Protego reaches 4 blocks instead of 3",
+     "master": "it reaches 5 blocks"
+    },
+    {
+     "name": "Hunter",
+     "expert": "Your spells hurt dark creatures more",
+     "master": "your Patronus hurts dementors as well"
+    }
+   ],
+   "field_notes": [
+    {
+     "id": "drive_dementor",
+     "text": "Drive off a dementor",
+     "counted_by": "magic"
+    },
+    {
+     "id": "reflect",
+     "text": "Reflect a projectile",
+     "counted_by": "magic"
+    },
+    {
+     "id": "clean_duel",
+     "text": "Beat a Death Eater unhurt",
+     "counted_by": "mastery"
+    },
+    {
+     "id": "sidestep_slam",
+     "text": "Step out of a troll slam",
+     "counted_by": "bosses"
+    },
+    {
+     "id": "patronus_save",
+     "text": "Save someone with a Patronus",
+     "counted_by": "magic"
+    },
+    {
+     "id": "into_water",
+     "text": "Knock an enemy into water",
+     "counted_by": "magic"
+    },
+    {
+     "id": "block_curse",
+     "text": "Stop the Killing Curse with Protego",
+     "counted_by": "magic"
+    },
+    {
+     "id": "shack_night",
+     "text": "Search the shack at night",
+     "counted_by": "mastery"
+    }
+   ],
+   "spells": [
+    "flipendo",
+    "desmaius",
+    "protego",
+    "patronus",
+    "impedimenta",
+    "incarcerous",
+    "relashio",
+    "riddikulus",
+    "protego_maxima"
+   ]
+  },
+  {
+   "id": "flying",
+   "name": "Flying",
+   "opens": "on the first visit to the teacher",
+   "teachers": [
+    "Madam Hooch"
+   ],
+   "ranks": {
+    "student": "Tighter turns, and your boost is ready again in 6 seconds. Try a sharp corner",
+    "adept": "A second boost. Press it twice",
+    "expert": "Barrel roll with Left Alt, and a crash hurts half as much",
+    "master": "A longer boost, and your broom comes at once when you call, even while you fall"
+   },
+   "paths": [
+    {
+     "name": "Seeker",
+     "expert": "Your broom turns 10% tighter and the Snitch glows for you",
+     "master": "your boost is ready again 30% sooner"
+    },
+    {
+     "name": "Stormrider",
+     "expert": "Spells rest 15% less while you fly",
+     "master": "fast flight leaves a wake that knocks enemies away"
+    }
+   ],
+   "field_notes": [
+    {
+     "id": "under_bridge",
+     "text": "Fly under the bridge",
+     "counted_by": "mastery"
+    },
+    {
+     "id": "tower_landing",
+     "text": "Land on the Astronomy Tower",
+     "counted_by": "mastery"
+    },
+    {
+     "id": "big_dive",
+     "text": "Dive 60 blocks and pull up",
+     "counted_by": "mastery"
+    },
+    {
+     "id": "win_match",
+     "text": "Win a Quidditch match",
+     "counted_by": "mastery"
+    },
+    {
+     "id": "snitch",
+     "text": "Catch the Snitch",
+     "counted_by": "mastery"
+    },
+    {
+     "id": "shack_flight",
+     "text": "Fly to the shack",
+     "counted_by": "mastery"
+    },
+    {
+     "id": "lake_skim",
+     "text": "Cross the lake within 3 blocks of the water",
+     "counted_by": "mastery"
+    },
+    {
+     "id": "wingman",
+     "text": "Fly beside a friend or Hooch for 30 s",
+     "counted_by": "mastery"
+    }
+   ],
+   "spells": []
+  },
+  {
+   "id": "potions",
+   "name": "Potions",
+   "opens": "on the first visit to the teacher",
+   "teachers": [
+    "Professor Snape"
+   ],
+   "ranks": {
+    "student": "The spoon now shows the next turn. Brew something and watch it",
+    "adept": "A brew without a mistake is Fine: it lasts longer and heals more. You also drink twice as fast",
+    "expert": "A brew without a mistake fills four bottles",
+    "master": "Your potions are Perfect, and thrown ones reach further"
+   },
+   "paths": [
+    {
+     "name": "Healer",
+     "expert": "Bottles you carry also clear one bad effect, whoever drinks them",
+     "master": "half of the healing reaches friends within 3 blocks"
+    },
+    {
+     "name": "Alchemist",
+     "expert": "Thrown potions leave a cloud for 3 seconds",
+     "master": "the cloud stays 6 seconds"
+    }
+   ],
+   "field_notes": [
+    {
+     "id": "brew_4",
+     "text": "Brew 4 kinds",
+     "counted_by": "mastery"
+    },
+    {
+     "id": "brew_8",
+     "text": "Brew 8 kinds",
+     "counted_by": "mastery"
+    },
+    {
+     "id": "brew_all",
+     "text": "Brew all 15 kinds",
+     "counted_by": "mastery"
+    },
+    {
+     "id": "heal_friend",
+     "text": "Heal a friend or an NPC with a bottle",
+     "counted_by": "magic"
+    },
+    {
+     "id": "cure_fight",
+     "text": "Cure a poison in a fight",
+     "counted_by": "magic"
+    },
+    {
+     "id": "double_blast",
+     "text": "Hit two enemies with one Exploding Fluid",
+     "counted_by": "magic"
+    },
+    {
+     "id": "own_herbs",
+     "text": "Brew with herbs you grew",
+     "counted_by": "mastery"
+    },
+    {
+     "id": "hidden_page",
+     "text": "Find Snape's hidden page",
+     "counted_by": "mastery"
+    }
+   ],
+   "spells": [
+    "episkey",
+    "vulnera_sanentur",
+    "rennervate"
+   ]
+  },
+  {
+   "id": "herbology",
+   "name": "Herbology",
+   "opens": "on the first visit to the teacher",
+   "teachers": [
+    "Professor Sprout"
+   ],
+   "ranks": {
+    "student": "Professor Sprout keeps a bed for you in the greenhouse. Bring her a fern, berries or a poppy",
+    "adept": "Throw a mandrake: whatever stands near it is stunned for 2 seconds",
+    "expert": "Vines and webs hold you only half as much",
+    "master": "Snare seeds root enemies to the ground for 4 seconds"
+   },
+   "paths": [
+    {
+     "name": "Grower",
+     "expert": "Sprout's bed gives you six herbs instead of three",
+     "master": "your herbs heal the party between fights"
+    },
+    {
+     "name": "Thornwarden",
+     "expert": "Mandrakes stun within 6 blocks instead of 4",
+     "master": "snares also hurt what they hold"
+    }
+   ],
+   "field_notes": [
+    {
+     "id": "harvest",
+     "text": "Harvest your bed",
+     "counted_by": "mastery"
+    },
+    {
+     "id": "three_herbs",
+     "text": "Grow fern, berries and poppy",
+     "counted_by": "mastery"
+    },
+    {
+     "id": "free_creature",
+     "text": "Free a creature from vines",
+     "counted_by": "magic"
+    },
+    {
+     "id": "willow",
+     "text": "Freeze the willow",
+     "counted_by": "mastery"
+    },
+    {
+     "id": "mandrake_stun",
+     "text": "Stun with a mandrake",
+     "counted_by": "mastery"
+    },
+    {
+     "id": "bowtruckle",
+     "text": "Find the bowtruckle tree",
+     "counted_by": "mastery"
+    },
+    {
+     "id": "share_herb",
+     "text": "Feed a friend or a student a herb",
+     "counted_by": "mastery"
+    },
+    {
+     "id": "save_web",
+     "text": "Burn a web to free someone",
+     "counted_by": "magic"
+    }
+   ],
+   "spells": [
+    "lumos_solem",
+    "herbivicus",
+    "orchideous"
+   ]
+  },
+  {
+   "id": "creatures",
+   "name": "Creatures",
+   "opens": "on the first visit to the teacher",
+   "teachers": [
+    "Hagrid"
+   ],
+   "ranks": {
+    "student": "Hippogriffs answer your bow sooner",
+    "adept": "Use the silver whistle under the open sky: your hippogriff comes",
+    "expert": "Your mount is stronger and faster, and spiders leave you alone unless you start it",
+    "master": "A hippogriff joins your fights under the open sky"
+   },
+   "paths": [
+    {
+     "name": "Rider",
+     "expert": "Spells rest 15% less while you ride",
+     "master": "riding a hippogriff shields you once a minute"
+    },
+    {
+     "name": "Companion",
+     "expert": "Your niffler digs up a sickle whenever the story moves on",
+     "master": "it also points to the nearest secret"
+    }
+   ],
+   "field_notes": [
+    {
+     "id": "wild_trust",
+     "text": "Earn a wild hippogriff's trust",
+     "counted_by": "mastery"
+    },
+    {
+     "id": "niffler_back",
+     "text": "Get loot back from a niffler",
+     "counted_by": "mastery"
+    },
+    {
+     "id": "feed_three",
+     "text": "Feed three kinds",
+     "counted_by": "mastery"
+    },
+    {
+     "id": "thestral",
+     "text": "See a thestral",
+     "counted_by": "mastery"
+    },
+    {
+     "id": "unicorn",
+     "text": "Meet the unicorn without running",
+     "counted_by": "mastery"
+    },
+    {
+     "id": "sketch_six",
+     "text": "Sketch six kinds",
+     "counted_by": "mastery"
+    },
+    {
+     "id": "ride_together",
+     "text": "Ride beside a friend or Hagrid",
+     "counted_by": "mastery"
+    },
+    {
+     "id": "spare_spider",
+     "text": "Let a fleeing acromantula go",
+     "counted_by": "mastery"
+    }
+   ],
+   "spells": []
+  },
+  {
+   "id": "astronomy",
+   "name": "Astronomy",
+   "opens": "on the first visit to the teacher",
+   "teachers": [
+    "Professor Sinistra"
+   ],
+   "ranks": {
+    "student": "Use the star chart: a star shows the way to the nearest secret",
+    "adept": "You see better under the night sky",
+    "expert": "Wait 10 seconds between spells and the next one is ready twice as fast",
+    "master": "In a boss fight you get five seconds of clear sight, once"
+   },
+   "paths": [
+    {
+     "name": "Navigator",
+     "expert": "The star chart shows two secrets at once",
+     "master": "it shows three at once"
+    },
+    {
+     "name": "Seer",
+     "expert": "You see what an enemy is about to do a little earlier",
+     "master": "your friend sees it too"
+    }
+   ],
+   "field_notes": [
+    {
+     "id": "full_night",
+     "text": "Watch the sky from the tower for a minute",
+     "counted_by": "mastery"
+    },
+    {
+     "id": "star_marks",
+     "text": "Find 3 star marks",
+     "counted_by": "magic"
+    },
+    {
+     "id": "shack_by_stars",
+     "text": "Find the shack from the forest by stars",
+     "counted_by": "mastery"
+    },
+    {
+     "id": "dark_mark",
+     "text": "Trace the dark mark",
+     "counted_by": "mastery"
+    },
+    {
+     "id": "prophecy",
+     "text": "Hear the centaur's prophecy",
+     "counted_by": "mastery"
+    },
+    {
+     "id": "cache",
+     "text": "Open a hidden cache",
+     "counted_by": "mastery"
+    },
+    {
+     "id": "chart",
+     "text": "Correct the wrong chart in the library",
+     "counted_by": "mastery"
+    },
+    {
+     "id": "stargaze",
+     "text": "Stargaze with a friend or Luna",
+     "counted_by": "mastery"
+    }
+   ],
+   "spells": [
+    "point_me"
+   ]
+  },
+  {
+   "id": "transfiguration",
+   "name": "Transfiguration",
+   "opens": "on the first visit to the teacher",
+   "teachers": [
+    "Professor McGonagall"
+   ],
+   "ranks": {
+    "student": "Reparo is yours. Mend something broken",
+    "adept": "Diffindo cuts two targets at once",
+    "expert": "Diffindo cuts through shields",
+    "master": "You can become an animal: empty hand, hold sneak and use"
+   },
+   "paths": [
+    {
+     "name": "Mender",
+     "expert": "Reparo also mends a tenth of everything you and friends nearby wear and hold",
+     "master": "it mends a fifth"
+    },
+    {
+     "name": "Shaper",
+     "expert": "Your Duro wall throws enemies back as it rises",
+     "master": "it also hurts and slows them"
+    }
+   ],
+   "field_notes": [
+    {
+     "id": "bridge",
+     "text": "Mend a broken bridge",
+     "counted_by": "magic"
+    },
+    {
+     "id": "cut_rope",
+     "text": "Drop something by cutting its rope",
+     "counted_by": "magic"
+    },
+    {
+     "id": "five_creatures",
+     "text": "Transform 5 kinds",
+     "counted_by": "magic"
+    },
+    {
+     "id": "stone_cover",
+     "text": "Hide from a spell behind stone",
+     "counted_by": "magic"
+    },
+    {
+     "id": "fix_gear",
+     "text": "Repair a friend's or student's gear",
+     "counted_by": "magic"
+    },
+    {
+     "id": "living_statue",
+     "text": "Find the statue that was once alive",
+     "counted_by": "mastery"
+    },
+    {
+     "id": "gallery",
+     "text": "Mend the gallery portraits",
+     "counted_by": "mastery"
+    },
+    {
+     "id": "passage",
+     "text": "Open the caved-in passage",
+     "counted_by": "mastery"
+    }
+   ],
+   "spells": [
+    "diffindo",
+    "reparo",
+    "vera_verto",
+    "duro",
+    "geminio",
+    "bombarda",
+    "piertotum_locomotor",
+    "evanesco"
+   ]
+  },
+  {
+   "id": "duelling",
+   "name": "Duelling",
+   "opens": "on the first visit to the teacher",
+   "teachers": [
+    "Professor Flitwick"
+   ],
+   "ranks": {
+    "student": "Sidestep with Left Alt",
+    "adept": "Expelliarmus brings the enemy's weapon to you",
+    "expert": "Expelliarmus staggers an enemy who holds nothing",
+    "master": "You keep a disarmed weapon for five seconds"
+   },
+   "paths": [
+    {
+     "name": "Duellist",
+     "expert": "After a perfect guard you can sidestep twice in a row",
+     "master": "your next strike is 25% stronger"
+    },
+    {
+     "name": "Tactician",
+     "expert": "A spell right after your friend's does 20% more. After two different spells of your own it is half",
+     "master": "it does 35% more"
+    }
+   ],
+   "field_notes": [
+    {
+     "id": "disarm_eater",
+     "text": "Disarm a Death Eater",
+     "counted_by": "mastery"
+    },
+    {
+     "id": "return_spell",
+     "text": "Return a spell in a real fight",
+     "counted_by": "mastery"
+    },
+    {
+     "id": "beam",
+     "text": "Win a beam lock",
+     "counted_by": "mastery"
+    },
+    {
+     "id": "only_disarm",
+     "text": "Win with only Expelliarmus",
+     "counted_by": "mastery"
+    },
+    {
+     "id": "friend_duel",
+     "text": "Duel a friend or the club champion",
+     "counted_by": "mastery"
+    },
+    {
+     "id": "comeback",
+     "text": "Beat a rival after losing first",
+     "counted_by": "mastery"
+    },
+    {
+     "id": "petrify_cast",
+     "text": "Petrify an enemy in mid-cast",
+     "counted_by": "magic"
+    },
+    {
+     "id": "untouched",
+     "text": "Win without being touched",
+     "counted_by": "mastery"
+    }
+   ],
+   "spells": [
+    "expelliarmus",
+    "petrificus_totalus",
+    "confringo",
+    "reducto",
+    "levicorpus",
+    "tarantallegra",
+    "serpensortia"
+   ]
+  }
+ ],
+ "lessons": [
+  {
+   "id": "astronomy_1",
+   "subject": "astronomy",
+   "kind": "lesson",
+   "number": 1,
+   "greeting": "Bring each planet over its mark. The outer ring moves the middle one too, the middle ring moves the inner one. Attack turns a dial right, use turns it left.",
+   "rounds": [
+    {
+     "game": "orrery",
+     "text": "Two turns are enough."
+    },
+    {
+     "game": "orrery",
+     "text": "Three."
+    },
+    {
+     "game": "orrery",
+     "text": "Four. Begin with the outer ring."
+    }
+   ],
+   "teaches": [],
+   "teaches_exceeds": [],
+   "teaches_outstanding": [],
+   "real_casts": []
+  },
+  {
+   "id": "astronomy_2",
+   "subject": "astronomy",
+   "kind": "lesson",
+   "number": 2,
+   "greeting": "A small chart on your left, the sky ahead. One star is missing, too many, or has the wrong colour. Hold your crosshair on it in the sky.",
+   "rounds": [
+    {
+     "game": "stars",
+     "text": "Two charts."
+    },
+    {
+     "game": "stars",
+     "text": "Two more, fuller."
+    },
+    {
+     "game": "stars",
+     "text": "The last one is unkind."
+    }
+   ],
+   "teaches": [],
+   "teaches_exceeds": [],
+   "teaches_outstanding": [],
+   "real_casts": []
+  },
+  {
+   "id": "astronomy_3",
+   "subject": "astronomy",
+   "kind": "lesson",
+   "number": 3,
+   "greeting": "No compass tonight. I name a star; it always stands over your next lamp.",
+   "rounds": [
+    {
+     "game": "walk",
+     "text": "Three lamps."
+    }
+   ],
+   "teaches": [],
+   "teaches_exceeds": [],
+   "teaches_outstanding": [],
+   "real_casts": []
+  },
+  {
+   "id": "astronomy_exam_2",
+   "subject": "astronomy",
+   "kind": "exam",
+   "rank": "adept",
+   "greeting": "Moon Door. Three dials are hidden in the castle. Each clue names the place and the sign to set.",
+   "rounds": [
+    {
+     "game": "dials",
+     "text": "Attack turns right, use turns left.",
+     "seconds": 240
+    }
+   ],
+   "teaches": [],
+   "teaches_exceeds": [],
+   "teaches_outstanding": [],
+   "real_casts": []
+  },
+  {
+   "id": "astronomy_exam_3",
+   "subject": "astronomy",
+   "kind": "exam",
+   "rank": "expert",
+   "greeting": "Centaur Circle. Find their stones by the stars, then set the stones as the sky stands.",
+   "rounds": [
+    {
+     "game": "walk",
+     "text": "Trust the star, not the path.",
+     "seconds": 150
+    },
+    {
+     "game": "orrery",
+     "text": "The stones turn like the orrery does.",
+     "seconds": 150
+    }
+   ],
+   "teaches": [],
+   "teaches_exceeds": [],
+   "teaches_outstanding": [],
+   "real_casts": []
+  },
+  {
+   "id": "astronomy_exam_4",
+   "subject": "astronomy",
+   "kind": "exam",
+   "rank": "master",
+   "greeting": "The Conjunction. Two orreries, one outer ring between them. Turn it and both sides move.",
+   "rounds": [
+    {
+     "game": "conjunction",
+     "text": "The shared ring first, or you will chase yourself.",
+     "seconds": 180
+    }
+   ],
+   "teaches": [],
+   "teaches_exceeds": [],
+   "teaches_outstanding": [],
+   "real_casts": []
+  },
+  {
+   "id": "charms_1",
+   "subject": "charms",
+   "kind": "lesson",
+   "number": 1,
+   "greeting": "A light runs from point to point. Let your crosshair meet it there, on the beat. Nothing else to press.",
+   "rounds": [
+    {
+     "game": "trace",
+     "text": "Slowly first. Follow the light with your eyes."
+    },
+    {
+     "game": "trace",
+     "text": "Again, a little quicker. The feather goes up with you."
+    },
+    {
+     "game": "trace",
+     "text": "Now like you mean it. Seven points."
+    }
+   ],
+   "teaches": [
+    "lumos",
+    "wingardium_leviosa"
+   ],
+   "teaches_exceeds": [],
+   "teaches_outstanding": [],
+   "real_casts": [
+    "lumos",
+    "wingardium_leviosa"
+   ]
+  },
+  {
+   "id": "charms_2",
+   "subject": "charms",
+   "kind": "lesson",
+   "number": 2,
+   "greeting": "This time the shape shows itself once and hides. Remember it, then draw it from memory.",
+   "rounds": [
+    {
+     "game": "trace",
+     "text": "Four points. Watch first, then repeat."
+    },
+    {
+     "game": "trace",
+     "text": "Five points. The notes help, if you listen."
+    },
+    {
+     "game": "trace",
+     "text": "Six. Do not think about it too hard."
+    }
+   ],
+   "teaches": [
+    "depulso",
+    "alohomora"
+   ],
+   "teaches_exceeds": [],
+   "teaches_outstanding": [],
+   "real_casts": [
+    "depulso"
+   ]
+  },
+  {
+   "id": "charms_3",
+   "subject": "charms",
+   "kind": "lesson",
+   "number": 3,
+   "greeting": "Trace while cushions fly at you. Step aside, but keep your eyes on the shape.",
+   "rounds": [
+    {
+     "game": "trace",
+     "text": "One cushion now and then."
+    },
+    {
+     "game": "trace",
+     "text": "They are getting the idea."
+    },
+    {
+     "game": "trace",
+     "text": "All the cushions I have. Good luck!"
+    }
+   ],
+   "teaches": [
+    "avis"
+   ],
+   "teaches_exceeds": [],
+   "teaches_outstanding": [],
+   "real_casts": []
+  },
+  {
+   "id": "charms_exam_2",
+   "subject": "charms",
+   "kind": "exam",
+   "rank": "adept",
+   "greeting": "The Late Corridor. Three small jobs on the way, one real spell for each. Follow the sparks.",
+   "rounds": [
+    {
+     "game": "route",
+     "text": "Light for the sign, a lift for the weight, a push for the bell.",
+     "seconds": 90
+    }
+   ],
+   "teaches": [
+    "silencio",
+    "finite_incantatem"
+   ],
+   "teaches_exceeds": [],
+   "teaches_outstanding": [],
+   "real_casts": []
+  },
+  {
+   "id": "charms_exam_3",
+   "subject": "charms",
+   "kind": "exam",
+   "rank": "expert",
+   "greeting": "Clean the Hall. Lift a thing with use, look at its basket and send it off with attack.",
+   "rounds": [
+    {
+     "game": "sort",
+     "text": "Twelve things, three baskets, nine must land. The picture above a basket shows what it takes.",
+     "seconds": 120
+    }
+   ],
+   "teaches": [],
+   "teaches_exceeds": [],
+   "teaches_outstanding": [],
+   "real_casts": []
+  },
+  {
+   "id": "charms_exam_4",
+   "subject": "charms",
+   "kind": "exam",
+   "rank": "master",
+   "greeting": "The Unruly Choir. Six instruments play on their own. Trace the phrase of each and it falls silent. You may slip three times.",
+   "rounds": [
+    {
+     "game": "trace",
+     "text": "They will not hold still for you. Walk with them.",
+     "seconds": 180
+    }
+   ],
+   "mistakes_allowed": 3,
+   "teaches": [],
+   "teaches_exceeds": [],
+   "teaches_outstanding": [],
+   "real_casts": []
+  },
+  {
+   "id": "creatures_1",
+   "subject": "creatures",
+   "kind": "lesson",
+   "number": 1,
+   "greeting": "Proud, this one. Walk up slowly. When the head goes up, stop. Close enough, you bow: sneak, and look at him.",
+   "rounds": [
+    {
+     "game": "bow",
+     "text": "Easy now."
+    },
+    {
+     "game": "bow",
+     "text": "He likes you. Give him something: use."
+    },
+    {
+     "game": "bow",
+     "text": "Climb up and take him round the four marks. Walking beside him counts."
+    }
+   ],
+   "teaches": [],
+   "teaches_exceeds": [],
+   "teaches_outstanding": [],
+   "real_casts": []
+  },
+  {
+   "id": "creatures_1b",
+   "subject": "creatures",
+   "kind": "story variant",
+   "number": 1,
+   "greeting": "Buckbeak is nervous tonight and Fang will not shut up. When the dog barks, crouch. When it is quiet, feed him.",
+   "rounds": [
+    {
+     "game": "bow",
+     "text": "Three barks, I would guess."
+    }
+   ],
+   "teaches": [],
+   "teaches_exceeds": [],
+   "teaches_outstanding": [],
+   "real_casts": []
+  },
+  {
+   "id": "creatures_2",
+   "subject": "creatures",
+   "kind": "lesson",
+   "number": 2,
+   "greeting": "Nifflers run to anything that shines. Throw a coin with attack and lead them into the ring. Stand too close and they bolt.",
+   "rounds": [
+    {
+     "game": "niffler",
+     "text": "Two of them, six coins."
+    },
+    {
+     "game": "niffler",
+     "text": "Three."
+    },
+    {
+     "game": "niffler",
+     "text": "Four. Still six coins."
+    }
+   ],
+   "teaches": [],
+   "teaches_exceeds": [],
+   "teaches_outstanding": [],
+   "real_casts": []
+  },
+  {
+   "id": "creatures_3",
+   "subject": "creatures",
+   "kind": "lesson",
+   "number": 3,
+   "greeting": "Somebody frightened the little one. Lead it home, slowly. Head low: kneel down. Ears back: turn away. Nose out: offer food, with use.",
+   "rounds": [
+    {
+     "game": "foal",
+     "text": "Never run. Not once."
+    }
+   ],
+   "teaches": [],
+   "teaches_exceeds": [],
+   "teaches_outstanding": [],
+   "real_casts": []
+  },
+  {
+   "id": "creatures_exam_2",
+   "subject": "creatures",
+   "kind": "exam",
+   "rank": "adept",
+   "greeting": "Tracks. Fresh prints show their toes and a broken twig. Old ones point back at you. Find who made them.",
+   "rounds": [
+    {
+     "game": "tracks",
+     "text": "Eyes on the ground.",
+     "seconds": 180
+    }
+   ],
+   "mistakes_allowed": 3,
+   "teaches": [],
+   "teaches_exceeds": [],
+   "teaches_outstanding": [],
+   "real_casts": []
+  },
+  {
+   "id": "creatures_exam_3",
+   "subject": "creatures",
+   "kind": "exam",
+   "rank": "expert",
+   "greeting": "Sky Rider. He knows the way. You only have to stay on and point him at the gates.",
+   "rounds": [
+    {
+     "game": "course",
+     "text": "Jump to climb. Ten gates.",
+     "seconds": 120
+    }
+   ],
+   "teaches": [],
+   "teaches_exceeds": [],
+   "teaches_outstanding": [],
+   "real_casts": []
+  },
+  {
+   "id": "creatures_exam_4",
+   "subject": "creatures",
+   "kind": "exam",
+   "rank": "master",
+   "greeting": "Beast Speaker. The spiders own this path. No spells. Throw them a lure with attack, and walk while they eat.",
+   "rounds": [
+    {
+     "game": "lure",
+     "text": "They follow the smell, not you. Three touches and I come and fetch you.",
+     "seconds": 240
+    }
+   ],
+   "mistakes_allowed": 3,
+   "teaches": [],
+   "teaches_exceeds": [],
+   "teaches_outstanding": [],
+   "real_casts": []
+  },
+  {
+   "id": "defence_1",
+   "subject": "defence",
+   "kind": "lesson",
+   "number": 1,
+   "greeting": "Three poses, three answers. Pale ring and a creak: step off the ring. Blue glow and a hum: ward, sneak and use. Gold chest and a bell: attack.",
+   "rounds": [
+    {
+     "game": "tell",
+     "text": "Take your time. Read it, then answer."
+    },
+    {
+     "game": "tell",
+     "text": "A little faster. Real ones do not wait."
+    },
+    {
+     "game": "tell",
+     "text": "Last set. You already know all of this."
+    }
+   ],
+   "teaches": [
+    "protego",
+    "expelliarmus"
+   ],
+   "teaches_exceeds": [
+    "desmaius"
+   ],
+   "teaches_outstanding": [
+    "impedimenta"
+   ],
+   "real_casts": []
+  },
+  {
+   "id": "defence_1b",
+   "subject": "defence",
+   "kind": "story variant",
+   "number": 1,
+   "greeting": "You know the poses already. Then spar with me. Five touches, and I promise not to be gentle.",
+   "rounds": [
+    {
+     "game": "bout",
+     "text": "Whenever you are ready."
+    }
+   ],
+   "teaches": [],
+   "teaches_exceeds": [],
+   "teaches_outstanding": [],
+   "real_casts": []
+  },
+  {
+   "id": "defence_2",
+   "subject": "defence",
+   "kind": "lesson",
+   "number": 2,
+   "greeting": "This shade is cold. Keep your crosshair on the brightest light and hold on to it, whatever else comes. Three seconds each.",
+   "rounds": [
+    {
+     "game": "motes",
+     "text": "One light. Answer the shade in between."
+    },
+    {
+     "game": "motes",
+     "text": "It moves on when it is tired. Find it again."
+    },
+    {
+     "game": "motes",
+     "text": "Once more. Think of something you would not give away."
+    }
+   ],
+   "teaches": [
+    "patronus"
+   ],
+   "teaches_exceeds": [],
+   "teaches_outstanding": [],
+   "real_casts": [
+    "patronus"
+   ]
+  },
+  {
+   "id": "defence_3",
+   "subject": "defence",
+   "kind": "lesson",
+   "number": 3,
+   "greeting": "Two at once now, and one of them lies. The one that flickers is lying: answer the steady one.",
+   "rounds": [
+    {
+     "game": "tell",
+     "text": "One flickers, one stands still. Only the still one means it."
+    },
+    {
+     "game": "tell",
+     "text": "Two of them, one after the other."
+    },
+    {
+     "game": "tell",
+     "text": "Everything together."
+    }
+   ],
+   "teaches": [],
+   "teaches_exceeds": [],
+   "teaches_outstanding": [],
+   "real_casts": []
+  },
+  {
+   "id": "defence_exam_2",
+   "subject": "defence",
+   "kind": "exam",
+   "rank": "adept",
+   "greeting": "Night Patrol. Walk the dark corridor to its end. Something waits at every corner, and it uses the poses you know. Two hits, no more.",
+   "rounds": [
+    {
+     "game": "patrol",
+     "text": "Follow the sparks. Quietly.",
+     "seconds": 120
+    }
+   ],
+   "mistakes_allowed": 2,
+   "teaches": [],
+   "teaches_exceeds": [],
+   "teaches_outstanding": [],
+   "real_casts": []
+  },
+  {
+   "id": "defence_exam_3",
+   "subject": "defence",
+   "kind": "exam",
+   "rank": "expert",
+   "greeting": "Hold the Light. They come from all sides and want the lantern. Turn to the one that comes and answer it. The lantern survives four mistakes.",
+   "rounds": [
+    {
+     "game": "guard",
+     "text": "Listen: the sound tells you where."
+    },
+    {
+     "game": "motes",
+     "text": "One of them is colder than the rest. Hold on to the light."
+    }
+   ],
+   "mistakes_allowed": 4,
+   "teaches": [
+    "bombarda"
+   ],
+   "teaches_exceeds": [],
+   "teaches_outstanding": [],
+   "real_casts": []
+  },
+  {
+   "id": "defence_exam_4",
+   "subject": "defence",
+   "kind": "exam",
+   "rank": "master",
+   "greeting": "The Long Night. Three waves in the clearing: many, then liars, then the cold. Five mistakes and it is over.",
+   "rounds": [
+    {
+     "game": "guard",
+     "text": "First wave."
+    },
+    {
+     "game": "tell",
+     "text": "Second wave. Some of them lie."
+    },
+    {
+     "game": "motes",
+     "text": "Third wave. Keep the light."
+    }
+   ],
+   "mistakes_allowed": 5,
+   "teaches": [],
+   "teaches_exceeds": [],
+   "teaches_outstanding": [],
+   "real_casts": []
+  },
+  {
+   "id": "duelling_1",
+   "subject": "duelling",
+   "kind": "lesson",
+   "number": 1,
+   "greeting": "Three moves. Strike, attack, beats a feint. Guard, sneak and use, beats a strike. Feint, use, beats a guard. Wait for the pose, then answer once.",
+   "rounds": [
+    {
+     "game": "bout",
+     "text": "It tells you what it will do. To two touches."
+    },
+    {
+     "game": "bout",
+     "text": "To three."
+    },
+    {
+     "game": "bout",
+     "text": "Quicker. To three."
+    }
+   ],
+   "teaches": [],
+   "teaches_exceeds": [],
+   "teaches_outstanding": [],
+   "real_casts": []
+  },
+  {
+   "id": "duelling_1b",
+   "subject": "duelling",
+   "kind": "story variant",
+   "number": 1,
+   "greeting": "You call the moves, they copy you. Answer each pose so that the back row can see it.",
+   "rounds": [
+    {
+     "game": "bout",
+     "text": "To four. Slowly, for Neville."
+    },
+    {
+     "game": "bout",
+     "text": "Again, and now they are awake."
+    }
+   ],
+   "teaches": [],
+   "teaches_exceeds": [],
+   "teaches_outstanding": [],
+   "real_casts": []
+  },
+  {
+   "id": "duelling_2",
+   "subject": "duelling",
+   "kind": "lesson",
+   "number": 2,
+   "greeting": "No bell and no colours any more. Watch the arm. A long step to the side makes a strike miss.",
+   "rounds": [
+    {
+     "game": "bout",
+     "text": "This one likes to strike."
+    },
+    {
+     "game": "bout",
+     "text": "This one hides behind a guard."
+    },
+    {
+     "game": "bout",
+     "text": "This one lies."
+    }
+   ],
+   "teaches": [
+    "carpe_retractum"
+   ],
+   "teaches_exceeds": [],
+   "teaches_outstanding": [],
+   "real_casts": []
+  },
+  {
+   "id": "duelling_3",
+   "subject": "duelling",
+   "kind": "lesson",
+   "number": 3,
+   "greeting": "When two wands meet, the beams lock. Push with the pulse, not against it.",
+   "rounds": [
+    {
+     "game": "beam",
+     "text": "Slowly."
+    },
+    {
+     "game": "beam",
+     "text": "Again, harder."
+    },
+    {
+     "game": "beam",
+     "text": "One more."
+    }
+   ],
+   "teaches": [
+    "reducto"
+   ],
+   "teaches_exceeds": [],
+   "teaches_outstanding": [],
+   "real_casts": [
+    "expelliarmus"
+   ]
+  },
+  {
+   "id": "duelling_exam_2",
+   "subject": "duelling",
+   "kind": "exam",
+   "rank": "adept",
+   "greeting": "House Bout. Three touches. Your rival repeats what worked last, and does not know it.",
+   "rounds": [
+    {
+     "game": "bout",
+     "text": "Bow, both of you."
+    }
+   ],
+   "mistakes_allowed": 2,
+   "teaches": [
+    "tarantallegra"
+   ],
+   "teaches_exceeds": [],
+   "teaches_outstanding": [],
+   "real_casts": []
+  },
+  {
+   "id": "duelling_exam_3",
+   "subject": "duelling",
+   "kind": "exam",
+   "rank": "expert",
+   "greeting": "The Ladder. Three rivals, one after the other. Five touches in all may land on you.",
+   "rounds": [
+    {
+     "game": "bout",
+     "text": "The hasty one."
+    },
+    {
+     "game": "bout",
+     "text": "The careful one."
+    },
+    {
+     "game": "bout",
+     "text": "The clever one."
+    }
+   ],
+   "mistakes_allowed": 5,
+   "teaches": [
+    "serpensortia"
+   ],
+   "teaches_exceeds": [],
+   "teaches_outstanding": [],
+   "real_casts": []
+  },
+  {
+   "id": "duelling_exam_4",
+   "subject": "duelling",
+   "kind": "exam",
+   "rank": "master",
+   "greeting": "Champion. This one fights like you: it plays the move you have used most in the last minute. Five touches win.",
+   "rounds": [
+    {
+     "game": "bout",
+     "text": "So who are you today?"
+    }
+   ],
+   "mistakes_allowed": 4,
+   "teaches": [],
+   "teaches_exceeds": [],
+   "teaches_outstanding": [],
+   "real_casts": []
+  },
+  {
+   "id": "duelling_friend",
+   "subject": "duelling",
+   "kind": "story variant",
+   "number": 1,
+   "greeting": "A friendly bout. Bell, one move each, three touches. Strike beats feint, guard beats strike, feint beats guard.",
+   "rounds": [
+    {
+     "game": "bout",
+     "text": "Bow. No, lower."
+    }
+   ],
+   "teaches": [],
+   "teaches_exceeds": [],
+   "teaches_outstanding": [],
+   "real_casts": []
+  },
+  {
+   "id": "flying_1",
+   "subject": "flying",
+   "kind": "lesson",
+   "number": 1,
+   "greeting": "Up! Look where you want to go, walk forward to fly. First you stand still in the air, which is harder than it sounds.",
+   "rounds": [
+    {
+     "game": "hover",
+     "text": "Stay in the ring for five seconds. Then put it down on the carpet."
+    },
+    {
+     "game": "course",
+     "text": "Eight rings. No hurry."
+    },
+    {
+     "game": "course",
+     "text": "The same eight. Now hurry.",
+     "seconds": 45
+    }
+   ],
+   "teaches": [],
+   "teaches_exceeds": [],
+   "teaches_outstanding": [],
+   "real_casts": []
+  },
+  {
+   "id": "flying_1b",
+   "subject": "flying",
+   "kind": "story variant",
+   "number": 1,
+   "greeting": "Miss Finch has never flown. Lead her through the rings, and stay where she can see you.",
+   "rounds": [
+    {
+     "game": "course",
+     "text": "Not too fast. She closes her eyes in the turns."
+    }
+   ],
+   "teaches": [],
+   "teaches_exceeds": [],
+   "teaches_outstanding": [],
+   "real_casts": []
+  },
+  {
+   "id": "flying_2",
+   "subject": "flying",
+   "kind": "lesson",
+   "number": 2,
+   "greeting": "These two bludgers aim at where you just were. A sharp turn shakes them off, a dive or a boost loses them.",
+   "rounds": [
+    {
+     "game": "course",
+     "text": "One ball, ten rings."
+    },
+    {
+     "game": "course",
+     "text": "Two balls, twelve rings."
+    },
+    {
+     "game": "course",
+     "text": "Fourteen rings, and look alive."
+    }
+   ],
+   "teaches": [
+    "arresto_momentum"
+   ],
+   "teaches_exceeds": [],
+   "teaches_outstanding": [],
+   "real_casts": []
+  },
+  {
+   "id": "flying_2b",
+   "subject": "flying",
+   "kind": "story variant",
+   "number": 2,
+   "greeting": "You can dodge. Now fly it in a storm, with both balls out.",
+   "rounds": [
+    {
+     "game": "course",
+     "text": "Fourteen gates.",
+     "seconds": 100
+    }
+   ],
+   "teaches": [],
+   "teaches_exceeds": [],
+   "teaches_outstanding": [],
+   "real_casts": []
+  },
+  {
+   "id": "flying_3",
+   "subject": "flying",
+   "kind": "lesson",
+   "number": 3,
+   "greeting": "It is small, gold and rude. Stay beside it for a moment and it is yours. Below the red ribbon you brush the grass.",
+   "rounds": [
+    {
+     "game": "snitch",
+     "text": "One catch. Dive to gain speed."
+    },
+    {
+     "game": "snitch",
+     "text": "Twice. It knows you now."
+    }
+   ],
+   "teaches": [],
+   "teaches_exceeds": [],
+   "teaches_outstanding": [],
+   "real_casts": []
+  },
+  {
+   "id": "flying_exam_2",
+   "subject": "flying",
+   "kind": "exam",
+   "rank": "adept",
+   "greeting": "Castle Circuit. Round the towers and under the bridge, fourteen gates.",
+   "rounds": [
+    {
+     "game": "course",
+     "text": "Go!",
+     "seconds": 90
+    }
+   ],
+   "teaches": [],
+   "teaches_exceeds": [],
+   "teaches_outstanding": [],
+   "real_casts": []
+  },
+  {
+   "id": "flying_exam_3",
+   "subject": "flying",
+   "kind": "exam",
+   "rank": "expert",
+   "greeting": "Storm Post. Three letters, bad weather. Put each one down within three blocks of its light, and land properly.",
+   "rounds": [
+    {
+     "game": "post",
+     "text": "The wind is only wind.",
+     "seconds": 120
+    }
+   ],
+   "teaches": [],
+   "teaches_exceeds": [],
+   "teaches_outstanding": [],
+   "real_casts": []
+  },
+  {
+   "id": "flying_exam_4",
+   "subject": "flying",
+   "kind": "exam",
+   "rank": "master",
+   "greeting": "Three laps against me. I have done this for forty years, so do not feel bad.",
+   "rounds": [
+    {
+     "game": "course",
+     "text": "Ready? No whistle. I am already gone."
+    }
+   ],
+   "teaches": [],
+   "teaches_exceeds": [],
+   "teaches_outstanding": [],
+   "real_casts": []
+  },
+  {
+   "id": "herbology_1",
+   "subject": "herbology",
+   "kind": "lesson",
+   "number": 1,
+   "greeting": "They rustle: walk. They creak: finish your step. They listen: do not move at all.",
+   "rounds": [
+    {
+     "game": "creep",
+     "text": "Three pods, then back to me."
+    },
+    {
+     "game": "creep",
+     "text": "Four, a little further in."
+    },
+    {
+     "game": "mandrake",
+     "text": "Earmuffs on. One mandrake, from its bed to this pot, before it wakes."
+    }
+   ],
+   "teaches": [
+    "herbivicus"
+   ],
+   "teaches_exceeds": [],
+   "teaches_outstanding": [],
+   "real_casts": []
+  },
+  {
+   "id": "herbology_1b",
+   "subject": "herbology",
+   "kind": "story variant",
+   "number": 1,
+   "greeting": "You know how they sleep. Madam Pomfrey needs this one at once.",
+   "rounds": [
+    {
+     "game": "mandrake",
+     "text": "Two mandrakes, and hurry.",
+     "seconds": 120
+    }
+   ],
+   "teaches": [],
+   "teaches_exceeds": [],
+   "teaches_outstanding": [],
+   "real_casts": []
+  },
+  {
+   "id": "herbology_2",
+   "subject": "herbology",
+   "kind": "lesson",
+   "number": 2,
+   "greeting": "Mandrakes, dears. You have eight seconds before one wakes. A little water, with use, calms it once.",
+   "rounds": [
+    {
+     "game": "mandrake",
+     "text": "One."
+    },
+    {
+     "game": "mandrake",
+     "text": "Two, one after the other."
+    },
+    {
+     "game": "mandrake",
+     "text": "Three. Mind your ears."
+    }
+   ],
+   "teaches": [
+    "relashio"
+   ],
+   "teaches_exceeds": [],
+   "teaches_outstanding": [],
+   "real_casts": []
+  },
+  {
+   "id": "herbology_3",
+   "subject": "herbology",
+   "kind": "lesson",
+   "number": 3,
+   "greeting": "At night they barely sleep. But they hate light: attack plants a lantern, and near it you may move. Four lanterns, six seconds each.",
+   "rounds": [
+    {
+     "game": "creep",
+     "text": "One bed."
+    },
+    {
+     "game": "creep",
+     "text": "The far bed."
+    }
+   ],
+   "teaches": [
+    "lumos_solem"
+   ],
+   "teaches_exceeds": [],
+   "teaches_outstanding": [],
+   "real_casts": []
+  },
+  {
+   "id": "herbology_exam_2",
+   "subject": "herbology",
+   "kind": "exam",
+   "rank": "adept",
+   "greeting": "Forest Gathering. I hold up a drawing beside you; bring me that plant. They come in pairs that look alike.",
+   "rounds": [
+    {
+     "game": "gather",
+     "text": "Look at the leaves, not only at the colour.",
+     "seconds": 150
+    }
+   ],
+   "mistakes_allowed": 3,
+   "teaches": [],
+   "teaches_exceeds": [],
+   "teaches_outstanding": [],
+   "real_casts": []
+  },
+  {
+   "id": "herbology_exam_3",
+   "subject": "herbology",
+   "kind": "exam",
+   "rank": "expert",
+   "greeting": "The Willow. Touch the knot at its foot, or hit it with a bolt from ten blocks, and it will freeze.",
+   "rounds": [
+    {
+     "game": "willow",
+     "text": "It swings at what runs in front of it.",
+     "seconds": 180
+    }
+   ],
+   "teaches": [],
+   "teaches_exceeds": [],
+   "teaches_outstanding": [],
+   "real_casts": []
+  },
+  {
+   "id": "herbology_exam_4",
+   "subject": "herbology",
+   "kind": "exam",
+   "rank": "master",
+   "greeting": "The Strangling Bed. One white flower at the far end. Some of the vines no longer sleep at all. Three lashes are allowed.",
+   "rounds": [
+    {
+     "game": "creep",
+     "text": "In and out. I will put the kettle on.",
+     "seconds": 180
+    }
+   ],
+   "mistakes_allowed": 3,
+   "teaches": [],
+   "teaches_exceeds": [],
+   "teaches_outstanding": [],
+   "real_casts": []
+  },
+  {
+   "id": "potions_1",
+   "subject": "potions",
+   "kind": "lesson",
+   "number": 1,
+   "greeting": "The smoke shows what the brew wants. Fetch it from the shelf, throw it in. Then follow the arrow round the rim with your eyes, slowly.",
+   "rounds": [
+    {
+     "game": "rush",
+     "text": "Three herbs, two turns of the spoon."
+    },
+    {
+     "game": "rush",
+     "text": "Again. This time as if you had been listening."
+    },
+    {
+     "game": "realbrew",
+     "text": "Now the real thing. Empty hand, open the cauldron, choose the Wiggenweld and stir as it shows. What you need is in your bag."
+    }
+   ],
+   "teaches": [],
+   "teaches_exceeds": [],
+   "teaches_outstanding": [],
+   "real_casts": []
+  },
+  {
+   "id": "potions_1b",
+   "subject": "potions",
+   "kind": "story variant",
+   "number": 1,
+   "greeting": "You have done this before, so do it quickly. Madam Pomfrey is waiting for the cure.",
+   "rounds": [
+    {
+     "game": "rush",
+     "text": "Four herbs, three turns, and the clock.",
+     "seconds": 90
+    }
+   ],
+   "teaches": [],
+   "teaches_exceeds": [],
+   "teaches_outstanding": [],
+   "real_casts": []
+  },
+  {
+   "id": "potions_2",
+   "subject": "potions",
+   "kind": "lesson",
+   "number": 2,
+   "greeting": "Fire has moods. When the bubbles stop, feed it: attack the cauldron with empty hands. When it spits, take wood out: use.",
+   "rounds": [
+    {
+     "game": "rush",
+     "text": "Four herbs and a sulking fire."
+    },
+    {
+     "game": "rush",
+     "text": "Six. Do not look at me, look at the pot."
+    }
+   ],
+   "teaches": [],
+   "teaches_exceeds": [],
+   "teaches_outstanding": [],
+   "real_casts": []
+  },
+  {
+   "id": "potions_3",
+   "subject": "potions",
+   "kind": "lesson",
+   "number": 3,
+   "greeting": "Two cauldrons. Each can be left alone for a while. Neither can be left alone for long.",
+   "rounds": [
+    {
+     "game": "rush",
+     "text": "Both must be finished."
+    },
+    {
+     "game": "rush",
+     "text": "And now with fire."
+    }
+   ],
+   "teaches": [],
+   "teaches_exceeds": [],
+   "teaches_outstanding": [],
+   "real_casts": []
+  },
+  {
+   "id": "potions_exam_2",
+   "subject": "potions",
+   "kind": "exam",
+   "rank": "adept",
+   "greeting": "Blind Tasting. Five bottles without labels. A sip tells you more than the colour. Put each on its stand; one mistake is forgiven.",
+   "rounds": [
+    {
+     "game": "taste",
+     "text": "Use takes a bottle and sips. Look at a stand and use again to put it down.",
+     "seconds": 150
+    }
+   ],
+   "teaches": [],
+   "teaches_exceeds": [],
+   "teaches_outstanding": [],
+   "real_casts": []
+  },
+  {
+   "id": "potions_exam_3",
+   "subject": "potions",
+   "kind": "exam",
+   "rank": "expert",
+   "greeting": "Field Kit. No shelves out here: the herbs grow round you. Two brews before the light goes.",
+   "rounds": [
+    {
+     "game": "rush",
+     "text": "First brew.",
+     "seconds": 150
+    },
+    {
+     "game": "rush",
+     "text": "Second brew.",
+     "seconds": 150
+    }
+   ],
+   "teaches": [
+    "vulnera_sanentur"
+   ],
+   "teaches_exceeds": [],
+   "teaches_outstanding": [],
+   "real_casts": []
+  },
+  {
+   "id": "potions_exam_4",
+   "subject": "potions",
+   "kind": "exam",
+   "rank": "master",
+   "greeting": "The Bottled Order. Each patient shows two signs in turn. Both herbs into the pot, attack it to fill a bottle, bring it over. Three wrong cures and I take over.",
+   "rounds": [
+    {
+     "game": "order",
+     "text": "Five patients. They are actors. Probably.",
+     "seconds": 200
+    }
+   ],
+   "mistakes_allowed": 3,
+   "teaches": [],
+   "teaches_exceeds": [],
+   "teaches_outstanding": [],
+   "real_casts": []
+  },
+  {
+   "id": "transfiguration_1",
+   "subject": "transfiguration",
+   "kind": "lesson",
+   "number": 1,
+   "greeting": "Look, remember, rebuild. Attack turns a shape on, sneak and attack turns it back. Use shows you the picture again, and I shall notice.",
+   "rounds": [
+    {
+     "game": "pattern",
+     "text": "Four shapes are different."
+    },
+    {
+     "game": "pattern",
+     "text": "Six."
+    },
+    {
+     "game": "pattern",
+     "text": "All nine."
+    }
+   ],
+   "teaches": [
+    "reparo"
+   ],
+   "teaches_exceeds": [],
+   "teaches_outstanding": [],
+   "real_casts": [
+    "reparo"
+   ]
+  },
+  {
+   "id": "transfiguration_1b",
+   "subject": "transfiguration",
+   "kind": "story variant",
+   "number": 1,
+   "greeting": "We are supposed to be reading. When it knocks, lower your wand and look bored until she has gone.",
+   "rounds": [
+    {
+     "game": "pattern",
+     "text": "Nine shapes. Three visits, I fear."
+    }
+   ],
+   "teaches": [],
+   "teaches_exceeds": [],
+   "teaches_outstanding": [],
+   "real_casts": []
+  },
+  {
+   "id": "transfiguration_1k",
+   "subject": "transfiguration",
+   "kind": "lesson",
+   "number": 1,
+   "greeting": "The door is locked, and we shall do this properly. Attack turns a shape on, sneak and attack turns it back. If it knocks, lower your wand and look bored.",
+   "rounds": [
+    {
+     "game": "pattern",
+     "text": "Four shapes are different."
+    },
+    {
+     "game": "pattern",
+     "text": "Six."
+    },
+    {
+     "game": "pattern",
+     "text": "All nine. And quiet, please."
+    }
+   ],
+   "teaches": [
+    "reparo"
+   ],
+   "teaches_exceeds": [],
+   "teaches_outstanding": [],
+   "real_casts": [
+    "reparo"
+   ]
+  },
+  {
+   "id": "transfiguration_2",
+   "subject": "transfiguration",
+   "kind": "lesson",
+   "number": 2,
+   "greeting": "The same, as a mirror would show it. Left is right.",
+   "rounds": [
+    {
+     "game": "pattern",
+     "text": "Six shapes, mirrored."
+    },
+    {
+     "game": "pattern",
+     "text": "Seven."
+    },
+    {
+     "game": "pattern",
+     "text": "Nine. Think of your own left hand."
+    }
+   ],
+   "teaches": [
+    "duro"
+   ],
+   "teaches_exceeds": [
+    "evanesco"
+   ],
+   "teaches_outstanding": [],
+   "real_casts": []
+  },
+  {
+   "id": "transfiguration_3",
+   "subject": "transfiguration",
+   "kind": "lesson",
+   "number": 3,
+   "greeting": "Living clay does not stay. When a shape is right, hold your crosshair on it for a second and it is sealed.",
+   "rounds": [
+    {
+     "game": "pattern",
+     "text": "Five shapes, and one wanders now and then."
+    },
+    {
+     "game": "pattern",
+     "text": "Nine."
+    }
+   ],
+   "teaches": [
+    "vera_verto"
+   ],
+   "teaches_exceeds": [],
+   "teaches_outstanding": [],
+   "real_casts": [
+    "vera_verto"
+   ]
+  },
+  {
+   "id": "transfiguration_exam_2",
+   "subject": "transfiguration",
+   "kind": "exam",
+   "rank": "adept",
+   "greeting": "Mend the Gallery. Five broken things; above each hangs a portrait that remembers how it was.",
+   "rounds": [
+    {
+     "game": "gallery",
+     "text": "Quickly, before Mr Filch sees it.",
+     "seconds": 120
+    }
+   ],
+   "teaches": [
+    "geminio"
+   ],
+   "teaches_exceeds": [],
+   "teaches_outstanding": [],
+   "real_casts": []
+  },
+  {
+   "id": "transfiguration_exam_3",
+   "subject": "transfiguration",
+   "kind": "exam",
+   "rank": "expert",
+   "greeting": "Chess Step. You are the piece above your head. Only its moves carry you to the far side. Stand still on a square to make the move. Four slips.",
+   "rounds": [
+    {
+     "game": "chess",
+     "text": "First crossing."
+    },
+    {
+     "game": "chess",
+     "text": "Second crossing."
+    },
+    {
+     "game": "chess",
+     "text": "Third crossing."
+    }
+   ],
+   "mistakes_allowed": 4,
+   "teaches": [],
+   "teaches_exceeds": [],
+   "teaches_outstanding": [],
+   "real_casts": []
+  },
+  {
+   "id": "transfiguration_exam_4",
+   "subject": "transfiguration",
+   "kind": "exam",
+   "rank": "master",
+   "greeting": "The Changing Room. Thorns and water stop you. Turn one into a bridge and cross. Every twenty seconds the room turns.",
+   "rounds": [
+    {
+     "game": "turning",
+     "text": "Do not fall in love with a bridge.",
+     "seconds": 150
+    }
+   ],
+   "mistakes_allowed": 5,
+   "teaches": [],
+   "teaches_exceeds": [],
+   "teaches_outstanding": [],
+   "real_casts": []
+  }
+ ],
+ "items": [
+  {
+   "id": "gillyweed",
+   "name": "Gillyweed",
+   "text": "Eat it: water breathing and fast swimming for 4 minutes"
+  },
+  {
+   "id": "mandrake",
+   "name": "Mandrake",
+   "text": "Throw it: enemies within 4 blocks are stunned for 2 seconds (6 blocks for a Thornwarden). Carry 3"
+  },
+  {
+   "id": "snare_seed",
+   "name": "Snare Seed",
+   "text": "Throw it: enemies within 3 blocks are rooted for 4 seconds, once in 30 seconds. Carry 3"
+  },
+  {
+   "id": "earmuffs",
+   "name": "Earmuffs",
+   "text": "Worn on the head against the cry of a mandrake"
+  },
+  {
+   "id": "star_chart",
+   "name": "Star Chart",
+   "text": "A star points to the nearest secret you have not found"
+  }
+ ],
+ "screens": [
+  {
+   "id": "skills",
+   "open_from": [
+    "menu (H)",
+    "every teacher",
+    "first rank-up"
+   ]
+  }
+ ]
+}

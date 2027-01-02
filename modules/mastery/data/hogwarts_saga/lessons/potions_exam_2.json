@@ -1,0 +1,17 @@
+{
+ "subject": "potions",
+ "room": "anchor:potions",
+ "face": "south",
+ "radius": 15,
+ "lanes": 1,
+ "number": 2,
+ "exam": true,
+ "rounds": [
+  {
+   "game": "taste",
+   "time": 150,
+   "far": 7.1,
+   "near": -1.6
+  }
+ ]
+}

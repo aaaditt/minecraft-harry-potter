@@ -1,0 +1,14 @@
+{
+ "subject": "herbology",
+ "room": "anchor:willow",
+ "face": "story.willow_knot",
+ "radius": 60,
+ "number": 3,
+ "exam": true,
+ "rounds": [
+  {
+   "game": "willow",
+   "time": 180
+  }
+ ]
+}

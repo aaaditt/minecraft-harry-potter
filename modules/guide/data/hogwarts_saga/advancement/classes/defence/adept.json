@@ -1,0 +1,27 @@
+{
+ "parent": "hogwarts_saga:classes/defence/student",
+ "display": {
+  "icon": {
+   "id": "minecraft:shield"
+  },
+  "title": {
+   "translate": "advancement.hogwarts_saga.classes.defence.adept"
+  },
+  "description": {
+   "translate": "advancement.hogwarts_saga.classes.defence.adept.desc"
+  },
+  "frame": "task",
+  "show_toast": true,
+  "announce_to_chat": false
+ },
+ "criteria": {
+  "done": {
+   "trigger": "minecraft:impossible"
+  }
+ },
+ "requirements": [
+  [
+   "done"
+  ]
+ ]
+}

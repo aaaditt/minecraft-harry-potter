@@ -1,0 +1,19 @@
+{
+ "variants": {
+  "facing=north": {
+   "model": "hogwarts_saga:block/stone_gargoyle"
+  },
+  "facing=east": {
+   "model": "hogwarts_saga:block/stone_gargoyle",
+   "y": 90
+  },
+  "facing=south": {
+   "model": "hogwarts_saga:block/stone_gargoyle",
+   "y": 180
+  },
+  "facing=west": {
+   "model": "hogwarts_saga:block/stone_gargoyle",
+   "y": 270
+  }
+ }
+}

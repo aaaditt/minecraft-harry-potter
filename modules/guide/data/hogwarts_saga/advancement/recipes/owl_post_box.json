@@ -1,0 +1,52 @@
+{
+ "fabric:load_conditions": [
+  {
+   "condition": "fabric:registry_contains",
+   "registry": "minecraft:item",
+   "values": [
+    "hogwarts_saga:owl_post_box"
+   ]
+  }
+ ],
+ "parent": "minecraft:recipes/root",
+ "criteria": {
+  "has_feather": {
+   "trigger": "minecraft:inventory_changed",
+   "conditions": {
+    "items": [
+     {
+      "items": "minecraft:feather"
+     }
+    ]
+   }
+  },
+  "has_chest": {
+   "trigger": "minecraft:inventory_changed",
+   "conditions": {
+    "items": [
+     {
+      "items": "minecraft:chest"
+     }
+    ]
+   }
+  },
+  "has_the_recipe": {
+   "trigger": "minecraft:recipe_unlocked",
+   "conditions": {
+    "recipes": "hogwarts_saga:owl_post_box"
+   }
+  }
+ },
+ "requirements": [
+  [
+   "has_feather",
+   "has_chest",
+   "has_the_recipe"
+  ]
+ ],
+ "rewards": {
+  "recipes": [
+   "hogwarts_saga:owl_post_box"
+  ]
+ }
+}

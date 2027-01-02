@@ -1,0 +1,41 @@
+{
+ "fabric:load_conditions": [
+  {
+   "condition": "fabric:registry_contains",
+   "registry": "minecraft:item",
+   "values": [
+    "hogwarts_saga:wand_core_unicorn_hair"
+   ]
+  }
+ ],
+ "parent": "minecraft:recipes/root",
+ "criteria": {
+  "has_ghast_tear": {
+   "trigger": "minecraft:inventory_changed",
+   "conditions": {
+    "items": [
+     {
+      "items": "minecraft:ghast_tear"
+     }
+    ]
+   }
+  },
+  "has_the_recipe": {
+   "trigger": "minecraft:recipe_unlocked",
+   "conditions": {
+    "recipes": "hogwarts_saga:wand_core_unicorn_hair"
+   }
+  }
+ },
+ "requirements": [
+  [
+   "has_ghast_tear",
+   "has_the_recipe"
+  ]
+ ],
+ "rewards": {
+  "recipes": [
+   "hogwarts_saga:wand_core_unicorn_hair"
+  ]
+ }
+}

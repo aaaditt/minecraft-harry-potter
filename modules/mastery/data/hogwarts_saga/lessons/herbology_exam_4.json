@@ -1,0 +1,22 @@
+{
+ "subject": "herbology",
+ "room": "lesson.herbology.start",
+ "face": "lesson.herbology.pods",
+ "radius": 36,
+ "number": 4,
+ "exam": true,
+ "lives": 3,
+ "rounds": [
+  {
+   "game": "creep",
+   "pods_wanted": 1,
+   "skip": 7,
+   "flower": true,
+   "sweepers": 3,
+   "move": 38,
+   "spread": 20,
+   "listen": 34,
+   "time": 180
+  }
+ ]
+}

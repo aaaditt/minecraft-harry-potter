@@ -1,0 +1,35 @@
+{
+ "fabric:load_conditions": [
+  {
+   "condition": "fabric:all_mods_loaded",
+   "values": [
+    "mr_harry_potterwizardingworld"
+   ]
+  }
+ ],
+ "parent": "hogwarts_saga:spells/bench",
+ "display": {
+  "icon": {
+   "id": "minecraft:amethyst_shard"
+  },
+  "title": {
+   "translate": "advancement.hogwarts_saga.wandlore.root"
+  },
+  "description": {
+   "translate": "advancement.hogwarts_saga.wandlore.root.desc"
+  },
+  "frame": "task",
+  "show_toast": true,
+  "announce_to_chat": false
+ },
+ "criteria": {
+  "done": {
+   "trigger": "minecraft:impossible"
+  }
+ },
+ "requirements": [
+  [
+   "done"
+  ]
+ ]
+}

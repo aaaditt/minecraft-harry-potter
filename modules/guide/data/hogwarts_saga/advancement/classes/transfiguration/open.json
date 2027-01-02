@@ -1,0 +1,27 @@
+{
+ "parent": "hogwarts_saga:classes/root",
+ "display": {
+  "icon": {
+   "id": "minecraft:goat_horn"
+  },
+  "title": {
+   "translate": "advancement.hogwarts_saga.classes.transfiguration.open"
+  },
+  "description": {
+   "translate": "advancement.hogwarts_saga.classes.transfiguration.open.desc"
+  },
+  "frame": "task",
+  "show_toast": true,
+  "announce_to_chat": false
+ },
+ "criteria": {
+  "done": {
+   "trigger": "minecraft:impossible"
+  }
+ },
+ "requirements": [
+  [
+   "done"
+  ]
+ ]
+}

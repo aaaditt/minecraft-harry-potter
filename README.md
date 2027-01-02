@@ -1,44 +1,62 @@
-# Minecraft Harry Potter
+# Hogwarts Saga
 
-Craft a wand, learn spells and duel your friends, in singleplayer or on your own server.
+Hogwarts in Minecraft 26.3, for 1 to 8 friends. Walk the whole castle, learn 61 spells, fly, play Quidditch, and follow a seven-chapter story, or ignore the story and explore.
 
-| Edition | Minecraft | State |
-|---|---|---|
-| [**Wizarding World**](editions/1.21.11) | 1.21.11, Fabric | **Playable now** |
-| **Hogwarts Saga** | 26.3, Fabric | In development, no download yet. See the [plan](docs/hogwarts-saga.md) |
+![Hogwarts at dusk](docs/saga/images/castle-at-dusk.jpg)
 
-## Install (Windows + TLauncher)
+**[Download](https://github.com/aaaditt/minecraft-harry-potter/releases/latest)** · **[Guidebook (PDF)](docs/saga/Hogwarts-Saga-Guidebook.pdf)** · **[Getting started](docs/saga/getting-started.md)**
 
-1. Press **Code > Download ZIP** at the top of this page and unzip it.
-2. In TLauncher, choose **Fabric 1.21.11**, press **Install**, and let the game open once. Close the game and TLauncher.
-3. Open `editions/1.21.11` and double-click **`SETUP.bat`**. It downloads about 35 MB and checks every file.
-4. Open TLauncher, choose the new version **Harry Potter** and press **Play**.
+## What is in it
 
-Your other versions, mods and worlds are not changed. Using another launcher, or Mac or Linux? See [manual install](docs/install.md#manual-install).
-
-You get the wizarding mod with its 1.21.11 bugs fixed, the Complementary Reimagined shader, Replay Mod for recording, and performance mods.
-
-## Guidebook
-
-**[Download the guidebook as a PDF](docs/Guidebook.pdf)**, or read it page by page below.
-
-Your first goal is this table. The guide shows how to get everything else.
-
-![Wand Crafting Table recipe](docs/images/recipe-wand-crafting-table.png)
+- **The world:** castle, Hogsmeade, Diagon Alley, the lake, the Forbidden Forest and the Whomping Willow. It is a place of its own, so your worlds stay as they are.
+- **The story:** seven chapters with seven boss fights, 15 side quests and 40 secrets. You can switch between story and free roam at any time.
+- **Nine classes** with lessons and exams. Each rank makes your spells stronger.
+- **Brooms** that dive, climb and bank, and Quidditch matches.
+- **176 advancements** that show your next step.
+- **Friends:** play one story together, or each your own.
 
 | | |
 |---|---|
-| [Getting started](docs/getting-started.md) | From the first letter to your first duel, step by step |
-| [Spells](docs/spells.md) | Every spell, and how to cast it |
-| [Wands and recipes](docs/wands-and-recipes.md) | Every recipe, with pictures |
-| [Install and server setup](docs/install.md) | Play with friends |
-| [Problems and fixes](docs/troubleshooting.md) | Black screen, missing items and more |
-| [Hogwarts Saga](docs/hogwarts-saga.md) | The story edition being built |
+| ![The library](docs/saga/images/library.jpg) | ![Dumbledore and his phoenix](docs/saga/images/dumbledore-and-fawkes.jpg) |
+| ![The Quidditch pitch](docs/saga/images/quidditch-pitch.jpg) | ![Hogsmeade](docs/saga/images/hogsmeade.jpg) |
 
-## Why a fix is needed
+Real screenshots, with the Complementary Reimagined shader.
 
-The wizarding mod's 1.21.11 file refers to things that only exist in newer Minecraft versions. Without a fix the game can stay on a black screen, and the mod's startup script never runs, so letters, recipes and spells don't work. `SETUP.bat` repairs both. The mod's licence doesn't allow sharing edited copies, so the installer builds the corrected files on your PC from the original download.
+## Install (Windows + TLauncher)
+
+1. Download **Hogwarts-Saga-Setup.zip** from the [latest release](https://github.com/aaaditt/minecraft-harry-potter/releases/latest) and unzip it.
+2. In TLauncher, choose **Fabric 26.3**, press **Install** and let the game open once. Close both.
+3. Double-click **SETUP.bat** and wait for DONE.
+4. Open TLauncher, choose **Hogwarts Saga** and press Play.
+
+For other launchers, or your own server, see [install and server](docs/saga/install-and-server.md).
+
+## Wiki
+
+| Start here | Look it up | Spoilers |
+|---|---|---|
+| [Getting started](docs/saga/getting-started.md) | [Spells](docs/saga/spells.md) | [Bosses](docs/saga/bosses.md) |
+| [Progression guide](docs/saga/progression.md) | [Classes and mastery](docs/saga/classes.md) | [Secrets](docs/saga/secrets.md) |
+| [Side quests](docs/saga/side-quests.md) | [Items, shops and recipes](docs/saga/items.md) | |
+| [Install and server](docs/saga/install-and-server.md) | [Brooms and Quidditch](docs/saga/brooms-and-quidditch.md) | |
+| [Problems and fixes](docs/saga/troubleshooting.md) | [Places](docs/saga/places.md) | |
+| | [Creatures](docs/saga/creatures.md) | |
+| | [Advancements](docs/saga/advancements.md) | |
+
+## State of this version
+
+This is the first public version. Scripted test players finished the whole story, every boss, every exam and every side quest. Few real people have played it yet, so expect rough edges, back up your world, and [tell us](https://github.com/aaaditt/minecraft-harry-potter/issues) what breaks.
+
+Planned next: new spell sounds and effects, full Dementors, a longer journey on the Hogwarts Express, and more wands.
+
+## Older edition for 1.21.11
+
+The [Wizarding World edition](editions/1.21.11) adds wands, spells and duels to a normal world, without the castle and the story.
+
+## For developers
+
+The mod's source is in [`modules/`](modules), the design in [`DESIGN.md`](DESIGN.md) (spoilers). [`tools/build.py`](tools/build.py) builds the jar.
 
 ## Licence
 
-The code here is [MIT](LICENSE). The mods it downloads have their own licences: see [credits](CREDITS.md). This is an unofficial fan project, not connected to J.K. Rowling, Warner Bros. or Mojang.
+The code here is [MIT](LICENSE). Other mods have their own licences: see [credits](CREDITS.md). This is an unofficial, non-commercial fan project, not connected to J.K. Rowling, Warner Bros. or Mojang.

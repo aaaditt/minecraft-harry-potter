@@ -1,0 +1,19 @@
+{
+ "variants": {
+  "facing=north": {
+   "model": "hogwarts_saga:block/spindly_table"
+  },
+  "facing=east": {
+   "model": "hogwarts_saga:block/spindly_table",
+   "y": 90
+  },
+  "facing=south": {
+   "model": "hogwarts_saga:block/spindly_table",
+   "y": 180
+  },
+  "facing=west": {
+   "model": "hogwarts_saga:block/spindly_table",
+   "y": 270
+  }
+ }
+}

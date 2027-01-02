@@ -1,0 +1,36 @@
+{
+ "fabric:load_conditions": [
+  {
+   "condition": "fabric:registry_contains",
+   "registry": "minecraft:item",
+   "values": [
+    "hogwarts_saga:golden_snitch"
+   ]
+  }
+ ],
+ "parent": "hogwarts_saga:brooms/match",
+ "display": {
+  "icon": {
+   "id": "hogwarts_saga:golden_snitch"
+  },
+  "title": {
+   "translate": "advancement.hogwarts_saga.brooms.snitch"
+  },
+  "description": {
+   "translate": "advancement.hogwarts_saga.brooms.snitch.desc"
+  },
+  "frame": "goal",
+  "show_toast": true,
+  "announce_to_chat": true
+ },
+ "criteria": {
+  "done": {
+   "trigger": "minecraft:impossible"
+  }
+ },
+ "requirements": [
+  [
+   "done"
+  ]
+ ]
+}

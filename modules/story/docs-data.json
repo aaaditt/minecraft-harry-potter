@@ -1,0 +1,1598 @@
+{
+ "module": "story",
+ "stages": [
+  {
+   "id": "c1_letter",
+   "title": "An Owl at the Window",
+   "spoiler": false,
+   "tasks": []
+  },
+  {
+   "id": "c1_wand",
+   "title": "The Wand Chooses",
+   "spoiler": false,
+   "tasks": [
+    "Find the brick wall in the back yard",
+    "Touch the three loose bricks (use)",
+    "Go to Ollivander's counter",
+    "Let Ollivander find your wand",
+    "Boxes are falling: hit them with your wand (attack)"
+   ]
+  },
+  {
+   "id": "c1_station",
+   "title": "Mind the Gap",
+   "spoiler": false,
+   "tasks": [
+    "Go to King's Cross, to the pillar between nine and ten",
+    "Run straight at the pillar",
+    "Talk to the girl in the first compartment",
+    "The trolley is here: buy something, or do not",
+    "Stretch your legs: look out of the window in the corridor",
+    "Talk to Hagrid on the platform"
+   ]
+  },
+  {
+   "id": "c1_crossing",
+   "title": "First Sight",
+   "spoiler": false,
+   "tasks": [
+    "Go down to the jetty behind the station",
+    "Grindylows! Knock them off the boats (attack)"
+   ]
+  },
+  {
+   "id": "c1_sorting",
+   "title": "Better Be...",
+   "spoiler": false,
+   "tasks": [
+    "Climb the stairs from the boathouse to the Great Hall",
+    "Walk up to the Sorting Hat and talk to it",
+    "The headmaster has stopped at your place: talk to him"
+   ]
+  },
+  {
+   "id": "c1_charms",
+   "title": "Swish and Flick",
+   "spoiler": false,
+   "tasks": [
+    "Go to Charms, ground floor, and talk to Professor Flitwick"
+   ]
+  },
+  {
+   "id": "c1_mirror",
+   "title": "A Gift for Two",
+   "spoiler": false,
+   "tasks": [
+    "Visit Professor Crane in the Defence classroom, first floor",
+    "Talk to Professor Crane",
+    "Find the door of your common room, and answer it",
+    "Go up to the dormitory and find your bed"
+   ]
+  },
+  {
+   "id": "c1_troll",
+   "title": "Bigger Than It Smells",
+   "spoiler": true,
+   "tasks": [
+    "Go to the pumpkin feast in the Great Hall",
+    "Ottilie is missing: talk to Imogen at the doors",
+    "Follow the broken doors down to the undercroft",
+    "Defeat the troll: float its club, or drop a chandelier on it",
+    "Talk to Ottilie"
+   ]
+  },
+  {
+   "id": "c2_writing",
+   "title": "Written in the Damp",
+   "spoiler": false,
+   "tasks": [
+    "Go to the library corridor, first floor",
+    "Look closely: the writing, the puddle, the hand mirror (use)",
+    "Tell Imogen what you saw"
+   ]
+  },
+  {
+   "id": "c2_defence",
+   "title": "Tell and Answer",
+   "spoiler": false,
+   "tasks": [
+    "Take your first Defence lesson with Professor Crane, first floor",
+    "Professor Crane has a question for you"
+   ]
+  },
+  {
+   "id": "c2_clues",
+   "title": "Follow the Spiders",
+   "spoiler": false,
+   "tasks": [
+    "Meet Professor Flitwick in the library, first floor",
+    "Talk to Professor Flitwick"
+   ]
+  },
+  {
+   "id": "c2_remedy",
+   "title": "A Bitter Remedy",
+   "spoiler": false,
+   "tasks": []
+  },
+  {
+   "id": "c2_entrance",
+   "title": "The Tune in the Pipes",
+   "spoiler": false,
+   "tasks": [
+    "Go to the ruined bathroom, ground floor",
+    "Listen to the four notes, then touch the taps in that order",
+    "Or ask Myrtle: she has heard it before"
+   ]
+  },
+  {
+   "id": "c2_descent",
+   "title": "Eyes Down",
+   "spoiler": false,
+   "tasks": [
+    "Step into the opening behind the sinks",
+    "Cross the hall of snakes. Look at the floor, never into the eyes",
+    "Cut the web that blocks the way",
+    "A small black book lies on the last step"
+   ]
+  },
+  {
+   "id": "c2_basilisk",
+   "title": "The King of Serpents",
+   "spoiler": false,
+   "tasks": [
+    "Defeat the basilisk. Watch its picture in the dark pools"
+   ]
+  },
+  {
+   "id": "c2_waking",
+   "title": "Warm Hands",
+   "spoiler": false,
+   "tasks": [
+    "Bring the cure to the hospital wing, first floor",
+    "Talk to Dumbledore at Ottilie's bed",
+    "Give Ottilie the Restorative (use)",
+    "Talk to Ottilie",
+    "Tell Dumbledore which subject you like best"
+   ]
+  },
+  {
+   "id": "c2_flight",
+   "title": "Up!",
+   "spoiler": false,
+   "tasks": [
+    "Meet Madam Hooch at the Quidditch pitch",
+    "One free lap: fly through the rings round the towers"
+   ]
+  },
+  {
+   "id": "c3_match",
+   "title": "First to Thirty",
+   "spoiler": false,
+   "tasks": [
+    "Go to the Quidditch pitch",
+    "Talk to Fred about the rules",
+    "Mount your broom, take the ball, throw it through the gold ring (attack)"
+   ]
+  },
+  {
+   "id": "c3_lights",
+   "title": "Lights Out",
+   "spoiler": false,
+   "tasks": [
+    "Go to the Three Broomsticks in Hogsmeade",
+    "Talk to Madam Rosmerta at the inn door",
+    "Light the four braziers on the street: Incendio",
+    "Lead the four villagers to the inn door. Stay near them"
+   ]
+  },
+  {
+   "id": "c3_patronus",
+   "title": "Something Happy",
+   "spoiler": false,
+   "tasks": [
+    "Learn the Patronus from Professor Crane, first floor"
+   ]
+  },
+  {
+   "id": "c3_map",
+   "title": "Up to No Good",
+   "spoiler": false,
+   "tasks": [
+    "At night: meet Ottilie at the entrance to Filch's corridor",
+    "Talk to Ottilie",
+    "Get into Filch's office unseen. Keep behind him, and sneak",
+    "Or ask Fred for a distraction",
+    "Open the drawer marked DANGEROUS",
+    "Talk to Professor Crane"
+   ]
+  },
+  {
+   "id": "c3_forest",
+   "title": "The Dead Man's Name",
+   "spoiler": false,
+   "tasks": [
+    "Meet Hagrid at the edge of the forest and win Buckbeak's trust",
+    "Follow the name on the map: footprints into the forest",
+    "Reach the clearing"
+   ]
+  },
+  {
+   "id": "c3_willow",
+   "title": "It Hits Back",
+   "spoiler": false,
+   "tasks": [
+    "Go to the Whomping Willow at the edge of the forest",
+    "Duck under the branches and press the knot at the foot of the willow",
+    "Go into the tunnel between the roots"
+   ]
+  },
+  {
+   "id": "c3_shack",
+   "title": "Two Stories",
+   "spoiler": true,
+   "tasks": [
+    "Search the Shrieking Shack, upstairs",
+    "Talk to the man in chains",
+    "Free Lupin, and tie Crane",
+    "Believe Professor Crane, and leave Lupin in chains"
+   ]
+  },
+  {
+   "id": "c3_lake",
+   "title": "Expecto",
+   "spoiler": false,
+   "tasks": [
+    "Get to the lake shore",
+    "Protect everybody on the shore. Your Patronus is the only thing that works"
+   ]
+  },
+  {
+   "id": "c3_truth",
+   "title": "What We Did",
+   "spoiler": true,
+   "tasks": [
+    "Speak to Lupin in the hospital wing, first floor",
+    "Talk to Lupin",
+    "Try to get rid of the mirror: fire, water, window (use)",
+    "Talk to Lupin again",
+    "Talk to Dumbledore"
+   ]
+  },
+  {
+   "id": "c3_shore",
+   "title": "Somebody Has To",
+   "spoiler": true,
+   "tasks": [
+    "Go to the far shore of the lake",
+    "Nobody else is coming. Cast your Patronus across the lake"
+   ]
+  },
+  {
+   "id": "c4_names",
+   "title": "We Did Not Put Them In",
+   "spoiler": false,
+   "tasks": [
+    "Go to the Great Hall for the choosing of the champions",
+    "Talk to Bram Ashdown",
+    "Answer Dumbledore"
+   ]
+  },
+  {
+   "id": "c4_flying",
+   "title": "Off the Ground",
+   "spoiler": false,
+   "tasks": [
+    "Train with Madam Hooch at the pitch",
+    "Bram wants something: talk to him",
+    "Race Bram through the rings. Finishing is enough"
+   ]
+  },
+  {
+   "id": "c4_dragon",
+   "title": "The Egg",
+   "spoiler": false,
+   "tasks": [
+    "Go to the arena",
+    "Take the golden egg from the dragon. Use the rocks as cover"
+   ]
+  },
+  {
+   "id": "c4_ball",
+   "title": "One Dance",
+   "spoiler": false,
+   "tasks": [
+    "Go to the winter ball in the Great Hall",
+    "Tell Professor McGonagall whom you will dance with",
+    "Step on the light where it falls, in time with the music"
+   ]
+  },
+  {
+   "id": "c4_lake",
+   "title": "An Hour Underwater",
+   "spoiler": false,
+   "tasks": [
+    "Take the egg to the boathouse below the castle",
+    "Talk to Ottilie",
+    "Open the egg under water, in the dark basin",
+    "Eat the gillyweed, dive, and cut both hostages free",
+    "Back to the boathouse",
+    "Talk to Bram"
+   ]
+  },
+  {
+   "id": "c4_maze",
+   "title": "Every Hedge Moves",
+   "spoiler": false,
+   "tasks": [
+    "Go to the maze on the Quidditch pitch",
+    "Talk to Madam Hooch at the gate",
+    "Find the way to the middle. The hedges close behind you",
+    "Bram is in trouble: beat the skrewt back",
+    "Or run on to the cup",
+    "Touch the cup"
+   ]
+  },
+  {
+   "id": "c4_graveyard",
+   "title": "He Is Back",
+   "spoiler": true,
+   "tasks": [
+    "Look round",
+    "Survive. When the cup glows, run to it"
+   ]
+  },
+  {
+   "id": "c4_return",
+   "title": "Believed by One",
+   "spoiler": false,
+   "tasks": [
+    "Tell Dumbledore. The stair is behind the gargoyle, seventh floor",
+    "Up the turning stair to the headmaster's office",
+    "Tell Dumbledore what happened",
+    "Talk to Dumbledore again"
+   ]
+  },
+  {
+   "id": "c5_decree",
+   "title": "By Order",
+   "spoiler": false,
+   "tasks": [
+    "Read the decree on the Great Hall door",
+    "Read the decree (use)",
+    "Talk to Ottilie",
+    "Warn Flitwick in the Charms classroom ...",
+    "... or warn Hagrid at the castle gate. There is time for one",
+    "Return to the Great Hall door"
+   ]
+  },
+  {
+   "id": "c5_lesson",
+   "title": "Behind a Locked Door",
+   "spoiler": false,
+   "tasks": [
+    "Go to Transfiguration, ground floor. There is a cat on the desk"
+   ]
+  },
+  {
+   "id": "c5_room",
+   "title": "A Door That Was Not There",
+   "spoiler": false,
+   "tasks": [
+    "Go to the blank wall, seventh floor",
+    "Walk past the blank wall three times, from end to end"
+   ]
+  },
+  {
+   "id": "c5_recruit",
+   "title": "Four of Us Is an Army",
+   "spoiler": false,
+   "tasks": []
+  },
+  {
+   "id": "c5_club",
+   "title": "Lesson Plan",
+   "spoiler": false,
+   "tasks": [
+    "One of you needs any subject at Adept: take a lesson or an exam",
+    "Go to the hidden room, seventh floor",
+    "Teach the club: talk to Caspian on the duelling strip"
+   ]
+  },
+  {
+   "id": "c5_vision",
+   "title": "Someone Else's Eyes",
+   "spoiler": false,
+   "tasks": [
+    "Talk to Ottilie",
+    "Go to the dungeon corridor",
+    "Get Lupin out: beat the Death Eaters",
+    "Talk to Lupin"
+   ]
+  },
+  {
+   "id": "c5_tournament",
+   "title": "En Garde",
+   "spoiler": false,
+   "tasks": [
+    "Go to the hidden room, seventh floor",
+    "Talk to Luna, who keeps the score",
+    "Win five touches against Caspian and Imogen. Step aside when they raise the wand"
+   ]
+  },
+  {
+   "id": "c5_breach",
+   "title": "Ninety Seconds",
+   "spoiler": true,
+   "tasks": [
+    "Hurry to the hidden room, seventh floor",
+    "Get ready. They are coming through the wall",
+    "Hold the room until everybody is out"
+   ]
+  },
+  {
+   "id": "c5_tower",
+   "title": "The Longest Stair",
+   "spoiler": true,
+   "tasks": [
+    "The dark mark is over the Astronomy Tower. Climb",
+    "First landing: clear the way",
+    "Second landing: protect Dumbledore",
+    "Third landing: two of the best",
+    "Up to the top of the tower",
+    "Go down to the lawn below the tower",
+    "Raise your wand towards the green light: Lumos"
+   ]
+  },
+  {
+   "id": "c6_bequest",
+   "title": "What He Left",
+   "spoiler": false,
+   "tasks": [
+    "Go up to the headmaster's office: behind the gargoyle, seventh floor",
+    "Disarm Caspian: Expelliarmus",
+    "Go up to the headmaster's office",
+    "Look at what he left you",
+    "Wake the portrait behind the desk"
+   ]
+  },
+  {
+   "id": "c6_doe",
+   "title": "Whose Is She",
+   "spoiler": true,
+   "tasks": [
+    "Go to the edge of the forest after dark",
+    "Follow the silver doe. Put out your light",
+    "Break the ice on the still pool: Incendio or Diffindo",
+    "Dive, and take the Sword"
+   ]
+  },
+  {
+   "id": "c6_relics",
+   "title": "Three Bad Heirlooms",
+   "spoiler": false,
+   "tasks": []
+  },
+  {
+   "id": "c6_memory",
+   "title": "The Boy with the Glass",
+   "spoiler": false,
+   "tasks": [
+    "Go to the pensieve in the headmaster's office",
+    "Pour the silver memory into the pensieve",
+    "Three things in this memory are false. Find them"
+   ]
+  },
+  {
+   "id": "c6_nagini",
+   "title": "Not Ottilie",
+   "spoiler": true,
+   "tasks": [
+    "Someone is calling from the Shrieking Shack",
+    "Defeat Nagini. Listen to the walls, and use light",
+    "Talk to the real Ottilie"
+   ]
+  },
+  {
+   "id": "c6_mirror",
+   "title": "The Seventh Piece",
+   "spoiler": true,
+   "tasks": [
+    "Go to the courtyard",
+    "Every window shows him. Look",
+    "Bring the two halves together in the middle of the courtyard",
+    "Talk to Ottilie"
+   ]
+  },
+  {
+   "id": "c7_bell",
+   "title": "All Who Came",
+   "spoiler": false,
+   "tasks": [
+    "Answer the bell: go to the Great Hall",
+    "Talk to Professor McGonagall",
+    "Wake the castle: cast Sonorus at the courtyard bell"
+   ]
+  },
+  {
+   "id": "c7_prepare",
+   "title": "Every Lesson Counts",
+   "spoiler": false,
+   "tasks": [
+    "Go to the courtyard",
+    "Choose three of the nine defences in the cloister",
+    "Ring the courtyard bell when you are ready"
+   ]
+  },
+  {
+   "id": "c7_gates",
+   "title": "Not One Step",
+   "spoiler": false,
+   "tasks": []
+  },
+  {
+   "id": "c7_truce",
+   "title": "What He Did Not Say",
+   "spoiler": true,
+   "tasks": [
+    "Somebody left a light in the boathouse below the castle",
+    "Talk to Snape",
+    "Pour the silver thread into the dark water"
+   ]
+  },
+  {
+   "id": "c7_goodbye",
+   "title": "Nobody Asks",
+   "spoiler": true,
+   "tasks": [
+    "Slip out of the Great Hall. You may stop on the way",
+    "Ottilie stands at the gate"
+   ]
+  },
+  {
+   "id": "c7_forest",
+   "title": "The Quiet Walk",
+   "spoiler": true,
+   "tasks": [
+    "Walk to the edge of the forest",
+    "Hold the Snitch",
+    "Walk. They walk with you",
+    "Step into the clearing",
+    "Give the glass one of your pictures. Choose alone"
+   ]
+  },
+  {
+   "id": "c7_station",
+   "title": "Between Trains",
+   "spoiler": true,
+   "tasks": [
+    "Sit down with the boy on the bench",
+    "Talk to the boy: the empty frame is in your hand",
+    "Somebody waits at the way out"
+   ]
+  },
+  {
+   "id": "c7_final",
+   "title": "Only a Man",
+   "spoiler": false,
+   "tasks": [
+    "Finish it, in the courtyard",
+    "Defeat Voldemort. He is only a man now, and his wand hesitates"
+   ]
+  },
+  {
+   "id": "c7_dawn",
+   "title": "Morning",
+   "spoiler": false,
+   "tasks": [
+    "Go in to breakfast",
+    "Talk to the people you fought for",
+    "An empty chair with a badge on it. Carry it to the memorial in the cloister",
+    "There is room for one more name on the stone"
+   ]
+  },
+  {
+   "id": "c8_after",
+   "title": "And Then",
+   "spoiler": false,
+   "tasks": []
+  }
+ ],
+ "side_quests": [
+  {
+   "id": "restless_portrait",
+   "opens_after": null,
+   "giver": "prop:osric",
+   "giver_name": "Sir Osric Penhale",
+   "tasks": [
+    "Carry Sir Osric to a better wall"
+   ],
+   "rewards": [
+    "spell:obliviate",
+    "knuts*986"
+   ]
+  },
+  {
+   "id": "sleepwalker",
+   "opens_after": null,
+   "giver": "imogen",
+   "giver_name": "Imogen Vale",
+   "tasks": [
+    "Clear the sleepwalker's way: the door, the bucket, the cat (any spell, or your hand)",
+    "Walk with him to the Ravenclaw door. Do not touch him",
+    "Talk to Imogen",
+    "Talk to Professor Flitwick"
+   ],
+   "rewards": [
+    "knuts*1479"
+   ]
+  },
+  {
+   "id": "light_fingers",
+   "opens_after": null,
+   "giver": "flume",
+   "giver_name": "Ambrosius Flume",
+   "tasks": [
+    "Stop the three nifflers in Hogsmeade (any spell)",
+    "Look into the sack behind the shop",
+    "Talk to Flume"
+   ],
+   "rewards": [
+    "spell:glacius",
+    "knuts*1479"
+   ]
+  },
+  {
+   "id": "second_witness",
+   "opens_after": null,
+   "giver": "grey_lady",
+   "giver_name": "The Grey Lady",
+   "tasks": [
+    "Watch the two ghosts in the trophy corridor",
+    "Tell Sir Cadmus who drew first"
+   ],
+   "rewards": [
+    "knuts*986"
+   ]
+  },
+  {
+   "id": "stubborn_broom",
+   "opens_after": null,
+   "giver": "hooch",
+   "giver_name": "Madam Hooch",
+   "tasks": [
+    "Fly the old broom through the rings",
+    "Let the broom have its way: out over the lake"
+   ],
+   "rewards": [
+    "knuts*1479"
+   ]
+  },
+  {
+   "id": "midnight_menu",
+   "opens_after": null,
+   "giver": "tansy",
+   "giver_name": "Tansy",
+   "tasks": [
+    "Collect five dishes from the feast (use)",
+    "Back to the kitchens. Do not let Filch see the plates",
+    "Talk to Tansy's guest",
+    "Talk to Tansy's guest"
+   ],
+   "rewards": [
+    "item:hogwarts_saga:pumpkin_juice*4"
+   ]
+  },
+  {
+   "id": "shy_letters",
+   "opens_after": null,
+   "giver": "wendeline",
+   "giver_name": "Wendeline",
+   "tasks": [
+    "Help Wendeline with the first letter",
+    "Help Wendeline with the second letter",
+    "Bring the letters to the Three Broomsticks"
+   ],
+   "rewards": [
+    "knuts*1479"
+   ]
+  },
+  {
+   "id": "missing_star",
+   "opens_after": null,
+   "giver": "orivane",
+   "giver_name": "Orivane",
+   "tasks": [
+    "Climb the Astronomy Tower",
+    "Find the three stars round the gap: look at each for a moment",
+    "The star is in the lake: find the light on the water",
+    "Tell Orivane"
+   ],
+   "rewards": [
+    "knuts*1479"
+   ]
+  },
+  {
+   "id": "boggart_cupboard",
+   "opens_after": null,
+   "giver": "pim",
+   "giver_name": "Pim",
+   "tasks": [
+    "Open the wardrobe in the Defence classroom",
+    "Laugh at it: any spell, and mean it"
+   ],
+   "rewards": [
+    "spell:riddikulus",
+    "knuts*986"
+   ]
+  },
+  {
+   "id": "cleaning_day",
+   "opens_after": null,
+   "giver": "filch",
+   "giver_name": "Argus Filch",
+   "tasks": [
+    "Clean the third floor: point your wand at the dirt (any spell)",
+    "Talk to Filch in the trophy room"
+   ],
+   "rewards": [
+    "spell:scourgify",
+    "knuts*986"
+   ]
+  },
+  {
+   "id": "hidden_page",
+   "opens_after": null,
+   "giver": "prop:page_dungeon",
+   "giver_name": "A page in tiny handwriting",
+   "tasks": [
+    "Try the three scribbled spells on the practice dummies",
+    "Snape wants a word with you",
+    "Turn the page over (use)"
+   ],
+   "rewards": [
+    "spell:levicorpus"
+   ]
+  },
+  {
+   "id": "sprouts_bouquet",
+   "opens_after": null,
+   "giver": "sprout",
+   "giver_name": "Professor Sprout",
+   "tasks": [
+    "Wake the three flowers in the order in which they hum",
+    "Take the bouquet to Professor McGonagall's classroom",
+    "Give Professor McGonagall the flowers"
+   ],
+   "rewards": [
+    "spell:orchideous",
+    "knuts*986"
+   ]
+  },
+  {
+   "id": "wolfsbane",
+   "opens_after": null,
+   "giver": "lupin",
+   "giver_name": "Remus Lupin",
+   "tasks": [
+    "Potions dungeon: brew the Wolfsbane, in the order in which the bottles bubble",
+    "Bring it to the Shrieking Shack, before the moon is up",
+    "Sit down at the door"
+   ],
+   "rewards": [
+    "spell:incarcerous",
+    "knuts*1479"
+   ]
+  },
+  {
+   "id": "bram_apology",
+   "opens_after": null,
+   "giver": "bram",
+   "giver_name": "Bram Ashdown",
+   "tasks": [
+    "Help Bram practise: talk to him",
+    "He cannot talk standing still: spar with him to three touches",
+    "Talk to Bram again"
+   ],
+   "rewards": [
+    "spell:bombarda",
+    "knuts*1479"
+   ]
+  },
+  {
+   "id": "pixie_outbreak",
+   "opens_after": null,
+   "giver": "luna",
+   "giver_name": "Luna Lovegood",
+   "tasks": [
+    "Freeze the pixies in the air (any spell)",
+    "Look at what they were all flying against"
+   ],
+   "rewards": [
+    "spell:immobulus",
+    "knuts*986"
+   ]
+  }
+ ],
+ "people": [
+  {
+   "id": "ottilie",
+   "name": "Ottilie Finch",
+   "size": 0.9,
+   "where": [
+    {
+     "from": "c1_charms",
+     "to": "c2_flight",
+     "marker": "npc.ottilie.library"
+    },
+    {
+     "from": "c3_match",
+     "to": "c8_after",
+     "marker": "npc.ottilie.library"
+    }
+   ]
+  },
+  {
+   "id": "caspian",
+   "name": "Caspian Rook",
+   "size": 0.93,
+   "where": [
+    {
+     "from": "c1_charms",
+     "to": "c5_tower",
+     "marker": "npc.caspian.1"
+    },
+    {
+     "from": "c7_dawn",
+     "to": "c8_after",
+     "marker": "npc.caspian.1"
+    }
+   ]
+  },
+  {
+   "id": "bram",
+   "name": "Bram Ashdown",
+   "size": 0.98,
+   "where": [
+    {
+     "from": "c1_letter",
+     "to": "c8_after",
+     "marker": "quidditch.centre#1"
+    }
+   ]
+  },
+  {
+   "id": "imogen",
+   "name": "Imogen Vale",
+   "size": 0.96,
+   "where": [
+    {
+     "from": "c1_letter",
+     "to": "c7_gates",
+     "marker": "npc.imogen.1"
+    }
+   ]
+  },
+  {
+   "id": "luna",
+   "name": "Luna Lovegood",
+   "size": 0.89,
+   "where": [
+    {
+     "from": "c1_letter",
+     "to": "c8_after",
+     "marker": "npc.luna.1"
+    }
+   ]
+  },
+  {
+   "id": "neville",
+   "name": "Neville Longbottom",
+   "size": 0.92,
+   "where": [
+    {
+     "from": "c1_letter",
+     "to": "c8_after",
+     "marker": "lesson.herbology.start"
+    }
+   ]
+  },
+  {
+   "id": "fred",
+   "name": "Fred Weasley",
+   "size": 1.01,
+   "where": [
+    {
+     "from": "c1_letter",
+     "to": "c8_after",
+     "marker": "npc.fred.1"
+    }
+   ]
+  },
+  {
+   "id": "george",
+   "name": "George Weasley",
+   "size": 1.01,
+   "where": [
+    {
+     "from": "c1_letter",
+     "to": "c8_after",
+     "marker": "npc.george.1"
+    }
+   ]
+  },
+  {
+   "id": "lee",
+   "name": "Lee Jordan",
+   "size": 0.97,
+   "where": [
+    {
+     "from": "c1_letter",
+     "to": "c8_after",
+     "marker": "npc.lee.1"
+    }
+   ]
+  },
+  {
+   "id": "toby",
+   "name": "Toby Ashdown",
+   "size": 0.81,
+   "where": [
+    {
+     "from": "c4_maze",
+     "to": "c8_after",
+     "marker": "npc.villager.inn"
+    }
+   ]
+  },
+  {
+   "id": "crane",
+   "name": "Professor Crane",
+   "size": 1.14,
+   "where": [
+    {
+     "from": "c1_letter",
+     "to": "c3_lake",
+     "marker": "npc.crane.1"
+    }
+   ]
+  },
+  {
+   "id": "lupin",
+   "name": "Remus Lupin",
+   "size": 1.04,
+   "where": [
+    {
+     "from": "c4_names",
+     "to": "c8_after",
+     "marker": "npc.crane.1"
+    }
+   ]
+  },
+  {
+   "id": "snape",
+   "name": "Severus Snape",
+   "size": 1.1,
+   "where": [
+    {
+     "from": "c1_letter",
+     "to": "c5_tower",
+     "marker": "npc.snape.1"
+    }
+   ]
+  },
+  {
+   "id": "mcgonagall",
+   "name": "Professor McGonagall",
+   "size": 1.05,
+   "where": [
+    {
+     "from": "c1_letter",
+     "to": "c8_after",
+     "marker": "npc.mcgonagall.1"
+    }
+   ]
+  },
+  {
+   "id": "flitwick",
+   "name": "Professor Flitwick",
+   "size": 0.6,
+   "where": [
+    {
+     "from": "c1_letter",
+     "to": "c8_after",
+     "marker": "npc.flitwick.1"
+    }
+   ]
+  },
+  {
+   "id": "sprout",
+   "name": "Professor Sprout",
+   "size": 0.87,
+   "where": [
+    {
+     "from": "c1_letter",
+     "to": "c8_after",
+     "marker": "npc.sprout.1"
+    }
+   ]
+  },
+  {
+   "id": "hooch",
+   "name": "Madam Hooch",
+   "size": 1.01,
+   "where": [
+    {
+     "from": "c1_letter",
+     "to": "c8_after",
+     "marker": "npc.hooch.1"
+    }
+   ]
+  },
+  {
+   "id": "sinistra",
+   "name": "Professor Sinistra",
+   "size": 1.03,
+   "where": [
+    {
+     "from": "c1_letter",
+     "to": "c8_after",
+     "marker": "npc.sinistra.1"
+    }
+   ]
+  },
+  {
+   "id": "hagrid",
+   "name": "Hagrid",
+   "size": 1.42,
+   "where": [
+    {
+     "from": "c1_letter",
+     "to": "c8_after",
+     "marker": "npc.hagrid.1"
+    }
+   ]
+  },
+  {
+   "id": "dumbledore",
+   "name": "Albus Dumbledore",
+   "size": 1.18,
+   "where": [
+    {
+     "from": "c1_letter",
+     "to": "c5_tower",
+     "marker": "npc.dumbledore.1"
+    }
+   ]
+  },
+  {
+   "id": "umbridge",
+   "name": "Dolores Umbridge",
+   "size": 0.81,
+   "where": [
+    {
+     "from": "c5_decree",
+     "to": "c5_tournament",
+     "marker": "npc.umbridge.1"
+    }
+   ]
+  },
+  {
+   "id": "filch",
+   "name": "Argus Filch",
+   "size": 0.97,
+   "where": [
+    {
+     "from": "c1_letter",
+     "to": "c8_after",
+     "marker": "npc.filch.1"
+    }
+   ]
+  },
+  {
+   "id": "pomfrey",
+   "name": "Madam Pomfrey",
+   "size": 0.95,
+   "where": [
+    {
+     "from": "c1_letter",
+     "to": "c8_after",
+     "marker": "npc.pomfrey.1"
+    }
+   ]
+  },
+  {
+   "id": "ollivander",
+   "name": "Mr Ollivander",
+   "size": 0.94,
+   "where": [
+    {
+     "from": "c1_letter",
+     "to": "c1_wand",
+     "marker": "npc.ollivander.1"
+    },
+    {
+     "from": "c1_station",
+     "to": "c8_after",
+     "marker": "hogsmeade.ollivander"
+    }
+   ]
+  },
+  {
+   "id": "rosmerta",
+   "name": "Madam Rosmerta",
+   "size": 1.0,
+   "where": [
+    {
+     "from": "c1_letter",
+     "to": "c8_after",
+     "marker": "npc.rosmerta.1"
+    }
+   ]
+  },
+  {
+   "id": "flume",
+   "name": "Ambrosius Flume",
+   "size": 0.93,
+   "where": [
+    {
+     "from": "c1_letter",
+     "to": "c8_after",
+     "marker": "npc.flume.1"
+    }
+   ]
+  },
+  {
+   "id": "wendeline",
+   "name": "Wendeline",
+   "size": 0.97,
+   "where": [
+    {
+     "from": "c1_letter",
+     "to": "c8_after",
+     "marker": "npc.wendeline.1"
+    }
+   ]
+  },
+  {
+   "id": "gladrags",
+   "name": "Mr Gladrags",
+   "size": 1.04,
+   "where": [
+    {
+     "from": "c1_letter",
+     "to": "c8_after",
+     "marker": "npc.gladrags.1"
+    }
+   ]
+  },
+  {
+   "id": "aberforth",
+   "name": "Aberforth",
+   "size": 1.08,
+   "where": [
+    {
+     "from": "c1_letter",
+     "to": "c8_after",
+     "marker": "npc.aberforth.1"
+    }
+   ]
+  },
+  {
+   "id": "stationmaster",
+   "name": "Stationmaster",
+   "size": 0.97,
+   "where": [
+    {
+     "from": "c1_letter",
+     "to": "c8_after",
+     "marker": "npc.stationmaster.1"
+    }
+   ]
+  },
+  {
+   "id": "trolley",
+   "name": "Trolley witch",
+   "size": 0.88,
+   "where": []
+  },
+  {
+   "id": "clerk",
+   "name": "Night clerk",
+   "size": 0.58,
+   "where": [
+    {
+     "from": "c6_relics",
+     "to": "c6_relics",
+     "marker": "hogsmeade.gringotts"
+    }
+   ]
+  },
+  {
+   "id": "tansy",
+   "name": "Tansy",
+   "size": 0.52,
+   "where": [
+    {
+     "from": "c1_letter",
+     "to": "c8_after",
+     "marker": "npc.house_elf.1"
+    }
+   ]
+  },
+  {
+   "id": "villager_a",
+   "name": "Old Marten",
+   "size": 0.92,
+   "where": [
+    {
+     "from": "c1_letter",
+     "to": "c8_after",
+     "marker": "npc.villager.street#0"
+    }
+   ]
+  },
+  {
+   "id": "villager_b",
+   "name": "Hester Pell",
+   "size": 0.97,
+   "where": [
+    {
+     "from": "c1_letter",
+     "to": "c8_after",
+     "marker": "npc.villager.street#1"
+    }
+   ]
+  },
+  {
+   "id": "villager_c",
+   "name": "Gwil the baker",
+   "size": 0.96,
+   "where": [
+    {
+     "from": "c1_letter",
+     "to": "c8_after",
+     "marker": "npc.villager.street#2"
+    }
+   ]
+  },
+  {
+   "id": "villager_d",
+   "name": "Mrs Quill",
+   "size": 0.91,
+   "where": [
+    {
+     "from": "c1_letter",
+     "to": "c8_after",
+     "marker": "npc.villager.street#3"
+    }
+   ]
+  },
+  {
+   "id": "orivane",
+   "name": "Orivane",
+   "size": 1.33,
+   "where": [
+    {
+     "from": "c1_letter",
+     "to": "c8_after",
+     "marker": "npc.orivane.1"
+    }
+   ]
+  },
+  {
+   "id": "pim",
+   "name": "Pim",
+   "size": 0.87,
+   "where": [
+    {
+     "from": "c1_letter",
+     "to": "c8_after",
+     "marker": "lesson.defence.wardrobe#1"
+    }
+   ]
+  },
+  {
+   "id": "myrtle",
+   "name": "Moaning Myrtle",
+   "size": 0.87,
+   "where": [
+    {
+     "from": "c2_clues",
+     "to": "c8_after",
+     "marker": "story.clue_ghost"
+    }
+   ]
+  },
+  {
+   "id": "grey_lady",
+   "name": "The Grey Lady",
+   "size": 1.08,
+   "where": [
+    {
+     "from": "c1_letter",
+     "to": "c8_after",
+     "marker": "story.trophy_shield"
+    }
+   ]
+  },
+  {
+   "id": "cadmus",
+   "name": "Sir Cadmus",
+   "size": 1.05,
+   "where": [
+    {
+     "from": "c1_letter",
+     "to": "c8_after",
+     "marker": "story.trophy_shield#1"
+    }
+   ]
+  },
+  {
+   "id": "ghost_dumbledore",
+   "name": "Albus Dumbledore",
+   "size": 1.18,
+   "where": []
+  },
+  {
+   "id": "ghost_snape",
+   "name": "Severus Snape",
+   "size": 1.1,
+   "where": []
+  },
+  {
+   "id": "ghost_imogen",
+   "name": "Imogen Vale",
+   "size": 0.96,
+   "where": []
+  },
+  {
+   "id": "voldemort",
+   "name": "Voldemort",
+   "size": 1.22,
+   "where": []
+  },
+  {
+   "id": "lucan",
+   "name": "Lucan Rook",
+   "size": 1.08,
+   "where": []
+  },
+  {
+   "id": "eater",
+   "name": "Death Eater",
+   "size": 1.05,
+   "where": []
+  },
+  {
+   "id": "duellist",
+   "name": "Silver Mask",
+   "size": 1.12,
+   "where": []
+  },
+  {
+   "id": "shade",
+   "name": "Shade",
+   "size": 1.08,
+   "where": []
+  },
+  {
+   "id": "boy",
+   "name": "A boy of eleven",
+   "size": 0.87,
+   "where": []
+  },
+  {
+   "id": "young_thale",
+   "name": "Corvin",
+   "size": 0.87,
+   "where": []
+  },
+  {
+   "id": "friend_thale",
+   "name": "Corvin",
+   "size": 0.87,
+   "where": []
+  },
+  {
+   "id": "echo_a",
+   "name": "A small figure",
+   "size": 0.84,
+   "where": []
+  },
+  {
+   "id": "echo_b",
+   "name": "A small figure",
+   "size": 0.84,
+   "where": []
+  },
+  {
+   "id": "reflection",
+   "name": "Your reflection",
+   "size": 0.99,
+   "where": []
+  },
+  {
+   "id": "rival_a",
+   "name": "Rook's Chaser",
+   "size": 1.01,
+   "where": []
+  },
+  {
+   "id": "rival_b",
+   "name": "Rook's Beater",
+   "size": 0.97,
+   "where": []
+  },
+  {
+   "id": "sleeper",
+   "name": "A sleeping prefect",
+   "size": 0.95,
+   "where": []
+  },
+  {
+   "id": "firstyear",
+   "name": "A new first-year",
+   "size": 0.8,
+   "where": []
+  },
+  {
+   "id": "hat",
+   "name": "The Sorting Hat",
+   "size": 0.5,
+   "where": [
+    {
+     "from": "c1_letter",
+     "to": "c8_after",
+     "marker": "story.hat"
+    }
+   ]
+  },
+  {
+   "id": "doe",
+   "name": "The silver doe",
+   "size": 0.99,
+   "where": []
+  },
+  {
+   "id": "niffler",
+   "name": "A niffler",
+   "size": 0.29,
+   "where": []
+  },
+  {
+   "id": "student_1",
+   "name": "Student",
+   "size": 0.9,
+   "where": []
+  },
+  {
+   "id": "student_2",
+   "name": "Student",
+   "size": 0.99,
+   "where": []
+  },
+  {
+   "id": "student_3",
+   "name": "Student",
+   "size": 0.89,
+   "where": []
+  },
+  {
+   "id": "student_4",
+   "name": "Student",
+   "size": 0.83,
+   "where": []
+  },
+  {
+   "id": "student_5",
+   "name": "Student",
+   "size": 0.94,
+   "where": []
+  },
+  {
+   "id": "student_6",
+   "name": "Student",
+   "size": 1.02,
+   "where": []
+  },
+  {
+   "id": "student_7",
+   "name": "Student",
+   "size": 0.89,
+   "where": []
+  },
+  {
+   "id": "student_8",
+   "name": "Student",
+   "size": 0.93,
+   "where": []
+  },
+  {
+   "id": "student_9",
+   "name": "Student",
+   "size": 0.92,
+   "where": []
+  },
+  {
+   "id": "student_10",
+   "name": "Student",
+   "size": 0.93,
+   "where": []
+  },
+  {
+   "id": "student_11",
+   "name": "Student",
+   "size": 0.87,
+   "where": []
+  },
+  {
+   "id": "student_12",
+   "name": "Student",
+   "size": 0.84,
+   "where": []
+  }
+ ],
+ "items": [
+  {
+   "id": "hogwarts_saga:mirror_shard",
+   "name": "Half of a Cracked Mirror",
+   "text": "Hold it to see where your friend is. Use it to look in."
+  },
+  {
+   "id": "hogwarts_saga:mirror_frame",
+   "name": "Empty Mirror Frame",
+   "text": "Empty. It can hang on a wall."
+  },
+  {
+   "id": "hogwarts_saga:golden_egg",
+   "name": "Golden Egg",
+   "text": "Screams in air. Sings under water."
+  },
+  {
+   "id": "hogwarts_saga:da_coin",
+   "name": "Club Coin",
+   "text": "Use it to call your friend."
+  },
+  {
+   "id": "hogwarts_saga:duelling_medal",
+   "name": "Duelling Medal",
+   "text": "There were enough for everybody. Use it to pin it on."
+  },
+  {
+   "id": "hogwarts_saga:order_medal",
+   "name": "Order Medal",
+   "text": "Use it to pin it on, or to take it off."
+  },
+  {
+   "id": "hogwarts_saga:time_turner",
+   "name": "Time-Turner",
+   "text": "Once wound, ninety seconds."
+  },
+  {
+   "id": "hogwarts_saga:goblet_slip",
+   "name": "Burnt Signature",
+   "text": "\"I will come.\" Your own handwriting."
+  },
+  {
+   "id": "hogwarts_saga:mandrake_restorative",
+   "name": "Mandrake Restorative",
+   "text": "For Ottilie."
+  },
+  {
+   "id": "hogwarts_saga:sealed_snitch",
+   "name": "Sealed Snitch",
+   "text": "It will not open. It is warm."
+  },
+  {
+   "id": "hogwarts_saga:resurrection_stone",
+   "name": "The Stone",
+   "text": "Hold it, once a day."
+  }
+ ],
+ "counts": {
+  "scenes": 664,
+  "side_quests": 15
+ }
+}

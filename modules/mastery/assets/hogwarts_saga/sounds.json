@@ -1,0 +1,369 @@
+{
+ "mastery.applause": {
+  "subtitle": "subtitles.hogwarts_saga.mastery.applause",
+  "sounds": [
+   "hogwarts_saga:mastery/applause"
+  ]
+ },
+ "mastery.bark": {
+  "subtitle": "subtitles.hogwarts_saga.mastery.bark",
+  "sounds": [
+   "hogwarts_saga:mastery/bark1",
+   "hogwarts_saga:mastery/bark2",
+   "hogwarts_saga:mastery/bark3"
+  ]
+ },
+ "mastery.beast_alert": {
+  "subtitle": "subtitles.hogwarts_saga.mastery.beast_alert",
+  "sounds": [
+   {
+    "name": "hogwarts_saga:mastery/beast_alert1",
+    "volume": 0.8
+   },
+   {
+    "name": "hogwarts_saga:mastery/beast_alert2",
+    "volume": 0.8
+   },
+   {
+    "name": "hogwarts_saga:mastery/beast_alert3",
+    "volume": 0.8
+   }
+  ]
+ },
+ "mastery.bell": {
+  "subtitle": "subtitles.hogwarts_saga.mastery.bell",
+  "sounds": [
+   {
+    "name": "hogwarts_saga:mastery/bell",
+    "volume": 0.75
+   }
+  ]
+ },
+ "mastery.bludger": {
+  "subtitle": "subtitles.hogwarts_saga.mastery.bludger",
+  "sounds": [
+   "hogwarts_saga:mastery/bludger1",
+   "hogwarts_saga:mastery/bludger2",
+   "hogwarts_saga:mastery/bludger3"
+  ]
+ },
+ "mastery.bubble": {
+  "subtitle": "subtitles.hogwarts_saga.mastery.bubble",
+  "sounds": [
+   "hogwarts_saga:mastery/bubble1",
+   "hogwarts_saga:mastery/bubble2",
+   "hogwarts_saga:mastery/bubble3"
+  ]
+ },
+ "mastery.clash": {
+  "subtitle": "subtitles.hogwarts_saga.mastery.clash",
+  "sounds": [
+   "hogwarts_saga:mastery/clash1",
+   "hogwarts_saga:mastery/clash2",
+   "hogwarts_saga:mastery/clash3"
+  ]
+ },
+ "mastery.cloth": {
+  "subtitle": "subtitles.hogwarts_saga.mastery.cloth",
+  "sounds": [
+   "hogwarts_saga:mastery/cloth1",
+   "hogwarts_saga:mastery/cloth2",
+   "hogwarts_saga:mastery/cloth3"
+  ]
+ },
+ "mastery.coin": {
+  "subtitle": "subtitles.hogwarts_saga.mastery.coin",
+  "sounds": [
+   {
+    "name": "hogwarts_saga:mastery/coin1",
+    "volume": 0.6
+   },
+   {
+    "name": "hogwarts_saga:mastery/coin2",
+    "volume": 0.6
+   },
+   {
+    "name": "hogwarts_saga:mastery/coin3",
+    "volume": 0.6
+   }
+  ]
+ },
+ "mastery.dial": {
+  "subtitle": "subtitles.hogwarts_saga.mastery.dial",
+  "sounds": [
+   "hogwarts_saga:mastery/dial1",
+   "hogwarts_saga:mastery/dial2",
+   "hogwarts_saga:mastery/dial3"
+  ]
+ },
+ "mastery.eat": {
+  "subtitle": "subtitles.hogwarts_saga.mastery.eat",
+  "sounds": [
+   "hogwarts_saga:mastery/eat1",
+   "hogwarts_saga:mastery/eat2",
+   "hogwarts_saga:mastery/eat3"
+  ]
+ },
+ "mastery.fire": {
+  "subtitle": "subtitles.hogwarts_saga.mastery.fire",
+  "sounds": [
+   {
+    "name": "hogwarts_saga:mastery/fire1",
+    "volume": 0.8
+   },
+   {
+    "name": "hogwarts_saga:mastery/fire2",
+    "volume": 0.8
+   },
+   {
+    "name": "hogwarts_saga:mastery/fire3",
+    "volume": 0.8
+   }
+  ]
+ },
+ "mastery.good": {
+  "subtitle": "subtitles.hogwarts_saga.mastery.good",
+  "sounds": [
+   "hogwarts_saga:mastery/good1",
+   "hogwarts_saga:mastery/good2",
+   "hogwarts_saga:mastery/good3"
+  ]
+ },
+ "mastery.knock": {
+  "subtitle": "subtitles.hogwarts_saga.mastery.knock",
+  "sounds": [
+   "hogwarts_saga:mastery/knock1",
+   "hogwarts_saga:mastery/knock2",
+   "hogwarts_saga:mastery/knock3"
+  ]
+ },
+ "mastery.lash": {
+  "subtitle": "subtitles.hogwarts_saga.mastery.lash",
+  "sounds": [
+   "hogwarts_saga:mastery/lash1",
+   "hogwarts_saga:mastery/lash2",
+   "hogwarts_saga:mastery/lash3"
+  ]
+ },
+ "mastery.mandrake_cry": {
+  "subtitle": "subtitles.hogwarts_saga.mastery.mandrake_cry",
+  "sounds": [
+   {
+    "name": "hogwarts_saga:mastery/mandrake_cry",
+    "volume": 0.8
+   }
+  ]
+ },
+ "mastery.mandrake_pull": {
+  "subtitle": "subtitles.hogwarts_saga.mastery.mandrake_pull",
+  "sounds": [
+   "hogwarts_saga:mastery/mandrake_pull1",
+   "hogwarts_saga:mastery/mandrake_pull2",
+   "hogwarts_saga:mastery/mandrake_pull3"
+  ]
+ },
+ "mastery.miss": {
+  "subtitle": "subtitles.hogwarts_saga.mastery.miss",
+  "sounds": [
+   "hogwarts_saga:mastery/miss1",
+   "hogwarts_saga:mastery/miss2",
+   "hogwarts_saga:mastery/miss3"
+  ]
+ },
+ "mastery.note": {
+  "subtitle": "subtitles.hogwarts_saga.mastery.note",
+  "sounds": [
+   {
+    "name": "hogwarts_saga:mastery/note",
+    "volume": 0.8
+   }
+  ]
+ },
+ "mastery.pick": {
+  "subtitle": "subtitles.hogwarts_saga.mastery.pick",
+  "sounds": [
+   "hogwarts_saga:mastery/pick1",
+   "hogwarts_saga:mastery/pick2",
+   "hogwarts_saga:mastery/pick3"
+  ]
+ },
+ "mastery.pulse": {
+  "subtitle": "subtitles.hogwarts_saga.mastery.pulse",
+  "sounds": [
+   "hogwarts_saga:mastery/pulse"
+  ]
+ },
+ "mastery.rank_up": {
+  "subtitle": "subtitles.hogwarts_saga.mastery.rank_up",
+  "sounds": [
+   "hogwarts_saga:mastery/rank_up"
+  ]
+ },
+ "mastery.ring": {
+  "subtitle": "subtitles.hogwarts_saga.mastery.ring",
+  "sounds": [
+   {
+    "name": "hogwarts_saga:mastery/ring1",
+    "volume": 0.75
+   },
+   {
+    "name": "hogwarts_saga:mastery/ring2",
+    "volume": 0.75
+   },
+   {
+    "name": "hogwarts_saga:mastery/ring3",
+    "volume": 0.75
+   }
+  ]
+ },
+ "mastery.room_turn": {
+  "subtitle": "subtitles.hogwarts_saga.mastery.room_turn",
+  "sounds": [
+   "hogwarts_saga:mastery/room_turn"
+  ]
+ },
+ "mastery.round": {
+  "subtitle": "subtitles.hogwarts_saga.mastery.round",
+  "sounds": [
+   "hogwarts_saga:mastery/round"
+  ]
+ },
+ "mastery.splash": {
+  "subtitle": "subtitles.hogwarts_saga.mastery.splash",
+  "sounds": [
+   "hogwarts_saga:mastery/splash1",
+   "hogwarts_saga:mastery/splash2",
+   "hogwarts_saga:mastery/splash3"
+  ]
+ },
+ "mastery.tell_guard": {
+  "subtitle": "subtitles.hogwarts_saga.mastery.tell_guard",
+  "sounds": [
+   "hogwarts_saga:mastery/tell_guard1",
+   "hogwarts_saga:mastery/tell_guard2",
+   "hogwarts_saga:mastery/tell_guard3"
+  ]
+ },
+ "mastery.tell_open": {
+  "subtitle": "subtitles.hogwarts_saga.mastery.tell_open",
+  "sounds": [
+   {
+    "name": "hogwarts_saga:mastery/tell_open1",
+    "volume": 0.7
+   },
+   {
+    "name": "hogwarts_saga:mastery/tell_open2",
+    "volume": 0.7
+   },
+   {
+    "name": "hogwarts_saga:mastery/tell_open3",
+    "volume": 0.7
+   }
+  ]
+ },
+ "mastery.tell_step": {
+  "subtitle": "subtitles.hogwarts_saga.mastery.tell_step",
+  "sounds": [
+   "hogwarts_saga:mastery/tell_step1",
+   "hogwarts_saga:mastery/tell_step2",
+   "hogwarts_saga:mastery/tell_step3"
+  ]
+ },
+ "mastery.tell_ward": {
+  "subtitle": "subtitles.hogwarts_saga.mastery.tell_ward",
+  "sounds": [
+   {
+    "name": "hogwarts_saga:mastery/tell_ward1",
+    "volume": 0.7
+   },
+   {
+    "name": "hogwarts_saga:mastery/tell_ward2",
+    "volume": 0.7
+   },
+   {
+    "name": "hogwarts_saga:mastery/tell_ward3",
+    "volume": 0.7
+   }
+  ]
+ },
+ "mastery.touch": {
+  "subtitle": "subtitles.hogwarts_saga.mastery.touch",
+  "sounds": [
+   {
+    "name": "hogwarts_saga:mastery/touch1",
+    "volume": 0.6
+   },
+   {
+    "name": "hogwarts_saga:mastery/touch2",
+    "volume": 0.6
+   },
+   {
+    "name": "hogwarts_saga:mastery/touch3",
+    "volume": 0.6
+   }
+  ]
+ },
+ "mastery.turn": {
+  "subtitle": "subtitles.hogwarts_saga.mastery.turn",
+  "sounds": [
+   "hogwarts_saga:mastery/turn1",
+   "hogwarts_saga:mastery/turn2",
+   "hogwarts_saga:mastery/turn3"
+  ]
+ },
+ "mastery.vine_creak": {
+  "subtitle": "subtitles.hogwarts_saga.mastery.vine_creak",
+  "sounds": [
+   "hogwarts_saga:mastery/vine_creak1",
+   "hogwarts_saga:mastery/vine_creak2",
+   "hogwarts_saga:mastery/vine_creak3"
+  ]
+ },
+ "mastery.vine_listen": {
+  "subtitle": "subtitles.hogwarts_saga.mastery.vine_listen",
+  "sounds": [
+   {
+    "name": "hogwarts_saga:mastery/vine_listen1",
+    "volume": 0.7
+   },
+   {
+    "name": "hogwarts_saga:mastery/vine_listen2",
+    "volume": 0.7
+   },
+   {
+    "name": "hogwarts_saga:mastery/vine_listen3",
+    "volume": 0.7
+   }
+  ]
+ },
+ "mastery.vine_sleep": {
+  "subtitle": "subtitles.hogwarts_saga.mastery.vine_sleep",
+  "sounds": [
+   "hogwarts_saga:mastery/vine_sleep1",
+   "hogwarts_saga:mastery/vine_sleep2",
+   "hogwarts_saga:mastery/vine_sleep3"
+  ]
+ },
+ "mastery.whoosh": {
+  "subtitle": "subtitles.hogwarts_saga.mastery.whoosh",
+  "sounds": [
+   "hogwarts_saga:mastery/whoosh1",
+   "hogwarts_saga:mastery/whoosh2",
+   "hogwarts_saga:mastery/whoosh3"
+  ]
+ },
+ "mastery.wind": {
+  "subtitle": "subtitles.hogwarts_saga.mastery.wind",
+  "sounds": [
+   "hogwarts_saga:mastery/wind"
+  ]
+ },
+ "mastery.wings": {
+  "subtitle": "subtitles.hogwarts_saga.mastery.wings",
+  "sounds": [
+   "hogwarts_saga:mastery/wings1",
+   "hogwarts_saga:mastery/wings2",
+   "hogwarts_saga:mastery/wings3"
+  ]
+ }
+}

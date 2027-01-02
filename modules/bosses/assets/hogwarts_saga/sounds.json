@@ -1,0 +1,338 @@
+{
+ "bosses.hit": {
+  "subtitle": "subtitles.hogwarts_saga.bosses.hit",
+  "sounds": [
+   "hogwarts_saga:bosses/hit_0",
+   "hogwarts_saga:bosses/hit_1",
+   "hogwarts_saga:bosses/hit_2"
+  ]
+ },
+ "bosses.down": {
+  "subtitle": "subtitles.hogwarts_saga.bosses.down",
+  "sounds": [
+   "hogwarts_saga:bosses/down"
+  ]
+ },
+ "bosses.curse": {
+  "subtitle": "subtitles.hogwarts_saga.bosses.curse",
+  "sounds": [
+   "hogwarts_saga:bosses/curse_0",
+   "hogwarts_saga:bosses/curse_1",
+   "hogwarts_saga:bosses/curse_2"
+  ]
+ },
+ "bosses.slam": {
+  "subtitle": "subtitles.hogwarts_saga.bosses.slam",
+  "sounds": [
+   {
+    "name": "hogwarts_saga:bosses/slam_0",
+    "attenuation_distance": 32
+   },
+   {
+    "name": "hogwarts_saga:bosses/slam_1",
+    "attenuation_distance": 32
+   }
+  ]
+ },
+ "bosses.whoosh": {
+  "subtitle": "subtitles.hogwarts_saga.bosses.whoosh",
+  "sounds": [
+   "hogwarts_saga:bosses/whoosh_0",
+   "hogwarts_saga:bosses/whoosh_1"
+  ]
+ },
+ "bosses.crash": {
+  "subtitle": "subtitles.hogwarts_saga.bosses.crash",
+  "sounds": [
+   {
+    "name": "hogwarts_saga:bosses/crash_0",
+    "attenuation_distance": 32
+   },
+   {
+    "name": "hogwarts_saga:bosses/crash_1",
+    "attenuation_distance": 32
+   }
+  ]
+ },
+ "bosses.chain": {
+  "subtitle": "subtitles.hogwarts_saga.bosses.chain",
+  "sounds": [
+   "hogwarts_saga:bosses/chain_0",
+   "hogwarts_saga:bosses/chain_1"
+  ]
+ },
+ "bosses.stone": {
+  "subtitle": "subtitles.hogwarts_saga.bosses.stone",
+  "sounds": [
+   "hogwarts_saga:bosses/stone_0",
+   "hogwarts_saga:bosses/stone_1"
+  ]
+ },
+ "bosses.wall": {
+  "subtitle": "subtitles.hogwarts_saga.bosses.wall",
+  "sounds": [
+   "hogwarts_saga:bosses/wall_0",
+   "hogwarts_saga:bosses/wall_1"
+  ]
+ },
+ "bosses.troll_roar": {
+  "subtitle": "subtitles.hogwarts_saga.bosses.troll_roar",
+  "sounds": [
+   {
+    "name": "hogwarts_saga:bosses/troll_roar_0",
+    "attenuation_distance": 40
+   },
+   {
+    "name": "hogwarts_saga:bosses/troll_roar_1",
+    "attenuation_distance": 40
+   }
+  ]
+ },
+ "bosses.troll_grunt": {
+  "subtitle": "subtitles.hogwarts_saga.bosses.troll_grunt",
+  "sounds": [
+   "hogwarts_saga:bosses/troll_grunt_0",
+   "hogwarts_saga:bosses/troll_grunt_1",
+   "hogwarts_saga:bosses/troll_grunt_2"
+  ]
+ },
+ "bosses.hiss": {
+  "subtitle": "subtitles.hogwarts_saga.bosses.hiss",
+  "sounds": [
+   "hogwarts_saga:bosses/hiss_0",
+   "hogwarts_saga:bosses/hiss_1",
+   "hogwarts_saga:bosses/hiss_2"
+  ]
+ },
+ "bosses.snake_roar": {
+  "subtitle": "subtitles.hogwarts_saga.bosses.snake_roar",
+  "sounds": [
+   {
+    "name": "hogwarts_saga:bosses/snake_roar_0",
+    "attenuation_distance": 40
+   },
+   {
+    "name": "hogwarts_saga:bosses/snake_roar_1",
+    "attenuation_distance": 40
+   }
+  ]
+ },
+ "bosses.spit": {
+  "subtitle": "subtitles.hogwarts_saga.bosses.spit",
+  "sounds": [
+   "hogwarts_saga:bosses/spit_0",
+   "hogwarts_saga:bosses/spit_1"
+  ]
+ },
+ "bosses.bubbles": {
+  "subtitle": "subtitles.hogwarts_saga.bosses.bubbles",
+  "sounds": [
+   "hogwarts_saga:bosses/bubbles_0",
+   "hogwarts_saga:bosses/bubbles_1"
+  ]
+ },
+ "bosses.phoenix": {
+  "subtitle": "subtitles.hogwarts_saga.bosses.phoenix",
+  "sounds": [
+   {
+    "name": "hogwarts_saga:bosses/phoenix",
+    "attenuation_distance": 48
+   }
+  ]
+ },
+ "bosses.rattle": {
+  "subtitle": "subtitles.hogwarts_saga.bosses.rattle",
+  "sounds": [
+   "hogwarts_saga:bosses/rattle_0",
+   "hogwarts_saga:bosses/rattle_1"
+  ]
+ },
+ "bosses.gasp": {
+  "subtitle": "subtitles.hogwarts_saga.bosses.gasp",
+  "sounds": [
+   "hogwarts_saga:bosses/gasp_0",
+   "hogwarts_saga:bosses/gasp_1"
+  ]
+ },
+ "bosses.silver": {
+  "subtitle": "subtitles.hogwarts_saga.bosses.silver",
+  "sounds": [
+   "hogwarts_saga:bosses/silver"
+  ]
+ },
+ "bosses.dragon_roar": {
+  "subtitle": "subtitles.hogwarts_saga.bosses.dragon_roar",
+  "sounds": [
+   {
+    "name": "hogwarts_saga:bosses/dragon_roar_0",
+    "attenuation_distance": 64
+   },
+   {
+    "name": "hogwarts_saga:bosses/dragon_roar_1",
+    "attenuation_distance": 64
+   }
+  ]
+ },
+ "bosses.inhale": {
+  "subtitle": "subtitles.hogwarts_saga.bosses.inhale",
+  "sounds": [
+   {
+    "name": "hogwarts_saga:bosses/inhale",
+    "attenuation_distance": 24
+   }
+  ]
+ },
+ "bosses.fire": {
+  "subtitle": "subtitles.hogwarts_saga.bosses.fire",
+  "sounds": [
+   {
+    "name": "hogwarts_saga:bosses/fire_0",
+    "attenuation_distance": 32
+   },
+   {
+    "name": "hogwarts_saga:bosses/fire_1",
+    "attenuation_distance": 32
+   }
+  ]
+ },
+ "bosses.wing": {
+  "subtitle": "subtitles.hogwarts_saga.bosses.wing",
+  "sounds": [
+   {
+    "name": "hogwarts_saga:bosses/wing",
+    "attenuation_distance": 32
+   }
+  ]
+ },
+ "bosses.cold_laugh": {
+  "subtitle": "subtitles.hogwarts_saga.bosses.cold_laugh",
+  "sounds": [
+   {
+    "name": "hogwarts_saga:bosses/cold_laugh",
+    "attenuation_distance": 40
+   }
+  ]
+ },
+ "bosses.avada": {
+  "subtitle": "subtitles.hogwarts_saga.bosses.avada",
+  "sounds": [
+   {
+    "name": "hogwarts_saga:bosses/avada",
+    "attenuation_distance": 64
+   }
+  ]
+ },
+ "bosses.shield": {
+  "subtitle": "subtitles.hogwarts_saga.bosses.shield",
+  "sounds": [
+   {
+    "name": "hogwarts_saga:bosses/shield",
+    "attenuation_distance": 24
+   }
+  ]
+ },
+ "bosses.beam": {
+  "subtitle": "subtitles.hogwarts_saga.bosses.beam",
+  "sounds": [
+   {
+    "name": "hogwarts_saga:bosses/beam",
+    "attenuation_distance": 40
+   }
+  ]
+ },
+ "bosses.heart": {
+  "subtitle": "subtitles.hogwarts_saga.bosses.heart",
+  "sounds": [
+   "hogwarts_saga:bosses/heart"
+  ]
+ },
+ "bosses.wind": {
+  "subtitle": "subtitles.hogwarts_saga.bosses.wind",
+  "sounds": [
+   {
+    "name": "hogwarts_saga:bosses/wind",
+    "attenuation_distance": 32
+   }
+  ]
+ },
+ "bosses.music.troll": {
+  "sounds": [
+   {
+    "name": "hogwarts_saga:bosses/music_troll",
+    "volume": 0.62,
+    "stream": true
+   }
+  ],
+  "subtitle": "subtitles.hogwarts_saga.bosses.music.troll"
+ },
+ "bosses.music.basilisk": {
+  "sounds": [
+   {
+    "name": "hogwarts_saga:bosses/music_basilisk",
+    "volume": 0.62,
+    "stream": true
+   }
+  ],
+  "subtitle": "subtitles.hogwarts_saga.bosses.music.basilisk"
+ },
+ "bosses.music.dementors": {
+  "sounds": [
+   {
+    "name": "hogwarts_saga:bosses/music_dementors",
+    "volume": 0.62,
+    "stream": true
+   }
+  ],
+  "subtitle": "subtitles.hogwarts_saga.bosses.music.dementors"
+ },
+ "bosses.music.dragon": {
+  "sounds": [
+   {
+    "name": "hogwarts_saga:bosses/music_dragon",
+    "volume": 0.62,
+    "stream": true
+   }
+  ],
+  "subtitle": "subtitles.hogwarts_saga.bosses.music.dragon"
+ },
+ "bosses.music.voldemort_return": {
+  "sounds": [
+   {
+    "name": "hogwarts_saga:bosses/music_voldemort_return",
+    "volume": 0.62,
+    "stream": true
+   }
+  ],
+  "subtitle": "subtitles.hogwarts_saga.bosses.music.voldemort_return"
+ },
+ "bosses.music.nagini": {
+  "sounds": [
+   {
+    "name": "hogwarts_saga:bosses/music_nagini",
+    "volume": 0.62,
+    "stream": true
+   }
+  ],
+  "subtitle": "subtitles.hogwarts_saga.bosses.music.nagini"
+ },
+ "bosses.music.voldemort_final": {
+  "sounds": [
+   {
+    "name": "hogwarts_saga:bosses/music_voldemort_final",
+    "volume": 0.62,
+    "stream": true
+   }
+  ],
+  "subtitle": "subtitles.hogwarts_saga.bosses.music.voldemort_final"
+ },
+ "bosses.music.wind": {
+  "sounds": [
+   {
+    "name": "hogwarts_saga:bosses/music_wind",
+    "volume": 0.9,
+    "stream": true
+   }
+  ],
+  "subtitle": "subtitles.hogwarts_saga.bosses.music.wind"
+ }
+}

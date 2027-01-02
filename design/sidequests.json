@@ -1,0 +1,137 @@
+[
+ {
+  "id": "restless_portrait",
+  "giver": "portrait of Sir Osric Penhale",
+  "place": "third-floor gallery",
+  "opens": "-",
+  "what": "Carry a complaining portrait to three better walls (carry)",
+  "surprise": "it only wanted to hang opposite its old rival",
+  "reward": "spell:obliviate, 2 G; the two bicker whenever you pass"
+ },
+ {
+  "id": "sleepwalker",
+  "giver": "Head Girl Imogen Vale",
+  "place": "Ravenclaw stair",
+  "opens": "-",
+  "what": "Guide a sleepwalking prefect to bed: open doors, clear steps, never touch (escort)",
+  "surprise": "he is carrying Filch's keys",
+  "reward": "3 G; Filch greets you with suspicion"
+ },
+ {
+  "id": "light_fingers",
+  "giver": "Ambrosius Flume",
+  "place": "Honeydukes",
+  "opens": "-",
+  "what": "Three nifflers rob the shop: catch them (chase)",
+  "surprise": "the loot was stolen before the nifflers came",
+  "reward": "choice: repay Flume or the owner; 3 G, spell:glacius from a grateful Flitwick if honest"
+ },
+ {
+  "id": "second_witness",
+  "giver": "the Grey Lady and Sir Cadmus",
+  "place": "third floor",
+  "opens": "-",
+  "what": "Witness a ghost duel: watch and say who drew first (observe)",
+  "surprise": "both lie",
+  "reward": "2 G; the duel ends for good; in c6 the Grey Lady tells where the diadem lies"
+ },
+ {
+  "id": "stubborn_broom",
+  "giver": "Madam Hooch",
+  "place": "pitch",
+  "opens": "-",
+  "what": "Ride a broom that refuses its owner; do what it wants for a lap (fly)",
+  "surprise": "it wants to see the sea; the lake will do",
+  "reward": "3 G; the broom bows to you"
+ },
+ {
+  "id": "midnight_menu",
+  "giver": "house-elf Tansy",
+  "place": "kitchens",
+  "opens": "-",
+  "what": "Gather five dishes during a feast unseen (stealth)",
+  "surprise": "the secret guest is Snape",
+  "reward": "pumpkin_juice*4; free food for ever"
+ },
+ {
+  "id": "shy_letters",
+  "giver": "post clerk Wendeline",
+  "place": "owl post",
+  "opens": "-",
+  "what": "Swapped letters of two shy villagers (read and choose)",
+  "surprise": "your choice of words decides how they meet",
+  "reward": "3 G; they sit together in the Three Broomsticks"
+ },
+ {
+  "id": "missing_star",
+  "giver": "centaur Orivane",
+  "place": "centaur circle",
+  "opens": "-",
+  "what": "One star is missing from his chart: find it from the tower (observe)",
+  "surprise": "it is not in the sky but in the lake",
+  "reward": "3 G; he gives a true prophecy"
+ },
+ {
+  "id": "boggart_cupboard",
+  "giver": "caretaker's assistant Pim",
+  "place": "staff room",
+  "opens": "-",
+  "what": "Something in the staff-room wardrobe (riddle, cast)",
+  "surprise": "it fears you",
+  "reward": "spell:riddikulus, 2 G"
+ },
+ {
+  "id": "cleaning_day",
+  "giver": "Argus Filch",
+  "place": "trophy room",
+  "opens": "-",
+  "what": "Clean what the nifflers and you left (tidy race)",
+  "surprise": "Filch hums",
+  "reward": "spell:scourgify, 2 G"
+ },
+ {
+  "id": "hidden_page",
+  "giver": "a page in handwriting",
+  "place": "dungeon",
+  "opens": "-",
+  "what": "Test three scribbled spells safely (experiment)",
+  "surprise": "Snape asks for the page back and knows what you tried",
+  "reward": "spell:levicorpus; spell:sectumsempra only if you keep the page"
+ },
+ {
+  "id": "sprouts_bouquet",
+  "giver": "Professor Sprout",
+  "place": "greenhouse",
+  "opens": "-",
+  "what": "Grow three flowers whose colours are a message (grow)",
+  "surprise": "the message is for McGonagall",
+  "reward": "spell:orchideous, 2 G"
+ },
+ {
+  "id": "wolfsbane",
+  "giver": "Madam Pomfrey, later Remus Lupin",
+  "place": "shack or hospital",
+  "opens": "-",
+  "what": "Brew and bring a potion before the moon scene (brew, race)",
+  "surprise": "he asks you to stay and talk through the door",
+  "reward": "spell:incarcerous, 3 G; Lupin's c7 line"
+ },
+ {
+  "id": "bram_apology",
+  "giver": "Bram Ashdown",
+  "place": "pitch",
+  "opens": "-",
+  "what": "Help him practise the one thing he cannot do (teach)",
+  "surprise": "it is saying sorry",
+  "reward": "spell:bombarda, 3 G; Bram fights beside you in c7"
+ },
+ {
+  "id": "pixie_outbreak",
+  "giver": "Luna Lovegood",
+  "place": "Defence classroom",
+  "opens": "-",
+  "what": "Twenty pixies are out: freeze them in the air, put them back in the cage (chase)",
+  "surprise": "they only wanted the window open",
+  "reward": "spell:immobulus, 2 G; one pixie stays on the lamp"
+ }
+]

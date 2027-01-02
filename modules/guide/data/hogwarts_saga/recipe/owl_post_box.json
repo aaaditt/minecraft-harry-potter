@@ -1,0 +1,25 @@
+{
+ "fabric:load_conditions": [
+  {
+   "condition": "fabric:registry_contains",
+   "registry": "minecraft:item",
+   "values": [
+    "hogwarts_saga:owl_post_box"
+   ]
+  }
+ ],
+ "type": "minecraft:crafting_shaped",
+ "key": {
+  "F": "minecraft:feather",
+  "P": "#minecraft:planks",
+  "C": "minecraft:chest"
+ },
+ "pattern": [
+  " F ",
+  "PCP",
+  "PPP"
+ ],
+ "result": {
+  "id": "hogwarts_saga:owl_post_box"
+ }
+}

@@ -1,0 +1,342 @@
+task.side_restless_portrait.carry = Carry Sir Osric to a better wall
+label.osric = Sir Osric Penhale
+[side.restless_portrait.ask]
+osric/stern: You there, with the arms! This wall is an insult. Damp from the left, first-years from the right.
+osric/neutral: Take me somewhere better. I shall tell you when to stop.
+? Take him off the hook
+? Later, Sir Osric
+[side.restless_portrait.wall1]
+osric/stern: A draught! Do you want me to crack? On, on.
+[side.restless_portrait.wall2]
+osric/neutral: Hm. The light is kind. But the neighbour snores. On.
+[side.restless_portrait.wall3]
+osric/warm: Here. Stop. HERE.
+[side.restless_portrait.rival]
+cadmus/stern: Penhale! You old mop! Two hundred years I have not had to look at you!
+osric/warm: Cadmus. You have got fat. ... Leave us, children. We have a great deal to insult.
+
+task.side_sleepwalker.doors = Clear the sleepwalker's way: the door, the bucket, the cat (any spell, or your hand)
+task.side_sleepwalker.walk = Walk with him to the Ravenclaw door. Do not touch him
+task.side_sleepwalker.keys_imogen = Talk to Imogen
+task.side_sleepwalker.keys_flitwick = Talk to Professor Flitwick
+label.sleep_door = A door that was not here yesterday
+label.sleep_bucket = A bucket, right in his way
+label.sleep_cat = A cat that wants to help
+[side.sleepwalker.ask]
+imogen/neutral: One of my prefects walks in his sleep. If one wakes him he screams, and then everybody screams.
+imogen/neutral: Get him to bed. Doors open, the way clear, hands off. I would owe you one.
+? We will do it
+? Not tonight
+[side.sleepwalker.sleep_door]
+narrator/neutral: The door swings open. He walks through it, smiling, and says "thank you, mother".
+[side.sleepwalker.sleep_bucket]
+narrator/neutral: The bucket slides aside. His foot comes down exactly where it was.
+[side.sleepwalker.sleep_cat]
+narrator/neutral: The cat is offended, and leaves with her tail up.
+[side.sleepwalker.keys]
+imogen/neutral: Asleep. Good. ... What is that in his hand? Those are Filch's keys. All of them.
+imogen/warm: I have seen nothing. You have seen nothing. He has certainly seen nothing.
+[side.sleepwalker.ask_other]
+flitwick/neutral: One of the prefects walks in his sleep. Miss Vale used to see him home. She never said a word about it, so we found out when she could not.
+flitwick/warm: Would you? Doors open, the way clear, hands off. She wrote it all down, you see.
+? We will do it
+? Not tonight
+[side.sleepwalker.keys_late]
+flitwick/neutral: Asleep. Good. ... Oh dear. Those are Filch's keys. All of them.
+flitwick/warm: Miss Vale's last note says: "I have seen nothing." An excellent prefect. I shall do as she did.
+[side.sleepwalker.end]
+filch/stern: My keys were on the WRONG HOOK this morning. I am looking at you. I do not know why yet.
+
+task.side_light_fingers.chase = Stop the three nifflers in Hogsmeade (any spell)
+task.side_light_fingers.loot = Look into the sack behind the shop
+task.side_light_fingers.flume = Talk to Flume
+label.niffler1 = A niffler with a full pocket
+label.niffler2 = A niffler with a full pocket
+label.niffler3 = A niffler with a full pocket
+label.side_light_fingers.loot = A sack
+[side.light_fingers.ask]
+flume/afraid: Three of them! Black, round, with pockets! They have had the till, the spoons and my watch!
+flume/neutral: Catch them, and gently. They only do it because it is shiny.
+? We will catch them
+? We are only here for sweets
+[side.light_fingers.niffler1]
+narrator/neutral: It hands you a spoon, very slowly, as if you were the thief.
+[side.light_fingers.niffler2]
+narrator/neutral: Out of its pocket come nine buttons, a watch, and a second niffler, quite small.
+[side.light_fingers.niffler3]
+narrator/neutral: This one has a ring. It is not from a sweet shop.
+[side.light_fingers.loot]
+narrator/neutral: Candlesticks, a crest, a child's silver cup. None of this is Flume's. It was in his cellar before the nifflers came.
+? Ask whose it was, and see that they get it back
+? Give it all to Flume and say nothing
+[side.light_fingers.owner]
+flume/afraid: Ah. That. I bought it cheap and did not ask. One never asks, does one? ... Give me the list. I will send it all back.
+flitwick/warm: I heard about that cup. It was my cousin's. Come and see me, I will show you something cold.
+? Good
+[side.light_fingers.flume]
+flume/warm: All of it! You are angels! And you did not ask any questions. I like that in a customer.
+? You are welcome
+
+task.side_second_witness.watch = Watch the two ghosts in the trophy corridor
+task.side_second_witness.judge = Tell Sir Cadmus who drew first
+[side.second_witness.ask]
+grey_lady/neutral: Every night for three hundred years he has said that I drew first. I am tired of it.
+grey_lady/cold: You have eyes. We shall do it once more. Tell us what you see, and then it is over.
+? We will watch
+? That sounds private
+[side.second_witness.again]
+cadmus/stern: Once more! I was distracted! Watch HER hand!
+[side.second_witness.judge]
+cadmus/stern: Well? Speak up! Who drew first?
+? She did
+? You did
+? Both of you. At the same moment. And you both know it
+[side.second_witness.one]
+grey_lady/neutral: That is not true. But somebody has said it aloud at last, and it sounds so small.
+cadmus/neutral: ... It does, rather. Good night, madam.
+[side.second_witness.both]
+cadmus/afraid: Ah.
+grey_lady/warm: Yes. I have always known that. I believe I only liked the company.
+
+task.side_stubborn_broom.lap = Fly the old broom through the rings
+task.side_stubborn_broom.sea = Let the broom have its way: out over the lake
+[side.stubborn_broom.ask]
+hooch/neutral: This one throws everybody. Good twigs, bad temper. I was going to turn it into a real broom.
+hooch/warm: One lap. See what it wants. A broom that pulls always wants something.
+? We will try
+? We like our teeth
+[side.stubborn_broom.wish]
+narrator/neutral: At every turn it pulls the same way: down to the water, and out.
+[side.stubborn_broom.bow]
+narrator/neutral: Low over the lake it goes quite still. It was made for a fisherman, says the handle. It wanted to see the sea.
+hooch/warm: The lake will do, will it? Well. Look at that. It is bowing.
+
+task.side_midnight_menu.dishes = Collect five dishes from the feast (use)
+task.side_midnight_menu.sneak = Back to the kitchens. Do not let Filch see the plates
+task.side_midnight_menu.guest_snape = Talk to Tansy's guest
+task.side_midnight_menu.guest_firstyear = Talk to Tansy's guest
+label.dish1 = Roast, two slices
+label.dish2 = Potatoes
+label.dish3 = Something green
+label.dish4 = Treacle tart
+label.dish5 = Very strong tea
+[side.midnight_menu.ask]
+tansy/afraid: Tansy has a guest, and the guest never comes to the feast. He says he is not hungry. He is always not hungry.
+tansy/neutral: Five things from the tables, please, and nobody must see. He would be so cross.
+? Which five?
+? Another night
+[side.midnight_menu.caught]
+filch/stern: Plates! In a corridor! There will be CRUMBS! Back with you!
+[hint.side_midnight_menu.sneak]
+tansy/neutral: Mister Filch looks where he walks, miss, mister. So walk where he has been.
+[side.midnight_menu.guest]
+snape/cold: No.
+snape/cold: You were never here. The tart was never here. And the potatoes want salt.
+snape/neutral: ... Shut the door. There is a draught.
+[side.midnight_menu.guest_late]
+firstyear/afraid: I was not hungry. Really. ... It is just very loud up there, and everybody knows somebody.
+firstyear/neutral: Tansy says another one used to sit on this chair, for years, and never said thank you. She says he always came back, though.
+firstyear/warm: Thank you. For the tart, I mean. And for looking where you walk.
+[side.midnight_menu.end]
+tansy/warm: He ate ALL of it! There is always something for you here. For ever, says Tansy.
+
+task.side_shy_letters.first = Help Wendeline with the first letter
+task.side_shy_letters.second = Help Wendeline with the second letter
+task.side_shy_letters.bring = Bring the letters to the Three Broomsticks
+[side.shy_letters.ask]
+wendeline/afraid: I have mixed up two letters. Both to the wrong house. And they are THAT kind of letter.
+wendeline/neutral: The rain got in. There are gaps now. Would you ... fill them? You look as if you had feelings.
+? Show us
+? We do not write that kind of letter
+[side.shy_letters.first]
+wendeline/neutral: "Dear neighbour, every morning I see you sweep the snow, and I think ..." And then it is all blot.
+? "... that you do it beautifully."
+? "... that I would like to hold the other broom."
+? "... that you missed a bit. Do not stop on my account."
+[side.shy_letters.second]
+wendeline/neutral: "Dear neighbour, I have swept that step for two years. There is hardly any snow on it. The truth is ..."
+? "... I hoped you were looking."
+? "... I bought a second broom last spring."
+? "... I miss a bit on purpose."
+[side.shy_letters.meet]
+narrator/neutral: Two people come through the door, read, look up, and turn the colour of the curtains. It will take a while.
+[side.shy_letters.meet_same]
+narrator/neutral: Two people come through the door, read, and laugh at the same moment. They have not stopped since.
+[side.shy_letters.end]
+wendeline/warm: They share a table now. And they send each other letters. Next door! I deliver them by hand.
+
+task.side_missing_star.tower = Climb the Astronomy Tower
+task.side_missing_star.stars = Find the three stars round the gap: look at each for a moment
+task.side_missing_star.lake = The star is in the lake: find the light on the water
+task.side_missing_star.back = Tell Orivane
+label.side_missing_star.lake = A light in the water
+[side.missing_star.ask]
+orivane/neutral: Forty-one, my mother taught me. For nine nights I count forty. A sky does not lose things.
+orivane/neutral: You have a tower, and I have hooves. Look for me.
+? We will look
+? Perhaps it is behind a cloud
+[side.missing_star.star1]
+narrator/neutral: The first one burns where the chart has it.
+[side.missing_star.star2]
+narrator/neutral: The second as well.
+[side.missing_star.star3]
+narrator/neutral: The third as well. Between them nothing. But far below, in the black lake, there are four.
+[side.missing_star.lake]
+narrator/neutral: It does not float and it does not sink. When you reach for it, it is a reflection, of something that is not up there.
+narrator/neutral: Then the water closes, and the light is behind you, in the sky, where it belongs.
+[side.missing_star.prophecy]
+orivane/neutral: So it had gone to look at itself. That happens before great changes.
+orivane/neutral: I owe you a true word. What you were given, you will give back, and it will save you. Do not ask me what.
+
+task.side_boggart_cupboard.riddle = Open the wardrobe in the Defence classroom
+task.side_boggart_cupboard.laugh = Laugh at it: any spell, and mean it
+label.side_boggart_cupboard.riddle = It rattles
+label.boggart = Something with your face
+[side.boggart_cupboard.ask]
+pim/afraid: Something is in the wardrobe. I put the bucket in front of it. It has eaten the bucket.
+pim/neutral: Mr Filch says it is my job. I think it is somebody else's job. Is it yours?
+? It is ours
+? Good luck, Pim
+[side.boggart_cupboard.riddle]
+narrator/neutral: A voice from inside: "I am whatever you like least. So tell me what makes you laugh, and I shall know how to dress."
+? Filch in a ball gown
+? A dragon with hiccups
+? Nothing. I am far too serious
+? Myself, this morning
+[side.boggart_cupboard.shape]
+narrator/neutral: The door creaks. Out steps nobody else but you, very pale. It looks at you, and it is shaking.
+[side.boggart_cupboard.afraid]
+narrator/neutral: It is not trying to frighten you. It is afraid of YOU. You laugh, and after a moment it laughs as well.
+pim/warm: The bucket is back! You even cleaned it!
+
+task.side_cleaning_day.clean = Clean the third floor: point your wand at the dirt (any spell)
+task.side_cleaning_day.hum = Talk to Filch in the trophy room
+label.dirt1 = Paw prints
+label.dirt2 = Feathers
+label.dirt3 = Something green
+label.dirt4 = Your own footprints
+label.dirt5 = Do not ask
+[side.cleaning_day.ask]
+filch/stern: Third floor. Niffler hair. Paw prints. And FOOTPRINTS, about your size.
+filch/neutral: You have wands. I have a mop and a knee. Well?
+? Fair enough
+? It was not us
+[side.cleaning_day.hum]
+narrator/neutral: Filch stands in the clean corridor, and he hums. When he sees you he stops at once.
+filch/neutral: You missed a spot. ... You did not. Go away.
+
+task.side_hidden_page.test = Try the three scribbled spells on the practice dummies
+task.side_hidden_page.snape_snape = Snape wants a word with you
+task.side_hidden_page.snape_page = Turn the page over (use)
+label.page_dungeon = A page in tiny handwriting
+label.test1 = Practice dummy
+label.test2 = Practice dummy
+label.test3 = Practice dummy
+[side.hidden_page.ask]
+narrator/neutral: Torn from an old schoolbook. Three spells in a tiny, furious hand. "Try on something that cannot complain."
+? Try them on the dummies
+? Put it back
+[side.hidden_page.test1]
+narrator/neutral: The dummy flies up by one ankle, and hangs there, looking surprised.
+[side.hidden_page.test2]
+narrator/neutral: The dummy's toenails would now be very long, if it had any.
+[side.hidden_page.test3]
+narrator/neutral: Three deep cuts, quite silent. Nobody laughs. Beside this one stands: "for enemies".
+[side.hidden_page.late]
+narrator/neutral: There is something on the back. The same hand, but older, and no longer furious.
+narrator/neutral: "If you can read this you have tried all three. The third was a mistake. It was always a mistake. I am past asking for it back."
+? Burn the page
+? Keep it
+[side.hidden_page.snape]
+snape/cold: That page. It belongs to a boy who had no friends and a great deal of ink. Give it back.
+snape/neutral: You tried all three. I can see it on your faces. The third one was a mistake. It was always a mistake.
+? Give it back
+? Say that you have lost it
+
+task.side_sprouts_bouquet.grow = Wake the three flowers in the order in which they hum
+task.side_sprouts_bouquet.bring = Take the bouquet to Professor McGonagall's classroom
+task.side_sprouts_bouquet.mcgonagall = Give Professor McGonagall the flowers
+[side.sprouts_bouquet.ask]
+sprout/warm: Colours are a language, did you know? Red, white, blue. Say it in the wrong order and it means "your roof leaks".
+sprout/neutral: I need three of them grown and carried to somebody. No, I will not tell you who. ... Transfiguration.
+? With pleasure
+? We are rather busy
+[hint.side_sprouts_bouquet.grow]
+sprout/neutral: Listen first! They hum in turn, and that is the order!
+[side.sprouts_bouquet.mcgonagall]
+mcgonagall/neutral: Red, white, blue. "Forty years, and you still take the last biscuit."
+mcgonagall/warm: Tell Pomona ... no. Tell her nothing. I shall bring the biscuits myself.
+
+task.side_wolfsbane.brew = Potions dungeon: brew the Wolfsbane, in the order in which the bottles bubble
+task.side_wolfsbane.race = Bring it to the Shrieking Shack, before the moon is up
+task.side_wolfsbane.door = Sit down at the door
+label.side_wolfsbane.door = A door with new locks
+[side.wolfsbane.ask]
+lupin/neutral: Tonight I must ask you for something, and I dislike asking. A potion. It does not cure. It lets me stay myself.
+lupin/neutral: The recipe is on the third cauldron. You bring it to the shack, and then you go home.
+? We will bring it
+? Ask Professor Snape
+[side.wolfsbane.ask_other]
+pomfrey/neutral: I have a patient who will not lie in my beds. No name. He is most polite about that, every month.
+pomfrey/neutral: The recipe is on the third cauldron. It goes to the old shack, before the moon is up. Put it down and go.
+? We will bring it
+? Can he not come here?
+[hint.side_wolfsbane.brew]
+narrator/neutral: The bottles bubble one after the other. That is the recipe.
+[side.wolfsbane.door]
+lupin/neutral: Thank you. Under the door, please. ... You may go now. Or, if you have nothing else to do, talk. About nothing.
+? Tell him about the worst lesson of the week
+? Ask him about the friends on the wallpaper
+? Say nothing, and stay
+[side.wolfsbane.door_other]
+patient/afraid: Who is there? ... Ah. She sent somebody. Under the door, please, and thank you. You had better go now.
+patient/neutral: Or, if you have nothing else to do, talk. About nothing. It is a long evening on this side.
+? Tell him about the worst lesson of the week
+? Ask him who scratched the wallpaper
+? Say nothing, and stay
+[side.wolfsbane.night_other]
+narrator/neutral: Something large lies down on the other side of the door. It sighs. It stays there, and so do you.
+patient/warm: Good morning. I had forgotten that nights have an end. I hope we meet again, with less door.
+[side.wolfsbane.night]
+narrator/neutral: Something large lies down on the other side of the door. It sighs. It stays there, and so do you.
+lupin/warm: Good morning. I had forgotten that nights have an end.
+
+task.side_bram_apology.one = Help Bram practise: talk to him
+task.side_bram_apology.throw = He cannot talk standing still: spar with him to three touches
+task.side_bram_apology.two = Talk to Bram again
+[side.bram_apology.ask]
+bram/neutral: There is one thing I cannot do. Do not laugh. I have practised in front of the mirror and everything.
+bram/neutral: Flying is easy. Dragons are easy. It is three words, and I cannot get them out.
+? Which three words?
+? You will manage
+[side.bram_apology.one]
+bram/neutral: Hooch lent me her own broom last year, and I crashed it and said it was the wind. So. "Madam Hooch, I ... the wind ..."
+? Leave out the wind
+? Look at her, not at your shoes
+? Start with her name and then just fall forward
+[side.bram_apology.two]
+bram/warm: That is better. My head is clear when somebody is trying to hit me. "Madam Hooch, I am so ... so ..."
+? Sorry
+? Say it to me first
+? She already knows, Bram
+[side.bram_apology.say]
+bram/afraid: Madam Hooch! It was not the wind! I am sorry!
+hooch/neutral: I know, Ashdown. I found the broom in the only bush for half a mile. I wondered when you would come.
+
+task.side_pixie_outbreak.catch = Freeze the pixies in the air (any spell)
+task.side_pixie_outbreak.window = Look at what they were all flying against
+label.side_pixie_outbreak.window = The window
+[side.pixie_outbreak.ask]
+luna/neutral: The pixies are out in the Defence classroom. Everybody is shouting at them. I do not think that is what they want.
+luna/warm: Could you ask them to hold still? You have a very convincing wand.
+? We will try
+? Pixies bite
+[side.pixie_outbreak.window]
+narrator/neutral: Twenty small handprints on the glass. They only wanted the window open. You open it, and nineteen of them leave.
+luna/warm: That one is staying. He likes the lamp. I shall call him Tuesday.
+
+# Somebody comes to a side quest that a friend has begun already
+[side.join]
+narrator/neutral: Somebody is at this already, and could do with another pair of hands.
+? Join in
+? Another time

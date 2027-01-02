@@ -1,0 +1,17 @@
+{
+ "subject": "charms",
+ "room": "lesson.charms.floor",
+ "face": "lesson.charms.board",
+ "radius": 16,
+ "lanes": 1,
+ "number": 3,
+ "exam": true,
+ "rounds": [
+  {
+   "game": "sort",
+   "things": 12,
+   "need": 9,
+   "time": 120
+  }
+ ]
+}

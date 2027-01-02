@@ -1,0 +1,27 @@
+{
+ "order": 14,
+ "icon": "minecraft:writable_book",
+ "title": {
+  "en": "Your journal"
+ },
+ "pages": [
+  {
+   "type": "text",
+   "title": {
+    "en": "What it keeps"
+   },
+   "text": {
+    "en": "Press J.\n\nStory: where you are and what has happened.\nPeople: who needs help.\nAlbum: the pictures in the mirror.\nCards: famous wizards from chocolate frogs.\nWords: everything that was said to you.\nNext: one open step for every branch of the story guide."
+   }
+  },
+  {
+   "type": "text",
+   "title": {
+    "en": "The story guide"
+   },
+   "text": {
+    "en": "Press L and choose the page with the letter. Each advancement says plainly what to do next. The middle line is the story; the branches are spells, brooms, creatures, potions, places and secrets."
+   }
+  }
+ ]
+}

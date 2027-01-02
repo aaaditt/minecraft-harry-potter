@@ -1,0 +1,27 @@
+{
+ "parent": "hogwarts_saga:houses/root",
+ "display": {
+  "icon": {
+   "id": "minecraft:gold_nugget"
+  },
+  "title": {
+   "translate": "advancement.hogwarts_saga.houses.first_100"
+  },
+  "description": {
+   "translate": "advancement.hogwarts_saga.houses.first_100.desc"
+  },
+  "frame": "task",
+  "show_toast": true,
+  "announce_to_chat": false
+ },
+ "criteria": {
+  "done": {
+   "trigger": "minecraft:impossible"
+  }
+ },
+ "requirements": [
+  [
+   "done"
+  ]
+ ]
+}

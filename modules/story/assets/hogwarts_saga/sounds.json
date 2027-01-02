@@ -1,0 +1,30 @@
+{
+ "story.waltz": {
+  "subtitle": "subtitles.hogwarts_saga.story.waltz",
+  "sounds": [
+   {
+    "name": "hogwarts_saga:story/waltz",
+    "stream": true,
+    "volume": 0.75
+   }
+  ]
+ },
+ "story.egg": {
+  "subtitle": "subtitles.hogwarts_saga.story.egg",
+  "sounds": [
+   "hogwarts_saga:story/egg"
+  ]
+ },
+ "story.egg_song": {
+  "subtitle": "subtitles.hogwarts_saga.story.egg_song",
+  "sounds": [
+   "hogwarts_saga:story/egg_song"
+  ]
+ },
+ "story.door_open": {
+  "subtitle": "subtitles.hogwarts_saga.story.door_open",
+  "sounds": [
+   "hogwarts_saga:story/door_open"
+  ]
+ }
+}

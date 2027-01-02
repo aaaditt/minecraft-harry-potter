@@ -1,0 +1,18 @@
+{
+ "subject": "potions",
+ "room": "anchor:potions",
+ "face": "south",
+ "radius": 15,
+ "lanes": 1,
+ "number": 4,
+ "exam": true,
+ "lives": 3,
+ "rounds": [
+  {
+   "game": "order",
+   "patients": 5,
+   "time": 200,
+   "far": 7.1
+  }
+ ]
+}

@@ -1,0 +1,1840 @@
+{
+ "module": "magic",
+ "items": [
+  {
+   "id": "amortentia",
+   "name": "Amortentia",
+   "tip": "Creatures follow you for a minute. It smells different to everybody",
+   "get": [
+    "cauldron"
+   ]
+  },
+  {
+   "id": "bouquet",
+   "name": "Bouquet",
+   "tip": "Use it on somebody. People remember flowers",
+   "get": [
+    "spell Orchideous"
+   ]
+  },
+  {
+   "id": "broom_kit",
+   "name": "Broom Servicing Kit",
+   "tip": "Use: your boost lasts 10% longer for 10 minutes",
+   "get": [
+    "Mirabel's Brooms, 1 G",
+    "crafting table",
+    "story, c4_dragon"
+   ]
+  },
+  {
+   "id": "broom_twigs",
+   "name": "Broom Twigs",
+   "tip": "Repairs a broom, and good for a kit",
+   "get": [
+    "Mirabel's Brooms, 3 S",
+    "crafting table"
+   ]
+  },
+  {
+   "id": "butterbeer",
+   "name": "Butterbeer",
+   "tip": "Warms you: a dementor drains you more slowly for a minute",
+   "get": [
+    "The Three Broomsticks, 3 S",
+    "story, c3_lights",
+    "story, c3_lake"
+   ]
+  },
+  {
+   "id": "chocolate_frog",
+   "name": "Chocolate Frog",
+   "tip": "Catch it before it jumps. Drives out a dementor's chill",
+   "get": [
+    "Honeydukes, 5 S",
+    "story, c1_station",
+    "story, c1_troll",
+    "story, c3_truth"
+   ]
+  },
+  {
+   "id": "decoy_detonator",
+   "name": "Decoy Detonator",
+   "tip": "Runs off and makes a noise, so that they look there",
+   "get": [
+    "Zonko's Joke Shop, 5 S"
+   ]
+  },
+  {
+   "id": "deluminator",
+   "name": "Deluminator",
+   "tip": "Takes the light of the lamps around you, and gives it back",
+   "get": [
+    "story, c6_bequest"
+   ]
+  },
+  {
+   "id": "dragonhide_coat",
+   "name": "Dragonhide Coat",
+   "tip": "Dragon fire, flames and spells hurt you 20% less",
+   "get": [
+    "crafting table"
+   ]
+  },
+  {
+   "id": "draught_of_peace",
+   "name": "Draught of Peace",
+   "tip": "Clears the chill and calms creatures around you",
+   "get": [
+    "cauldron"
+   ]
+  },
+  {
+   "id": "dress_robe",
+   "name": "Dress Robe",
+   "tip": "For the winter ball, and for no reason at all",
+   "get": [
+    "Gladrags Wizardwear, 1 G",
+    "story, c4_ball"
+   ]
+  },
+  {
+   "id": "dungbomb",
+   "name": "Dungbomb",
+   "tip": "Throw it. Then leave",
+   "get": [
+    "Zonko's Joke Shop, 2 S"
+   ]
+  },
+  {
+   "id": "enchanted_letter",
+   "name": "Letter",
+   "tip": "Use to write. Then give it to an owl",
+   "get": [
+    "Hogsmeade Owl Post, 1 S",
+    "crafting table"
+   ]
+  },
+  {
+   "id": "every_flavour_beans",
+   "name": "Every-Flavour Beans",
+   "tip": "Every flavour. They mean it",
+   "get": [
+    "Honeydukes, 2 S"
+   ]
+  },
+  {
+   "id": "extendable_ears",
+   "name": "Extendable Ears",
+   "tip": "Use: hear what is said behind a wall, and see who stands there",
+   "get": [
+    "Zonko's Joke Shop, 5 S"
+   ]
+  },
+  {
+   "id": "felix_felicis",
+   "name": "Felix Felicis",
+   "tip": "Three minutes in which things go your way",
+   "get": [
+    "story, c6_nagini",
+    "cauldron"
+   ]
+  },
+  {
+   "id": "frog_card",
+   "name": "Famous Wizard Card",
+   "tip": "Use to put it into your album",
+   "get": [
+    "inside a chocolate frog"
+   ]
+  },
+  {
+   "id": "golden_snitch",
+   "name": "Golden Snitch",
+   "tip": "Yours, caught by you",
+   "get": [
+    "first won match"
+   ]
+  },
+  {
+   "id": "house_cup",
+   "name": "House Cup",
+   "tip": "Stands in the colours of the house that leads",
+   "get": [
+    "story, c7_dawn",
+    "every 500 house points, off the story or after it"
+   ]
+  },
+  {
+   "id": "house_scarf",
+   "name": "House Scarf",
+   "tip": "Takes the colours of your house",
+   "get": [
+    "Gladrags Wizardwear, 8 S",
+    "crafting table",
+    "story, c1_sorting"
+   ]
+  },
+  {
+   "id": "howler",
+   "name": "Howler",
+   "tip": "A letter that shouts. Think before you send it",
+   "get": [
+    "Zonko's Joke Shop, 1 S"
+   ]
+  },
+  {
+   "id": "invisibility_cloak",
+   "name": "Cloak of Invisibility",
+   "tip": "Hold use: nobody sees you, for up to 30 seconds. Rest to refill it",
+   "get": [
+    "secret: the mirror room"
+   ]
+  },
+  {
+   "id": "marauders_map",
+   "name": "The Marauder's Map",
+   "tip": "Use to open it. It shows who walks where",
+   "get": [
+    "story, c3_map"
+   ]
+  },
+  {
+   "id": "owl_post_box",
+   "name": "Owl Post Box",
+   "tip": "Letters and up to nine stacks for a friend. Keeps your rewards safe",
+   "get": [
+    "Hogsmeade Owl Post, 1 G",
+    "crafting table"
+   ]
+  },
+  {
+   "id": "polyjuice_potion",
+   "name": "Polyjuice Potion",
+   "tip": "Five minutes in the face of somebody else",
+   "get": [
+    "cauldron"
+   ]
+  },
+  {
+   "id": "porridge",
+   "name": "Porridge",
+   "tip": "Better with the honey nobody passes",
+   "get": [
+    "plates in the Great Hall and the kitchens"
+   ]
+  },
+  {
+   "id": "pumpkin_juice",
+   "name": "Pumpkin Juice",
+   "tip": "Cold, sweet, on every breakfast table",
+   "get": [
+    "The Three Broomsticks, 2 S",
+    "crafting table"
+   ]
+  },
+  {
+   "id": "pumpkin_pasty",
+   "name": "Pumpkin Pasty",
+   "tip": "From the trolley or the shop",
+   "get": [
+    "Honeydukes, 2 S"
+   ]
+  },
+  {
+   "id": "quaffle",
+   "name": "Quaffle",
+   "tip": "Fits under one arm. Chasers only",
+   "get": [
+    "after the first full match, or the locker at the pitch"
+   ]
+  },
+  {
+   "id": "quidditch_crate",
+   "name": "Quidditch Crate",
+   "tip": "Place it on the pitch and use it to start a match",
+   "get": [
+    "crafting table"
+   ]
+  },
+  {
+   "id": "remembrall",
+   "name": "Remembrall",
+   "tip": "Turns red when something waits for you. Use it to hear what",
+   "get": [
+    "Hogsmeade Owl Post, 2 G",
+    "story, c7_final"
+   ]
+  },
+  {
+   "id": "school_robe",
+   "name": "School Robe",
+   "tip": "Lining in your house colours. The trim shows your Masteries",
+   "get": [
+    "Gladrags Wizardwear, 1 G",
+    "crafting table"
+   ]
+  },
+  {
+   "id": "shepherds_pie",
+   "name": "Shepherd's Pie",
+   "tip": "The corner pieces go first",
+   "get": [
+    "The Three Broomsticks, 4 S",
+    "plates in the Great Hall and the kitchens"
+   ]
+  },
+  {
+   "id": "sherry_trifle",
+   "name": "Trifle",
+   "tip": "Four layers, one spoon",
+   "get": [
+    "plates in the Great Hall and the kitchens"
+   ]
+  },
+  {
+   "id": "sunday_roast",
+   "name": "Sunday Roast",
+   "tip": "Enough for a Keeper",
+   "get": [
+    "plates in the Great Hall and the kitchens"
+   ]
+  },
+  {
+   "id": "treacle_tart",
+   "name": "Treacle Tart",
+   "tip": "Still warm",
+   "get": [
+    "The Three Broomsticks, 3 S",
+    "plates in the Great Hall and the kitchens"
+   ]
+  },
+  {
+   "id": "veritaserum",
+   "name": "Veritaserum",
+   "tip": "One honest line more from the next person you speak to",
+   "get": [
+    "cauldron"
+   ]
+  },
+  {
+   "id": "wand_core_dragon_heartstring",
+   "name": "Dragon Heartstring",
+   "tip": "For the bench. Strong and quick to learn",
+   "get": [
+    "Ollivanders, 4 G",
+    "crafting table"
+   ]
+  },
+  {
+   "id": "wand_core_phoenix_feather",
+   "name": "Phoenix Tail Feather",
+   "tip": "For the bench. Rare, and has its own mind",
+   "get": [
+    "Ollivanders, 4 G",
+    "crafting table"
+   ]
+  },
+  {
+   "id": "wand_core_unicorn_hair",
+   "name": "Unicorn Tail Hair",
+   "tip": "For the bench. Faithful, seldom fails",
+   "get": [
+    "Ollivanders, 4 G",
+    "crafting table"
+   ]
+  },
+  {
+   "id": "wandmakers_bench",
+   "name": "Wandmaker's Bench",
+   "tip": "Wood, a core and a steady hand make a wand",
+   "get": [
+    "Ollivanders, 2 G",
+    "crafting table"
+   ]
+  }
+ ],
+ "spells": [
+  {
+   "id": "flipendo",
+   "name": "Flipendo",
+   "about": "Knocks the target back, 1 damage.",
+   "subject": "defence",
+   "from": "FH",
+   "cooldown_s": "2",
+   "better_with_rank": "wall hit +2 / interrupts a cast / 3-block cone",
+   "learn": [
+    "c1_wand; Barnaby 3 G",
+    "scroll, 3 G"
+   ]
+  },
+  {
+   "id": "diffindo",
+   "name": "Diffindo",
+   "about": "Cutting bolt, 4 damage; cuts ropes, webs and vines.",
+   "subject": "transfiguration",
+   "from": "FH",
+   "cooldown_s": "3",
+   "better_with_rank": "2 targets / cuts through shields / returns at half",
+   "learn": [
+    "c2_descent; Barnaby 6 G",
+    "scroll, 6 G"
+   ]
+  },
+  {
+   "id": "expelliarmus",
+   "name": "Expelliarmus",
+   "about": "Target drops its held item.",
+   "subject": "duelling",
+   "from": "FH",
+   "cooldown_s": "5",
+   "better_with_rank": "item flies to you / stagger unarmed / holds weapon 5 s",
+   "learn": [
+    "c2_defence; Barnaby 5 G",
+    "scroll, 5 G"
+   ]
+  },
+  {
+   "id": "desmaius",
+   "name": "Stupefy",
+   "about": "0.5 damage, push, Slowness IV 5 s.",
+   "subject": "defence",
+   "from": "FH",
+   "cooldown_s": "3",
+   "better_with_rank": "drops guard / interrupts / pierces to a 2nd target",
+   "learn": [
+    "c5_breach; Barnaby 8 G (Defence 1) or Defence lesson 1 Exceeds",
+    "scroll, 8 G"
+   ]
+  },
+  {
+   "id": "protego",
+   "name": "Protego",
+   "about": "8 s dome, Resistance III, reflects projectiles.",
+   "subject": "defence",
+   "from": "FH",
+   "cooldown_s": "20",
+   "better_with_rank": "stops HPWW trails / perfect ward refunds half / covers a friend",
+   "learn": [
+    "c2_defence; Barnaby 6 G",
+    "scroll, 6 G"
+   ]
+  },
+  {
+   "id": "petrificus_totalus",
+   "name": "Petrificus Totalus",
+   "about": "Freezes 7 s.",
+   "subject": "duelling",
+   "from": "FH",
+   "cooldown_s": "20",
+   "better_with_rank": "first hit does not free / next hit +4 / spreads at half time",
+   "learn": [
+    "c5_club; Barnaby 10 G (Duelling 1)",
+    "scroll, 10 G"
+   ]
+  },
+  {
+   "id": "patronus",
+   "name": "Expecto Patronum",
+   "about": "Your own silver animal charges and dementors flee. With no enemy near it runs to your friend and carries your last ping.",
+   "subject": "defence",
+   "from": "FH",
+   "cooldown_s": "45",
+   "better_with_rank": "120 ticks, radius 8 / circles you first / radius 10, heals friends",
+   "learn": [
+    "c3_patronus (Defence lesson 2); Barnaby 15 G (Defence 2)",
+    "scroll, 15 G"
+   ]
+  },
+  {
+   "id": "incendio",
+   "name": "Incendio",
+   "about": "3 damage, burns 5 s, lights candles, burns webs.",
+   "subject": "charms",
+   "from": "FH",
+   "cooldown_s": "2",
+   "better_with_rank": "target glows / harmless embers 3 s / jumps to 1 more",
+   "learn": [
+    "c3_lights; Barnaby 7 G",
+    "scroll, 7 G"
+   ]
+  },
+  {
+   "id": "confringo",
+   "name": "Confringo",
+   "about": "Explosion, 10 damage, radius 3, no block damage.",
+   "subject": "duelling",
+   "from": "FH",
+   "cooldown_s": "6",
+   "better_with_rank": "waits on a block 1.5 s, or until a foe is within 3 / no self damage / smoke 2 s",
+   "learn": [
+    "c5_club; Barnaby 20 G (Duelling 2)",
+    "scroll, 20 G"
+   ]
+  },
+  {
+   "id": "sectumsempra",
+   "name": "Sectumsempra",
+   "about": "6 damage and bleeding 8 s.",
+   "subject": "none",
+   "from": "FH",
+   "cooldown_s": "8",
+   "better_with_rank": "never improves",
+   "learn": [
+    "quest hidden_page"
+   ]
+  },
+  {
+   "id": "crucio",
+   "name": "Crucio",
+   "about": "Wither II, Slowness III 6 s.",
+   "subject": "none",
+   "from": "FH",
+   "cooldown_s": "15",
+   "better_with_rank": "never improves",
+   "learn": [
+    "cursed scroll in Voldemort's old camp: Defence Expert, or after the story"
+   ]
+  },
+  {
+   "id": "imperio",
+   "name": "Imperio",
+   "about": "Controls a creature 60 s.",
+   "subject": "none",
+   "from": "FH",
+   "cooldown_s": "30",
+   "better_with_rank": "never improves",
+   "learn": [
+    "cursed scroll in the Restricted Section vault: Defence Expert, or after the story"
+   ]
+  },
+  {
+   "id": "avada_kedavra",
+   "name": "Avada Kedavra",
+   "about": "Kills, bosses take 20.",
+   "subject": "none",
+   "from": "FH",
+   "cooldown_s": "120",
+   "better_with_rank": "never improves",
+   "learn": [
+    "cursed scroll in the graveyard crypt: Defence Expert, or after the story"
+   ]
+  },
+  {
+   "id": "lumos",
+   "name": "Lumos",
+   "about": "Light 14 that follows you until cast again (Nox); survives other casts.",
+   "subject": "charms",
+   "from": "ours",
+   "cooldown_s": "1",
+   "better_with_rank": "shows secrets within 8 / spiders keep 5 away / cast while lit: the light flies ahead for 30 s",
+   "learn": [
+    "c1_charms (Charms lesson 1)"
+   ]
+  },
+  {
+   "id": "wingardium_leviosa",
+   "name": "Wingardium Leviosa",
+   "about": "Lift a prop or creature you look at and carry it up to 10 s; scroll moves it nearer.",
+   "subject": "charms",
+   "from": "ours",
+   "cooldown_s": "3",
+   "better_with_rank": "13 s / floating target takes +25% / lifts a 2nd",
+   "learn": [
+    "c1_charms (Charms lesson 1)"
+   ]
+  },
+  {
+   "id": "depulso",
+   "name": "Depulso",
+   "about": "Strong push; hurls what you are carrying (4 damage where it lands).",
+   "subject": "charms",
+   "from": "ours",
+   "cooldown_s": "3",
+   "better_with_rank": "2 s / wall hit 3 damage / cone, 3 targets",
+   "learn": [
+    "Charms lesson 2"
+   ]
+  },
+  {
+   "id": "accio",
+   "name": "Accio",
+   "about": "Pulls items within 12, a held weapon off a rack, your broom, or a light creature.",
+   "subject": "charms",
+   "from": "ours",
+   "cooldown_s": "3",
+   "better_with_rank": "18 blocks / pulls you a dropped wand / pulls 3 creatures",
+   "learn": [
+    "c4_flying; Barnaby 12 G (Charms 2)",
+    "scroll, 12 G"
+   ]
+  },
+  {
+   "id": "revelio",
+   "name": "Revelio",
+   "about": "A pulse of 16 blocks shows secrets, marked things and creatures through walls for 5 s.",
+   "subject": "charms",
+   "from": "ours",
+   "cooldown_s": "8",
+   "better_with_rank": "24 blocks / shows hidden enemies / marks stay for friends",
+   "learn": [
+    "c2_clues; Barnaby 5 G",
+    "scroll, 5 G"
+   ]
+  },
+  {
+   "id": "alohomora",
+   "name": "Alohomora",
+   "about": "Opens locks up to your Charms rank, iron doors and trapdoors.",
+   "subject": "charms",
+   "from": "ours",
+   "cooldown_s": "2",
+   "better_with_rank": "level 2 locks / level 3 locks / opens doors for friends within 8",
+   "learn": [
+    "Charms lesson 2"
+   ]
+  },
+  {
+   "id": "colloportus",
+   "name": "Colloportus",
+   "about": "Holds a door shut 20 s; creatures cannot pass.",
+   "subject": "charms",
+   "from": "ours",
+   "cooldown_s": "12",
+   "better_with_rank": "30 s / door pushes back / 2 doors",
+   "learn": [
+    "scroll in the library"
+   ]
+  },
+  {
+   "id": "silencio",
+   "name": "Silencio",
+   "about": "Target cannot cast for 4 s; breaks a cast in progress; creepers cannot explode, screamers go quiet.",
+   "subject": "charms",
+   "from": "ours",
+   "cooldown_s": "15",
+   "better_with_rank": "5 s / also slows / spreads to 1",
+   "learn": [
+    "Charms exam Adept"
+   ]
+  },
+  {
+   "id": "finite_incantatem",
+   "name": "Finite Incantatem",
+   "about": "Ends magic on you or the target: slowness, levitation, sizes, webs; an enemy summoner loses its helpers.",
+   "subject": "charms",
+   "from": "ours",
+   "cooldown_s": "6",
+   "better_with_rank": "also poison / also weakness / everyone within 4",
+   "learn": [
+    "Charms exam Adept"
+   ]
+  },
+  {
+   "id": "aguamenti",
+   "name": "Aguamenti",
+   "about": "Water jet 1.5 s: puts out fire, fills cauldrons, pushes, slows burning foes; leaves no water.",
+   "subject": "charms",
+   "from": "ours",
+   "cooldown_s": "4",
+   "better_with_rank": "2.5 s / hits 2 / soaked targets take +2 from cold",
+   "learn": [
+    "Barnaby 6 G",
+    "scroll, 6 G"
+   ]
+  },
+  {
+   "id": "glacius",
+   "name": "Glacius",
+   "about": "Frost cone: Slowness III 3 s, freezes water into a path that melts after 20 s.",
+   "subject": "charms",
+   "from": "ours",
+   "cooldown_s": "8",
+   "better_with_rank": "4 s / 5 s and brittle +2 / freezes 1 solid",
+   "learn": [
+    "quest light_fingers"
+   ]
+  },
+  {
+   "id": "lumos_solem",
+   "name": "Lumos Solem",
+   "about": "Sunburst radius 6: 6 damage to undead, vines and dark creatures let go.",
+   "subject": "herbology",
+   "from": "ours",
+   "cooldown_s": "20",
+   "better_with_rank": "radius 7 / 8 damage / blinds 2 s",
+   "learn": [
+    "Herbology lesson 3"
+   ]
+  },
+  {
+   "id": "herbivicus",
+   "name": "Herbivicus",
+   "about": "Grows plants in 3x3 one stage; flowers open along the ray.",
+   "subject": "herbology",
+   "from": "ours",
+   "cooldown_s": "10",
+   "better_with_rank": "2 stages / 5x5 / also heals friends standing there 2",
+   "learn": [
+    "Herbology lesson 1"
+   ]
+  },
+  {
+   "id": "orchideous",
+   "name": "Orchideous",
+   "about": "Conjures a bouquet; a gift that saga people remember.",
+   "subject": "herbology",
+   "from": "ours",
+   "cooldown_s": "10",
+   "better_with_rank": "more kinds / bees follow 10 s / never wilts",
+   "learn": [
+    "quest sprouts_bouquet"
+   ]
+  },
+  {
+   "id": "scourgify",
+   "name": "Scourgify",
+   "about": "Cleans webs, slime, dye, stench and nausea in 3 blocks.",
+   "subject": "charms",
+   "from": "ours",
+   "cooldown_s": "6",
+   "better_with_rank": "4 blocks / 5 / also polishes: gear repairs 2%",
+   "learn": [
+    "quest cleaning_day"
+   ]
+  },
+  {
+   "id": "muffliato",
+   "name": "Muffliato",
+   "about": "15 s: creatures notice you only within 3 blocks.",
+   "subject": "charms",
+   "from": "ours",
+   "cooldown_s": "25",
+   "better_with_rank": "20 s / covers friend / 25 s",
+   "learn": [
+    "scroll in the dungeon"
+   ]
+  },
+  {
+   "id": "arresto_momentum",
+   "name": "Arresto Momentum",
+   "about": "3 s of slow fall for everyone within 6; arrows and spells inside slow to a crawl.",
+   "subject": "charms",
+   "from": "ours",
+   "cooldown_s": "12",
+   "better_with_rank": "4 s / 8 blocks / drops projectiles",
+   "learn": [
+    "Flying lesson 2"
+   ]
+  },
+  {
+   "id": "ascendio",
+   "name": "Ascendio",
+   "about": "Launches you 9 blocks up, no fall damage from it; out of water 14.",
+   "subject": "charms",
+   "from": "ours",
+   "cooldown_s": "8",
+   "better_with_rank": "11 / steer while rising / takes a friend",
+   "learn": [
+    "c4_lake; Barnaby 8 G (Charms 1)",
+    "scroll, 8 G"
+   ]
+  },
+  {
+   "id": "carpe_retractum",
+   "name": "Carpe Retractum",
+   "about": "Rope of light: pulls you to a solid block or a light target to you, 16 blocks.",
+   "subject": "charms",
+   "from": "ours",
+   "cooldown_s": "6",
+   "better_with_rank": "20 / 24 / swing",
+   "learn": [
+    "Duelling lesson 2"
+   ]
+  },
+  {
+   "id": "disillusionment",
+   "name": "Disillusionment",
+   "about": "You shimmer 10 s; creatures lose you unless you attack.",
+   "subject": "charms",
+   "from": "ours",
+   "cooldown_s": "40",
+   "better_with_rank": "12 s / 15 s / friend too",
+   "learn": [
+    "secret moody_trunk"
+   ]
+  },
+  {
+   "id": "apparate",
+   "name": "Apparate",
+   "about": "Vanish and appear up to 24 blocks away where you look. Not while a Closed Gate rune holds the place.",
+   "subject": "charms",
+   "from": "ours",
+   "cooldown_s": "20",
+   "better_with_rank": "32 / 15 s cooldown / takes a friend",
+   "learn": [
+    "c6_bequest; Barnaby 40 G (Charms 3)",
+    "scroll, 40 G"
+   ]
+  },
+  {
+   "id": "point_me",
+   "name": "Point Me",
+   "about": "Wand tip points to the current objective for 5 s; cast again while it shows: to the nearest undiscovered secret.",
+   "subject": "astronomy",
+   "from": "ours",
+   "cooldown_s": "1",
+   "better_with_rank": "distance shown / two secrets / 3 s trail to follow",
+   "learn": [
+    "c4_maze; Barnaby 7 G (Astronomy 1)",
+    "scroll, 7 G"
+   ]
+  },
+  {
+   "id": "reparo",
+   "name": "Reparo",
+   "about": "Rebuilds broken things that belong to a place; mends a held item by 15%.",
+   "subject": "transfiguration",
+   "from": "ours",
+   "cooldown_s": "20",
+   "better_with_rank": "20% / 25% / 35% and friend's armour",
+   "learn": [
+    "c5_lesson (Transfiguration lesson 1)"
+   ]
+  },
+  {
+   "id": "vera_verto",
+   "name": "Vera Verto",
+   "about": "Non-boss creature under 20 max health becomes a small animal 5 s.",
+   "subject": "transfiguration",
+   "from": "ours",
+   "cooldown_s": "30",
+   "better_with_rank": "6 s / 8 s / 10 s",
+   "learn": [
+    "Transfiguration lesson 3"
+   ]
+  },
+  {
+   "id": "duro",
+   "name": "Duro",
+   "about": "A 3x2 stone screen rises before you for 6 s.",
+   "subject": "transfiguration",
+   "from": "ours",
+   "cooldown_s": "15",
+   "better_with_rank": "8 s / 4x3 / can be pushed (Shaper)",
+   "learn": [
+    "Transfiguration lesson 2"
+   ]
+  },
+  {
+   "id": "geminio",
+   "name": "Geminio",
+   "about": "A copy of you stands 6 s and draws attacks.",
+   "subject": "transfiguration",
+   "from": "ours",
+   "cooldown_s": "30",
+   "better_with_rank": "8 s / bursts for 3 / two copies",
+   "learn": [
+    "Transfiguration exam Adept"
+   ]
+  },
+  {
+   "id": "engorgio",
+   "name": "Engorgio",
+   "about": "Target 1.6x size and +20% damage for 10 s; on you or friends.",
+   "subject": "charms",
+   "from": "ours",
+   "cooldown_s": "20",
+   "better_with_rank": "12 s / 1.8x / +2 hearts",
+   "learn": [
+    "Barnaby 12 G",
+    "scroll, 12 G"
+   ]
+  },
+  {
+   "id": "reducio",
+   "name": "Reducio",
+   "about": "Target half size, -30% damage 8 s; you fit through small gaps.",
+   "subject": "charms",
+   "from": "ours",
+   "cooldown_s": "20",
+   "better_with_rank": "10 s / -40% / 12 s",
+   "learn": [
+    "Barnaby 12 G",
+    "scroll, 12 G"
+   ]
+  },
+  {
+   "id": "bombarda",
+   "name": "Bombarda",
+   "about": "Breaks weak walls and rubble; otherwise 5 damage and a big push, radius 4.",
+   "subject": "transfiguration",
+   "from": "ours",
+   "cooldown_s": "10",
+   "better_with_rank": "6 / 7 / two charges",
+   "learn": [
+    "quest bram_apology or Defence exam Expert"
+   ]
+  },
+  {
+   "id": "reducto",
+   "name": "Reducto",
+   "about": "Narrow bolt, 7 damage, ignores shields, breaks conjured things.",
+   "subject": "duelling",
+   "from": "ours",
+   "cooldown_s": "7",
+   "better_with_rank": "8 / pierces 2 / breaks boss armour marks",
+   "learn": [
+    "Duelling lesson 3"
+   ]
+  },
+  {
+   "id": "impedimenta",
+   "name": "Impedimenta",
+   "about": "Lays a line; the first 3 foes to cross it move at 30% for 4 s; stops a runner at once.",
+   "subject": "defence",
+   "from": "ours",
+   "cooldown_s": "10",
+   "better_with_rank": "5 foes / trips them / 2 lines",
+   "learn": [
+    "Defence lesson 1 Outstanding or Barnaby 9 G",
+    "scroll, 9 G"
+   ]
+  },
+  {
+   "id": "incarcerous",
+   "name": "Incarcerous",
+   "about": "Ropes root one target 4 s; it can still cast.",
+   "subject": "defence",
+   "from": "ours",
+   "cooldown_s": "18",
+   "better_with_rank": "5 s / also silences / ropes 2",
+   "learn": [
+    "quest wolfsbane; Barnaby 12 G (Duelling 2)",
+    "scroll, 12 G"
+   ]
+  },
+  {
+   "id": "relashio",
+   "name": "Relashio",
+   "about": "Breaks any grip (vines, coils, webs, ropes, willow) on you or a friend; attackers let go.",
+   "subject": "defence",
+   "from": "ours",
+   "cooldown_s": "8",
+   "better_with_rank": "throws them back / 5 s immunity / all within 4",
+   "learn": [
+    "Herbology lesson 2"
+   ]
+  },
+  {
+   "id": "riddikulus",
+   "name": "Riddikulus",
+   "about": "Turns a boggart into something silly; other foes stop to laugh 1 s.",
+   "subject": "defence",
+   "from": "ours",
+   "cooldown_s": "4",
+   "better_with_rank": "1.5 s / 2 s / whole group",
+   "learn": [
+    "quest boggart_cupboard"
+   ]
+  },
+  {
+   "id": "obliviate",
+   "name": "Obliviate",
+   "about": "Non-boss creature forgets you for 20 s.",
+   "subject": "charms",
+   "from": "ours",
+   "cooldown_s": "25",
+   "better_with_rank": "30 s / 2 targets / it wanders off",
+   "learn": [
+    "quest restless_portrait"
+   ]
+  },
+  {
+   "id": "levicorpus",
+   "name": "Levicorpus",
+   "about": "Hangs a target upside down 2.5 s; a brute shows its weak spot: next hit +4.",
+   "subject": "duelling",
+   "from": "ours",
+   "cooldown_s": "14",
+   "better_with_rank": "3 s / +25% damage / items fall out",
+   "learn": [
+    "quest hidden_page"
+   ]
+  },
+  {
+   "id": "tarantallegra",
+   "name": "Tarantallegra",
+   "about": "Target dances 3 s and cannot attack.",
+   "subject": "duelling",
+   "from": "ours",
+   "cooldown_s": "14",
+   "better_with_rank": "4 s / spreads / music",
+   "learn": [
+    "Duelling exam Adept"
+   ]
+  },
+  {
+   "id": "serpensortia",
+   "name": "Serpensortia",
+   "about": "Conjures a snake that fights for you 15 s.",
+   "subject": "duelling",
+   "from": "ours",
+   "cooldown_s": "30",
+   "better_with_rank": "20 s / poison / two snakes",
+   "learn": [
+    "Caspian (if trusted) or Duelling exam Expert"
+   ]
+  },
+  {
+   "id": "protego_maxima",
+   "name": "Protego Maxima",
+   "about": "Plants a ward radius 5 for 12 s; enemy spells and arrows stop at it.",
+   "subject": "defence",
+   "from": "ours",
+   "cooldown_s": "60",
+   "better_with_rank": "14 s / 6 blocks / foes slowed at the edge",
+   "learn": [
+    "c7_bell; Barnaby 30 G (Defence 3)",
+    "scroll, 30 G"
+   ]
+  },
+  {
+   "id": "piertotum_locomotor",
+   "name": "Piertotum Locomotor",
+   "about": "Two stone knights fight beside you for 30 s.",
+   "subject": "transfiguration",
+   "from": "ours",
+   "cooldown_s": "90",
+   "better_with_rank": "40 s / three / shields for friends",
+   "learn": [
+    "c7_prepare; Barnaby 30 G (Transfiguration 3)",
+    "scroll, 30 G"
+   ]
+  },
+  {
+   "id": "episkey",
+   "name": "Episkey",
+   "about": "Heals 5 health on a friend you look at or yourself.",
+   "subject": "potions",
+   "from": "ours",
+   "cooldown_s": "12",
+   "better_with_rank": "6 / also stops bleeding / 8",
+   "learn": [
+    "c2_waking (Madam Pomfrey); Barnaby 8 G (Potions 1)",
+    "scroll, 8 G"
+   ]
+  },
+  {
+   "id": "vulnera_sanentur",
+   "name": "Vulnera Sanentur",
+   "about": "Heals 14 over 6 s, stops bleeding, both must stand still.",
+   "subject": "potions",
+   "from": "ours",
+   "cooldown_s": "45",
+   "better_with_rank": "5 s / may walk / 18",
+   "learn": [
+    "Potions exam Expert"
+   ]
+  },
+  {
+   "id": "rennervate",
+   "name": "Rennervate",
+   "about": "Raises a downed friend at 12 blocks or clears stun.",
+   "subject": "potions",
+   "from": "ours",
+   "cooldown_s": "15",
+   "better_with_rank": "16 blocks / with 6 health / two friends",
+   "learn": [
+    "c1_troll; Barnaby 6 G",
+    "scroll, 6 G"
+   ]
+  },
+  {
+   "id": "immobulus",
+   "name": "Immobulus",
+   "about": "Everything small and flying within 8 hangs still for 5 s: pixies, bats, arrows, thrown things.",
+   "subject": "charms",
+   "from": "ours",
+   "cooldown_s": "14",
+   "better_with_rank": "6 s / 10 blocks / also enemy spells for 1 s",
+   "learn": [
+    "quest pixie_outbreak"
+   ]
+  },
+  {
+   "id": "avis",
+   "name": "Avis",
+   "about": "Six birds circle you, each stops one projectile; cast again (Oppugno) and they attack, 1 damage each.",
+   "subject": "charms",
+   "from": "ours",
+   "cooldown_s": "16",
+   "better_with_rank": "7 birds / they blind 1 s / 9 birds",
+   "learn": [
+    "Charms lesson 3"
+   ]
+  },
+  {
+   "id": "flagrate",
+   "name": "Flagrate",
+   "about": "Draw a burning sign on a wall for 5 min; your friend sees it through walls within 32.",
+   "subject": "charms",
+   "from": "ours",
+   "cooldown_s": "3",
+   "better_with_rank": "10 min / 3 signs / choose the colour",
+   "learn": [
+    "Barnaby 5 G",
+    "scroll, 5 G"
+   ]
+  },
+  {
+   "id": "sonorus",
+   "name": "Sonorus",
+   "about": "Your next chat line stands in large letters before everybody within 100 blocks; sleepers wake.",
+   "subject": "charms",
+   "from": "ours",
+   "cooldown_s": "30",
+   "better_with_rank": "150 blocks / it echoes / whole castle",
+   "learn": [
+    "c7_bell; Barnaby 5 G",
+    "scroll, 5 G"
+   ]
+  },
+  {
+   "id": "evanesco",
+   "name": "Evanesco",
+   "about": "Removes a conjured thing, a barricade or a spilled potion you look at, 8 blocks.",
+   "subject": "transfiguration",
+   "from": "ours",
+   "cooldown_s": "10",
+   "better_with_rank": "12 blocks / conjured enemies too / all within 4",
+   "learn": [
+    "Transfiguration lesson 2 Exceeds or Barnaby 8 G",
+    "scroll, 8 G"
+   ]
+  }
+ ],
+ "combinations": [
+  {
+   "first": "wingardium_leviosa",
+   "then": "confringo"
+  },
+  {
+   "first": "incendio",
+   "then": "depulso"
+  },
+  {
+   "first": "petrificus_totalus",
+   "then": "diffindo"
+  },
+  {
+   "first": "aguamenti",
+   "then": "glacius"
+  },
+  {
+   "first": "lumos",
+   "then": "patronus"
+  }
+ ],
+ "potions": [
+  {
+   "id": "draught_of_peace",
+   "name": "Draught of Peace",
+   "potions_rank": 1,
+   "ingredients": [
+    "2 allium",
+    "1 honeycomb",
+    "1 glow_berries"
+   ],
+   "stir": "HHAA"
+  },
+  {
+   "id": "polyjuice_potion",
+   "name": "Polyjuice Potion",
+   "potions_rank": 2,
+   "ingredients": [
+    "2 fern",
+    "1 slime_ball",
+    "1 string",
+    "1 leather"
+   ],
+   "stir": "AAHAA"
+  },
+  {
+   "id": "amortentia",
+   "name": "Amortentia",
+   "potions_rank": 2,
+   "ingredients": [
+    "2 poppy",
+    "1 sweet_berries",
+    "1 pink_petals",
+    "1 sugar"
+   ],
+   "stir": "HAHAH"
+  },
+  {
+   "id": "veritaserum",
+   "name": "Veritaserum",
+   "potions_rank": 3,
+   "ingredients": [
+    "1 ghast_tear",
+    "1 glow_ink_sac",
+    "1 white_tulip"
+   ],
+   "stir": "HHHHH"
+  },
+  {
+   "id": "felix_felicis",
+   "name": "Felix Felicis",
+   "potions_rank": 4,
+   "ingredients": [
+    "1 golden_apple",
+    "2 glowstone_dust",
+    "1 rabbit_foot",
+    "1 honey_bottle"
+   ],
+   "stir": "HAAHHAAH"
+  }
+ ],
+ "quidditch": {
+  "full_match_s": 240.0,
+  "short_match_s": 120.0,
+  "snitch_after_s": 75.0,
+  "goal": 10.0,
+  "snitch": 150.0,
+  "snitch_hold_s": 1.2
+ },
+ "shops": [
+  {
+   "id": "barnaby",
+   "name": "Barnaby's Scrolls",
+   "place": "hogsmeade.scrolls",
+   "goods": [
+    {
+     "spell": "flipendo",
+     "price": "3 G"
+    },
+    {
+     "spell": "flagrate",
+     "price": "5 G"
+    },
+    {
+     "spell": "expelliarmus",
+     "price": "5 G"
+    },
+    {
+     "spell": "protego",
+     "price": "6 G"
+    },
+    {
+     "spell": "diffindo",
+     "price": "6 G"
+    },
+    {
+     "spell": "aguamenti",
+     "price": "6 G"
+    },
+    {
+     "spell": "incendio",
+     "price": "7 G"
+    },
+    {
+     "spell": "desmaius",
+     "price": "8 G",
+     "subject": "defence",
+     "rank": 1
+    },
+    {
+     "spell": "evanesco",
+     "price": "8 G",
+     "subject": "transfiguration",
+     "rank": 1
+    },
+    {
+     "spell": "impedimenta",
+     "price": "9 G",
+     "subject": "defence",
+     "rank": 1
+    },
+    {
+     "spell": "petrificus_totalus",
+     "price": "10 G",
+     "subject": "duelling",
+     "rank": 1
+    },
+    {
+     "spell": "engorgio",
+     "price": "12 G",
+     "subject": "charms",
+     "rank": 2
+    },
+    {
+     "spell": "reducio",
+     "price": "12 G",
+     "subject": "charms",
+     "rank": 2
+    },
+    {
+     "spell": "patronus",
+     "price": "15 G",
+     "subject": "defence",
+     "rank": 2
+    },
+    {
+     "spell": "confringo",
+     "price": "20 G",
+     "subject": "duelling",
+     "rank": 2
+    },
+    {
+     "spell": "revelio",
+     "price": "5 G"
+    },
+    {
+     "spell": "rennervate",
+     "price": "6 G"
+    },
+    {
+     "spell": "sonorus",
+     "price": "5 G"
+    },
+    {
+     "spell": "episkey",
+     "price": "8 G",
+     "subject": "potions",
+     "rank": 1
+    },
+    {
+     "spell": "point_me",
+     "price": "7 G",
+     "subject": "astronomy",
+     "rank": 1
+    },
+    {
+     "spell": "ascendio",
+     "price": "8 G",
+     "subject": "charms",
+     "rank": 1
+    },
+    {
+     "spell": "accio",
+     "price": "12 G",
+     "subject": "charms",
+     "rank": 2
+    },
+    {
+     "spell": "incarcerous",
+     "price": "12 G",
+     "subject": "duelling",
+     "rank": 2
+    },
+    {
+     "spell": "apparate",
+     "price": "40 G",
+     "subject": "charms",
+     "rank": 3
+    },
+    {
+     "spell": "protego_maxima",
+     "price": "30 G",
+     "subject": "defence",
+     "rank": 3
+    },
+    {
+     "spell": "piertotum_locomotor",
+     "price": "30 G",
+     "subject": "transfiguration",
+     "rank": 3
+    }
+   ]
+  },
+  {
+   "id": "mirabel",
+   "name": "Mirabel's Brooms",
+   "place": "hogsmeade.brooms",
+   "goods": [
+    {
+     "item": "broom_kit",
+     "price": "1 G"
+    },
+    {
+     "item": "broom_twigs",
+     "price": "3 S"
+    },
+    {
+     "broom": "shooting_star",
+     "price": "4 G"
+    },
+    {
+     "broom": "nimbus_2000",
+     "price": "15 G"
+    },
+    {
+     "broom": "nimbus_2001",
+     "price": "30 G"
+    },
+    {
+     "broom": "firebolt",
+     "price": "80 G"
+    }
+   ]
+  },
+  {
+   "id": "ollivander",
+   "name": "Ollivanders",
+   "place": "hogsmeade.ollivander",
+   "goods": [
+    {
+     "item": "wand_core_unicorn_hair",
+     "price": "4 G"
+    },
+    {
+     "item": "wand_core_dragon_heartstring",
+     "price": "4 G"
+    },
+    {
+     "item": "wand_core_phoenix_feather",
+     "price": "4 G"
+    },
+    {
+     "item": "wandmakers_bench",
+     "price": "2 G"
+    }
+   ]
+  },
+  {
+   "id": "rosmerta",
+   "name": "The Three Broomsticks",
+   "place": "hogsmeade.broomsticks",
+   "goods": [
+    {
+     "item": "butterbeer",
+     "price": "3 S"
+    },
+    {
+     "item": "pumpkin_juice",
+     "price": "2 S"
+    },
+    {
+     "item": "shepherds_pie",
+     "price": "4 S"
+    },
+    {
+     "item": "treacle_tart",
+     "price": "3 S"
+    }
+   ]
+  },
+  {
+   "id": "flume",
+   "name": "Honeydukes",
+   "place": "hogsmeade.honeydukes",
+   "goods": [
+    {
+     "item": "chocolate_frog",
+     "price": "5 S",
+     "per_day": 12
+    },
+    {
+     "item": "every_flavour_beans",
+     "price": "2 S"
+    },
+    {
+     "item": "pumpkin_pasty",
+     "price": "2 S"
+    }
+   ]
+  },
+  {
+   "id": "zonko",
+   "name": "Zonko's Joke Shop",
+   "place": "hogsmeade.zonko",
+   "goods": [
+    {
+     "item": "howler",
+     "price": "1 S"
+    },
+    {
+     "item": "dungbomb",
+     "price": "2 S"
+    },
+    {
+     "item": "decoy_detonator",
+     "price": "5 S"
+    },
+    {
+     "item": "extendable_ears",
+     "price": "5 S"
+    },
+    {
+     "item": "portrait",
+     "price": "10 S"
+    }
+   ]
+  },
+  {
+   "id": "gladrags",
+   "name": "Gladrags Wizardwear",
+   "place": "hogsmeade.gladrags",
+   "goods": [
+    {
+     "item": "school_robe",
+     "price": "1 G"
+    },
+    {
+     "item": "dress_robe",
+     "price": "1 G"
+    },
+    {
+     "item": "house_scarf",
+     "price": "8 S"
+    }
+   ]
+  },
+  {
+   "id": "wendeline",
+   "name": "Hogsmeade Owl Post",
+   "place": "hogsmeade.post",
+   "goods": [
+    {
+     "item": "enchanted_letter",
+     "price": "1 S"
+    },
+    {
+     "item": "owl_post_box",
+     "price": "1 G"
+    },
+    {
+     "item": "remembrall",
+     "price": "2 G"
+    }
+   ]
+  },
+  {
+   "id": "griphook",
+   "name": "Gringotts",
+   "place": "hogsmeade.gringotts",
+   "goods": []
+  }
+ ],
+ "secrets": [
+  {
+   "id": "kitchen_pear",
+   "place": "under the Great Hall",
+   "how": "tickle the pear in the painting",
+   "reward": "food table, look:trim_kitchen"
+  },
+  {
+   "id": "trophy_room",
+   "place": "third floor",
+   "how": "Alohomora 2",
+   "reward": "card, a cup with your name after the first Quidditch win"
+  },
+  {
+   "id": "prefects_bath",
+   "place": "Odd Stair, fifth floor",
+   "how": "password heard from a portrait",
+   "reward": "gillyweed*2"
+  },
+  {
+   "id": "vanishing_cabinet",
+   "place": "seventh floor",
+   "how": "put things in: joke answers come back, less funny each chapter; the last one is in a stranger's hand",
+   "reward": "after c5_tower: shortcut to its twin in Diagon Alley"
+  },
+  {
+   "id": "one_eyed_witch",
+   "place": "third floor",
+   "how": "Point Me or the map; say the word in the hump",
+   "reward": "passage"
+  },
+  {
+   "id": "fourth_mirror",
+   "place": "Odd Stair, fourth floor",
+   "how": "your reflection arrives half a second late",
+   "reward": "passage, cloak trail"
+  },
+  {
+   "id": "gregory",
+   "place": "east wing",
+   "how": "the statue's shadow falls the wrong way",
+   "reward": "passage"
+  },
+  {
+   "id": "fluffy_corridor",
+   "place": "third floor",
+   "how": "play the harp, a horn or a whistle",
+   "reward": "trapdoor room with three mini traps, card"
+  },
+  {
+   "id": "snape_cupboard",
+   "place": "dungeon",
+   "how": "Alohomora 2 while nobody looks",
+   "reward": "ingredients"
+  },
+  {
+   "id": "half_blood_page",
+   "place": "dungeon",
+   "how": "Revelio on the oldest desk",
+   "reward": "starts side quest hidden_page"
+  },
+  {
+   "id": "giant_chess",
+   "place": "below the fluffy corridor",
+   "how": "play a real 3-move puzzle",
+   "reward": "look:trophy_chess, card"
+  },
+  {
+   "id": "mirror_room",
+   "place": "Odd Stair, fifth floor",
+   "how": "stand 10 s before the tall mirror",
+   "reward": "shows you with your house's cup, the Cloak behind it"
+  },
+  {
+   "id": "moody_trunk",
+   "place": "Defence office",
+   "how": "seven locks: Alohomora 3 or seven clicks in rhythm",
+   "reward": "spell:disillusionment"
+  },
+  {
+   "id": "headmaster_shelf",
+   "place": "headmaster's office",
+   "how": "Revelio",
+   "reward": "book on the four treasures"
+  },
+  {
+   "id": "owl_nest",
+   "place": "owlery",
+   "how": "climb to the top beam",
+   "reward": "a lost letter for side quest shy_letters"
+  },
+  {
+   "id": "clock_face",
+   "place": "clock tower",
+   "how": "Arresto Momentum on the pendulum, jump through",
+   "reward": "look:twigs_gold"
+  },
+  {
+   "id": "statue_alive",
+   "place": "Odd Stair, second floor",
+   "how": "Finite on the statue that blinks",
+   "reward": "card, Transfiguration note"
+  },
+  {
+   "id": "hourglass_room",
+   "place": "entrance hall",
+   "how": "Reducio through the vent behind the hourglasses",
+   "reward": "look:trim_gems"
+  },
+  {
+   "id": "restricted_section",
+   "place": "library",
+   "how": "Alohomora 3 or by night with the Cloak",
+   "reward": "dark vault; the cursed scroll in it asks for a Defence Expert or the ending"
+  },
+  {
+   "id": "star_dome",
+   "place": "Astronomy Tower",
+   "how": "set the brass dial to your birth month",
+   "reward": "star chart ink, card"
+  },
+  {
+   "id": "lake_grotto",
+   "place": "under the lake",
+   "how": "swim through the weed gap",
+   "reward": "gillyweed*3, look:trail_lake"
+  },
+  {
+   "id": "boathouse_boat",
+   "place": "boathouse",
+   "how": "Reparo the broken boat",
+   "reward": "own lantern boat"
+  },
+  {
+   "id": "hagrid_garden",
+   "place": "pumpkin patch",
+   "how": "Engorgio a pumpkin",
+   "reward": "pumpkin seat, card"
+  },
+  {
+   "id": "pitch_locker",
+   "place": "Quidditch changing room",
+   "how": "Alohomora 1",
+   "reward": "old Quidditch jersey trim"
+  },
+  {
+   "id": "shack_wallpaper",
+   "place": "Shrieking Shack",
+   "how": "Revelio upstairs",
+   "reward": "four nicknames, which then stand on the cover of the map; card"
+  },
+  {
+   "id": "hogs_head_portrait",
+   "place": "Hog's Head",
+   "how": "buy the barman a butterbeer",
+   "reward": "girl in the portrait waves, passage in chapter 7"
+  },
+  {
+   "id": "honeydukes_cellar",
+   "place": "Honeydukes",
+   "how": "through the passage",
+   "reward": "chocolate_frog*2"
+  },
+  {
+   "id": "graveyard_crypt",
+   "place": "graveyard",
+   "how": "Lumos on the darkest name",
+   "reward": "after the ending: cursed scroll"
+  },
+  {
+   "id": "station_platform",
+   "place": "station",
+   "how": "walk into the fourth pillar",
+   "reward": "the empty night train and its lost-property box: look:trail_steam"
+  },
+  {
+   "id": "dragon_eggshell",
+   "place": "dragon arena",
+   "how": "after the fight, under the third rock",
+   "reward": "dragon_scale"
+  },
+  {
+   "id": "flying_car",
+   "place": "-215 64 60",
+   "how": "feed it: the headlights follow you",
+   "reward": "it rescues you once from spiders"
+  },
+  {
+   "id": "centaur_circle",
+   "place": "-230 64 -90",
+   "how": "set three stones by the stars",
+   "reward": "prophecy, card"
+  },
+  {
+   "id": "unicorn_glade",
+   "place": "-280 64 90",
+   "how": "come without sprinting",
+   "reward": "wand_core_unicorn_hair"
+  },
+  {
+   "id": "thestral_clearing",
+   "place": "-240 64 -40",
+   "how": "after c5_tower, or with Creatures Adept: they are simply there; Luna feeds them",
+   "reward": "second mount"
+  },
+  {
+   "id": "bowtruckle_tree",
+   "place": "-200 64 -30",
+   "how": "offer woodlice (a stick)",
+   "reward": "bowtruckle friend"
+  },
+  {
+   "id": "webbed_hollow",
+   "place": "-330 64 -60",
+   "how": "follow the spiders. Aragog answers two questions about the Chamber, then lets his children come; the flying car fetches you out once",
+   "reward": "look:trail_web, card"
+  },
+  {
+   "id": "still_pool",
+   "place": "-300 64 40",
+   "how": "the reflection shows a bridge that is not there: walk on it",
+   "reward": "card; the place matters again in c6_doe"
+  },
+  {
+   "id": "hermit_camp",
+   "place": "-350 64 120",
+   "how": "follow burnt runes. The notes change: up to c3_truth a drawing of two halves and \"do not answer it\"; from chapter 4 who he was: the friend with the other half; after c6_mirror the last page",
+   "reward": "journal pages"
+  },
+  {
+   "id": "giant_nest",
+   "place": "-360 64 -140",
+   "how": "climb the torn trees",
+   "reward": "giant's marble collection, card"
+  },
+  {
+   "id": "hollow_oak",
+   "place": "-190 64 130",
+   "how": "Reducio and crawl in",
+   "reward": "mandrake*2, card"
+  }
+ ],
+ "cards": [
+  "Merlin",
+  "Morgan le Fay",
+  "Godric Gryffindor",
+  "Helga Hufflepuff",
+  "Rowena Ravenclaw",
+  "Salazar Slytherin",
+  "Albus Dumbledore",
+  "Nicolas Flamel",
+  "Circe",
+  "Paracelsus",
+  "Cliodna",
+  "Agrippa",
+  "Ptolemy",
+  "Hengist of Woodcroft",
+  "Bowman Wright",
+  "Newt Scamander",
+  "Bertie Bott",
+  "Wendelin the Weird",
+  "Uric the Oddball",
+  "Gunhilda of Gorsemoor",
+  "Bridget Wenlock",
+  "Ignatia Wildsmith",
+  "Glanmore Peakes",
+  "Mirabella Plunkett"
+ ],
+ "looks": [
+  {
+   "id": "trail_cloak",
+   "name": "Cloak trail",
+   "hint": "One reflection is late"
+  },
+  {
+   "id": "trail_lake",
+   "name": "Lake trail",
+   "hint": "Behind the weeds, under the water"
+  },
+  {
+   "id": "trail_steam",
+   "name": "Steam trail",
+   "hint": "There is a train at night"
+  },
+  {
+   "id": "trail_web",
+   "name": "Web trail",
+   "hint": "Follow the spiders"
+  },
+  {
+   "id": "trim_gems",
+   "name": "Hourglass trim",
+   "hint": "Points come from somewhere"
+  },
+  {
+   "id": "trim_jersey",
+   "name": "Old jersey trim",
+   "hint": "Somebody left a locker shut"
+  },
+  {
+   "id": "trim_kitchen",
+   "name": "Kitchen trim",
+   "hint": "Ask the pear nicely"
+  },
+  {
+   "id": "trophy_chess",
+   "name": "Chess trophy",
+   "hint": "Three moves"
+  },
+  {
+   "id": "trophy_quidditch",
+   "name": "Quidditch trophy",
+   "hint": "Beat all three houses"
+  },
+  {
+   "id": "twigs_gold",
+   "name": "Golden twigs",
+   "hint": "The clock has a hole for somebody quick"
+  }
+ ]
+}

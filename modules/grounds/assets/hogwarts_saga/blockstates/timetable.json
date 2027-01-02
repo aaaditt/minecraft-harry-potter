@@ -1,0 +1,19 @@
+{
+ "variants": {
+  "facing=north": {
+   "model": "hogwarts_saga:block/g/timetable"
+  },
+  "facing=east": {
+   "model": "hogwarts_saga:block/g/timetable",
+   "y": 90
+  },
+  "facing=south": {
+   "model": "hogwarts_saga:block/g/timetable",
+   "y": 180
+  },
+  "facing=west": {
+   "model": "hogwarts_saga:block/g/timetable",
+   "y": 270
+  }
+ }
+}

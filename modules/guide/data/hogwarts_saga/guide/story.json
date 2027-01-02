@@ -1,0 +1,506 @@
+{
+ "stages": {
+  "c1_letter": {
+   "target": "",
+   "minutes": 1,
+   "rest": true,
+   "any": false
+  },
+  "c1_wand": {
+   "target": "story.wand_counter",
+   "minutes": 3,
+   "rest": false,
+   "any": false
+  },
+  "c1_station": {
+   "target": "story.hagrid_platform",
+   "minutes": 3,
+   "rest": false,
+   "any": false
+  },
+  "c1_crossing": {
+   "target": "path.crossing",
+   "minutes": 2,
+   "rest": false,
+   "any": false
+  },
+  "c1_sorting": {
+   "target": "story.hat",
+   "minutes": 2,
+   "rest": false,
+   "any": false
+  },
+  "c1_charms": {
+   "target": "lesson.charms.floor",
+   "minutes": 3,
+   "rest": false,
+   "any": false
+  },
+  "c1_mirror": {
+   "target": "story.crane_desk",
+   "minutes": 3,
+   "rest": false,
+   "any": false
+  },
+  "c1_troll": {
+   "target": "story.troll_trail",
+   "minutes": 4,
+   "rest": false,
+   "any": false
+  },
+  "c2_writing": {
+   "target": "story.writing",
+   "minutes": 2,
+   "rest": true,
+   "any": false
+  },
+  "c2_defence": {
+   "target": "lesson.defence.floor",
+   "minutes": 3,
+   "rest": false,
+   "any": false
+  },
+  "c2_clues": {
+   "target": "",
+   "minutes": 4,
+   "rest": false,
+   "any": false,
+   "goals": [
+    {
+     "id": "page",
+     "marker": "story.clue_page",
+     "count": 1
+    },
+    {
+     "id": "spiders",
+     "marker": "story.clue_spiders",
+     "count": 1
+    },
+    {
+     "id": "ghost",
+     "marker": "story.clue_ghost",
+     "count": 1
+    }
+   ]
+  },
+  "c2_remedy": {
+   "target": "",
+   "minutes": 3,
+   "rest": false,
+   "any": true,
+   "goals": [
+    {
+     "id": "potions",
+     "marker": "lesson.potions.cauldrons",
+     "count": 1
+    },
+    {
+     "id": "herbology",
+     "marker": "lesson.herbology.start",
+     "count": 1
+    }
+   ]
+  },
+  "c2_entrance": {
+   "target": "story.taps",
+   "minutes": 1,
+   "rest": false,
+   "any": false
+  },
+  "c2_descent": {
+   "target": "story.snake_hall",
+   "minutes": 2,
+   "rest": false,
+   "any": false
+  },
+  "c2_basilisk": {
+   "target": "boss.basilisk",
+   "minutes": 5,
+   "rest": false,
+   "any": false
+  },
+  "c2_waking": {
+   "target": "story.hospital_bed",
+   "minutes": 2,
+   "rest": false,
+   "any": false
+  },
+  "c2_flight": {
+   "target": "quidditch.centre",
+   "minutes": 3,
+   "rest": false,
+   "any": false
+  },
+  "c3_match": {
+   "target": "quidditch.centre",
+   "minutes": 3,
+   "rest": true,
+   "any": false
+  },
+  "c3_lights": {
+   "target": "story.street_lamps",
+   "minutes": 3,
+   "rest": false,
+   "any": false
+  },
+  "c3_patronus": {
+   "target": "lesson.defence.wardrobe",
+   "minutes": 3,
+   "rest": false,
+   "any": false
+  },
+  "c3_map": {
+   "target": "story.filch_office",
+   "minutes": 3,
+   "rest": false,
+   "any": false
+  },
+  "c3_forest": {
+   "target": "story.hippogriff",
+   "minutes": 3,
+   "rest": false,
+   "any": false
+  },
+  "c3_willow": {
+   "target": "story.willow_knot",
+   "minutes": 1,
+   "rest": false,
+   "any": false
+  },
+  "c3_shack": {
+   "target": "story.shack_room",
+   "minutes": 2,
+   "rest": false,
+   "any": false
+  },
+  "c3_lake": {
+   "target": "boss.dementors",
+   "minutes": 4,
+   "rest": false,
+   "any": false
+  },
+  "c3_truth": {
+   "target": "story.hospital_bed",
+   "minutes": 2,
+   "rest": false,
+   "any": false
+  },
+  "c3_shore": {
+   "target": "story.far_shore",
+   "minutes": 2,
+   "rest": false,
+   "any": false
+  },
+  "c4_names": {
+   "target": "story.goblet",
+   "minutes": 2,
+   "rest": true,
+   "any": false
+  },
+  "c4_flying": {
+   "target": "quidditch.centre",
+   "minutes": 3,
+   "rest": false,
+   "any": false
+  },
+  "c4_dragon": {
+   "target": "boss.dragon",
+   "minutes": 3,
+   "rest": false,
+   "any": false
+  },
+  "c4_ball": {
+   "target": "story.hat",
+   "minutes": 3,
+   "rest": false,
+   "any": false
+  },
+  "c4_lake": {
+   "target": "story.boathouse",
+   "minutes": 4,
+   "rest": false,
+   "any": false
+  },
+  "c4_maze": {
+   "target": "path.maze",
+   "minutes": 2,
+   "rest": false,
+   "any": false
+  },
+  "c4_graveyard": {
+   "target": "boss.voldemort_return",
+   "minutes": 3,
+   "rest": false,
+   "any": false
+  },
+  "c4_return": {
+   "target": "story.gargoyle",
+   "minutes": 2,
+   "rest": false,
+   "any": false
+  },
+  "c5_decree": {
+   "target": "story.decree",
+   "minutes": 2,
+   "rest": true,
+   "any": false
+  },
+  "c5_lesson": {
+   "target": "lesson.transfiguration.floor",
+   "minutes": 3,
+   "rest": false,
+   "any": false
+  },
+  "c5_room": {
+   "target": "story.blank_wall",
+   "minutes": 1,
+   "rest": false,
+   "any": false
+  },
+  "c5_recruit": {
+   "target": "",
+   "minutes": 5,
+   "rest": false,
+   "any": false,
+   "goals": [
+    {
+     "id": "ottilie",
+     "marker": "npc.ottilie.library",
+     "count": 1
+    },
+    {
+     "id": "bram",
+     "marker": "story.pink_office",
+     "count": 1
+    },
+    {
+     "id": "luna",
+     "marker": "npc.luna.1",
+     "count": 1
+    },
+    {
+     "id": "caspian",
+     "marker": "npc.caspian.1",
+     "count": 1
+    }
+   ]
+  },
+  "c5_club": {
+   "target": "lesson.duelling.strip2",
+   "minutes": 3,
+   "rest": false,
+   "any": false
+  },
+  "c5_vision": {
+   "target": "story.vision",
+   "minutes": 4,
+   "rest": false,
+   "any": false
+  },
+  "c5_tournament": {
+   "target": "lesson.duelling.strip2",
+   "minutes": 2,
+   "rest": false,
+   "any": false
+  },
+  "c5_breach": {
+   "target": "story.blank_wall",
+   "minutes": 3,
+   "rest": false,
+   "any": false
+  },
+  "c5_tower": {
+   "target": "story.tower_curtain",
+   "minutes": 5,
+   "rest": false,
+   "any": false
+  },
+  "c6_bequest": {
+   "target": "story.gargoyle",
+   "minutes": 2,
+   "rest": true,
+   "any": false
+  },
+  "c6_doe": {
+   "target": "story.doe_path",
+   "minutes": 3,
+   "rest": false,
+   "any": false
+  },
+  "c6_relics": {
+   "target": "",
+   "minutes": 14,
+   "rest": false,
+   "any": false,
+   "goals": [
+    {
+     "id": "locket",
+     "marker": "story.relic_locket",
+     "count": 1
+    },
+    {
+     "id": "cup",
+     "marker": "story.relic_cup",
+     "count": 1
+    },
+    {
+     "id": "diadem",
+     "marker": "story.relic_diadem",
+     "count": 1
+    }
+   ]
+  },
+  "c6_memory": {
+   "target": "story.pensieve",
+   "minutes": 2,
+   "rest": true,
+   "any": false
+  },
+  "c6_nagini": {
+   "target": "boss.nagini",
+   "minutes": 5,
+   "rest": false,
+   "any": false
+  },
+  "c6_mirror": {
+   "target": "boss.voldemort_final",
+   "minutes": 1,
+   "rest": false,
+   "any": false
+  },
+  "c7_bell": {
+   "target": "story.bell",
+   "minutes": 2,
+   "rest": true,
+   "any": false
+  },
+  "c7_prepare": {
+   "target": "story.defences",
+   "minutes": 4,
+   "rest": false,
+   "any": false
+  },
+  "c7_gates": {
+   "target": "",
+   "minutes": 6,
+   "rest": false,
+   "any": false,
+   "goals": [
+    {
+     "id": "bridge",
+     "marker": "story.gate_bridge",
+     "count": 3
+    },
+    {
+     "id": "west",
+     "marker": "story.gate_west",
+     "count": 3
+    }
+   ]
+  },
+  "c7_truce": {
+   "target": "story.boathouse",
+   "minutes": 2,
+   "rest": true,
+   "any": false
+  },
+  "c7_goodbye": {
+   "target": "story.goodbye",
+   "minutes": 2,
+   "rest": false,
+   "any": false
+  },
+  "c7_forest": {
+   "target": "story.stone_walk",
+   "minutes": 4,
+   "rest": false,
+   "any": false
+  },
+  "c7_station": {
+   "target": "story.kings_cross",
+   "minutes": 2,
+   "rest": false,
+   "any": false
+  },
+  "c7_final": {
+   "target": "boss.voldemort_final",
+   "minutes": 8,
+   "rest": false,
+   "any": false
+  },
+  "c7_dawn": {
+   "target": "story.memorial",
+   "minutes": 3,
+   "rest": false,
+   "any": false
+  },
+  "c8_after": {
+   "target": "",
+   "minutes": 0,
+   "rest": true,
+   "any": false
+  }
+ },
+ "quests": {
+  "restless_portrait": {
+   "marker": "exam.gallery",
+   "near": "hospital"
+  },
+  "sleepwalker": {
+   "marker": "door.ravenclaw",
+   "near": "ravenclaw"
+  },
+  "light_fingers": {
+   "marker": "hogsmeade.honeydukes",
+   "near": "hogsmeade"
+  },
+  "second_witness": {
+   "marker": "story.trophy_shield",
+   "near": "hospital"
+  },
+  "stubborn_broom": {
+   "marker": "quidditch.centre",
+   "near": "quidditch"
+  },
+  "midnight_menu": {
+   "marker": "secret.kitchen_pear",
+   "near": "kitchens"
+  },
+  "shy_letters": {
+   "marker": "hogsmeade.post",
+   "near": "hogsmeade"
+  },
+  "missing_star": {
+   "marker": "exam.circle",
+   "near": "forest"
+  },
+  "boggart_cupboard": {
+   "marker": "lesson.defence.wardrobe",
+   "near": "dada"
+  },
+  "cleaning_day": {
+   "marker": "story.trophy_shield",
+   "near": "hospital"
+  },
+  "hidden_page": {
+   "marker": "lesson.potions.cauldrons",
+   "near": "potions"
+  },
+  "sprouts_bouquet": {
+   "marker": "lesson.herbology.start",
+   "near": "greenhouse"
+  },
+  "wolfsbane": {
+   "marker": "story.hospital_bed",
+   "near": "hospital"
+  },
+  "bram_apology": {
+   "marker": "quidditch.centre",
+   "near": "quidditch"
+  },
+  "pixie_outbreak": {
+   "marker": "lesson.defence.floor",
+   "near": "dada"
+  }
+ }
+}

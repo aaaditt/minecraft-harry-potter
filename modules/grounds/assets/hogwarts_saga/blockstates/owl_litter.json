@@ -1,0 +1,19 @@
+{
+ "variants": {
+  "facing=north": {
+   "model": "hogwarts_saga:block/g/owl_litter"
+  },
+  "facing=east": {
+   "model": "hogwarts_saga:block/g/owl_litter",
+   "y": 90
+  },
+  "facing=south": {
+   "model": "hogwarts_saga:block/g/owl_litter",
+   "y": 180
+  },
+  "facing=west": {
+   "model": "hogwarts_saga:block/g/owl_litter",
+   "y": 270
+  }
+ }
+}

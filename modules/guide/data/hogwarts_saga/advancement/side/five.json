@@ -1,0 +1,27 @@
+{
+ "parent": "hogwarts_saga:side/root",
+ "display": {
+  "icon": {
+   "id": "minecraft:cookie"
+  },
+  "title": {
+   "translate": "advancement.hogwarts_saga.side.five"
+  },
+  "description": {
+   "translate": "advancement.hogwarts_saga.side.five.desc"
+  },
+  "frame": "task",
+  "show_toast": true,
+  "announce_to_chat": false
+ },
+ "criteria": {
+  "done": {
+   "trigger": "minecraft:impossible"
+  }
+ },
+ "requirements": [
+  [
+   "done"
+  ]
+ ]
+}

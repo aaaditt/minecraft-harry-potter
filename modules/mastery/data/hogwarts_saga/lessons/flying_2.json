@@ -1,0 +1,28 @@
+{
+ "subject": "flying",
+ "room": "quidditch.centre",
+ "face": "",
+ "radius": 170,
+ "number": 2,
+ "teach": [
+  "arresto_momentum"
+ ],
+ "rounds": [
+  {
+   "game": "course",
+   "gates": 10,
+   "bludgers": 1
+  },
+  {
+   "game": "course",
+   "gates": 12,
+   "bludgers": 2
+  },
+  {
+   "game": "course",
+   "gates": 14,
+   "bludgers": 2,
+   "medals": true
+  }
+ ]
+}

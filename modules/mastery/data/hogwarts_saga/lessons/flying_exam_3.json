@@ -1,0 +1,19 @@
+{
+ "subject": "flying",
+ "room": "quidditch.centre",
+ "face": "",
+ "radius": 600,
+ "number": 3,
+ "exam": true,
+ "rounds": [
+  {
+   "game": "post",
+   "targets": [
+    "anchor:hagrid",
+    "anchor:courtyard",
+    "anchor:quidditch"
+   ],
+   "limit": 120
+  }
+ ]
+}

@@ -1,0 +1,20 @@
+{
+ "subject": "duelling",
+ "room": "duelling",
+ "face": "",
+ "radius": 18,
+ "lanes": 1,
+ "number": 4,
+ "exam": true,
+ "lives": 4,
+ "rounds": [
+  {
+   "game": "bout",
+   "to": 5,
+   "wind": 24,
+   "quiet": true,
+   "habit": "mirror",
+   "rival": "champion"
+  }
+ ]
+}

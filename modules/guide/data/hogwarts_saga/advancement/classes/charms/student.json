@@ -1,0 +1,27 @@
+{
+ "parent": "hogwarts_saga:classes/charms/open",
+ "display": {
+  "icon": {
+   "id": "minecraft:feather"
+  },
+  "title": {
+   "translate": "advancement.hogwarts_saga.classes.charms.student"
+  },
+  "description": {
+   "translate": "advancement.hogwarts_saga.classes.charms.student.desc"
+  },
+  "frame": "task",
+  "show_toast": true,
+  "announce_to_chat": false
+ },
+ "criteria": {
+  "done": {
+   "trigger": "minecraft:impossible"
+  }
+ },
+ "requirements": [
+  [
+   "done"
+  ]
+ ]
+}

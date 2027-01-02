@@ -1,0 +1,155 @@
+{
+ "module": "bosses",
+ "bosses": [
+  {
+   "id": "troll",
+   "name": "Mountain Troll",
+   "where": "The undercroft below the Great Hall",
+   "health": {
+    "one": 120.0,
+    "two": 192.0
+   },
+   "phases": 2,
+   "how": "Lift the club out of its hands in the wind-up; drop a chandelier on it; let it run into a pillar",
+   "moves": [
+    "Slam (6)",
+    "Sweep (5)",
+    "Barrel (4)",
+    "Charge (7)"
+   ]
+  },
+  {
+   "id": "basilisk",
+   "name": "The Basilisk",
+   "where": "The Chamber of Secrets",
+   "health": {
+    "one": 180.0,
+    "two": 288.0
+   },
+   "phases": 2,
+   "how": "Never meet its eyes; lure the lunge into a pipe mouth; when it is blind, sneak and let it hit the wall, then use the Sword",
+   "moves": [
+    "Gaze (stone for 3 s)",
+    "Bite (7)",
+    "Tail (5)",
+    "Lunge (7)",
+    "Venom pool (2 a second)"
+   ]
+  },
+  {
+   "id": "dementors",
+   "name": "The Dementors",
+   "where": "The shore of the Black Lake",
+   "health": null,
+   "phases": 4,
+   "how": "Patronus; stand at the lamps; keep the three on the ground warm",
+   "moves": [
+    "Cold (1 to 2 a second)"
+   ]
+  },
+  {
+   "id": "dragon",
+   "name": "The Nesting Dragon",
+   "where": "The dragon arena",
+   "health": null,
+   "phases": 3,
+   "how": "Three tries at the golden egg: cover, thrown beef, a broom",
+   "moves": [
+    "Fire (7)",
+    "Tail (6)",
+    "Stamp (5)",
+    "Wing gust (3)"
+   ]
+  },
+  {
+   "id": "voldemort_return",
+   "name": "Lord Voldemort",
+   "where": "The graveyard",
+   "health": null,
+   "phases": 4,
+   "how": "Cannot be beaten: gravestones, break the chain, hold the beam, reach the cup",
+   "moves": [
+    "Green bolts (8)",
+    "Chain (3 a second)",
+    "Curses of his circle (3)"
+   ]
+  },
+  {
+   "id": "nagini",
+   "name": "Nagini",
+   "where": "The Shrieking Shack",
+   "health": {
+    "one": 240.0,
+    "two": 384.0
+   },
+   "phases": 3,
+   "how": "Notice what is wrong with the voice; watch the holes; break free of the coil; one stroke of the Sword at the end",
+   "moves": [
+    "Strike (6 and poison)",
+    "Bite (6 and poison)",
+    "Coil (2 a second)"
+   ]
+  },
+  {
+   "id": "voldemort_final",
+   "name": "Lord Voldemort",
+   "where": "The courtyard",
+   "health": {
+    "one": 420.0,
+    "two": 672.0
+   },
+   "phases": 4,
+   "how": "Send curses back, break the shield, put out the fire, hide from the green line, win the struggle (a friend wards off the pale curses), Expelliarmus",
+   "moves": [
+    "Three curses (4 each)",
+    "Heavy curse (8)",
+    "Shockwave (5)",
+    "Snake of fire (4)",
+    "Killing Curse (you fall)"
+   ]
+  }
+ ],
+ "rules": {
+  "health_for_two": 1.6,
+  "most_of_health_in_one_hit": 0.15,
+  "steel_per_second": 2.0,
+  "kneel_seconds": 20.0,
+  "raise_seconds": 3.0,
+  "bottles": 3,
+  "ward_ticks": 12,
+  "perfect_ward_ticks": 5,
+  "signs": {
+   "white": "step aside",
+   "blue": "ward",
+   "gold": "open: strike",
+   "dots_and_arrows": "go there"
+  }
+ },
+ "items": [
+  {
+   "id": "hogwarts_saga:basilisk_fang",
+   "name": "Basilisk Fang",
+   "from": "The basilisk"
+  },
+  {
+   "id": "hogwarts_saga:nagini_scale",
+   "name": "Nagini Scale",
+   "from": "Nagini, also in a rematch"
+  },
+  {
+   "id": "hogwarts_saga:dragon_scale",
+   "name": "Dragon Scale",
+   "from": "Chapter 4, and the dragon in a rematch"
+  }
+ ],
+ "rematch_modifiers": [
+  "faster_tells",
+  "no_second_wind",
+  "mixed_moves",
+  "bolt_only"
+ ],
+ "advancements": [
+  "bosses/rematch",
+  "bosses/all"
+ ]
+}

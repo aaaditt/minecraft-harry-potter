@@ -1,0 +1,27 @@
+{
+ "subject": "herbology",
+ "room": "lesson.herbology.start",
+ "face": "lesson.herbology.pods",
+ "radius": 36,
+ "number": 2,
+ "teach": [
+  "relashio"
+ ],
+ "rounds": [
+  {
+   "game": "mandrake",
+   "pods_wanted": 1,
+   "skip": 1
+  },
+  {
+   "game": "mandrake",
+   "pods_wanted": 2,
+   "move": 42
+  },
+  {
+   "game": "mandrake",
+   "pods_wanted": 3,
+   "move": 40
+  }
+ ]
+}

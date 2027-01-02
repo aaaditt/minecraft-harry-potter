@@ -1,0 +1,27 @@
+{
+ "parent": "hogwarts_saga:story/c4_dragon",
+ "display": {
+  "icon": {
+   "id": "minecraft:snowball"
+  },
+  "title": {
+   "translate": "advancement.hogwarts_saga.story.c4_ball"
+  },
+  "description": {
+   "translate": "advancement.hogwarts_saga.story.c4_ball.desc"
+  },
+  "frame": "task",
+  "show_toast": false,
+  "announce_to_chat": false
+ },
+ "criteria": {
+  "done": {
+   "trigger": "minecraft:impossible"
+  }
+ },
+ "requirements": [
+  [
+   "done"
+  ]
+ ]
+}

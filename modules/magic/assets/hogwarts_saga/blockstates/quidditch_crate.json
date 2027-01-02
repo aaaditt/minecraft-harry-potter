@@ -1,0 +1,1 @@
+{"variants":{"facing=north":{"model":"hogwarts_saga:block/quidditch_crate"},"facing=east":{"model":"hogwarts_saga:block/quidditch_crate","y":90},"facing=south":{"model":"hogwarts_saga:block/quidditch_crate","y":180},"facing=west":{"model":"hogwarts_saga:block/quidditch_crate","y":270}}}

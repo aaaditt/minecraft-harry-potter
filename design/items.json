@@ -1,0 +1,586 @@
+[
+ {
+  "id": "acceptance_letter",
+  "module": "core",
+  "name": "Acceptance Letter",
+  "source": "owl on first join; /saga letter",
+  "recipe": "-",
+  "use": "read: travel to Hogwarts, start of the story"
+ },
+ {
+  "id": "mirror_shard",
+  "module": "story",
+  "name": "Half of a Cracked Mirror",
+  "source": "c1_mirror",
+  "recipe": "-",
+  "use": "shows your friend's direction; keeps six pictures; cracks once for each destroyed piece; soulbound until c7_forest"
+ },
+ {
+  "id": "mirror_frame",
+  "module": "story",
+  "name": "Empty Mirror Frame",
+  "source": "c7_forest",
+  "recipe": "-",
+  "use": "keepsake, wall-placeable"
+ },
+ {
+  "id": "basilisk_fang",
+  "module": "bosses",
+  "name": "Basilisk Fang",
+  "source": "basilisk",
+  "recipe": "-",
+  "use": "destroys relics; does not wear out"
+ },
+ {
+  "id": "nagini_scale",
+  "module": "bosses",
+  "name": "Nagini Scale",
+  "source": "Nagini",
+  "recipe": "-",
+  "use": "ingredient; wall trophy"
+ },
+ {
+  "id": "dragon_scale",
+  "module": "bosses",
+  "name": "Dragon Scale",
+  "source": "chapter_4 bundle, secret dragon_eggshell, dragon rematch",
+  "recipe": "-",
+  "use": "ingredient for the dragonhide coat"
+ },
+ {
+  "id": "golden_egg",
+  "module": "story",
+  "name": "Golden Egg",
+  "source": "c4_dragon",
+  "recipe": "-",
+  "use": "screams in air, sings under water"
+ },
+ {
+  "id": "da_coin",
+  "module": "story",
+  "name": "Club Coin",
+  "source": "c5_recruit",
+  "recipe": "-",
+  "use": "right-click: calls your friend (join prompt)"
+ },
+ {
+  "id": "duelling_medal",
+  "module": "story",
+  "name": "Duelling Medal",
+  "source": "c5_tournament",
+  "recipe": "-",
+  "use": "trophy"
+ },
+ {
+  "id": "order_medal",
+  "module": "story",
+  "name": "Order Medal",
+  "source": "c7_dawn",
+  "recipe": "-",
+  "use": "trophy, wearable pin"
+ },
+ {
+  "id": "house_cup",
+  "module": "magic",
+  "name": "House Cup",
+  "source": "c7_dawn; every 500 house points after it, or off the story",
+  "recipe": "-",
+  "use": "block, shows the winning colours"
+ },
+ {
+  "id": "portkey",
+  "module": "core",
+  "name": "Old Boot",
+  "source": "craft; c1_station",
+  "recipe": "L_L/LEL/LLL L=minecraft:leather E=minecraft:ender_pearl",
+  "use": "hold 2 s: same as /hogwarts, both ways"
+ },
+ {
+  "id": "wandmakers_bench",
+  "module": "magic",
+  "name": "Wandmaker's Bench",
+  "source": "craft; Ollivander 2 G",
+  "recipe": "SAS/WWW/P_P S=minecraft:stick A=minecraft:amethyst_shard W=#minecraft:planks P=minecraft:dark_oak_log",
+  "use": "block: wood + core + 3 sanding strokes = FH wand with its own look"
+ },
+ {
+  "id": "wand_core_unicorn_hair",
+  "module": "magic",
+  "name": "Unicorn Tail Hair",
+  "source": "unicorn glade (gift), Ollivander 4 G; craft",
+  "recipe": "_S_/SGS/_S_ S=minecraft:string G=minecraft:ghast_tear",
+  "use": "wand core"
+ },
+ {
+  "id": "wand_core_dragon_heartstring",
+  "module": "magic",
+  "name": "Dragon Heartstring",
+  "source": "dragon rematch, Ollivander 4 G; craft",
+  "recipe": "_B_/BMB/_B_ B=minecraft:blaze_powder M=minecraft:magma_cream",
+  "use": "wand core"
+ },
+ {
+  "id": "wand_core_phoenix_feather",
+  "module": "magic",
+  "name": "Phoenix Tail Feather",
+  "source": "headmaster's phoenix (gift), Ollivander 4 G; craft",
+  "recipe": "_G_/GFG/_G_ G=minecraft:gold_nugget F=minecraft:feather",
+  "use": "wand core"
+ },
+ {
+  "id": "broom_twigs",
+  "module": "magic",
+  "name": "Broom Twigs",
+  "source": "craft; forest",
+  "recipe": "TTT/TST T=minecraft:stick S=minecraft:string",
+  "use": "broom repair and recipes"
+ },
+ {
+  "id": "broom_kit",
+  "module": "magic",
+  "name": "Broom Servicing Kit",
+  "source": "craft; Mirabel 1 G",
+  "recipe": "_H_/LTL H=minecraft:honeycomb L=minecraft:leather T=hogwarts_saga:broom_twigs",
+  "use": "+10% boost length for 10 minutes"
+ },
+ {
+  "id": "house_scarf",
+  "module": "magic",
+  "name": "House Scarf",
+  "source": "c1_sorting; craft",
+  "recipe": "WWW/W_W W=#minecraft:wool",
+  "use": "head-slot scarf in your house colours, rank glow"
+ },
+ {
+  "id": "school_robe",
+  "module": "magic",
+  "name": "School Robe",
+  "source": "Gladrags 1 G; craft",
+  "recipe": "B_B/BWB/BBB B=minecraft:black_wool W=#minecraft:wool",
+  "use": "chest slot, house lining, trim shows Masteries"
+ },
+ {
+  "id": "invisibility_cloak",
+  "module": "magic",
+  "name": "Cloak of Invisibility",
+  "source": "secret mirror_room",
+  "recipe": "-",
+  "use": "hold use: creatures and players cannot see you; drains a 30 s meter"
+ },
+ {
+  "id": "marauders_map",
+  "module": "magic",
+  "name": "The Marauder's Map",
+  "source": "c3_map",
+  "recipe": "-",
+  "use": "section 12.5"
+ },
+ {
+  "id": "chocolate_frog",
+  "module": "magic",
+  "name": "Chocolate Frog",
+  "source": "Honeydukes 5 S; c3_truth",
+  "recipe": "-",
+  "use": "hops away once, then food and a card; ends dementor chill"
+ },
+ {
+  "id": "frog_card",
+  "module": "magic",
+  "name": "Famous Wizard Card",
+  "source": "chocolate frogs",
+  "recipe": "-",
+  "use": "24 cards, album page in the journal, no duplicates until complete"
+ },
+ {
+  "id": "butterbeer",
+  "module": "magic",
+  "name": "Butterbeer",
+  "source": "Three Broomsticks 3 S",
+  "recipe": "-",
+  "use": "4 food, warmth 60 s: slower dementor drain"
+ },
+ {
+  "id": "pumpkin_juice",
+  "module": "magic",
+  "name": "Pumpkin Juice",
+  "source": "Great Hall tables; craft",
+  "recipe": "shapeless minecraft:pumpkin minecraft:sugar minecraft:glass_bottle",
+  "use": "5 food"
+ },
+ {
+  "id": "every_flavour_beans",
+  "module": "magic",
+  "name": "Every-Flavour Beans",
+  "source": "Honeydukes 2 S",
+  "recipe": "-",
+  "use": "random tiny effect with a comment"
+ },
+ {
+  "id": "gillyweed",
+  "module": "mastery",
+  "name": "Gillyweed",
+  "source": "greenhouse; c4_lake",
+  "recipe": "-",
+  "use": "water breathing and swim speed 4 min"
+ },
+ {
+  "id": "mandrake",
+  "module": "mastery",
+  "name": "Mandrake",
+  "source": "greenhouse pot, Herbology 2",
+  "recipe": "-",
+  "use": "thrown: stuns 2 s in 4 blocks"
+ },
+ {
+  "id": "snare_seed",
+  "module": "mastery",
+  "name": "Snare Seed",
+  "source": "Herbology rank 4",
+  "recipe": "-",
+  "use": "roots enemies 4 s"
+ },
+ {
+  "id": "earmuffs",
+  "module": "mastery",
+  "name": "Earmuffs",
+  "source": "greenhouse; craft",
+  "recipe": "WIW/W_W W=minecraft:pink_wool I=minecraft:iron_ingot",
+  "use": "protects from mandrake cry and banshee"
+ },
+ {
+  "id": "star_chart",
+  "module": "mastery",
+  "name": "Star Chart",
+  "source": "Astronomy 1",
+  "recipe": "-",
+  "use": "shows the next secret's direction, 60 s cooldown"
+ },
+ {
+  "id": "remembrall",
+  "module": "magic",
+  "name": "Remembrall",
+  "source": "Hogsmeade 2 G",
+  "recipe": "-",
+  "use": "glows red when a finished lesson, note or reward is waiting"
+ },
+ {
+  "id": "time_turner",
+  "module": "story",
+  "name": "Time-Turner",
+  "source": "c3_truth (lent); broken after c3_shore",
+  "recipe": "-",
+  "use": "used once in c3_shore; the broken one replays any chapter's boss or scene as a memory after the ending"
+ },
+ {
+  "id": "deluminator",
+  "module": "magic",
+  "name": "Deluminator",
+  "source": "c6_bequest parcel",
+  "recipe": "-",
+  "use": "takes the light of lamps within 12 and gives it back"
+ },
+ {
+  "id": "quaffle",
+  "module": "magic",
+  "name": "Quaffle",
+  "source": "Quidditch shed",
+  "recipe": "-",
+  "use": "match ball"
+ },
+ {
+  "id": "golden_snitch",
+  "module": "magic",
+  "name": "Golden Snitch",
+  "source": "first match win",
+  "recipe": "-",
+  "use": "trophy; shows your best flying time"
+ },
+ {
+  "id": "quidditch_crate",
+  "module": "magic",
+  "name": "Quidditch Crate",
+  "source": "pitch; craft",
+  "recipe": "LLL/LQL/LLL L=minecraft:oak_log Q=minecraft:leather",
+  "use": "block: starts a match anywhere on the pitch"
+ },
+ {
+  "id": "owl_post_box",
+  "module": "magic",
+  "name": "Owl Post Box",
+  "source": "craft; owlery",
+  "recipe": "_F_/PCP/PPP F=minecraft:feather P=#minecraft:planks C=minecraft:chest",
+  "use": "block: send letters and up to 9 stacks to a friend; holds undelivered rewards"
+ },
+ {
+  "id": "enchanted_letter",
+  "module": "magic",
+  "name": "Letter",
+  "source": "craft",
+  "recipe": "shapeless minecraft:paper minecraft:feather minecraft:ink_sac",
+  "use": "write, address, give to an owl"
+ },
+ {
+  "id": "howler",
+  "module": "magic",
+  "name": "Howler",
+  "source": "Zonko's 1 S",
+  "recipe": "-",
+  "use": "a letter that shouts"
+ },
+ {
+  "id": "extendable_ears",
+  "module": "magic",
+  "name": "Extendable Ears",
+  "source": "Zonko's 5 S",
+  "recipe": "-",
+  "use": "hear talk behind a door, marks people through walls 10 s"
+ },
+ {
+  "id": "dungbomb",
+  "module": "magic",
+  "name": "Dungbomb",
+  "source": "Zonko's 2 S",
+  "recipe": "-",
+  "use": "cloud that lures and distracts, NPCs complain"
+ },
+ {
+  "id": "decoy_detonator",
+  "module": "magic",
+  "name": "Decoy Detonator",
+  "source": "Zonko's 5 S",
+  "recipe": "-",
+  "use": "runs off making noise, draws guards"
+ },
+ {
+  "id": "polyjuice_potion",
+  "module": "magic",
+  "name": "Polyjuice Potion",
+  "source": "c6_relics (cup); brew",
+  "recipe": "cauldron",
+  "use": "look like a chosen saga person for 5 min"
+ },
+ {
+  "id": "felix_felicis",
+  "module": "magic",
+  "name": "Felix Felicis",
+  "source": "Potions Master",
+  "recipe": "cauldron",
+  "use": "3 min: windows in lessons and fights are wider, one deadly blow misses"
+ },
+ {
+  "id": "amortentia",
+  "module": "magic",
+  "name": "Amortentia",
+  "source": "brew",
+  "recipe": "cauldron",
+  "use": "creatures follow you 60 s; the smell line is personal"
+ },
+ {
+  "id": "veritaserum",
+  "module": "magic",
+  "name": "Veritaserum",
+  "source": "brew",
+  "recipe": "cauldron",
+  "use": "one extra honest line from a saga person"
+ },
+ {
+  "id": "draught_of_peace",
+  "module": "magic",
+  "name": "Draught of Peace",
+  "source": "brew",
+  "recipe": "cauldron",
+  "use": "clears dementor chill and calms creatures 60 s"
+ },
+ {
+  "id": "dragonhide_coat",
+  "module": "magic",
+  "name": "Dragonhide Coat",
+  "source": "craft",
+  "recipe": "SLS S=hogwarts_saga:dragon_scale L=minecraft:leather_chestplate",
+  "use": "armour; dragon, fire and spell damage -20%, in boss fights too"
+ },
+ {
+  "id": "pensieve",
+  "module": "castle",
+  "name": "Pensieve",
+  "source": "headmaster office; after the ending",
+  "recipe": "-",
+  "use": "block: watch seen scenes again"
+ },
+ {
+  "id": "floating_candle",
+  "module": "castle",
+  "name": "Floating Candle",
+  "source": "craft 8",
+  "recipe": "_C_/_G_ C=minecraft:candle G=minecraft:glowstone_dust",
+  "use": "block, hangs in the air"
+ },
+ {
+  "id": "house_banner_gryffindor",
+  "module": "castle",
+  "name": "Gryffindor Banner",
+  "source": "craft",
+  "recipe": "WWW/WGW/_S_ W=minecraft:red_wool G=minecraft:gold_nugget S=minecraft:stick",
+  "use": "block"
+ },
+ {
+  "id": "house_banner_hufflepuff",
+  "module": "castle",
+  "name": "Hufflepuff Banner",
+  "source": "craft",
+  "recipe": "WWW/WGW/_S_ W=minecraft:yellow_wool G=minecraft:gold_nugget S=minecraft:stick",
+  "use": "block"
+ },
+ {
+  "id": "house_banner_ravenclaw",
+  "module": "castle",
+  "name": "Ravenclaw Banner",
+  "source": "craft",
+  "recipe": "WWW/WGW/_S_ W=minecraft:blue_wool G=minecraft:gold_nugget S=minecraft:stick",
+  "use": "block"
+ },
+ {
+  "id": "house_banner_slytherin",
+  "module": "castle",
+  "name": "Slytherin Banner",
+  "source": "craft",
+  "recipe": "WWW/WGW/_S_ W=minecraft:green_wool G=minecraft:gold_nugget S=minecraft:stick",
+  "use": "block"
+ },
+ {
+  "id": "niffler_treat",
+  "module": "creatures",
+  "name": "Shiny Button",
+  "source": "craft 4",
+  "recipe": "shapeless minecraft:gold_nugget minecraft:iron_nugget",
+  "use": "lures nifflers without a coin"
+ },
+ {
+  "id": "creature_whistle",
+  "module": "creatures",
+  "name": "Silver Whistle",
+  "source": "Creatures rank 2",
+  "recipe": "-",
+  "use": "calls your hippogriff"
+ },
+ {
+  "id": "sketchbook",
+  "module": "creatures",
+  "name": "Creature Sketchbook",
+  "source": "Creatures 1",
+  "recipe": "-",
+  "use": "watch a creature 5 s to sketch it; opens FH's bestiary page"
+ },
+ {
+  "id": "goblet_slip",
+  "module": "story",
+  "name": "Burnt Signature",
+  "source": "c4_graveyard",
+  "recipe": "-",
+  "use": "the strip from your own letter; journal page"
+ },
+ {
+  "id": "mandrake_restorative",
+  "module": "story",
+  "name": "Mandrake Restorative",
+  "source": "c2_remedy",
+  "recipe": "-",
+  "use": "wakes Ottilie; then used up"
+ },
+ {
+  "id": "sealed_snitch",
+  "module": "story",
+  "name": "Sealed Snitch",
+  "source": "c6_bequest",
+  "recipe": "-",
+  "use": "will not open; warm in the hand near the forest edge; opens in c7_forest"
+ },
+ {
+  "id": "resurrection_stone",
+  "module": "story",
+  "name": "The Stone",
+  "source": "c7_forest; afterwards in the leaves of the clearing",
+  "recipe": "-",
+  "use": "hold: a pale figure stands beside you for 10 s, once a day"
+ },
+ {
+  "id": "dress_robe",
+  "module": "magic",
+  "name": "Dress Robe",
+  "source": "c4_ball; Gladrags 1 G",
+  "recipe": "-",
+  "use": "chest slot, cosmetic, house lining"
+ },
+ {
+  "id": "treacle_tart",
+  "module": "magic",
+  "name": "Treacle Tart",
+  "source": "Great Hall plates",
+  "recipe": "-",
+  "use": "6 food"
+ },
+ {
+  "id": "shepherds_pie",
+  "module": "magic",
+  "name": "Shepherd's Pie",
+  "source": "Great Hall plates",
+  "recipe": "-",
+  "use": "8 food"
+ },
+ {
+  "id": "sunday_roast",
+  "module": "magic",
+  "name": "Sunday Roast",
+  "source": "Great Hall plates",
+  "recipe": "-",
+  "use": "10 food"
+ },
+ {
+  "id": "sherry_trifle",
+  "module": "magic",
+  "name": "Trifle",
+  "source": "Great Hall plates",
+  "recipe": "-",
+  "use": "6 food"
+ },
+ {
+  "id": "porridge",
+  "module": "magic",
+  "name": "Porridge",
+  "source": "Great Hall plates",
+  "recipe": "-",
+  "use": "5 food"
+ },
+ {
+  "id": "pumpkin_pasty",
+  "module": "magic",
+  "name": "Pumpkin Pasty",
+  "source": "Honeydukes 2 S; trolley",
+  "recipe": "-",
+  "use": "6 food"
+ },
+ {
+  "id": "enchanted_ceiling",
+  "module": "castle",
+  "name": "Enchanted Ceiling",
+  "source": "craft 8",
+  "recipe": "GGG/GEG/GGG G=minecraft:glass E=minecraft:ender_eye",
+  "use": "block: a roof from outside, open sky from inside"
+ },
+ {
+  "id": "portrait",
+  "module": "castle",
+  "name": "Moving Portrait",
+  "source": "Zonko's 10 S",
+  "recipe": "-",
+  "use": "block, three sizes; heads follow you, sleep at night"
+ },
+ {
+  "id": "school_trunk",
+  "module": "castle",
+  "name": "School Trunk",
+  "source": "dormitory; craft",
+  "recipe": "LLL/LCL/III L=minecraft:leather C=minecraft:chest I=minecraft:iron_ingot",
+  "use": "block, 27 slots of your own, the same content in every trunk you own"
+ }
+]

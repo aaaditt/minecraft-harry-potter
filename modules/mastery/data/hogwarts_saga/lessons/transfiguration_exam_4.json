@@ -1,0 +1,16 @@
+{
+ "subject": "transfiguration",
+ "room": "lesson.transfiguration.floor",
+ "face": "lesson.transfiguration.stand",
+ "radius": 16,
+ "lanes": 1,
+ "number": 4,
+ "exam": true,
+ "lives": 5,
+ "rounds": [
+  {
+   "game": "turning",
+   "time": 150
+  }
+ ]
+}

@@ -1,0 +1,31 @@
+{
+ "subject": "duelling",
+ "room": "duelling",
+ "face": "",
+ "radius": 18,
+ "lanes": 1,
+ "number": 3,
+ "casts": [
+  {
+   "spell": "expelliarmus",
+   "model": "dummy"
+  }
+ ],
+ "teach": [
+  "reducto"
+ ],
+ "rounds": [
+  {
+   "game": "beam",
+   "push": 0.16
+  },
+  {
+   "game": "beam",
+   "push": 0.2
+  },
+  {
+   "game": "beam",
+   "push": 0.24
+  }
+ ]
+}

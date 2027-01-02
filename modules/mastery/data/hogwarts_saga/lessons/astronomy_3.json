@@ -1,0 +1,17 @@
+{
+ "subject": "astronomy",
+ "room": "story.tower_foot",
+ "face": "south",
+ "radius": 600,
+ "number": 3,
+ "rounds": [
+  {
+   "game": "walk",
+   "legs": [
+    "anchor:courtyard",
+    "anchor:great_hall",
+    "anchor:transfiguration"
+   ]
+  }
+ ]
+}

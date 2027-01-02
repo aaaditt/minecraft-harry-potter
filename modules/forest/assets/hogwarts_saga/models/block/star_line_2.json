@@ -1,0 +1,4 @@
+{"textures": {"star_dull": "hogwarts_saga:block/star_dull", "particle": "hogwarts_saga:block/star_dull"}, 
+ "elements": [
+  {"from": [7.3, 0.0, 0.0], "to": [8.7, 0.35, 2.0], "faces": {"north": {"texture": "#star_dull", "uv": [12, 0, 13.4, 0.5]}, "south": {"texture": "#star_dull", "uv": [10, 9, 11.4, 9.5]}, "east": {"texture": "#star_dull", "uv": [8, 4, 10.0, 4.5]}, "west": {"texture": "#star_dull", "uv": [12, 6, 14.0, 6.5]}, "up": {"texture": "#star_dull", "uv": [5, 4, 6.4, 6.0]}}},
+  {"from": [7.3, 0.0, 4.0], "to": [8.7, 0.35, 16.0], "faces": {"north": {"texture": "#star_dull", "uv": [7, 15, 8.4, 15.5]}, "south": {"texture": "#star_dull", "uv": [4, 0, 5.4, 0.5]}, "east": {"texture": "#star_dull", "uv": [0, 8, 12.0, 8.5]}, "west": {"texture": "#star_dull", "uv": [3, 2, 15.0, 2.5]}, "up": {"texture": "#star_dull", "uv": [11, 2, 12.4, 14.0]}}}]}

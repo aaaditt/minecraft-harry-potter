@@ -1,0 +1,15 @@
+{
+ "subject": "flying",
+ "room": "quidditch.centre",
+ "face": "",
+ "radius": 170,
+ "number": 1,
+ "repeat": true,
+ "rounds": [
+  {
+   "game": "course",
+   "gates": 8,
+   "friend": true
+  }
+ ]
+}

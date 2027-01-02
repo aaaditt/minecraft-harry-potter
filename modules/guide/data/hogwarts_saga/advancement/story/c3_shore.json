@@ -1,0 +1,36 @@
+{
+ "fabric:load_conditions": [
+  {
+   "condition": "fabric:registry_contains",
+   "registry": "minecraft:item",
+   "values": [
+    "hogwarts_saga:time_turner"
+   ]
+  }
+ ],
+ "parent": "hogwarts_saga:story/c3_truth",
+ "display": {
+  "icon": {
+   "id": "hogwarts_saga:time_turner"
+  },
+  "title": {
+   "translate": "advancement.hogwarts_saga.story.c3_shore"
+  },
+  "description": {
+   "translate": "advancement.hogwarts_saga.story.c3_shore.desc"
+  },
+  "frame": "task",
+  "show_toast": false,
+  "announce_to_chat": false
+ },
+ "criteria": {
+  "done": {
+   "trigger": "minecraft:impossible"
+  }
+ },
+ "requirements": [
+  [
+   "done"
+  ]
+ ]
+}

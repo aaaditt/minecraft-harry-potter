@@ -1,0 +1,25 @@
+{
+ "subject": "potions",
+ "room": "anchor:potions",
+ "face": "south",
+ "radius": 15,
+ "lanes": 2,
+ "number": 3,
+ "rounds": [
+  {
+   "game": "rush",
+   "brews": 2,
+   "adds": 3,
+   "turns": 2,
+   "seconds": 13
+  },
+  {
+   "game": "rush",
+   "brews": 2,
+   "adds": 3,
+   "turns": 3,
+   "seconds": 12,
+   "heat": true
+  }
+ ]
+}

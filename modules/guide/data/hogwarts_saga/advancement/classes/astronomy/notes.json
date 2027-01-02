@@ -1,0 +1,69 @@
+{
+ "parent": "hogwarts_saga:classes/astronomy/student",
+ "display": {
+  "icon": {
+   "id": "minecraft:writable_book"
+  },
+  "title": {
+   "translate": "advancement.hogwarts_saga.classes.astronomy.notes"
+  },
+  "description": {
+   "translate": "advancement.hogwarts_saga.classes.astronomy.notes.desc"
+  },
+  "frame": "goal",
+  "show_toast": true,
+  "announce_to_chat": true
+ },
+ "criteria": {
+  "full_night": {
+   "trigger": "minecraft:impossible"
+  },
+  "star_marks": {
+   "trigger": "minecraft:impossible"
+  },
+  "shack_by_stars": {
+   "trigger": "minecraft:impossible"
+  },
+  "dark_mark": {
+   "trigger": "minecraft:impossible"
+  },
+  "prophecy": {
+   "trigger": "minecraft:impossible"
+  },
+  "cache": {
+   "trigger": "minecraft:impossible"
+  },
+  "chart": {
+   "trigger": "minecraft:impossible"
+  },
+  "stargaze": {
+   "trigger": "minecraft:impossible"
+  }
+ },
+ "requirements": [
+  [
+   "full_night"
+  ],
+  [
+   "star_marks"
+  ],
+  [
+   "shack_by_stars"
+  ],
+  [
+   "dark_mark"
+  ],
+  [
+   "prophecy"
+  ],
+  [
+   "cache"
+  ],
+  [
+   "chart"
+  ],
+  [
+   "stargaze"
+  ]
+ ]
+}

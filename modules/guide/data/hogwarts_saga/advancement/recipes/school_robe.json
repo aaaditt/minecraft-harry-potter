@@ -1,0 +1,52 @@
+{
+ "fabric:load_conditions": [
+  {
+   "condition": "fabric:registry_contains",
+   "registry": "minecraft:item",
+   "values": [
+    "hogwarts_saga:school_robe"
+   ]
+  }
+ ],
+ "parent": "minecraft:recipes/root",
+ "criteria": {
+  "has_black_wool": {
+   "trigger": "minecraft:inventory_changed",
+   "conditions": {
+    "items": [
+     {
+      "items": "minecraft:black_wool"
+     }
+    ]
+   }
+  },
+  "has_wool": {
+   "trigger": "minecraft:inventory_changed",
+   "conditions": {
+    "items": [
+     {
+      "items": "#minecraft:wool"
+     }
+    ]
+   }
+  },
+  "has_the_recipe": {
+   "trigger": "minecraft:recipe_unlocked",
+   "conditions": {
+    "recipes": "hogwarts_saga:school_robe"
+   }
+  }
+ },
+ "requirements": [
+  [
+   "has_black_wool",
+   "has_wool",
+   "has_the_recipe"
+  ]
+ ],
+ "rewards": {
+  "recipes": [
+   "hogwarts_saga:school_robe"
+  ]
+ }
+}

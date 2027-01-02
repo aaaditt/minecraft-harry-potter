@@ -1,0 +1,26 @@
+{
+ "values": [
+  "#minecraft:doors",
+  "#minecraft:wooden_trapdoors",
+  "#minecraft:fence_gates",
+  "#minecraft:buttons",
+  "#minecraft:beds",
+  "minecraft:lever",
+  "minecraft:chest",
+  "minecraft:trapped_chest",
+  "minecraft:barrel",
+  "minecraft:ender_chest",
+  "minecraft:crafting_table",
+  "minecraft:lectern",
+  "minecraft:bell",
+  "minecraft:note_block",
+  "minecraft:jukebox",
+  "minecraft:furnace",
+  "minecraft:smoker",
+  "minecraft:loom",
+  "minecraft:stonecutter",
+  "minecraft:cartography_table",
+  "minecraft:grindstone",
+  "minecraft:enchanting_table"
+ ]
+}

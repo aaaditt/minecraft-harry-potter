@@ -1,0 +1,33 @@
+{
+ "subject": "transfiguration",
+ "room": "lesson.transfiguration.floor",
+ "face": "lesson.transfiguration.stand",
+ "radius": 16,
+ "lanes": 2,
+ "number": 3,
+ "casts": [
+  {
+   "spell": "vera_verto",
+   "model": "stone_rat",
+   "up": 1
+  }
+ ],
+ "teach": [
+  "vera_verto"
+ ],
+ "rounds": [
+  {
+   "game": "pattern",
+   "cells": 5,
+   "clay": true,
+   "seconds": 50
+  },
+  {
+   "game": "pattern",
+   "cells": 9,
+   "clay": true,
+   "look": 8,
+   "seconds": 70
+  }
+ ]
+}

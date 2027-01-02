@@ -1,0 +1,182 @@
+[
+ {
+  "id": "potion.fine",
+  "by": "magic"
+ },
+ {
+  "id": "broom.fly.<type>",
+  "by": "magic"
+ },
+ {
+  "id": "broom.dive",
+  "by": "magic"
+ },
+ {
+  "id": "quidditch.finish",
+  "by": "magic"
+ },
+ {
+  "id": "quidditch.win.<house>",
+  "by": "magic"
+ },
+ {
+  "id": "quidditch.snitch",
+  "by": "magic"
+ },
+ {
+  "id": "creature.seen.<id>",
+  "by": "creatures"
+ },
+ {
+  "id": "creature.<id>.friend",
+  "by": "creatures"
+ },
+ {
+  "id": "creature.<id>.fed",
+  "by": "creatures"
+ },
+ {
+  "id": "sketch.<id>",
+  "by": "creatures"
+ },
+ {
+  "id": "niffler.returned",
+  "by": "creatures"
+ },
+ {
+  "id": "dementor.fled",
+  "by": "magic"
+ },
+ {
+  "id": "ward.return",
+  "by": "magic"
+ },
+ {
+  "id": "ward.perfect",
+  "by": "magic"
+ },
+ {
+  "id": "fluffy.lulled",
+  "by": "creatures"
+ },
+ {
+  "id": "willow.frozen",
+  "by": "forest"
+ },
+ {
+  "id": "troll.club_lifted",
+  "by": "bosses"
+ },
+ {
+  "id": "duel.friend",
+  "by": "magic"
+ },
+ {
+  "id": "secret.<id>",
+  "by": "magic"
+ },
+ {
+  "id": "passage.<id>",
+  "by": "magic"
+ },
+ {
+  "id": "card.<n>",
+  "by": "magic"
+ },
+ {
+  "id": "post.sent",
+  "by": "magic"
+ },
+ {
+  "id": "wand.made",
+  "by": "magic"
+ },
+ {
+  "id": "combo",
+  "by": "magic"
+ },
+ {
+  "id": "beam.won",
+  "by": "magic"
+ },
+ {
+  "id": "relic.<id>.destroyed",
+  "by": "story"
+ },
+ {
+  "id": "relic.<id>.mended",
+  "by": "magic"
+ },
+ {
+  "id": "common_room.<house>",
+  "by": "castle"
+ },
+ {
+  "id": "drink.butterbeer",
+  "by": "magic"
+ },
+ {
+  "id": "sidequest.<id>",
+  "by": "story"
+ },
+ {
+  "id": "lesson.<subject>.<n>",
+  "by": "mastery"
+ },
+ {
+  "id": "exam.<subject>.<rank>",
+  "by": "mastery"
+ },
+ {
+  "id": "glass.whisper",
+  "by": "story"
+ },
+ {
+  "id": "letter.signed",
+  "by": "core"
+ },
+ {
+  "id": "forest.tunnel",
+  "by": "forest"
+ },
+ {
+  "id": "forest.<id>",
+  "by": "forest"
+ },
+ {
+  "id": "forest.hermit_page.<n>",
+  "by": "forest"
+ },
+ {
+  "id": "menu.last_scene",
+  "by": "guide"
+ },
+ {
+  "id": "dragon.egg_taken",
+  "by": "bosses"
+ },
+ {
+  "id": "boss.wand_taken",
+  "by": "bosses"
+ },
+ {
+  "id": "boss.chain_broken",
+  "by": "bosses"
+ },
+ {
+  "id": "death_eater.stunned",
+  "by": "bosses"
+ },
+ {
+  "id": "nagini.severed",
+  "by": "bosses"
+ },
+ {
+  "id": "elder_wand.chosen",
+  "by": "bosses"
+ },
+ {
+  "id": "cast.<spell>",
+  "by": "mastery"
+ }
+]

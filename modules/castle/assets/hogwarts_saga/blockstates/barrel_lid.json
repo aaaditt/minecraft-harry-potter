@@ -1,0 +1,19 @@
+{
+ "variants": {
+  "facing=north": {
+   "model": "hogwarts_saga:block/barrel_lid"
+  },
+  "facing=east": {
+   "model": "hogwarts_saga:block/barrel_lid",
+   "y": 90
+  },
+  "facing=south": {
+   "model": "hogwarts_saga:block/barrel_lid",
+   "y": 180
+  },
+  "facing=west": {
+   "model": "hogwarts_saga:block/barrel_lid",
+   "y": 270
+  }
+ }
+}

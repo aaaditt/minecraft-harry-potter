@@ -1,0 +1,38 @@
+{
+ "subject": "defence",
+ "room": "lesson.defence.floor",
+ "face": "lesson.defence.wardrobe",
+ "radius": 16,
+ "lanes": 2,
+ "number": 2,
+ "casts": [
+  {
+   "spell": "patronus",
+   "model": "lantern"
+  }
+ ],
+ "teach": [
+  "patronus"
+ ],
+ "question": true,
+ "rounds": [
+  {
+   "game": "motes",
+   "motes": 1,
+   "window": 36,
+   "gap": 50
+  },
+  {
+   "game": "motes",
+   "motes": 2,
+   "window": 32,
+   "gap": 40
+  },
+  {
+   "game": "motes",
+   "motes": 2,
+   "window": 28,
+   "gap": 32
+  }
+ ]
+}

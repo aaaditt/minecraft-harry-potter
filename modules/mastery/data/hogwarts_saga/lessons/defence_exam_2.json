@@ -1,0 +1,18 @@
+{
+ "subject": "defence",
+ "room": "exam.night_patrol",
+ "face": "",
+ "radius": 600,
+ "lanes": 1,
+ "number": 2,
+ "exam": true,
+ "lives": 2,
+ "rounds": [
+  {
+   "game": "patrol",
+   "path": "exam.night_patrol",
+   "window": 28,
+   "time": 120
+  }
+ ]
+}

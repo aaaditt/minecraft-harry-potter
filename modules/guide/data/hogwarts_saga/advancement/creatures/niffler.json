@@ -1,0 +1,36 @@
+{
+ "fabric:load_conditions": [
+  {
+   "condition": "fabric:registry_contains",
+   "registry": "minecraft:item",
+   "values": [
+    "hogwarts_saga:niffler_treat"
+   ]
+  }
+ ],
+ "parent": "hogwarts_saga:creatures/root",
+ "display": {
+  "icon": {
+   "id": "hogwarts_saga:niffler_treat"
+  },
+  "title": {
+   "translate": "advancement.hogwarts_saga.creatures.niffler"
+  },
+  "description": {
+   "translate": "advancement.hogwarts_saga.creatures.niffler.desc"
+  },
+  "frame": "task",
+  "show_toast": true,
+  "announce_to_chat": false
+ },
+ "criteria": {
+  "done": {
+   "trigger": "minecraft:impossible"
+  }
+ },
+ "requirements": [
+  [
+   "done"
+  ]
+ ]
+}

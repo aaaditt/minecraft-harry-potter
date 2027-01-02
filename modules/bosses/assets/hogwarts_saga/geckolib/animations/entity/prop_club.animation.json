@@ -1,0 +1,1 @@
+{"format_version":"1.8.0","animations":{"idle":{"loop":true,"animation_length":2,"bones":{"root":{"rotation":{"0.000":[0.0,0.0,0.0],"2.000":{"vector":[0.0,0.0,0.0],"easing":"easeInOutSine"}}}}},"roll":{"loop":true,"animation_length":0.9,"bones":{"club":{"rotation":{"0.000":{"vector":[0.0,0.0,0.0],"easing":"linear"},"0.900":{"vector":[0.0,0.0,-360.0],"easing":"linear"}}}}}}}

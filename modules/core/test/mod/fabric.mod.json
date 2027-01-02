@@ -1,0 +1,1 @@
+{"schemaVersion": 1, "id": "saga_test", "version": "1", "name": "Saga test", "entrypoints": {"main": ["dev.sagatest.SagaTest::init"], "client": ["dev.sagatest.client.SagaTestClient::initClient"]}, "mixins": ["saga_test.mixins.json"], "depends": {"hogwarts_saga": "*"}}

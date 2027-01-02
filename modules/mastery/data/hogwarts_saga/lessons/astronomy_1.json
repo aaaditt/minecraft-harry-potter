@@ -1,0 +1,21 @@
+{
+ "subject": "astronomy",
+ "room": "anchor:astronomy",
+ "face": "south",
+ "radius": 22,
+ "number": 1,
+ "rounds": [
+  {
+   "game": "orrery",
+   "turns": 2
+  },
+  {
+   "game": "orrery",
+   "turns": 3
+  },
+  {
+   "game": "orrery",
+   "turns": 4
+  }
+ ]
+}

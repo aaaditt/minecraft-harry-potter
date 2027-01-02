@@ -1,0 +1,1260 @@
+{
+ "vfx.dread.drone": {
+  "sounds": [
+   {
+    "name": "hogwarts_saga:fx/dread_drone",
+    "volume": 0.9,
+    "stream": true
+   }
+  ],
+  "subtitle": "subtitles.hogwarts_saga.vfx.dread.drone"
+ },
+ "vfx.dread.whisper": {
+  "subtitle": "subtitles.hogwarts_saga.vfx.dread.whisper",
+  "sounds": [
+   {
+    "name": "hogwarts_saga:fx/dread_whisper_0",
+    "volume": 0.7
+   },
+   {
+    "name": "hogwarts_saga:fx/dread_whisper_1",
+    "volume": 0.7
+   },
+   {
+    "name": "hogwarts_saga:fx/dread_whisper_2",
+    "volume": 0.7
+   },
+   {
+    "name": "hogwarts_saga:fx/dread_whisper_3",
+    "volume": 0.7
+   },
+   {
+    "name": "hogwarts_saga:fx/dread_whisper_4",
+    "volume": 0.7
+   }
+  ]
+ },
+ "vfx.dread.breath": {
+  "subtitle": "subtitles.hogwarts_saga.vfx.dread.breath",
+  "sounds": [
+   {
+    "name": "hogwarts_saga:fx/dread_breath_0",
+    "volume": 0.7
+   },
+   {
+    "name": "hogwarts_saga:fx/dread_breath_1",
+    "volume": 0.7
+   },
+   {
+    "name": "hogwarts_saga:fx/dread_breath_2",
+    "volume": 0.7
+   }
+  ]
+ },
+ "vfx.dread.heart": {
+  "sounds": [
+   {
+    "name": "hogwarts_saga:fx/dread_heart",
+    "volume": 0.9
+   }
+  ],
+  "subtitle": "subtitles.hogwarts_saga.vfx.dread.heart"
+ },
+ "vfx.dread.candle": {
+  "subtitle": "subtitles.hogwarts_saga.vfx.dread.candle",
+  "sounds": [
+   {
+    "name": "hogwarts_saga:fx/dread_candle_0",
+    "volume": 0.6
+   },
+   {
+    "name": "hogwarts_saga:fx/dread_candle_1",
+    "volume": 0.6
+   }
+  ]
+ },
+ "vfx.burst.dark_arrival": {
+  "subtitle": "subtitles.hogwarts_saga.vfx.burst.dark_arrival",
+  "sounds": [
+   {
+    "name": "hogwarts_saga:fx/burst_dark_arrival",
+    "attenuation_distance": 40
+   }
+  ]
+ },
+ "vfx.burst.dark_step": {
+  "subtitle": "subtitles.hogwarts_saga.vfx.burst.dark_step",
+  "sounds": [
+   {
+    "name": "hogwarts_saga:fx/burst_dark_step_0",
+    "attenuation_distance": 32
+   },
+   {
+    "name": "hogwarts_saga:fx/burst_dark_step_1",
+    "attenuation_distance": 32
+   }
+  ]
+ },
+ "vfx.burst.dark_surge": {
+  "subtitle": "subtitles.hogwarts_saga.vfx.burst.dark_surge",
+  "sounds": [
+   {
+    "name": "hogwarts_saga:fx/burst_dark_surge",
+    "attenuation_distance": 48
+   }
+  ]
+ },
+ "vfx.burst.dread_end": {
+  "subtitle": "subtitles.hogwarts_saga.vfx.burst.dread_end",
+  "sounds": [
+   {
+    "name": "hogwarts_saga:fx/burst_dread_end",
+    "attenuation_distance": 40
+   }
+  ]
+ },
+ "vfx.cast.bolt": {
+  "subtitle": "subtitles.hogwarts_saga.vfx.cast.bolt",
+  "sounds": [
+   "hogwarts_saga:fx/cast_bolt_0",
+   "hogwarts_saga:fx/cast_bolt_1",
+   "hogwarts_saga:fx/cast_bolt_2"
+  ]
+ },
+ "vfx.cast.heavy": {
+  "subtitle": "subtitles.hogwarts_saga.vfx.cast.heavy",
+  "sounds": [
+   "hogwarts_saga:fx/cast_heavy_0",
+   "hogwarts_saga:fx/cast_heavy_1",
+   "hogwarts_saga:fx/cast_heavy_2"
+  ]
+ },
+ "vfx.cast.charm": {
+  "subtitle": "subtitles.hogwarts_saga.vfx.cast.charm",
+  "sounds": [
+   "hogwarts_saga:fx/cast_charm_0",
+   "hogwarts_saga:fx/cast_charm_1",
+   "hogwarts_saga:fx/cast_charm_2"
+  ]
+ },
+ "vfx.cast.blade": {
+  "subtitle": "subtitles.hogwarts_saga.vfx.cast.blade",
+  "sounds": [
+   "hogwarts_saga:fx/cast_blade_0",
+   "hogwarts_saga:fx/cast_blade_1",
+   "hogwarts_saga:fx/cast_blade_2"
+  ]
+ },
+ "vfx.cast.fire": {
+  "subtitle": "subtitles.hogwarts_saga.vfx.cast.fire",
+  "sounds": [
+   "hogwarts_saga:fx/cast_fire_0",
+   "hogwarts_saga:fx/cast_fire_1",
+   "hogwarts_saga:fx/cast_fire_2"
+  ]
+ },
+ "vfx.cast.water": {
+  "subtitle": "subtitles.hogwarts_saga.vfx.cast.water",
+  "sounds": [
+   "hogwarts_saga:fx/cast_water_0",
+   "hogwarts_saga:fx/cast_water_1",
+   "hogwarts_saga:fx/cast_water_2"
+  ]
+ },
+ "vfx.cast.ice": {
+  "subtitle": "subtitles.hogwarts_saga.vfx.cast.ice",
+  "sounds": [
+   "hogwarts_saga:fx/cast_ice_0",
+   "hogwarts_saga:fx/cast_ice_1",
+   "hogwarts_saga:fx/cast_ice_2"
+  ]
+ },
+ "vfx.cast.nature": {
+  "subtitle": "subtitles.hogwarts_saga.vfx.cast.nature",
+  "sounds": [
+   "hogwarts_saga:fx/cast_nature_0",
+   "hogwarts_saga:fx/cast_nature_1",
+   "hogwarts_saga:fx/cast_nature_2"
+  ]
+ },
+ "vfx.cast.shield": {
+  "subtitle": "subtitles.hogwarts_saga.vfx.cast.shield",
+  "sounds": [
+   {
+    "name": "hogwarts_saga:fx/cast_shield_0",
+    "volume": 0.8
+   },
+   {
+    "name": "hogwarts_saga:fx/cast_shield_1",
+    "volume": 0.8
+   },
+   {
+    "name": "hogwarts_saga:fx/cast_shield_2",
+    "volume": 0.8
+   }
+  ]
+ },
+ "vfx.cast.dark": {
+  "subtitle": "subtitles.hogwarts_saga.vfx.cast.dark",
+  "sounds": [
+   "hogwarts_saga:fx/cast_dark_0",
+   "hogwarts_saga:fx/cast_dark_1",
+   "hogwarts_saga:fx/cast_dark_2"
+  ]
+ },
+ "vfx.cast.mind": {
+  "subtitle": "subtitles.hogwarts_saga.vfx.cast.mind",
+  "sounds": [
+   "hogwarts_saga:fx/cast_mind_0",
+   "hogwarts_saga:fx/cast_mind_1",
+   "hogwarts_saga:fx/cast_mind_2"
+  ]
+ },
+ "vfx.cast.music": {
+  "subtitle": "subtitles.hogwarts_saga.vfx.cast.music",
+  "sounds": [
+   "hogwarts_saga:fx/cast_music_0",
+   "hogwarts_saga:fx/cast_music_1",
+   "hogwarts_saga:fx/cast_music_2"
+  ]
+ },
+ "vfx.cast.door": {
+  "subtitle": "subtitles.hogwarts_saga.vfx.cast.door",
+  "sounds": [
+   "hogwarts_saga:fx/cast_door_0",
+   "hogwarts_saga:fx/cast_door_1",
+   "hogwarts_saga:fx/cast_door_2"
+  ]
+ },
+ "vfx.cast.heal": {
+  "subtitle": "subtitles.hogwarts_saga.vfx.cast.heal",
+  "sounds": [
+   "hogwarts_saga:fx/cast_heal_0",
+   "hogwarts_saga:fx/cast_heal_1",
+   "hogwarts_saga:fx/cast_heal_2"
+  ]
+ },
+ "vfx.cast.change": {
+  "subtitle": "subtitles.hogwarts_saga.vfx.cast.change",
+  "sounds": [
+   "hogwarts_saga:fx/cast_change_0",
+   "hogwarts_saga:fx/cast_change_1",
+   "hogwarts_saga:fx/cast_change_2"
+  ]
+ },
+ "vfx.cast.light": {
+  "subtitle": "subtitles.hogwarts_saga.vfx.cast.light",
+  "sounds": [
+   "hogwarts_saga:fx/cast_light_0",
+   "hogwarts_saga:fx/cast_light_1",
+   "hogwarts_saga:fx/cast_light_2"
+  ]
+ },
+ "vfx.cast.avada_kedavra": {
+  "subtitle": "subtitles.hogwarts_saga.vfx.cast.avada_kedavra",
+  "sounds": [
+   {
+    "name": "hogwarts_saga:fx/cast_avada_kedavra_0",
+    "attenuation_distance": 40
+   },
+   {
+    "name": "hogwarts_saga:fx/cast_avada_kedavra_1",
+    "attenuation_distance": 40
+   },
+   {
+    "name": "hogwarts_saga:fx/cast_avada_kedavra_2",
+    "attenuation_distance": 40
+   }
+  ]
+ },
+ "vfx.cast.crucio": {
+  "subtitle": "subtitles.hogwarts_saga.vfx.cast.crucio",
+  "sounds": [
+   {
+    "name": "hogwarts_saga:fx/cast_crucio_0",
+    "attenuation_distance": 32
+   },
+   {
+    "name": "hogwarts_saga:fx/cast_crucio_1",
+    "attenuation_distance": 32
+   },
+   {
+    "name": "hogwarts_saga:fx/cast_crucio_2",
+    "attenuation_distance": 32
+   }
+  ]
+ },
+ "vfx.cast.patronus": {
+  "subtitle": "subtitles.hogwarts_saga.vfx.cast.patronus",
+  "sounds": [
+   {
+    "name": "hogwarts_saga:fx/cast_patronus_0",
+    "attenuation_distance": 48
+   },
+   {
+    "name": "hogwarts_saga:fx/cast_patronus_1",
+    "attenuation_distance": 48
+   },
+   {
+    "name": "hogwarts_saga:fx/cast_patronus_2",
+    "attenuation_distance": 48
+   }
+  ]
+ },
+ "vfx.cast.expelliarmus": {
+  "subtitle": "subtitles.hogwarts_saga.vfx.cast.expelliarmus",
+  "sounds": [
+   "hogwarts_saga:fx/cast_expelliarmus_0",
+   "hogwarts_saga:fx/cast_expelliarmus_1",
+   "hogwarts_saga:fx/cast_expelliarmus_2"
+  ]
+ },
+ "vfx.cast.desmaius": {
+  "subtitle": "subtitles.hogwarts_saga.vfx.cast.desmaius",
+  "sounds": [
+   "hogwarts_saga:fx/cast_desmaius_0",
+   "hogwarts_saga:fx/cast_desmaius_1",
+   "hogwarts_saga:fx/cast_desmaius_2"
+  ]
+ },
+ "vfx.cast.incendio": {
+  "subtitle": "subtitles.hogwarts_saga.vfx.cast.incendio",
+  "sounds": [
+   "hogwarts_saga:fx/cast_incendio_0",
+   "hogwarts_saga:fx/cast_incendio_1",
+   "hogwarts_saga:fx/cast_incendio_2"
+  ]
+ },
+ "vfx.cast.lumos": {
+  "subtitle": "subtitles.hogwarts_saga.vfx.cast.lumos",
+  "sounds": [
+   {
+    "name": "hogwarts_saga:fx/cast_lumos_0",
+    "volume": 0.8
+   },
+   {
+    "name": "hogwarts_saga:fx/cast_lumos_1",
+    "volume": 0.8
+   },
+   {
+    "name": "hogwarts_saga:fx/cast_lumos_2",
+    "volume": 0.8
+   }
+  ]
+ },
+ "vfx.cast.nox": {
+  "subtitle": "subtitles.hogwarts_saga.vfx.cast.nox",
+  "sounds": [
+   {
+    "name": "hogwarts_saga:fx/cast_nox_0",
+    "volume": 0.7
+   },
+   {
+    "name": "hogwarts_saga:fx/cast_nox_1",
+    "volume": 0.7
+   },
+   {
+    "name": "hogwarts_saga:fx/cast_nox_2",
+    "volume": 0.7
+   }
+  ]
+ },
+ "vfx.cast.apparate": {
+  "subtitle": "subtitles.hogwarts_saga.vfx.cast.apparate",
+  "sounds": [
+   {
+    "name": "hogwarts_saga:fx/cast_apparate_0",
+    "attenuation_distance": 40
+   },
+   {
+    "name": "hogwarts_saga:fx/cast_apparate_1",
+    "attenuation_distance": 40
+   },
+   {
+    "name": "hogwarts_saga:fx/cast_apparate_2",
+    "attenuation_distance": 40
+   }
+  ]
+ },
+ "vfx.cast.protego": {
+  "subtitle": "subtitles.hogwarts_saga.vfx.cast.protego",
+  "sounds": [
+   "hogwarts_saga:fx/cast_protego_0",
+   "hogwarts_saga:fx/cast_protego_1",
+   "hogwarts_saga:fx/cast_protego_2"
+  ]
+ },
+ "vfx.cast.sectumsempra": {
+  "subtitle": "subtitles.hogwarts_saga.vfx.cast.sectumsempra",
+  "sounds": [
+   "hogwarts_saga:fx/cast_sectumsempra_0",
+   "hogwarts_saga:fx/cast_sectumsempra_1",
+   "hogwarts_saga:fx/cast_sectumsempra_2"
+  ]
+ },
+ "vfx.cast.reducto": {
+  "subtitle": "subtitles.hogwarts_saga.vfx.cast.reducto",
+  "sounds": [
+   "hogwarts_saga:fx/cast_reducto_0",
+   "hogwarts_saga:fx/cast_reducto_1",
+   "hogwarts_saga:fx/cast_reducto_2"
+  ]
+ },
+ "vfx.burst.impact": {
+  "subtitle": "subtitles.hogwarts_saga.vfx.burst.impact",
+  "sounds": [
+   "hogwarts_saga:fx/burst_impact_0",
+   "hogwarts_saga:fx/burst_impact_1",
+   "hogwarts_saga:fx/burst_impact_2"
+  ]
+ },
+ "vfx.burst.sparkle": {
+  "subtitle": "subtitles.hogwarts_saga.vfx.burst.sparkle",
+  "sounds": [
+   {
+    "name": "hogwarts_saga:fx/burst_sparkle_0",
+    "volume": 0.45
+   },
+   {
+    "name": "hogwarts_saga:fx/burst_sparkle_1",
+    "volume": 0.45
+   },
+   {
+    "name": "hogwarts_saga:fx/burst_sparkle_2",
+    "volume": 0.45
+   }
+  ]
+ },
+ "vfx.burst.shockring": {
+  "subtitle": "subtitles.hogwarts_saga.vfx.burst.shockring",
+  "sounds": [
+   "hogwarts_saga:fx/burst_shockring_0",
+   "hogwarts_saga:fx/burst_shockring_1",
+   "hogwarts_saga:fx/burst_shockring_2"
+  ]
+ },
+ "vfx.burst.explosion": {
+  "subtitle": "subtitles.hogwarts_saga.vfx.burst.explosion",
+  "sounds": [
+   {
+    "name": "hogwarts_saga:fx/burst_explosion_0",
+    "attenuation_distance": 64
+   },
+   {
+    "name": "hogwarts_saga:fx/burst_explosion_1",
+    "attenuation_distance": 64
+   },
+   {
+    "name": "hogwarts_saga:fx/burst_explosion_2",
+    "attenuation_distance": 64
+   }
+  ]
+ },
+ "vfx.burst.frost": {
+  "subtitle": "subtitles.hogwarts_saga.vfx.burst.frost",
+  "sounds": [
+   "hogwarts_saga:fx/burst_frost_0",
+   "hogwarts_saga:fx/burst_frost_1",
+   "hogwarts_saga:fx/burst_frost_2"
+  ]
+ },
+ "vfx.burst.water": {
+  "subtitle": "subtitles.hogwarts_saga.vfx.burst.water",
+  "sounds": [
+   "hogwarts_saga:fx/burst_water_0",
+   "hogwarts_saga:fx/burst_water_1",
+   "hogwarts_saga:fx/burst_water_2"
+  ]
+ },
+ "vfx.burst.petals": {
+  "subtitle": "subtitles.hogwarts_saga.vfx.burst.petals",
+  "sounds": [
+   {
+    "name": "hogwarts_saga:fx/burst_petals_0",
+    "volume": 0.7
+   },
+   {
+    "name": "hogwarts_saga:fx/burst_petals_1",
+    "volume": 0.7
+   },
+   {
+    "name": "hogwarts_saga:fx/burst_petals_2",
+    "volume": 0.7
+   }
+  ]
+ },
+ "vfx.burst.bubbles": {
+  "subtitle": "subtitles.hogwarts_saga.vfx.burst.bubbles",
+  "sounds": [
+   {
+    "name": "hogwarts_saga:fx/burst_bubbles_0",
+    "volume": 0.6
+   },
+   {
+    "name": "hogwarts_saga:fx/burst_bubbles_1",
+    "volume": 0.6
+   },
+   {
+    "name": "hogwarts_saga:fx/burst_bubbles_2",
+    "volume": 0.6
+   }
+  ]
+ },
+ "vfx.burst.smoke_apparate": {
+  "subtitle": "subtitles.hogwarts_saga.vfx.burst.smoke_apparate",
+  "sounds": [
+   {
+    "name": "hogwarts_saga:fx/burst_smoke_apparate_0",
+    "attenuation_distance": 32
+   },
+   {
+    "name": "hogwarts_saga:fx/burst_smoke_apparate_1",
+    "attenuation_distance": 32
+   },
+   {
+    "name": "hogwarts_saga:fx/burst_smoke_apparate_2",
+    "attenuation_distance": 32
+   }
+  ]
+ },
+ "vfx.burst.dust": {
+  "subtitle": "subtitles.hogwarts_saga.vfx.burst.dust",
+  "sounds": [
+   {
+    "name": "hogwarts_saga:fx/burst_dust_0",
+    "volume": 0.6
+   },
+   {
+    "name": "hogwarts_saga:fx/burst_dust_1",
+    "volume": 0.6
+   },
+   {
+    "name": "hogwarts_saga:fx/burst_dust_2",
+    "volume": 0.6
+   }
+  ]
+ },
+ "vfx.burst.runes": {
+  "subtitle": "subtitles.hogwarts_saga.vfx.burst.runes",
+  "sounds": [
+   "hogwarts_saga:fx/burst_runes_0",
+   "hogwarts_saga:fx/burst_runes_1",
+   "hogwarts_saga:fx/burst_runes_2"
+  ]
+ },
+ "vfx.burst.heal": {
+  "subtitle": "subtitles.hogwarts_saga.vfx.burst.heal",
+  "sounds": [
+   {
+    "name": "hogwarts_saga:fx/burst_heal_0",
+    "volume": 0.7
+   },
+   {
+    "name": "hogwarts_saga:fx/burst_heal_1",
+    "volume": 0.7
+   },
+   {
+    "name": "hogwarts_saga:fx/burst_heal_2",
+    "volume": 0.7
+   }
+  ]
+ },
+ "vfx.burst.revelio_wave": {
+  "subtitle": "subtitles.hogwarts_saga.vfx.burst.revelio_wave",
+  "sounds": [
+   {
+    "name": "hogwarts_saga:fx/burst_revelio_wave_0",
+    "volume": 0.8
+   },
+   {
+    "name": "hogwarts_saga:fx/burst_revelio_wave_1",
+    "volume": 0.8
+   },
+   {
+    "name": "hogwarts_saga:fx/burst_revelio_wave_2",
+    "volume": 0.8
+   }
+  ]
+ },
+ "vfx.burst.sun": {
+  "subtitle": "subtitles.hogwarts_saga.vfx.burst.sun",
+  "sounds": [
+   "hogwarts_saga:fx/burst_sun_0",
+   "hogwarts_saga:fx/burst_sun_1",
+   "hogwarts_saga:fx/burst_sun_2"
+  ]
+ },
+ "vfx.burst.confetti": {
+  "subtitle": "subtitles.hogwarts_saga.vfx.burst.confetti",
+  "sounds": [
+   "hogwarts_saga:fx/burst_confetti_0",
+   "hogwarts_saga:fx/burst_confetti_1",
+   "hogwarts_saga:fx/burst_confetti_2"
+  ]
+ },
+ "vfx.burst.web_burn": {
+  "subtitle": "subtitles.hogwarts_saga.vfx.burst.web_burn",
+  "sounds": [
+   "hogwarts_saga:fx/burst_web_burn_0",
+   "hogwarts_saga:fx/burst_web_burn_1",
+   "hogwarts_saga:fx/burst_web_burn_2"
+  ]
+ },
+ "vfx.burst.feather_light": {
+  "subtitle": "subtitles.hogwarts_saga.vfx.burst.feather_light",
+  "sounds": [
+   {
+    "name": "hogwarts_saga:fx/burst_feather_light_0",
+    "volume": 0.6
+   },
+   {
+    "name": "hogwarts_saga:fx/burst_feather_light_1",
+    "volume": 0.6
+   },
+   {
+    "name": "hogwarts_saga:fx/burst_feather_light_2",
+    "volume": 0.6
+   }
+  ]
+ },
+ "vfx.burst.rank_up": {
+  "subtitle": "subtitles.hogwarts_saga.vfx.burst.rank_up",
+  "sounds": [
+   "hogwarts_saga:fx/burst_rank_up"
+  ]
+ },
+ "vfx.burst.points": {
+  "subtitle": "subtitles.hogwarts_saga.vfx.burst.points",
+  "sounds": [
+   "hogwarts_saga:fx/burst_points_0",
+   "hogwarts_saga:fx/burst_points_1",
+   "hogwarts_saga:fx/burst_points_2"
+  ]
+ },
+ "vfx.burst.relic_scream": {
+  "subtitle": "subtitles.hogwarts_saga.vfx.burst.relic_scream",
+  "sounds": [
+   {
+    "name": "hogwarts_saga:fx/burst_relic_scream",
+    "attenuation_distance": 48
+   }
+  ]
+ },
+ "vfx.burst.mirror_crack": {
+  "subtitle": "subtitles.hogwarts_saga.vfx.burst.mirror_crack",
+  "sounds": [
+   "hogwarts_saga:fx/burst_mirror_crack_0",
+   "hogwarts_saga:fx/burst_mirror_crack_1",
+   "hogwarts_saga:fx/burst_mirror_crack_2"
+  ]
+ },
+ "vfx.burst.cut_strokes": {
+  "subtitle": "subtitles.hogwarts_saga.vfx.burst.cut_strokes",
+  "sounds": [
+   "hogwarts_saga:fx/burst_cut_strokes_0",
+   "hogwarts_saga:fx/burst_cut_strokes_1",
+   "hogwarts_saga:fx/burst_cut_strokes_2"
+  ]
+ },
+ "vfx.burst.hex_flash": {
+  "subtitle": "subtitles.hogwarts_saga.vfx.burst.hex_flash",
+  "sounds": [
+   "hogwarts_saga:fx/burst_hex_flash_0",
+   "hogwarts_saga:fx/burst_hex_flash_1",
+   "hogwarts_saga:fx/burst_hex_flash_2"
+  ]
+ },
+ "vfx.burst.stone_creep": {
+  "subtitle": "subtitles.hogwarts_saga.vfx.burst.stone_creep",
+  "sounds": [
+   "hogwarts_saga:fx/burst_stone_creep_0",
+   "hogwarts_saga:fx/burst_stone_creep_1",
+   "hogwarts_saga:fx/burst_stone_creep_2"
+  ]
+ },
+ "vfx.burst.shock_web": {
+  "subtitle": "subtitles.hogwarts_saga.vfx.burst.shock_web",
+  "sounds": [
+   "hogwarts_saga:fx/burst_shock_web_0",
+   "hogwarts_saga:fx/burst_shock_web_1",
+   "hogwarts_saga:fx/burst_shock_web_2"
+  ]
+ },
+ "vfx.burst.mist_ring": {
+  "subtitle": "subtitles.hogwarts_saga.vfx.burst.mist_ring",
+  "sounds": [
+   {
+    "name": "hogwarts_saga:fx/burst_mist_ring_0",
+    "volume": 0.55
+   },
+   {
+    "name": "hogwarts_saga:fx/burst_mist_ring_1",
+    "volume": 0.55
+   },
+   {
+    "name": "hogwarts_saga:fx/burst_mist_ring_2",
+    "volume": 0.55
+   }
+  ]
+ },
+ "vfx.burst.green_flash": {
+  "subtitle": "subtitles.hogwarts_saga.vfx.burst.green_flash",
+  "sounds": [
+   {
+    "name": "hogwarts_saga:fx/burst_green_flash_0",
+    "attenuation_distance": 48
+   },
+   {
+    "name": "hogwarts_saga:fx/burst_green_flash_1",
+    "attenuation_distance": 48
+   },
+   {
+    "name": "hogwarts_saga:fx/burst_green_flash_2",
+    "attenuation_distance": 48
+   }
+  ]
+ },
+ "vfx.burst.key_click": {
+  "subtitle": "subtitles.hogwarts_saga.vfx.burst.key_click",
+  "sounds": [
+   "hogwarts_saga:fx/burst_key_click_0",
+   "hogwarts_saga:fx/burst_key_click_1",
+   "hogwarts_saga:fx/burst_key_click_2"
+  ]
+ },
+ "vfx.burst.dial": {
+  "subtitle": "subtitles.hogwarts_saga.vfx.burst.dial",
+  "sounds": [
+   "hogwarts_saga:fx/burst_dial_0",
+   "hogwarts_saga:fx/burst_dial_1",
+   "hogwarts_saga:fx/burst_dial_2"
+  ]
+ },
+ "vfx.burst.note_sparks": {
+  "subtitle": "subtitles.hogwarts_saga.vfx.burst.note_sparks",
+  "sounds": [
+   {
+    "name": "hogwarts_saga:fx/burst_note_sparks_0",
+    "volume": 0.6
+   },
+   {
+    "name": "hogwarts_saga:fx/burst_note_sparks_1",
+    "volume": 0.6
+   },
+   {
+    "name": "hogwarts_saga:fx/burst_note_sparks_2",
+    "volume": 0.6
+   }
+  ]
+ },
+ "vfx.burst.glass_ripple": {
+  "subtitle": "subtitles.hogwarts_saga.vfx.burst.glass_ripple",
+  "sounds": [
+   {
+    "name": "hogwarts_saga:fx/burst_glass_ripple_0",
+    "volume": 0.35
+   },
+   {
+    "name": "hogwarts_saga:fx/burst_glass_ripple_1",
+    "volume": 0.35
+   },
+   {
+    "name": "hogwarts_saga:fx/burst_glass_ripple_2",
+    "volume": 0.35
+   }
+  ]
+ },
+ "vfx.burst.pulse": {
+  "subtitle": "subtitles.hogwarts_saga.vfx.burst.pulse",
+  "sounds": [
+   {
+    "name": "hogwarts_saga:fx/burst_pulse_0",
+    "volume": 0.9
+   },
+   {
+    "name": "hogwarts_saga:fx/burst_pulse_1",
+    "volume": 0.9
+   },
+   {
+    "name": "hogwarts_saga:fx/burst_pulse_2",
+    "volume": 0.9
+   }
+  ]
+ },
+ "vfx.burst.bubble_pop": {
+  "subtitle": "subtitles.hogwarts_saga.vfx.burst.bubble_pop",
+  "sounds": [
+   "hogwarts_saga:fx/burst_bubble_pop_0",
+   "hogwarts_saga:fx/burst_bubble_pop_1",
+   "hogwarts_saga:fx/burst_bubble_pop_2"
+  ]
+ },
+ "vfx.burst.rubble": {
+  "subtitle": "subtitles.hogwarts_saga.vfx.burst.rubble",
+  "sounds": [
+   {
+    "name": "hogwarts_saga:fx/burst_rubble_0",
+    "attenuation_distance": 40
+   },
+   {
+    "name": "hogwarts_saga:fx/burst_rubble_1",
+    "attenuation_distance": 40
+   },
+   {
+    "name": "hogwarts_saga:fx/burst_rubble_2",
+    "attenuation_distance": 40
+   }
+  ]
+ },
+ "vfx.burst.cube_turn": {
+  "subtitle": "subtitles.hogwarts_saga.vfx.burst.cube_turn",
+  "sounds": [
+   "hogwarts_saga:fx/burst_cube_turn_0",
+   "hogwarts_saga:fx/burst_cube_turn_1",
+   "hogwarts_saga:fx/burst_cube_turn_2"
+  ]
+ },
+ "vfx.burst.hole_grid": {
+  "subtitle": "subtitles.hogwarts_saga.vfx.burst.hole_grid",
+  "sounds": [
+   "hogwarts_saga:fx/burst_hole_grid_0",
+   "hogwarts_saga:fx/burst_hole_grid_1",
+   "hogwarts_saga:fx/burst_hole_grid_2"
+  ]
+ },
+ "vfx.burst.chevrons": {
+  "subtitle": "subtitles.hogwarts_saga.vfx.burst.chevrons",
+  "sounds": [
+   "hogwarts_saga:fx/burst_chevrons_0",
+   "hogwarts_saga:fx/burst_chevrons_1",
+   "hogwarts_saga:fx/burst_chevrons_2"
+  ]
+ },
+ "vfx.burst.glyph_line": {
+  "subtitle": "subtitles.hogwarts_saga.vfx.burst.glyph_line",
+  "sounds": [
+   "hogwarts_saga:fx/burst_glyph_line_0",
+   "hogwarts_saga:fx/burst_glyph_line_1",
+   "hogwarts_saga:fx/burst_glyph_line_2"
+  ]
+ },
+ "vfx.burst.rope_wrap": {
+  "subtitle": "subtitles.hogwarts_saga.vfx.burst.rope_wrap",
+  "sounds": [
+   "hogwarts_saga:fx/burst_rope_wrap_0",
+   "hogwarts_saga:fx/burst_rope_wrap_1",
+   "hogwarts_saga:fx/burst_rope_wrap_2"
+  ]
+ },
+ "vfx.burst.firework": {
+  "subtitle": "subtitles.hogwarts_saga.vfx.burst.firework",
+  "sounds": [
+   {
+    "name": "hogwarts_saga:fx/burst_firework_0",
+    "attenuation_distance": 64
+   },
+   {
+    "name": "hogwarts_saga:fx/burst_firework_1",
+    "attenuation_distance": 64
+   },
+   {
+    "name": "hogwarts_saga:fx/burst_firework_2",
+    "attenuation_distance": 64
+   }
+  ]
+ },
+ "vfx.burst.clang": {
+  "subtitle": "subtitles.hogwarts_saga.vfx.burst.clang",
+  "sounds": [
+   "hogwarts_saga:fx/burst_clang_0",
+   "hogwarts_saga:fx/burst_clang_1",
+   "hogwarts_saga:fx/burst_clang_2"
+  ]
+ },
+ "vfx.burst.ward_return": {
+  "subtitle": "subtitles.hogwarts_saga.vfx.burst.ward_return",
+  "sounds": [
+   {
+    "name": "hogwarts_saga:fx/burst_ward_return_0",
+    "volume": 0.95
+   },
+   {
+    "name": "hogwarts_saga:fx/burst_ward_return_1",
+    "volume": 0.95
+   },
+   {
+    "name": "hogwarts_saga:fx/burst_ward_return_2",
+    "volume": 0.95
+   }
+  ]
+ },
+ "vfx.tell.step": {
+  "subtitle": "subtitles.hogwarts_saga.vfx.tell.step",
+  "sounds": [
+   "hogwarts_saga:fx/tell_step"
+  ]
+ },
+ "vfx.tell.ward": {
+  "subtitle": "subtitles.hogwarts_saga.vfx.tell.ward",
+  "sounds": [
+   "hogwarts_saga:fx/tell_ward"
+  ]
+ },
+ "vfx.tell.open": {
+  "subtitle": "subtitles.hogwarts_saga.vfx.tell.open",
+  "sounds": [
+   {
+    "name": "hogwarts_saga:fx/tell_open",
+    "volume": 0.85
+   }
+  ]
+ },
+ "vfx.struggle.loop": {
+  "subtitle": "subtitles.hogwarts_saga.vfx.struggle.loop",
+  "sounds": [
+   {
+    "name": "hogwarts_saga:fx/struggle_loop",
+    "volume": 0.7,
+    "stream": true
+   }
+  ]
+ },
+ "vfx.struggle.win": {
+  "sounds": [
+   {
+    "name": "hogwarts_saga:fx/struggle_win",
+    "volume": 0.7,
+    "stream": true
+   }
+  ],
+  "subtitle": "subtitles.hogwarts_saga.vfx.struggle.win"
+ },
+ "vfx.struggle.lose": {
+  "sounds": [
+   {
+    "name": "hogwarts_saga:fx/struggle_lose",
+    "volume": 0.7,
+    "stream": true
+   }
+  ],
+  "subtitle": "subtitles.hogwarts_saga.vfx.struggle.lose"
+ },
+ "vfx.struggle.end": {
+  "subtitle": "subtitles.hogwarts_saga.vfx.struggle.end",
+  "sounds": [
+   "hogwarts_saga:fx/struggle_end"
+  ]
+ },
+ "vfx.screen.shock": {
+  "subtitle": "subtitles.hogwarts_saga.vfx.screen.shock",
+  "sounds": [
+   "hogwarts_saga:fx/screen_shock"
+  ]
+ },
+ "vfx.screen.vision": {
+  "subtitle": "subtitles.hogwarts_saga.vfx.screen.vision",
+  "sounds": [
+   "hogwarts_saga:fx/screen_vision"
+  ]
+ },
+ "vfx.screen.mirror_break": {
+  "subtitle": "subtitles.hogwarts_saga.vfx.screen.mirror_break",
+  "sounds": [
+   "hogwarts_saga:fx/screen_mirror_break"
+  ]
+ },
+ "vfx.mark.rise": {
+  "subtitle": "subtitles.hogwarts_saga.vfx.mark.rise",
+  "sounds": [
+   {
+    "name": "hogwarts_saga:fx/mark_rise",
+    "attenuation_distance": 256
+   }
+  ]
+ },
+ "vfx.mark.piece": {
+  "subtitle": "subtitles.hogwarts_saga.vfx.mark.piece",
+  "sounds": [
+   {
+    "name": "hogwarts_saga:fx/mark_piece",
+    "attenuation_distance": 128
+   }
+  ]
+ },
+ "vfx.place.castle": {
+  "sounds": [
+   {
+    "name": "hogwarts_saga:fx/place_castle",
+    "stream": true
+   }
+  ],
+  "subtitle": "subtitles.hogwarts_saga.vfx.place.castle"
+ },
+ "vfx.place.dungeon": {
+  "sounds": [
+   {
+    "name": "hogwarts_saga:fx/place_dungeon",
+    "stream": true
+   }
+  ],
+  "subtitle": "subtitles.hogwarts_saga.vfx.place.dungeon"
+ },
+ "vfx.place.forest": {
+  "sounds": [
+   {
+    "name": "hogwarts_saga:fx/place_forest",
+    "stream": true
+   }
+  ],
+  "subtitle": "subtitles.hogwarts_saga.vfx.place.forest"
+ },
+ "vfx.place.lake": {
+  "sounds": [
+   {
+    "name": "hogwarts_saga:fx/place_lake",
+    "stream": true
+   }
+  ],
+  "subtitle": "subtitles.hogwarts_saga.vfx.place.lake"
+ },
+ "vfx.place.chamber": {
+  "sounds": [
+   {
+    "name": "hogwarts_saga:fx/place_chamber",
+    "stream": true
+   }
+  ],
+  "subtitle": "subtitles.hogwarts_saga.vfx.place.chamber"
+ },
+ "vfx.place.village": {
+  "sounds": [
+   {
+    "name": "hogwarts_saga:fx/place_village",
+    "stream": true
+   }
+  ],
+  "subtitle": "subtitles.hogwarts_saga.vfx.place.village"
+ },
+ "vfx.mood.wind": {
+  "sounds": [
+   {
+    "name": "hogwarts_saga:fx/mood_wind",
+    "stream": true
+   }
+  ],
+  "subtitle": "subtitles.hogwarts_saga.vfx.mood.wind"
+ },
+ "vfx.mood.choir": {
+  "sounds": [
+   {
+    "name": "hogwarts_saga:fx/mood_choir",
+    "stream": true
+   }
+  ],
+  "subtitle": "subtitles.hogwarts_saga.vfx.mood.choir"
+ },
+ "vfx.mood.clock": {
+  "sounds": [
+   {
+    "name": "hogwarts_saga:fx/mood_clock",
+    "stream": true
+   }
+  ],
+  "subtitle": "subtitles.hogwarts_saga.vfx.mood.clock"
+ },
+ "vfx.mood.crowd": {
+  "sounds": [
+   {
+    "name": "hogwarts_saga:fx/mood_crowd",
+    "stream": true
+   }
+  ],
+  "subtitle": "subtitles.hogwarts_saga.vfx.mood.crowd"
+ },
+ "vfx.mood.note": {
+  "sounds": [
+   {
+    "name": "hogwarts_saga:fx/mood_note",
+    "stream": true,
+    "volume": 0.7
+   }
+  ],
+  "subtitle": "subtitles.hogwarts_saga.vfx.mood.note"
+ },
+ "vfx.mood.birds": {
+  "subtitle": "subtitles.hogwarts_saga.vfx.mood.birds",
+  "sounds": [
+   {
+    "name": "hogwarts_saga:fx/mood_birds_0",
+    "volume": 0.6
+   },
+   {
+    "name": "hogwarts_saga:fx/mood_birds_1",
+    "volume": 0.6
+   },
+   {
+    "name": "hogwarts_saga:fx/mood_birds_2",
+    "volume": 0.6
+   },
+   {
+    "name": "hogwarts_saga:fx/mood_birds_3",
+    "volume": 0.6
+   }
+  ]
+ },
+ "vfx.mood.owl": {
+  "subtitle": "subtitles.hogwarts_saga.vfx.mood.owl",
+  "sounds": [
+   {
+    "name": "hogwarts_saga:fx/mood_owl_0",
+    "volume": 0.7
+   },
+   {
+    "name": "hogwarts_saga:fx/mood_owl_1",
+    "volume": 0.7
+   }
+  ]
+ },
+ "vfx.mood.crow": {
+  "subtitle": "subtitles.hogwarts_saga.vfx.mood.crow",
+  "sounds": [
+   {
+    "name": "hogwarts_saga:fx/mood_crow",
+    "volume": 0.75
+   }
+  ]
+ },
+ "vfx.mood.bell": {
+  "subtitle": "subtitles.hogwarts_saga.vfx.mood.bell",
+  "sounds": [
+   {
+    "name": "hogwarts_saga:fx/mood_bell",
+    "attenuation_distance": 160
+   }
+  ]
+ },
+ "vfx.mood.thunder": {
+  "subtitle": "subtitles.hogwarts_saga.vfx.mood.thunder",
+  "sounds": [
+   "hogwarts_saga:fx/mood_thunder_0",
+   "hogwarts_saga:fx/mood_thunder_1"
+  ]
+ },
+ "vfx.mood.shutter": {
+  "subtitle": "subtitles.hogwarts_saga.vfx.mood.shutter",
+  "sounds": [
+   "hogwarts_saga:fx/mood_shutter"
+  ]
+ },
+ "vfx.mood.far_impact": {
+  "subtitle": "subtitles.hogwarts_saga.vfx.mood.far_impact",
+  "sounds": [
+   "hogwarts_saga:fx/mood_far_impact_0",
+   "hogwarts_saga:fx/mood_far_impact_1"
+  ]
+ },
+ "vfx.mood.drip": {
+  "subtitle": "subtitles.hogwarts_saga.vfx.mood.drip",
+  "sounds": [
+   "hogwarts_saga:fx/mood_drip_0",
+   "hogwarts_saga:fx/mood_drip_1",
+   "hogwarts_saga:fx/mood_drip_2"
+  ]
+ },
+ "vfx.place.stairs": {
+  "subtitle": "subtitles.hogwarts_saga.vfx.place.stairs",
+  "sounds": [
+   "hogwarts_saga:fx/place_stairs_0",
+   "hogwarts_saga:fx/place_stairs_1",
+   "hogwarts_saga:fx/place_stairs_2"
+  ]
+ },
+ "vfx.place.portraits": {
+  "subtitle": "subtitles.hogwarts_saga.vfx.place.portraits",
+  "sounds": [
+   {
+    "name": "hogwarts_saga:fx/place_portraits_0",
+    "volume": 0.7
+   },
+   {
+    "name": "hogwarts_saga:fx/place_portraits_1",
+    "volume": 0.7
+   },
+   {
+    "name": "hogwarts_saga:fx/place_portraits_2",
+    "volume": 0.7
+   },
+   {
+    "name": "hogwarts_saga:fx/place_portraits_3",
+    "volume": 0.7
+   }
+  ]
+ },
+ "vfx.place.choir": {
+  "subtitle": "subtitles.hogwarts_saga.vfx.place.choir",
+  "sounds": [
+   {
+    "name": "hogwarts_saga:fx/place_choir_0",
+    "volume": 0.6
+   },
+   {
+    "name": "hogwarts_saga:fx/place_choir_1",
+    "volume": 0.6
+   }
+  ]
+ },
+ "vfx.place.step": {
+  "subtitle": "subtitles.hogwarts_saga.vfx.place.step",
+  "sounds": [
+   {
+    "name": "hogwarts_saga:fx/place_step_0",
+    "volume": 0.6
+   },
+   {
+    "name": "hogwarts_saga:fx/place_step_1",
+    "volume": 0.6
+   },
+   {
+    "name": "hogwarts_saga:fx/place_step_2",
+    "volume": 0.6
+   }
+  ]
+ },
+ "vfx.place.lap": {
+  "subtitle": "subtitles.hogwarts_saga.vfx.place.lap",
+  "sounds": [
+   "hogwarts_saga:fx/place_lap_0",
+   "hogwarts_saga:fx/place_lap_1",
+   "hogwarts_saga:fx/place_lap_2"
+  ]
+ },
+ "vfx.place.twig": {
+  "subtitle": "subtitles.hogwarts_saga.vfx.place.twig",
+  "sounds": [
+   "hogwarts_saga:fx/place_twig_0",
+   "hogwarts_saga:fx/place_twig_1",
+   "hogwarts_saga:fx/place_twig_2"
+  ]
+ },
+ "vfx.place.stone": {
+  "subtitle": "subtitles.hogwarts_saga.vfx.place.stone",
+  "sounds": [
+   "hogwarts_saga:fx/place_stone_0",
+   "hogwarts_saga:fx/place_stone_1",
+   "hogwarts_saga:fx/place_stone_2"
+  ]
+ },
+ "vfx.place.door": {
+  "subtitle": "subtitles.hogwarts_saga.vfx.place.door",
+  "sounds": [
+   {
+    "name": "hogwarts_saga:fx/place_door_0",
+    "volume": 0.55
+   },
+   {
+    "name": "hogwarts_saga:fx/place_door_1",
+    "volume": 0.55
+   }
+  ]
+ }
+}

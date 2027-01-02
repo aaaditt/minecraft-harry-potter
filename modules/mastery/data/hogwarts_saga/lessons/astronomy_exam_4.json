@@ -1,0 +1,15 @@
+{
+ "subject": "astronomy",
+ "room": "anchor:astronomy",
+ "face": "south",
+ "radius": 22,
+ "number": 4,
+ "exam": true,
+ "rounds": [
+  {
+   "game": "conjunction",
+   "turns": 6,
+   "time": 180
+  }
+ ]
+}

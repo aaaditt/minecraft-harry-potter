@@ -1,0 +1,179 @@
+task.c4_names.way = Go to the Great Hall for the choosing of the champions
+task.c4_names.bram = Talk to Bram Ashdown
+task.c4_names.dumbledore = Answer Dumbledore
+[c4_names.start]
+dumbledore/neutral: The Goblet has had a night to think. It gives a name, and the name is bound. It is not a game.
+[c4_names.first]
+dumbledore/warm: Bram Ashdown!
+bram/warm: YES! Mum! Oh, she is not here. Somebody write to my mum!
+[c4_names.yours]
+dumbledore/neutral: That should have been the last. It is ... burning again.
+dumbledore/stern: {names}.
+ottilie/afraid: But you never went near it!
+[c4_names.ottilie]
+ottilie/stern: I know you did not do it. I would have heard you brag. You would be terrible at not bragging.
+[c4_names.caspian]
+caspian/neutral: Nobody here can get past that age line. Which means somebody did it for you. I would think about that.
+[c4_names.bram]
+bram/cold: One thing. I wanted to win one thing, by myself, once. And you had to be in it.
+bram/cold: Do not talk to me. You are standing on my foot.
+[c4_names.dumbledore]
+dumbledore/neutral: I ask once. Did you put your name into the Goblet?
+? No
+? No, and I do not want to do this
+? No. But who has something with my name on it?
+[c4_names.end]
+dumbledore/neutral: I believe you. It does not help: the paper is signed, and the signature is yours.
+mcgonagall/stern: Then they had better learn to fly properly. Tomorrow. Early.
+
+task.c4_flying.lesson = Train with Madam Hooch at the pitch
+task.c4_flying.bram = Bram wants something: talk to him
+task.c4_flying.race = Race Bram through the rings. Finishing is enough
+[c4_flying.hooch]
+hooch/stern: A dragon does not care how pretty you fly. It cares where you will be in one second.
+hooch/neutral: So be somewhere else. Bludgers, please!
+[c4_flying.bram]
+bram/cold: You want everybody to think you earned it? Once round the towers. Me and you. Now.
+bram/neutral: Unless you would rather have the Goblet do that for you too.
+[c4_flying.won]
+bram/neutral: You cut the corner at the bridge. That was ... I did not know one could.
+bram/cold: I still do not like you.
+[c4_flying.lost]
+bram/warm: HA! Did you see that? Did anybody see that?
+bram/neutral: You did not give up at the lake, though. Most do.
+
+task.c4_dragon.way = Go to the arena
+task.c4_dragon.boss = Take the golden egg from the dragon. Use the rocks as cover
+[c4_dragon.roar]
+hagrid/warm: Isn't she lovely? She laid it herself, you know. The other ones, not that one. That one's gold.
+hooch/stern: Rocks stop fire. Twice. Then they are gravel. Brooms are allowed!
+[hint.c4_dragon.boss]
+hagrid/neutral: She'll follow a roast anywhere! Throw it, then run the other way!
+[absent.dragon]
+hagrid/afraid: She's asleep! Curled up round the rocks! Tiptoe in and take it, quick, before I start to cry!
+[c4_dragon.end]
+lee/warm: They have the egg! They have the EGG! And most of their hair!
+bram/neutral: Second. By four seconds. Fine. That was not nothing.
+
+task.c4_ball.way = Go to the winter ball in the Great Hall
+task.c4_ball.ask = Tell Professor McGonagall whom you will dance with
+task.c4_ball.dance_floor = Step on the light where it falls, in time with the music
+[c4_ball.ask_two]
+mcgonagall/neutral: The champions open the dance. Do not look at me like that. With whom?
+? With {friend}
+? With Ottilie
+? With Luna
+? Good night, Professor
+[c4_ball.ask_one]
+mcgonagall/neutral: The champions open the dance. Do not look at me like that. With whom?
+? With whoever asks me first
+? With Ottilie
+? With Luna
+? Good night, Professor
+[c4_ball.friend]
+mcgonagall/warm: You counted aloud the whole time. It was charming.
+glass/neutral: The headmaster still has the mirror. It keeps this picture all the same. You will find it later.
+[c4_ball.finch]
+ottilie/warm: I only stepped on you four times. I counted. No, five. That was five.
+[c4_ball.luna]
+luna/warm: You dance as if somebody were listening. There is, but he is a long way off, and he does not like the music.
+[c4_ball.early]
+mcgonagall/warm: Sensible. Take a slice of cake up with you. Take two.
+[c4_ball.bram]
+bram/neutral: My brother Toby is here. He is eight. He thinks you are brilliant. I told him to give it time.
+[c4_ball.caspian]
+caspian/neutral: My mother taught me to dance. My father thinks I learned it from a book.
+[c4_ball.dumbledore]
+dumbledore/warm: The snow is mine. I am rather proud of the part where it does not get into the soup.
+
+task.c4_lake.way = Take the egg to the boathouse below the castle
+task.c4_lake.ottilie = Talk to Ottilie
+task.c4_lake.egg = Open the egg under water, in the dark basin
+task.c4_lake.ropes = Eat the gillyweed, dive, and cut both hostages free
+task.c4_lake.up = Back to the boathouse
+task.c4_lake.bram = Talk to Bram
+label.rope1 = Ropes of weed
+label.rope2 = Ropes of weed
+[c4_lake.ottilie]
+ottilie/neutral: It screams when you open it. I screamed back, and it did not help.
+ottilie/warm: So I asked who screams like that. Merfolk do, in air. Open it down there, in the basin.
+[c4_lake.egg]
+merfolk/neutral: What you would miss, we have taken below. One is small, and one nobody will come for.
+merfolk/neutral: Four minutes of the clock above. Then the lake keeps what it holds.
+[c4_lake.dive]
+ottilie/afraid: Toby! Bram's little brother! And ... Caspian? They took Caspian? Who would he be missed by?
+ottilie/stern: Gillyweed! Chew, do not taste. Go!
+[c4_lake.toby]
+glass/neutral: The boy shoots up towards the light with his eyes shut and his arms out.
+[c4_lake.caspian]
+glass/neutral: Caspian opens his eyes. He looks at you, and then past you, for somebody else. There is nobody else.
+[c4_lake.late]
+merfolk/neutral: The time is over. We are not cruel. Go up, breathe, and ask again.
+[hint.c4_lake.ropes]
+ottilie/neutral: Diffindo cuts weed. Straight down from the boathouse, where the lights are!
+[c4_lake.bram]
+bram/neutral: You got Toby. I was on the wrong side of the lake. You got him.
+bram/neutral: I am not good at ... whatever comes now. So. Yes.
+[c4_lake.end]
+caspian/neutral: Nobody asked you to.
+caspian/neutral: ... Thank you.
+
+task.c4_maze.way = Go to the maze on the Quidditch pitch
+task.c4_maze.hooch = Talk to Madam Hooch at the gate
+task.c4_maze.rooms = Find the way to the middle. The hedges close behind you
+task.c4_maze.bram = Bram is in trouble: beat the skrewt back
+task.c4_maze.bram.past = Or run on to the cup
+task.c4_maze.cup = Touch the cup
+[c4_maze.hooch]
+hooch/neutral: One word before you go in: Point Me. Your wand turns to where you must go. Not to what stands there.
+[c4_maze.helped]
+bram/afraid: It had my shoe. It had my SHOE. You could have just run.
+bram/neutral: Come on. Together, then. I mean it.
+[c4_maze.passed]
+bram/stern: Wait! I got loose! You are not taking that without me!
+[c4_maze.cup_together]
+bram/warm: On three, all of us. Let them argue about it afterwards. One. Two ...
+[c4_maze.cup]
+bram/neutral: Do not dare. We take it together, or I tell everybody about the shoe. One. Two ...
+
+task.c4_graveyard.way = Look round
+task.c4_graveyard.boss = Survive. When the cup glows, run to it
+[c4_graveyard.crane]
+crane/neutral: I am sorry. I want you to know that I am. It changes nothing.
+bram/afraid: Professor Crane? Where are we? Whose graves are these?
+[c4_graveyard.slip]
+crane/neutral: The Goblet only takes a name that was given freely. So I needed a letter, signed by hand.
+glass/neutral: He holds up a burnt strip of paper. "I will come." Your own writing.
+bram/afraid: The letter for the owl. You never put your names in. And I ... oh, no.
+[c4_graveyard.rise]
+voldemort/cold: Thank you, Corvin. You may stop shaking now.
+voldemort/cold: {name}. How good to use my own mouth. We have talked so often.
+voldemort/cold: You told a mirror what frightens you. Shall we see whether it was the truth?
+[hint.c4_graveyard.boss]
+bram/stern: Behind the stones! It cannot go through stones! Watch his wrist!
+[absent.voldemort_return]
+bram/stern: He is looking at Crane! Now! The cup! RUN!
+[c4_graveyard.home_friend]
+bram/neutral: I am all right. It was meant for you, that one. We are even about the shoe.
+bram/afraid: He knew your names. He talked to you as if you were old friends.
+[c4_graveyard.home]
+bram/afraid: We are back. We are back. I called you a liar in front of everybody.
+bram/neutral: I will tell them. All of them. Tomorrow. Tonight I would like to sit on this grass.
+
+task.c4_return.way = Tell Dumbledore. The stair is behind the gargoyle, seventh floor
+task.c4_return.up = Up the turning stair to the headmaster's office
+task.c4_return.tell = Tell Dumbledore what happened
+task.c4_return.mirror = Talk to Dumbledore again
+[c4_return.stair]
+gargoyle/neutral: He said you would come. He said not to ask for the password. So I shall only look hurt.
+[c4_return.tell]
+dumbledore/neutral: The Ministry has been here. They told me that nothing happened tonight. I said I would ask you.
+? He is back
+? Crane brought him back, with our letters
+? Nobody will believe us
+[c4_return.mirror]
+dumbledore/neutral: I believe you. I believed you before you opened the door.
+dumbledore/warm: Here is your mirror. Yes. I give it back, and with my eyes open.
+dumbledore/neutral: He hears what you tell it. So choose what you tell it. A door that opens both ways is still a door.
+[c4_return.end]
+dumbledore/warm: Go to bed. In the morning people will be afraid, and people who are afraid write rules.

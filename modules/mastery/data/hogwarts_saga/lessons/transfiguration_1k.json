@@ -1,0 +1,36 @@
+{
+ "subject": "transfiguration",
+ "room": "lesson.transfiguration.floor",
+ "face": "lesson.transfiguration.stand",
+ "radius": 16,
+ "lanes": 2,
+ "number": 1,
+ "repeat": false,
+ "casts": [
+  {
+   "spell": "reparo",
+   "model": "goblet_broken",
+   "up": 1
+  }
+ ],
+ "teach": [
+  "reparo"
+ ],
+ "rounds": [
+  {
+   "game": "pattern",
+   "cells": 4
+  },
+  {
+   "game": "pattern",
+   "cells": 6
+  },
+  {
+   "game": "pattern",
+   "cells": 9,
+   "look": 8,
+   "seconds": 60,
+   "knocks": 1
+  }
+ ]
+}

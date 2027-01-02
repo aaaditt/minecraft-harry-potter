@@ -1,0 +1,33 @@
+{
+ "subject": "transfiguration",
+ "room": "lesson.transfiguration.floor",
+ "face": "lesson.transfiguration.stand",
+ "radius": 16,
+ "lanes": 2,
+ "number": 2,
+ "teach": [
+  "duro"
+ ],
+ "teach_exceeds": [
+  "evanesco"
+ ],
+ "rounds": [
+  {
+   "game": "pattern",
+   "cells": 6,
+   "mirror": true
+  },
+  {
+   "game": "pattern",
+   "cells": 7,
+   "mirror": true
+  },
+  {
+   "game": "pattern",
+   "cells": 9,
+   "mirror": true,
+   "look": 8,
+   "seconds": 45
+  }
+ ]
+}

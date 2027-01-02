@@ -1,0 +1,20 @@
+{
+ "fabric:load_conditions": [
+  {
+   "condition": "fabric:registry_contains",
+   "registry": "minecraft:item",
+   "values": [
+    "hogwarts_saga:pumpkin_juice"
+   ]
+  }
+ ],
+ "type": "minecraft:crafting_shapeless",
+ "ingredients": [
+  "minecraft:pumpkin",
+  "minecraft:sugar",
+  "minecraft:glass_bottle"
+ ],
+ "result": {
+  "id": "hogwarts_saga:pumpkin_juice"
+ }
+}

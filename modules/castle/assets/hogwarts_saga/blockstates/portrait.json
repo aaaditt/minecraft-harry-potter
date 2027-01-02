@@ -1,0 +1,1924 @@
+{
+ "variants": {
+  "facing=north,picture=0,pose=ahead": {
+   "model": "hogwarts_saga:block/portrait_0_ahead"
+  },
+  "facing=north,picture=0,pose=left": {
+   "model": "hogwarts_saga:block/portrait_0_left"
+  },
+  "facing=north,picture=0,pose=right": {
+   "model": "hogwarts_saga:block/portrait_0_right"
+  },
+  "facing=north,picture=0,pose=asleep": {
+   "model": "hogwarts_saga:block/portrait_0_asleep"
+  },
+  "facing=north,picture=1,pose=ahead": {
+   "model": "hogwarts_saga:block/portrait_1_ahead"
+  },
+  "facing=north,picture=1,pose=left": {
+   "model": "hogwarts_saga:block/portrait_1_left"
+  },
+  "facing=north,picture=1,pose=right": {
+   "model": "hogwarts_saga:block/portrait_1_right"
+  },
+  "facing=north,picture=1,pose=asleep": {
+   "model": "hogwarts_saga:block/portrait_1_asleep"
+  },
+  "facing=north,picture=2,pose=ahead": {
+   "model": "hogwarts_saga:block/portrait_2_ahead"
+  },
+  "facing=north,picture=2,pose=left": {
+   "model": "hogwarts_saga:block/portrait_2_left"
+  },
+  "facing=north,picture=2,pose=right": {
+   "model": "hogwarts_saga:block/portrait_2_right"
+  },
+  "facing=north,picture=2,pose=asleep": {
+   "model": "hogwarts_saga:block/portrait_2_asleep"
+  },
+  "facing=north,picture=3,pose=ahead": {
+   "model": "hogwarts_saga:block/portrait_3_ahead"
+  },
+  "facing=north,picture=3,pose=left": {
+   "model": "hogwarts_saga:block/portrait_3_left"
+  },
+  "facing=north,picture=3,pose=right": {
+   "model": "hogwarts_saga:block/portrait_3_right"
+  },
+  "facing=north,picture=3,pose=asleep": {
+   "model": "hogwarts_saga:block/portrait_3_asleep"
+  },
+  "facing=north,picture=4,pose=ahead": {
+   "model": "hogwarts_saga:block/portrait_4_ahead"
+  },
+  "facing=north,picture=4,pose=left": {
+   "model": "hogwarts_saga:block/portrait_4_left"
+  },
+  "facing=north,picture=4,pose=right": {
+   "model": "hogwarts_saga:block/portrait_4_right"
+  },
+  "facing=north,picture=4,pose=asleep": {
+   "model": "hogwarts_saga:block/portrait_4_asleep"
+  },
+  "facing=north,picture=5,pose=ahead": {
+   "model": "hogwarts_saga:block/portrait_5_ahead"
+  },
+  "facing=north,picture=5,pose=left": {
+   "model": "hogwarts_saga:block/portrait_5_left"
+  },
+  "facing=north,picture=5,pose=right": {
+   "model": "hogwarts_saga:block/portrait_5_right"
+  },
+  "facing=north,picture=5,pose=asleep": {
+   "model": "hogwarts_saga:block/portrait_5_asleep"
+  },
+  "facing=north,picture=6,pose=ahead": {
+   "model": "hogwarts_saga:block/portrait_6_ahead"
+  },
+  "facing=north,picture=6,pose=left": {
+   "model": "hogwarts_saga:block/portrait_6_left"
+  },
+  "facing=north,picture=6,pose=right": {
+   "model": "hogwarts_saga:block/portrait_6_right"
+  },
+  "facing=north,picture=6,pose=asleep": {
+   "model": "hogwarts_saga:block/portrait_6_asleep"
+  },
+  "facing=north,picture=7,pose=ahead": {
+   "model": "hogwarts_saga:block/portrait_7_ahead"
+  },
+  "facing=north,picture=7,pose=left": {
+   "model": "hogwarts_saga:block/portrait_7_left"
+  },
+  "facing=north,picture=7,pose=right": {
+   "model": "hogwarts_saga:block/portrait_7_right"
+  },
+  "facing=north,picture=7,pose=asleep": {
+   "model": "hogwarts_saga:block/portrait_7_asleep"
+  },
+  "facing=north,picture=8,pose=ahead": {
+   "model": "hogwarts_saga:block/portrait_8_ahead"
+  },
+  "facing=north,picture=8,pose=left": {
+   "model": "hogwarts_saga:block/portrait_8_left"
+  },
+  "facing=north,picture=8,pose=right": {
+   "model": "hogwarts_saga:block/portrait_8_right"
+  },
+  "facing=north,picture=8,pose=asleep": {
+   "model": "hogwarts_saga:block/portrait_8_asleep"
+  },
+  "facing=north,picture=9,pose=ahead": {
+   "model": "hogwarts_saga:block/portrait_9_ahead"
+  },
+  "facing=north,picture=9,pose=left": {
+   "model": "hogwarts_saga:block/portrait_9_left"
+  },
+  "facing=north,picture=9,pose=right": {
+   "model": "hogwarts_saga:block/portrait_9_right"
+  },
+  "facing=north,picture=9,pose=asleep": {
+   "model": "hogwarts_saga:block/portrait_9_asleep"
+  },
+  "facing=north,picture=10,pose=ahead": {
+   "model": "hogwarts_saga:block/portrait_10_ahead"
+  },
+  "facing=north,picture=10,pose=left": {
+   "model": "hogwarts_saga:block/portrait_10_left"
+  },
+  "facing=north,picture=10,pose=right": {
+   "model": "hogwarts_saga:block/portrait_10_right"
+  },
+  "facing=north,picture=10,pose=asleep": {
+   "model": "hogwarts_saga:block/portrait_10_asleep"
+  },
+  "facing=north,picture=11,pose=ahead": {
+   "model": "hogwarts_saga:block/portrait_11_ahead"
+  },
+  "facing=north,picture=11,pose=left": {
+   "model": "hogwarts_saga:block/portrait_11_left"
+  },
+  "facing=north,picture=11,pose=right": {
+   "model": "hogwarts_saga:block/portrait_11_right"
+  },
+  "facing=north,picture=11,pose=asleep": {
+   "model": "hogwarts_saga:block/portrait_11_asleep"
+  },
+  "facing=north,picture=12,pose=ahead": {
+   "model": "hogwarts_saga:block/portrait_12_ahead"
+  },
+  "facing=north,picture=12,pose=left": {
+   "model": "hogwarts_saga:block/portrait_12_left"
+  },
+  "facing=north,picture=12,pose=right": {
+   "model": "hogwarts_saga:block/portrait_12_right"
+  },
+  "facing=north,picture=12,pose=asleep": {
+   "model": "hogwarts_saga:block/portrait_12_asleep"
+  },
+  "facing=north,picture=13,pose=ahead": {
+   "model": "hogwarts_saga:block/portrait_13_ahead"
+  },
+  "facing=north,picture=13,pose=left": {
+   "model": "hogwarts_saga:block/portrait_13_left"
+  },
+  "facing=north,picture=13,pose=right": {
+   "model": "hogwarts_saga:block/portrait_13_right"
+  },
+  "facing=north,picture=13,pose=asleep": {
+   "model": "hogwarts_saga:block/portrait_13_asleep"
+  },
+  "facing=north,picture=14,pose=ahead": {
+   "model": "hogwarts_saga:block/portrait_14_ahead"
+  },
+  "facing=north,picture=14,pose=left": {
+   "model": "hogwarts_saga:block/portrait_14_left"
+  },
+  "facing=north,picture=14,pose=right": {
+   "model": "hogwarts_saga:block/portrait_14_right"
+  },
+  "facing=north,picture=14,pose=asleep": {
+   "model": "hogwarts_saga:block/portrait_14_asleep"
+  },
+  "facing=north,picture=15,pose=ahead": {
+   "model": "hogwarts_saga:block/portrait_15_ahead"
+  },
+  "facing=north,picture=15,pose=left": {
+   "model": "hogwarts_saga:block/portrait_15_left"
+  },
+  "facing=north,picture=15,pose=right": {
+   "model": "hogwarts_saga:block/portrait_15_right"
+  },
+  "facing=north,picture=15,pose=asleep": {
+   "model": "hogwarts_saga:block/portrait_15_asleep"
+  },
+  "facing=north,picture=16,pose=ahead": {
+   "model": "hogwarts_saga:block/portrait_16"
+  },
+  "facing=north,picture=16,pose=left": {
+   "model": "hogwarts_saga:block/portrait_16"
+  },
+  "facing=north,picture=16,pose=right": {
+   "model": "hogwarts_saga:block/portrait_16"
+  },
+  "facing=north,picture=16,pose=asleep": {
+   "model": "hogwarts_saga:block/portrait_16"
+  },
+  "facing=north,picture=17,pose=ahead": {
+   "model": "hogwarts_saga:block/portrait_17"
+  },
+  "facing=north,picture=17,pose=left": {
+   "model": "hogwarts_saga:block/portrait_17"
+  },
+  "facing=north,picture=17,pose=right": {
+   "model": "hogwarts_saga:block/portrait_17"
+  },
+  "facing=north,picture=17,pose=asleep": {
+   "model": "hogwarts_saga:block/portrait_17"
+  },
+  "facing=north,picture=18,pose=ahead": {
+   "model": "hogwarts_saga:block/portrait_18"
+  },
+  "facing=north,picture=18,pose=left": {
+   "model": "hogwarts_saga:block/portrait_18"
+  },
+  "facing=north,picture=18,pose=right": {
+   "model": "hogwarts_saga:block/portrait_18"
+  },
+  "facing=north,picture=18,pose=asleep": {
+   "model": "hogwarts_saga:block/portrait_18"
+  },
+  "facing=north,picture=19,pose=ahead": {
+   "model": "hogwarts_saga:block/portrait_19"
+  },
+  "facing=north,picture=19,pose=left": {
+   "model": "hogwarts_saga:block/portrait_19"
+  },
+  "facing=north,picture=19,pose=right": {
+   "model": "hogwarts_saga:block/portrait_19"
+  },
+  "facing=north,picture=19,pose=asleep": {
+   "model": "hogwarts_saga:block/portrait_19"
+  },
+  "facing=north,picture=20,pose=ahead": {
+   "model": "hogwarts_saga:block/portrait_20"
+  },
+  "facing=north,picture=20,pose=left": {
+   "model": "hogwarts_saga:block/portrait_20"
+  },
+  "facing=north,picture=20,pose=right": {
+   "model": "hogwarts_saga:block/portrait_20"
+  },
+  "facing=north,picture=20,pose=asleep": {
+   "model": "hogwarts_saga:block/portrait_20"
+  },
+  "facing=north,picture=21,pose=ahead": {
+   "model": "hogwarts_saga:block/portrait_21"
+  },
+  "facing=north,picture=21,pose=left": {
+   "model": "hogwarts_saga:block/portrait_21"
+  },
+  "facing=north,picture=21,pose=right": {
+   "model": "hogwarts_saga:block/portrait_21"
+  },
+  "facing=north,picture=21,pose=asleep": {
+   "model": "hogwarts_saga:block/portrait_21"
+  },
+  "facing=north,picture=22,pose=ahead": {
+   "model": "hogwarts_saga:block/portrait_22"
+  },
+  "facing=north,picture=22,pose=left": {
+   "model": "hogwarts_saga:block/portrait_22"
+  },
+  "facing=north,picture=22,pose=right": {
+   "model": "hogwarts_saga:block/portrait_22"
+  },
+  "facing=north,picture=22,pose=asleep": {
+   "model": "hogwarts_saga:block/portrait_22"
+  },
+  "facing=north,picture=23,pose=ahead": {
+   "model": "hogwarts_saga:block/portrait_23"
+  },
+  "facing=north,picture=23,pose=left": {
+   "model": "hogwarts_saga:block/portrait_23"
+  },
+  "facing=north,picture=23,pose=right": {
+   "model": "hogwarts_saga:block/portrait_23"
+  },
+  "facing=north,picture=23,pose=asleep": {
+   "model": "hogwarts_saga:block/portrait_23"
+  },
+  "facing=north,picture=24,pose=ahead": {
+   "model": "hogwarts_saga:block/portrait_24"
+  },
+  "facing=north,picture=24,pose=left": {
+   "model": "hogwarts_saga:block/portrait_24"
+  },
+  "facing=north,picture=24,pose=right": {
+   "model": "hogwarts_saga:block/portrait_24"
+  },
+  "facing=north,picture=24,pose=asleep": {
+   "model": "hogwarts_saga:block/portrait_24"
+  },
+  "facing=north,picture=25,pose=ahead": {
+   "model": "hogwarts_saga:block/portrait_25"
+  },
+  "facing=north,picture=25,pose=left": {
+   "model": "hogwarts_saga:block/portrait_25"
+  },
+  "facing=north,picture=25,pose=right": {
+   "model": "hogwarts_saga:block/portrait_25"
+  },
+  "facing=north,picture=25,pose=asleep": {
+   "model": "hogwarts_saga:block/portrait_25"
+  },
+  "facing=north,picture=26,pose=ahead": {
+   "model": "hogwarts_saga:block/portrait_26"
+  },
+  "facing=north,picture=26,pose=left": {
+   "model": "hogwarts_saga:block/portrait_26"
+  },
+  "facing=north,picture=26,pose=right": {
+   "model": "hogwarts_saga:block/portrait_26"
+  },
+  "facing=north,picture=26,pose=asleep": {
+   "model": "hogwarts_saga:block/portrait_26"
+  },
+  "facing=north,picture=27,pose=ahead": {
+   "model": "hogwarts_saga:block/portrait_27"
+  },
+  "facing=north,picture=27,pose=left": {
+   "model": "hogwarts_saga:block/portrait_27"
+  },
+  "facing=north,picture=27,pose=right": {
+   "model": "hogwarts_saga:block/portrait_27"
+  },
+  "facing=north,picture=27,pose=asleep": {
+   "model": "hogwarts_saga:block/portrait_27"
+  },
+  "facing=north,picture=28,pose=ahead": {
+   "model": "hogwarts_saga:block/portrait_28"
+  },
+  "facing=north,picture=28,pose=left": {
+   "model": "hogwarts_saga:block/portrait_28"
+  },
+  "facing=north,picture=28,pose=right": {
+   "model": "hogwarts_saga:block/portrait_28"
+  },
+  "facing=north,picture=28,pose=asleep": {
+   "model": "hogwarts_saga:block/portrait_28"
+  },
+  "facing=north,picture=29,pose=ahead": {
+   "model": "hogwarts_saga:block/portrait_29"
+  },
+  "facing=north,picture=29,pose=left": {
+   "model": "hogwarts_saga:block/portrait_29"
+  },
+  "facing=north,picture=29,pose=right": {
+   "model": "hogwarts_saga:block/portrait_29"
+  },
+  "facing=north,picture=29,pose=asleep": {
+   "model": "hogwarts_saga:block/portrait_29"
+  },
+  "facing=north,picture=30,pose=ahead": {
+   "model": "hogwarts_saga:block/portrait_30"
+  },
+  "facing=north,picture=30,pose=left": {
+   "model": "hogwarts_saga:block/portrait_30"
+  },
+  "facing=north,picture=30,pose=right": {
+   "model": "hogwarts_saga:block/portrait_30"
+  },
+  "facing=north,picture=30,pose=asleep": {
+   "model": "hogwarts_saga:block/portrait_30"
+  },
+  "facing=north,picture=31,pose=ahead": {
+   "model": "hogwarts_saga:block/portrait_31"
+  },
+  "facing=north,picture=31,pose=left": {
+   "model": "hogwarts_saga:block/portrait_31"
+  },
+  "facing=north,picture=31,pose=right": {
+   "model": "hogwarts_saga:block/portrait_31"
+  },
+  "facing=north,picture=31,pose=asleep": {
+   "model": "hogwarts_saga:block/portrait_31"
+  },
+  "facing=east,picture=0,pose=ahead": {
+   "model": "hogwarts_saga:block/portrait_0_ahead",
+   "y": 90
+  },
+  "facing=east,picture=0,pose=left": {
+   "model": "hogwarts_saga:block/portrait_0_left",
+   "y": 90
+  },
+  "facing=east,picture=0,pose=right": {
+   "model": "hogwarts_saga:block/portrait_0_right",
+   "y": 90
+  },
+  "facing=east,picture=0,pose=asleep": {
+   "model": "hogwarts_saga:block/portrait_0_asleep",
+   "y": 90
+  },
+  "facing=east,picture=1,pose=ahead": {
+   "model": "hogwarts_saga:block/portrait_1_ahead",
+   "y": 90
+  },
+  "facing=east,picture=1,pose=left": {
+   "model": "hogwarts_saga:block/portrait_1_left",
+   "y": 90
+  },
+  "facing=east,picture=1,pose=right": {
+   "model": "hogwarts_saga:block/portrait_1_right",
+   "y": 90
+  },
+  "facing=east,picture=1,pose=asleep": {
+   "model": "hogwarts_saga:block/portrait_1_asleep",
+   "y": 90
+  },
+  "facing=east,picture=2,pose=ahead": {
+   "model": "hogwarts_saga:block/portrait_2_ahead",
+   "y": 90
+  },
+  "facing=east,picture=2,pose=left": {
+   "model": "hogwarts_saga:block/portrait_2_left",
+   "y": 90
+  },
+  "facing=east,picture=2,pose=right": {
+   "model": "hogwarts_saga:block/portrait_2_right",
+   "y": 90
+  },
+  "facing=east,picture=2,pose=asleep": {
+   "model": "hogwarts_saga:block/portrait_2_asleep",
+   "y": 90
+  },
+  "facing=east,picture=3,pose=ahead": {
+   "model": "hogwarts_saga:block/portrait_3_ahead",
+   "y": 90
+  },
+  "facing=east,picture=3,pose=left": {
+   "model": "hogwarts_saga:block/portrait_3_left",
+   "y": 90
+  },
+  "facing=east,picture=3,pose=right": {
+   "model": "hogwarts_saga:block/portrait_3_right",
+   "y": 90
+  },
+  "facing=east,picture=3,pose=asleep": {
+   "model": "hogwarts_saga:block/portrait_3_asleep",
+   "y": 90
+  },
+  "facing=east,picture=4,pose=ahead": {
+   "model": "hogwarts_saga:block/portrait_4_ahead",
+   "y": 90
+  },
+  "facing=east,picture=4,pose=left": {
+   "model": "hogwarts_saga:block/portrait_4_left",
+   "y": 90
+  },
+  "facing=east,picture=4,pose=right": {
+   "model": "hogwarts_saga:block/portrait_4_right",
+   "y": 90
+  },
+  "facing=east,picture=4,pose=asleep": {
+   "model": "hogwarts_saga:block/portrait_4_asleep",
+   "y": 90
+  },
+  "facing=east,picture=5,pose=ahead": {
+   "model": "hogwarts_saga:block/portrait_5_ahead",
+   "y": 90
+  },
+  "facing=east,picture=5,pose=left": {
+   "model": "hogwarts_saga:block/portrait_5_left",
+   "y": 90
+  },
+  "facing=east,picture=5,pose=right": {
+   "model": "hogwarts_saga:block/portrait_5_right",
+   "y": 90
+  },
+  "facing=east,picture=5,pose=asleep": {
+   "model": "hogwarts_saga:block/portrait_5_asleep",
+   "y": 90
+  },
+  "facing=east,picture=6,pose=ahead": {
+   "model": "hogwarts_saga:block/portrait_6_ahead",
+   "y": 90
+  },
+  "facing=east,picture=6,pose=left": {
+   "model": "hogwarts_saga:block/portrait_6_left",
+   "y": 90
+  },
+  "facing=east,picture=6,pose=right": {
+   "model": "hogwarts_saga:block/portrait_6_right",
+   "y": 90
+  },
+  "facing=east,picture=6,pose=asleep": {
+   "model": "hogwarts_saga:block/portrait_6_asleep",
+   "y": 90
+  },
+  "facing=east,picture=7,pose=ahead": {
+   "model": "hogwarts_saga:block/portrait_7_ahead",
+   "y": 90
+  },
+  "facing=east,picture=7,pose=left": {
+   "model": "hogwarts_saga:block/portrait_7_left",
+   "y": 90
+  },
+  "facing=east,picture=7,pose=right": {
+   "model": "hogwarts_saga:block/portrait_7_right",
+   "y": 90
+  },
+  "facing=east,picture=7,pose=asleep": {
+   "model": "hogwarts_saga:block/portrait_7_asleep",
+   "y": 90
+  },
+  "facing=east,picture=8,pose=ahead": {
+   "model": "hogwarts_saga:block/portrait_8_ahead",
+   "y": 90
+  },
+  "facing=east,picture=8,pose=left": {
+   "model": "hogwarts_saga:block/portrait_8_left",
+   "y": 90
+  },
+  "facing=east,picture=8,pose=right": {
+   "model": "hogwarts_saga:block/portrait_8_right",
+   "y": 90
+  },
+  "facing=east,picture=8,pose=asleep": {
+   "model": "hogwarts_saga:block/portrait_8_asleep",
+   "y": 90
+  },
+  "facing=east,picture=9,pose=ahead": {
+   "model": "hogwarts_saga:block/portrait_9_ahead",
+   "y": 90
+  },
+  "facing=east,picture=9,pose=left": {
+   "model": "hogwarts_saga:block/portrait_9_left",
+   "y": 90
+  },
+  "facing=east,picture=9,pose=right": {
+   "model": "hogwarts_saga:block/portrait_9_right",
+   "y": 90
+  },
+  "facing=east,picture=9,pose=asleep": {
+   "model": "hogwarts_saga:block/portrait_9_asleep",
+   "y": 90
+  },
+  "facing=east,picture=10,pose=ahead": {
+   "model": "hogwarts_saga:block/portrait_10_ahead",
+   "y": 90
+  },
+  "facing=east,picture=10,pose=left": {
+   "model": "hogwarts_saga:block/portrait_10_left",
+   "y": 90
+  },
+  "facing=east,picture=10,pose=right": {
+   "model": "hogwarts_saga:block/portrait_10_right",
+   "y": 90
+  },
+  "facing=east,picture=10,pose=asleep": {
+   "model": "hogwarts_saga:block/portrait_10_asleep",
+   "y": 90
+  },
+  "facing=east,picture=11,pose=ahead": {
+   "model": "hogwarts_saga:block/portrait_11_ahead",
+   "y": 90
+  },
+  "facing=east,picture=11,pose=left": {
+   "model": "hogwarts_saga:block/portrait_11_left",
+   "y": 90
+  },
+  "facing=east,picture=11,pose=right": {
+   "model": "hogwarts_saga:block/portrait_11_right",
+   "y": 90
+  },
+  "facing=east,picture=11,pose=asleep": {
+   "model": "hogwarts_saga:block/portrait_11_asleep",
+   "y": 90
+  },
+  "facing=east,picture=12,pose=ahead": {
+   "model": "hogwarts_saga:block/portrait_12_ahead",
+   "y": 90
+  },
+  "facing=east,picture=12,pose=left": {
+   "model": "hogwarts_saga:block/portrait_12_left",
+   "y": 90
+  },
+  "facing=east,picture=12,pose=right": {
+   "model": "hogwarts_saga:block/portrait_12_right",
+   "y": 90
+  },
+  "facing=east,picture=12,pose=asleep": {
+   "model": "hogwarts_saga:block/portrait_12_asleep",
+   "y": 90
+  },
+  "facing=east,picture=13,pose=ahead": {
+   "model": "hogwarts_saga:block/portrait_13_ahead",
+   "y": 90
+  },
+  "facing=east,picture=13,pose=left": {
+   "model": "hogwarts_saga:block/portrait_13_left",
+   "y": 90
+  },
+  "facing=east,picture=13,pose=right": {
+   "model": "hogwarts_saga:block/portrait_13_right",
+   "y": 90
+  },
+  "facing=east,picture=13,pose=asleep": {
+   "model": "hogwarts_saga:block/portrait_13_asleep",
+   "y": 90
+  },
+  "facing=east,picture=14,pose=ahead": {
+   "model": "hogwarts_saga:block/portrait_14_ahead",
+   "y": 90
+  },
+  "facing=east,picture=14,pose=left": {
+   "model": "hogwarts_saga:block/portrait_14_left",
+   "y": 90
+  },
+  "facing=east,picture=14,pose=right": {
+   "model": "hogwarts_saga:block/portrait_14_right",
+   "y": 90
+  },
+  "facing=east,picture=14,pose=asleep": {
+   "model": "hogwarts_saga:block/portrait_14_asleep",
+   "y": 90
+  },
+  "facing=east,picture=15,pose=ahead": {
+   "model": "hogwarts_saga:block/portrait_15_ahead",
+   "y": 90
+  },
+  "facing=east,picture=15,pose=left": {
+   "model": "hogwarts_saga:block/portrait_15_left",
+   "y": 90
+  },
+  "facing=east,picture=15,pose=right": {
+   "model": "hogwarts_saga:block/portrait_15_right",
+   "y": 90
+  },
+  "facing=east,picture=15,pose=asleep": {
+   "model": "hogwarts_saga:block/portrait_15_asleep",
+   "y": 90
+  },
+  "facing=east,picture=16,pose=ahead": {
+   "model": "hogwarts_saga:block/portrait_16",
+   "y": 90
+  },
+  "facing=east,picture=16,pose=left": {
+   "model": "hogwarts_saga:block/portrait_16",
+   "y": 90
+  },
+  "facing=east,picture=16,pose=right": {
+   "model": "hogwarts_saga:block/portrait_16",
+   "y": 90
+  },
+  "facing=east,picture=16,pose=asleep": {
+   "model": "hogwarts_saga:block/portrait_16",
+   "y": 90
+  },
+  "facing=east,picture=17,pose=ahead": {
+   "model": "hogwarts_saga:block/portrait_17",
+   "y": 90
+  },
+  "facing=east,picture=17,pose=left": {
+   "model": "hogwarts_saga:block/portrait_17",
+   "y": 90
+  },
+  "facing=east,picture=17,pose=right": {
+   "model": "hogwarts_saga:block/portrait_17",
+   "y": 90
+  },
+  "facing=east,picture=17,pose=asleep": {
+   "model": "hogwarts_saga:block/portrait_17",
+   "y": 90
+  },
+  "facing=east,picture=18,pose=ahead": {
+   "model": "hogwarts_saga:block/portrait_18",
+   "y": 90
+  },
+  "facing=east,picture=18,pose=left": {
+   "model": "hogwarts_saga:block/portrait_18",
+   "y": 90
+  },
+  "facing=east,picture=18,pose=right": {
+   "model": "hogwarts_saga:block/portrait_18",
+   "y": 90
+  },
+  "facing=east,picture=18,pose=asleep": {
+   "model": "hogwarts_saga:block/portrait_18",
+   "y": 90
+  },
+  "facing=east,picture=19,pose=ahead": {
+   "model": "hogwarts_saga:block/portrait_19",
+   "y": 90
+  },
+  "facing=east,picture=19,pose=left": {
+   "model": "hogwarts_saga:block/portrait_19",
+   "y": 90
+  },
+  "facing=east,picture=19,pose=right": {
+   "model": "hogwarts_saga:block/portrait_19",
+   "y": 90
+  },
+  "facing=east,picture=19,pose=asleep": {
+   "model": "hogwarts_saga:block/portrait_19",
+   "y": 90
+  },
+  "facing=east,picture=20,pose=ahead": {
+   "model": "hogwarts_saga:block/portrait_20",
+   "y": 90
+  },
+  "facing=east,picture=20,pose=left": {
+   "model": "hogwarts_saga:block/portrait_20",
+   "y": 90
+  },
+  "facing=east,picture=20,pose=right": {
+   "model": "hogwarts_saga:block/portrait_20",
+   "y": 90
+  },
+  "facing=east,picture=20,pose=asleep": {
+   "model": "hogwarts_saga:block/portrait_20",
+   "y": 90
+  },
+  "facing=east,picture=21,pose=ahead": {
+   "model": "hogwarts_saga:block/portrait_21",
+   "y": 90
+  },
+  "facing=east,picture=21,pose=left": {
+   "model": "hogwarts_saga:block/portrait_21",
+   "y": 90
+  },
+  "facing=east,picture=21,pose=right": {
+   "model": "hogwarts_saga:block/portrait_21",
+   "y": 90
+  },
+  "facing=east,picture=21,pose=asleep": {
+   "model": "hogwarts_saga:block/portrait_21",
+   "y": 90
+  },
+  "facing=east,picture=22,pose=ahead": {
+   "model": "hogwarts_saga:block/portrait_22",
+   "y": 90
+  },
+  "facing=east,picture=22,pose=left": {
+   "model": "hogwarts_saga:block/portrait_22",
+   "y": 90
+  },
+  "facing=east,picture=22,pose=right": {
+   "model": "hogwarts_saga:block/portrait_22",
+   "y": 90
+  },
+  "facing=east,picture=22,pose=asleep": {
+   "model": "hogwarts_saga:block/portrait_22",
+   "y": 90
+  },
+  "facing=east,picture=23,pose=ahead": {
+   "model": "hogwarts_saga:block/portrait_23",
+   "y": 90
+  },
+  "facing=east,picture=23,pose=left": {
+   "model": "hogwarts_saga:block/portrait_23",
+   "y": 90
+  },
+  "facing=east,picture=23,pose=right": {
+   "model": "hogwarts_saga:block/portrait_23",
+   "y": 90
+  },
+  "facing=east,picture=23,pose=asleep": {
+   "model": "hogwarts_saga:block/portrait_23",
+   "y": 90
+  },
+  "facing=east,picture=24,pose=ahead": {
+   "model": "hogwarts_saga:block/portrait_24",
+   "y": 90
+  },
+  "facing=east,picture=24,pose=left": {
+   "model": "hogwarts_saga:block/portrait_24",
+   "y": 90
+  },
+  "facing=east,picture=24,pose=right": {
+   "model": "hogwarts_saga:block/portrait_24",
+   "y": 90
+  },
+  "facing=east,picture=24,pose=asleep": {
+   "model": "hogwarts_saga:block/portrait_24",
+   "y": 90
+  },
+  "facing=east,picture=25,pose=ahead": {
+   "model": "hogwarts_saga:block/portrait_25",
+   "y": 90
+  },
+  "facing=east,picture=25,pose=left": {
+   "model": "hogwarts_saga:block/portrait_25",
+   "y": 90
+  },
+  "facing=east,picture=25,pose=right": {
+   "model": "hogwarts_saga:block/portrait_25",
+   "y": 90
+  },
+  "facing=east,picture=25,pose=asleep": {
+   "model": "hogwarts_saga:block/portrait_25",
+   "y": 90
+  },
+  "facing=east,picture=26,pose=ahead": {
+   "model": "hogwarts_saga:block/portrait_26",
+   "y": 90
+  },
+  "facing=east,picture=26,pose=left": {
+   "model": "hogwarts_saga:block/portrait_26",
+   "y": 90
+  },
+  "facing=east,picture=26,pose=right": {
+   "model": "hogwarts_saga:block/portrait_26",
+   "y": 90
+  },
+  "facing=east,picture=26,pose=asleep": {
+   "model": "hogwarts_saga:block/portrait_26",
+   "y": 90
+  },
+  "facing=east,picture=27,pose=ahead": {
+   "model": "hogwarts_saga:block/portrait_27",
+   "y": 90
+  },
+  "facing=east,picture=27,pose=left": {
+   "model": "hogwarts_saga:block/portrait_27",
+   "y": 90
+  },
+  "facing=east,picture=27,pose=right": {
+   "model": "hogwarts_saga:block/portrait_27",
+   "y": 90
+  },
+  "facing=east,picture=27,pose=asleep": {
+   "model": "hogwarts_saga:block/portrait_27",
+   "y": 90
+  },
+  "facing=east,picture=28,pose=ahead": {
+   "model": "hogwarts_saga:block/portrait_28",
+   "y": 90
+  },
+  "facing=east,picture=28,pose=left": {
+   "model": "hogwarts_saga:block/portrait_28",
+   "y": 90
+  },
+  "facing=east,picture=28,pose=right": {
+   "model": "hogwarts_saga:block/portrait_28",
+   "y": 90
+  },
+  "facing=east,picture=28,pose=asleep": {
+   "model": "hogwarts_saga:block/portrait_28",
+   "y": 90
+  },
+  "facing=east,picture=29,pose=ahead": {
+   "model": "hogwarts_saga:block/portrait_29",
+   "y": 90
+  },
+  "facing=east,picture=29,pose=left": {
+   "model": "hogwarts_saga:block/portrait_29",
+   "y": 90
+  },
+  "facing=east,picture=29,pose=right": {
+   "model": "hogwarts_saga:block/portrait_29",
+   "y": 90
+  },
+  "facing=east,picture=29,pose=asleep": {
+   "model": "hogwarts_saga:block/portrait_29",
+   "y": 90
+  },
+  "facing=east,picture=30,pose=ahead": {
+   "model": "hogwarts_saga:block/portrait_30",
+   "y": 90
+  },
+  "facing=east,picture=30,pose=left": {
+   "model": "hogwarts_saga:block/portrait_30",
+   "y": 90
+  },
+  "facing=east,picture=30,pose=right": {
+   "model": "hogwarts_saga:block/portrait_30",
+   "y": 90
+  },
+  "facing=east,picture=30,pose=asleep": {
+   "model": "hogwarts_saga:block/portrait_30",
+   "y": 90
+  },
+  "facing=east,picture=31,pose=ahead": {
+   "model": "hogwarts_saga:block/portrait_31",
+   "y": 90
+  },
+  "facing=east,picture=31,pose=left": {
+   "model": "hogwarts_saga:block/portrait_31",
+   "y": 90
+  },
+  "facing=east,picture=31,pose=right": {
+   "model": "hogwarts_saga:block/portrait_31",
+   "y": 90
+  },
+  "facing=east,picture=31,pose=asleep": {
+   "model": "hogwarts_saga:block/portrait_31",
+   "y": 90
+  },
+  "facing=south,picture=0,pose=ahead": {
+   "model": "hogwarts_saga:block/portrait_0_ahead",
+   "y": 180
+  },
+  "facing=south,picture=0,pose=left": {
+   "model": "hogwarts_saga:block/portrait_0_left",
+   "y": 180
+  },
+  "facing=south,picture=0,pose=right": {
+   "model": "hogwarts_saga:block/portrait_0_right",
+   "y": 180
+  },
+  "facing=south,picture=0,pose=asleep": {
+   "model": "hogwarts_saga:block/portrait_0_asleep",
+   "y": 180
+  },
+  "facing=south,picture=1,pose=ahead": {
+   "model": "hogwarts_saga:block/portrait_1_ahead",
+   "y": 180
+  },
+  "facing=south,picture=1,pose=left": {
+   "model": "hogwarts_saga:block/portrait_1_left",
+   "y": 180
+  },
+  "facing=south,picture=1,pose=right": {
+   "model": "hogwarts_saga:block/portrait_1_right",
+   "y": 180
+  },
+  "facing=south,picture=1,pose=asleep": {
+   "model": "hogwarts_saga:block/portrait_1_asleep",
+   "y": 180
+  },
+  "facing=south,picture=2,pose=ahead": {
+   "model": "hogwarts_saga:block/portrait_2_ahead",
+   "y": 180
+  },
+  "facing=south,picture=2,pose=left": {
+   "model": "hogwarts_saga:block/portrait_2_left",
+   "y": 180
+  },
+  "facing=south,picture=2,pose=right": {
+   "model": "hogwarts_saga:block/portrait_2_right",
+   "y": 180
+  },
+  "facing=south,picture=2,pose=asleep": {
+   "model": "hogwarts_saga:block/portrait_2_asleep",
+   "y": 180
+  },
+  "facing=south,picture=3,pose=ahead": {
+   "model": "hogwarts_saga:block/portrait_3_ahead",
+   "y": 180
+  },
+  "facing=south,picture=3,pose=left": {
+   "model": "hogwarts_saga:block/portrait_3_left",
+   "y": 180
+  },
+  "facing=south,picture=3,pose=right": {
+   "model": "hogwarts_saga:block/portrait_3_right",
+   "y": 180
+  },
+  "facing=south,picture=3,pose=asleep": {
+   "model": "hogwarts_saga:block/portrait_3_asleep",
+   "y": 180
+  },
+  "facing=south,picture=4,pose=ahead": {
+   "model": "hogwarts_saga:block/portrait_4_ahead",
+   "y": 180
+  },
+  "facing=south,picture=4,pose=left": {
+   "model": "hogwarts_saga:block/portrait_4_left",
+   "y": 180
+  },
+  "facing=south,picture=4,pose=right": {
+   "model": "hogwarts_saga:block/portrait_4_right",
+   "y": 180
+  },
+  "facing=south,picture=4,pose=asleep": {
+   "model": "hogwarts_saga:block/portrait_4_asleep",
+   "y": 180
+  },
+  "facing=south,picture=5,pose=ahead": {
+   "model": "hogwarts_saga:block/portrait_5_ahead",
+   "y": 180
+  },
+  "facing=south,picture=5,pose=left": {
+   "model": "hogwarts_saga:block/portrait_5_left",
+   "y": 180
+  },
+  "facing=south,picture=5,pose=right": {
+   "model": "hogwarts_saga:block/portrait_5_right",
+   "y": 180
+  },
+  "facing=south,picture=5,pose=asleep": {
+   "model": "hogwarts_saga:block/portrait_5_asleep",
+   "y": 180
+  },
+  "facing=south,picture=6,pose=ahead": {
+   "model": "hogwarts_saga:block/portrait_6_ahead",
+   "y": 180
+  },
+  "facing=south,picture=6,pose=left": {
+   "model": "hogwarts_saga:block/portrait_6_left",
+   "y": 180
+  },
+  "facing=south,picture=6,pose=right": {
+   "model": "hogwarts_saga:block/portrait_6_right",
+   "y": 180
+  },
+  "facing=south,picture=6,pose=asleep": {
+   "model": "hogwarts_saga:block/portrait_6_asleep",
+   "y": 180
+  },
+  "facing=south,picture=7,pose=ahead": {
+   "model": "hogwarts_saga:block/portrait_7_ahead",
+   "y": 180
+  },
+  "facing=south,picture=7,pose=left": {
+   "model": "hogwarts_saga:block/portrait_7_left",
+   "y": 180
+  },
+  "facing=south,picture=7,pose=right": {
+   "model": "hogwarts_saga:block/portrait_7_right",
+   "y": 180
+  },
+  "facing=south,picture=7,pose=asleep": {
+   "model": "hogwarts_saga:block/portrait_7_asleep",
+   "y": 180
+  },
+  "facing=south,picture=8,pose=ahead": {
+   "model": "hogwarts_saga:block/portrait_8_ahead",
+   "y": 180
+  },
+  "facing=south,picture=8,pose=left": {
+   "model": "hogwarts_saga:block/portrait_8_left",
+   "y": 180
+  },
+  "facing=south,picture=8,pose=right": {
+   "model": "hogwarts_saga:block/portrait_8_right",
+   "y": 180
+  },
+  "facing=south,picture=8,pose=asleep": {
+   "model": "hogwarts_saga:block/portrait_8_asleep",
+   "y": 180
+  },
+  "facing=south,picture=9,pose=ahead": {
+   "model": "hogwarts_saga:block/portrait_9_ahead",
+   "y": 180
+  },
+  "facing=south,picture=9,pose=left": {
+   "model": "hogwarts_saga:block/portrait_9_left",
+   "y": 180
+  },
+  "facing=south,picture=9,pose=right": {
+   "model": "hogwarts_saga:block/portrait_9_right",
+   "y": 180
+  },
+  "facing=south,picture=9,pose=asleep": {
+   "model": "hogwarts_saga:block/portrait_9_asleep",
+   "y": 180
+  },
+  "facing=south,picture=10,pose=ahead": {
+   "model": "hogwarts_saga:block/portrait_10_ahead",
+   "y": 180
+  },
+  "facing=south,picture=10,pose=left": {
+   "model": "hogwarts_saga:block/portrait_10_left",
+   "y": 180
+  },
+  "facing=south,picture=10,pose=right": {
+   "model": "hogwarts_saga:block/portrait_10_right",
+   "y": 180
+  },
+  "facing=south,picture=10,pose=asleep": {
+   "model": "hogwarts_saga:block/portrait_10_asleep",
+   "y": 180
+  },
+  "facing=south,picture=11,pose=ahead": {
+   "model": "hogwarts_saga:block/portrait_11_ahead",
+   "y": 180
+  },
+  "facing=south,picture=11,pose=left": {
+   "model": "hogwarts_saga:block/portrait_11_left",
+   "y": 180
+  },
+  "facing=south,picture=11,pose=right": {
+   "model": "hogwarts_saga:block/portrait_11_right",
+   "y": 180
+  },
+  "facing=south,picture=11,pose=asleep": {
+   "model": "hogwarts_saga:block/portrait_11_asleep",
+   "y": 180
+  },
+  "facing=south,picture=12,pose=ahead": {
+   "model": "hogwarts_saga:block/portrait_12_ahead",
+   "y": 180
+  },
+  "facing=south,picture=12,pose=left": {
+   "model": "hogwarts_saga:block/portrait_12_left",
+   "y": 180
+  },
+  "facing=south,picture=12,pose=right": {
+   "model": "hogwarts_saga:block/portrait_12_right",
+   "y": 180
+  },
+  "facing=south,picture=12,pose=asleep": {
+   "model": "hogwarts_saga:block/portrait_12_asleep",
+   "y": 180
+  },
+  "facing=south,picture=13,pose=ahead": {
+   "model": "hogwarts_saga:block/portrait_13_ahead",
+   "y": 180
+  },
+  "facing=south,picture=13,pose=left": {
+   "model": "hogwarts_saga:block/portrait_13_left",
+   "y": 180
+  },
+  "facing=south,picture=13,pose=right": {
+   "model": "hogwarts_saga:block/portrait_13_right",
+   "y": 180
+  },
+  "facing=south,picture=13,pose=asleep": {
+   "model": "hogwarts_saga:block/portrait_13_asleep",
+   "y": 180
+  },
+  "facing=south,picture=14,pose=ahead": {
+   "model": "hogwarts_saga:block/portrait_14_ahead",
+   "y": 180
+  },
+  "facing=south,picture=14,pose=left": {
+   "model": "hogwarts_saga:block/portrait_14_left",
+   "y": 180
+  },
+  "facing=south,picture=14,pose=right": {
+   "model": "hogwarts_saga:block/portrait_14_right",
+   "y": 180
+  },
+  "facing=south,picture=14,pose=asleep": {
+   "model": "hogwarts_saga:block/portrait_14_asleep",
+   "y": 180
+  },
+  "facing=south,picture=15,pose=ahead": {
+   "model": "hogwarts_saga:block/portrait_15_ahead",
+   "y": 180
+  },
+  "facing=south,picture=15,pose=left": {
+   "model": "hogwarts_saga:block/portrait_15_left",
+   "y": 180
+  },
+  "facing=south,picture=15,pose=right": {
+   "model": "hogwarts_saga:block/portrait_15_right",
+   "y": 180
+  },
+  "facing=south,picture=15,pose=asleep": {
+   "model": "hogwarts_saga:block/portrait_15_asleep",
+   "y": 180
+  },
+  "facing=south,picture=16,pose=ahead": {
+   "model": "hogwarts_saga:block/portrait_16",
+   "y": 180
+  },
+  "facing=south,picture=16,pose=left": {
+   "model": "hogwarts_saga:block/portrait_16",
+   "y": 180
+  },
+  "facing=south,picture=16,pose=right": {
+   "model": "hogwarts_saga:block/portrait_16",
+   "y": 180
+  },
+  "facing=south,picture=16,pose=asleep": {
+   "model": "hogwarts_saga:block/portrait_16",
+   "y": 180
+  },
+  "facing=south,picture=17,pose=ahead": {
+   "model": "hogwarts_saga:block/portrait_17",
+   "y": 180
+  },
+  "facing=south,picture=17,pose=left": {
+   "model": "hogwarts_saga:block/portrait_17",
+   "y": 180
+  },
+  "facing=south,picture=17,pose=right": {
+   "model": "hogwarts_saga:block/portrait_17",
+   "y": 180
+  },
+  "facing=south,picture=17,pose=asleep": {
+   "model": "hogwarts_saga:block/portrait_17",
+   "y": 180
+  },
+  "facing=south,picture=18,pose=ahead": {
+   "model": "hogwarts_saga:block/portrait_18",
+   "y": 180
+  },
+  "facing=south,picture=18,pose=left": {
+   "model": "hogwarts_saga:block/portrait_18",
+   "y": 180
+  },
+  "facing=south,picture=18,pose=right": {
+   "model": "hogwarts_saga:block/portrait_18",
+   "y": 180
+  },
+  "facing=south,picture=18,pose=asleep": {
+   "model": "hogwarts_saga:block/portrait_18",
+   "y": 180
+  },
+  "facing=south,picture=19,pose=ahead": {
+   "model": "hogwarts_saga:block/portrait_19",
+   "y": 180
+  },
+  "facing=south,picture=19,pose=left": {
+   "model": "hogwarts_saga:block/portrait_19",
+   "y": 180
+  },
+  "facing=south,picture=19,pose=right": {
+   "model": "hogwarts_saga:block/portrait_19",
+   "y": 180
+  },
+  "facing=south,picture=19,pose=asleep": {
+   "model": "hogwarts_saga:block/portrait_19",
+   "y": 180
+  },
+  "facing=south,picture=20,pose=ahead": {
+   "model": "hogwarts_saga:block/portrait_20",
+   "y": 180
+  },
+  "facing=south,picture=20,pose=left": {
+   "model": "hogwarts_saga:block/portrait_20",
+   "y": 180
+  },
+  "facing=south,picture=20,pose=right": {
+   "model": "hogwarts_saga:block/portrait_20",
+   "y": 180
+  },
+  "facing=south,picture=20,pose=asleep": {
+   "model": "hogwarts_saga:block/portrait_20",
+   "y": 180
+  },
+  "facing=south,picture=21,pose=ahead": {
+   "model": "hogwarts_saga:block/portrait_21",
+   "y": 180
+  },
+  "facing=south,picture=21,pose=left": {
+   "model": "hogwarts_saga:block/portrait_21",
+   "y": 180
+  },
+  "facing=south,picture=21,pose=right": {
+   "model": "hogwarts_saga:block/portrait_21",
+   "y": 180
+  },
+  "facing=south,picture=21,pose=asleep": {
+   "model": "hogwarts_saga:block/portrait_21",
+   "y": 180
+  },
+  "facing=south,picture=22,pose=ahead": {
+   "model": "hogwarts_saga:block/portrait_22",
+   "y": 180
+  },
+  "facing=south,picture=22,pose=left": {
+   "model": "hogwarts_saga:block/portrait_22",
+   "y": 180
+  },
+  "facing=south,picture=22,pose=right": {
+   "model": "hogwarts_saga:block/portrait_22",
+   "y": 180
+  },
+  "facing=south,picture=22,pose=asleep": {
+   "model": "hogwarts_saga:block/portrait_22",
+   "y": 180
+  },
+  "facing=south,picture=23,pose=ahead": {
+   "model": "hogwarts_saga:block/portrait_23",
+   "y": 180
+  },
+  "facing=south,picture=23,pose=left": {
+   "model": "hogwarts_saga:block/portrait_23",
+   "y": 180
+  },
+  "facing=south,picture=23,pose=right": {
+   "model": "hogwarts_saga:block/portrait_23",
+   "y": 180
+  },
+  "facing=south,picture=23,pose=asleep": {
+   "model": "hogwarts_saga:block/portrait_23",
+   "y": 180
+  },
+  "facing=south,picture=24,pose=ahead": {
+   "model": "hogwarts_saga:block/portrait_24",
+   "y": 180
+  },
+  "facing=south,picture=24,pose=left": {
+   "model": "hogwarts_saga:block/portrait_24",
+   "y": 180
+  },
+  "facing=south,picture=24,pose=right": {
+   "model": "hogwarts_saga:block/portrait_24",
+   "y": 180
+  },
+  "facing=south,picture=24,pose=asleep": {
+   "model": "hogwarts_saga:block/portrait_24",
+   "y": 180
+  },
+  "facing=south,picture=25,pose=ahead": {
+   "model": "hogwarts_saga:block/portrait_25",
+   "y": 180
+  },
+  "facing=south,picture=25,pose=left": {
+   "model": "hogwarts_saga:block/portrait_25",
+   "y": 180
+  },
+  "facing=south,picture=25,pose=right": {
+   "model": "hogwarts_saga:block/portrait_25",
+   "y": 180
+  },
+  "facing=south,picture=25,pose=asleep": {
+   "model": "hogwarts_saga:block/portrait_25",
+   "y": 180
+  },
+  "facing=south,picture=26,pose=ahead": {
+   "model": "hogwarts_saga:block/portrait_26",
+   "y": 180
+  },
+  "facing=south,picture=26,pose=left": {
+   "model": "hogwarts_saga:block/portrait_26",
+   "y": 180
+  },
+  "facing=south,picture=26,pose=right": {
+   "model": "hogwarts_saga:block/portrait_26",
+   "y": 180
+  },
+  "facing=south,picture=26,pose=asleep": {
+   "model": "hogwarts_saga:block/portrait_26",
+   "y": 180
+  },
+  "facing=south,picture=27,pose=ahead": {
+   "model": "hogwarts_saga:block/portrait_27",
+   "y": 180
+  },
+  "facing=south,picture=27,pose=left": {
+   "model": "hogwarts_saga:block/portrait_27",
+   "y": 180
+  },
+  "facing=south,picture=27,pose=right": {
+   "model": "hogwarts_saga:block/portrait_27",
+   "y": 180
+  },
+  "facing=south,picture=27,pose=asleep": {
+   "model": "hogwarts_saga:block/portrait_27",
+   "y": 180
+  },
+  "facing=south,picture=28,pose=ahead": {
+   "model": "hogwarts_saga:block/portrait_28",
+   "y": 180
+  },
+  "facing=south,picture=28,pose=left": {
+   "model": "hogwarts_saga:block/portrait_28",
+   "y": 180
+  },
+  "facing=south,picture=28,pose=right": {
+   "model": "hogwarts_saga:block/portrait_28",
+   "y": 180
+  },
+  "facing=south,picture=28,pose=asleep": {
+   "model": "hogwarts_saga:block/portrait_28",
+   "y": 180
+  },
+  "facing=south,picture=29,pose=ahead": {
+   "model": "hogwarts_saga:block/portrait_29",
+   "y": 180
+  },
+  "facing=south,picture=29,pose=left": {
+   "model": "hogwarts_saga:block/portrait_29",
+   "y": 180
+  },
+  "facing=south,picture=29,pose=right": {
+   "model": "hogwarts_saga:block/portrait_29",
+   "y": 180
+  },
+  "facing=south,picture=29,pose=asleep": {
+   "model": "hogwarts_saga:block/portrait_29",
+   "y": 180
+  },
+  "facing=south,picture=30,pose=ahead": {
+   "model": "hogwarts_saga:block/portrait_30",
+   "y": 180
+  },
+  "facing=south,picture=30,pose=left": {
+   "model": "hogwarts_saga:block/portrait_30",
+   "y": 180
+  },
+  "facing=south,picture=30,pose=right": {
+   "model": "hogwarts_saga:block/portrait_30",
+   "y": 180
+  },
+  "facing=south,picture=30,pose=asleep": {
+   "model": "hogwarts_saga:block/portrait_30",
+   "y": 180
+  },
+  "facing=south,picture=31,pose=ahead": {
+   "model": "hogwarts_saga:block/portrait_31",
+   "y": 180
+  },
+  "facing=south,picture=31,pose=left": {
+   "model": "hogwarts_saga:block/portrait_31",
+   "y": 180
+  },
+  "facing=south,picture=31,pose=right": {
+   "model": "hogwarts_saga:block/portrait_31",
+   "y": 180
+  },
+  "facing=south,picture=31,pose=asleep": {
+   "model": "hogwarts_saga:block/portrait_31",
+   "y": 180
+  },
+  "facing=west,picture=0,pose=ahead": {
+   "model": "hogwarts_saga:block/portrait_0_ahead",
+   "y": 270
+  },
+  "facing=west,picture=0,pose=left": {
+   "model": "hogwarts_saga:block/portrait_0_left",
+   "y": 270
+  },
+  "facing=west,picture=0,pose=right": {
+   "model": "hogwarts_saga:block/portrait_0_right",
+   "y": 270
+  },
+  "facing=west,picture=0,pose=asleep": {
+   "model": "hogwarts_saga:block/portrait_0_asleep",
+   "y": 270
+  },
+  "facing=west,picture=1,pose=ahead": {
+   "model": "hogwarts_saga:block/portrait_1_ahead",
+   "y": 270
+  },
+  "facing=west,picture=1,pose=left": {
+   "model": "hogwarts_saga:block/portrait_1_left",
+   "y": 270
+  },
+  "facing=west,picture=1,pose=right": {
+   "model": "hogwarts_saga:block/portrait_1_right",
+   "y": 270
+  },
+  "facing=west,picture=1,pose=asleep": {
+   "model": "hogwarts_saga:block/portrait_1_asleep",
+   "y": 270
+  },
+  "facing=west,picture=2,pose=ahead": {
+   "model": "hogwarts_saga:block/portrait_2_ahead",
+   "y": 270
+  },
+  "facing=west,picture=2,pose=left": {
+   "model": "hogwarts_saga:block/portrait_2_left",
+   "y": 270
+  },
+  "facing=west,picture=2,pose=right": {
+   "model": "hogwarts_saga:block/portrait_2_right",
+   "y": 270
+  },
+  "facing=west,picture=2,pose=asleep": {
+   "model": "hogwarts_saga:block/portrait_2_asleep",
+   "y": 270
+  },
+  "facing=west,picture=3,pose=ahead": {
+   "model": "hogwarts_saga:block/portrait_3_ahead",
+   "y": 270
+  },
+  "facing=west,picture=3,pose=left": {
+   "model": "hogwarts_saga:block/portrait_3_left",
+   "y": 270
+  },
+  "facing=west,picture=3,pose=right": {
+   "model": "hogwarts_saga:block/portrait_3_right",
+   "y": 270
+  },
+  "facing=west,picture=3,pose=asleep": {
+   "model": "hogwarts_saga:block/portrait_3_asleep",
+   "y": 270
+  },
+  "facing=west,picture=4,pose=ahead": {
+   "model": "hogwarts_saga:block/portrait_4_ahead",
+   "y": 270
+  },
+  "facing=west,picture=4,pose=left": {
+   "model": "hogwarts_saga:block/portrait_4_left",
+   "y": 270
+  },
+  "facing=west,picture=4,pose=right": {
+   "model": "hogwarts_saga:block/portrait_4_right",
+   "y": 270
+  },
+  "facing=west,picture=4,pose=asleep": {
+   "model": "hogwarts_saga:block/portrait_4_asleep",
+   "y": 270
+  },
+  "facing=west,picture=5,pose=ahead": {
+   "model": "hogwarts_saga:block/portrait_5_ahead",
+   "y": 270
+  },
+  "facing=west,picture=5,pose=left": {
+   "model": "hogwarts_saga:block/portrait_5_left",
+   "y": 270
+  },
+  "facing=west,picture=5,pose=right": {
+   "model": "hogwarts_saga:block/portrait_5_right",
+   "y": 270
+  },
+  "facing=west,picture=5,pose=asleep": {
+   "model": "hogwarts_saga:block/portrait_5_asleep",
+   "y": 270
+  },
+  "facing=west,picture=6,pose=ahead": {
+   "model": "hogwarts_saga:block/portrait_6_ahead",
+   "y": 270
+  },
+  "facing=west,picture=6,pose=left": {
+   "model": "hogwarts_saga:block/portrait_6_left",
+   "y": 270
+  },
+  "facing=west,picture=6,pose=right": {
+   "model": "hogwarts_saga:block/portrait_6_right",
+   "y": 270
+  },
+  "facing=west,picture=6,pose=asleep": {
+   "model": "hogwarts_saga:block/portrait_6_asleep",
+   "y": 270
+  },
+  "facing=west,picture=7,pose=ahead": {
+   "model": "hogwarts_saga:block/portrait_7_ahead",
+   "y": 270
+  },
+  "facing=west,picture=7,pose=left": {
+   "model": "hogwarts_saga:block/portrait_7_left",
+   "y": 270
+  },
+  "facing=west,picture=7,pose=right": {
+   "model": "hogwarts_saga:block/portrait_7_right",
+   "y": 270
+  },
+  "facing=west,picture=7,pose=asleep": {
+   "model": "hogwarts_saga:block/portrait_7_asleep",
+   "y": 270
+  },
+  "facing=west,picture=8,pose=ahead": {
+   "model": "hogwarts_saga:block/portrait_8_ahead",
+   "y": 270
+  },
+  "facing=west,picture=8,pose=left": {
+   "model": "hogwarts_saga:block/portrait_8_left",
+   "y": 270
+  },
+  "facing=west,picture=8,pose=right": {
+   "model": "hogwarts_saga:block/portrait_8_right",
+   "y": 270
+  },
+  "facing=west,picture=8,pose=asleep": {
+   "model": "hogwarts_saga:block/portrait_8_asleep",
+   "y": 270
+  },
+  "facing=west,picture=9,pose=ahead": {
+   "model": "hogwarts_saga:block/portrait_9_ahead",
+   "y": 270
+  },
+  "facing=west,picture=9,pose=left": {
+   "model": "hogwarts_saga:block/portrait_9_left",
+   "y": 270
+  },
+  "facing=west,picture=9,pose=right": {
+   "model": "hogwarts_saga:block/portrait_9_right",
+   "y": 270
+  },
+  "facing=west,picture=9,pose=asleep": {
+   "model": "hogwarts_saga:block/portrait_9_asleep",
+   "y": 270
+  },
+  "facing=west,picture=10,pose=ahead": {
+   "model": "hogwarts_saga:block/portrait_10_ahead",
+   "y": 270
+  },
+  "facing=west,picture=10,pose=left": {
+   "model": "hogwarts_saga:block/portrait_10_left",
+   "y": 270
+  },
+  "facing=west,picture=10,pose=right": {
+   "model": "hogwarts_saga:block/portrait_10_right",
+   "y": 270
+  },
+  "facing=west,picture=10,pose=asleep": {
+   "model": "hogwarts_saga:block/portrait_10_asleep",
+   "y": 270
+  },
+  "facing=west,picture=11,pose=ahead": {
+   "model": "hogwarts_saga:block/portrait_11_ahead",
+   "y": 270
+  },
+  "facing=west,picture=11,pose=left": {
+   "model": "hogwarts_saga:block/portrait_11_left",
+   "y": 270
+  },
+  "facing=west,picture=11,pose=right": {
+   "model": "hogwarts_saga:block/portrait_11_right",
+   "y": 270
+  },
+  "facing=west,picture=11,pose=asleep": {
+   "model": "hogwarts_saga:block/portrait_11_asleep",
+   "y": 270
+  },
+  "facing=west,picture=12,pose=ahead": {
+   "model": "hogwarts_saga:block/portrait_12_ahead",
+   "y": 270
+  },
+  "facing=west,picture=12,pose=left": {
+   "model": "hogwarts_saga:block/portrait_12_left",
+   "y": 270
+  },
+  "facing=west,picture=12,pose=right": {
+   "model": "hogwarts_saga:block/portrait_12_right",
+   "y": 270
+  },
+  "facing=west,picture=12,pose=asleep": {
+   "model": "hogwarts_saga:block/portrait_12_asleep",
+   "y": 270
+  },
+  "facing=west,picture=13,pose=ahead": {
+   "model": "hogwarts_saga:block/portrait_13_ahead",
+   "y": 270
+  },
+  "facing=west,picture=13,pose=left": {
+   "model": "hogwarts_saga:block/portrait_13_left",
+   "y": 270
+  },
+  "facing=west,picture=13,pose=right": {
+   "model": "hogwarts_saga:block/portrait_13_right",
+   "y": 270
+  },
+  "facing=west,picture=13,pose=asleep": {
+   "model": "hogwarts_saga:block/portrait_13_asleep",
+   "y": 270
+  },
+  "facing=west,picture=14,pose=ahead": {
+   "model": "hogwarts_saga:block/portrait_14_ahead",
+   "y": 270
+  },
+  "facing=west,picture=14,pose=left": {
+   "model": "hogwarts_saga:block/portrait_14_left",
+   "y": 270
+  },
+  "facing=west,picture=14,pose=right": {
+   "model": "hogwarts_saga:block/portrait_14_right",
+   "y": 270
+  },
+  "facing=west,picture=14,pose=asleep": {
+   "model": "hogwarts_saga:block/portrait_14_asleep",
+   "y": 270
+  },
+  "facing=west,picture=15,pose=ahead": {
+   "model": "hogwarts_saga:block/portrait_15_ahead",
+   "y": 270
+  },
+  "facing=west,picture=15,pose=left": {
+   "model": "hogwarts_saga:block/portrait_15_left",
+   "y": 270
+  },
+  "facing=west,picture=15,pose=right": {
+   "model": "hogwarts_saga:block/portrait_15_right",
+   "y": 270
+  },
+  "facing=west,picture=15,pose=asleep": {
+   "model": "hogwarts_saga:block/portrait_15_asleep",
+   "y": 270
+  },
+  "facing=west,picture=16,pose=ahead": {
+   "model": "hogwarts_saga:block/portrait_16",
+   "y": 270
+  },
+  "facing=west,picture=16,pose=left": {
+   "model": "hogwarts_saga:block/portrait_16",
+   "y": 270
+  },
+  "facing=west,picture=16,pose=right": {
+   "model": "hogwarts_saga:block/portrait_16",
+   "y": 270
+  },
+  "facing=west,picture=16,pose=asleep": {
+   "model": "hogwarts_saga:block/portrait_16",
+   "y": 270
+  },
+  "facing=west,picture=17,pose=ahead": {
+   "model": "hogwarts_saga:block/portrait_17",
+   "y": 270
+  },
+  "facing=west,picture=17,pose=left": {
+   "model": "hogwarts_saga:block/portrait_17",
+   "y": 270
+  },
+  "facing=west,picture=17,pose=right": {
+   "model": "hogwarts_saga:block/portrait_17",
+   "y": 270
+  },
+  "facing=west,picture=17,pose=asleep": {
+   "model": "hogwarts_saga:block/portrait_17",
+   "y": 270
+  },
+  "facing=west,picture=18,pose=ahead": {
+   "model": "hogwarts_saga:block/portrait_18",
+   "y": 270
+  },
+  "facing=west,picture=18,pose=left": {
+   "model": "hogwarts_saga:block/portrait_18",
+   "y": 270
+  },
+  "facing=west,picture=18,pose=right": {
+   "model": "hogwarts_saga:block/portrait_18",
+   "y": 270
+  },
+  "facing=west,picture=18,pose=asleep": {
+   "model": "hogwarts_saga:block/portrait_18",
+   "y": 270
+  },
+  "facing=west,picture=19,pose=ahead": {
+   "model": "hogwarts_saga:block/portrait_19",
+   "y": 270
+  },
+  "facing=west,picture=19,pose=left": {
+   "model": "hogwarts_saga:block/portrait_19",
+   "y": 270
+  },
+  "facing=west,picture=19,pose=right": {
+   "model": "hogwarts_saga:block/portrait_19",
+   "y": 270
+  },
+  "facing=west,picture=19,pose=asleep": {
+   "model": "hogwarts_saga:block/portrait_19",
+   "y": 270
+  },
+  "facing=west,picture=20,pose=ahead": {
+   "model": "hogwarts_saga:block/portrait_20",
+   "y": 270
+  },
+  "facing=west,picture=20,pose=left": {
+   "model": "hogwarts_saga:block/portrait_20",
+   "y": 270
+  },
+  "facing=west,picture=20,pose=right": {
+   "model": "hogwarts_saga:block/portrait_20",
+   "y": 270
+  },
+  "facing=west,picture=20,pose=asleep": {
+   "model": "hogwarts_saga:block/portrait_20",
+   "y": 270
+  },
+  "facing=west,picture=21,pose=ahead": {
+   "model": "hogwarts_saga:block/portrait_21",
+   "y": 270
+  },
+  "facing=west,picture=21,pose=left": {
+   "model": "hogwarts_saga:block/portrait_21",
+   "y": 270
+  },
+  "facing=west,picture=21,pose=right": {
+   "model": "hogwarts_saga:block/portrait_21",
+   "y": 270
+  },
+  "facing=west,picture=21,pose=asleep": {
+   "model": "hogwarts_saga:block/portrait_21",
+   "y": 270
+  },
+  "facing=west,picture=22,pose=ahead": {
+   "model": "hogwarts_saga:block/portrait_22",
+   "y": 270
+  },
+  "facing=west,picture=22,pose=left": {
+   "model": "hogwarts_saga:block/portrait_22",
+   "y": 270
+  },
+  "facing=west,picture=22,pose=right": {
+   "model": "hogwarts_saga:block/portrait_22",
+   "y": 270
+  },
+  "facing=west,picture=22,pose=asleep": {
+   "model": "hogwarts_saga:block/portrait_22",
+   "y": 270
+  },
+  "facing=west,picture=23,pose=ahead": {
+   "model": "hogwarts_saga:block/portrait_23",
+   "y": 270
+  },
+  "facing=west,picture=23,pose=left": {
+   "model": "hogwarts_saga:block/portrait_23",
+   "y": 270
+  },
+  "facing=west,picture=23,pose=right": {
+   "model": "hogwarts_saga:block/portrait_23",
+   "y": 270
+  },
+  "facing=west,picture=23,pose=asleep": {
+   "model": "hogwarts_saga:block/portrait_23",
+   "y": 270
+  },
+  "facing=west,picture=24,pose=ahead": {
+   "model": "hogwarts_saga:block/portrait_24",
+   "y": 270
+  },
+  "facing=west,picture=24,pose=left": {
+   "model": "hogwarts_saga:block/portrait_24",
+   "y": 270
+  },
+  "facing=west,picture=24,pose=right": {
+   "model": "hogwarts_saga:block/portrait_24",
+   "y": 270
+  },
+  "facing=west,picture=24,pose=asleep": {
+   "model": "hogwarts_saga:block/portrait_24",
+   "y": 270
+  },
+  "facing=west,picture=25,pose=ahead": {
+   "model": "hogwarts_saga:block/portrait_25",
+   "y": 270
+  },
+  "facing=west,picture=25,pose=left": {
+   "model": "hogwarts_saga:block/portrait_25",
+   "y": 270
+  },
+  "facing=west,picture=25,pose=right": {
+   "model": "hogwarts_saga:block/portrait_25",
+   "y": 270
+  },
+  "facing=west,picture=25,pose=asleep": {
+   "model": "hogwarts_saga:block/portrait_25",
+   "y": 270
+  },
+  "facing=west,picture=26,pose=ahead": {
+   "model": "hogwarts_saga:block/portrait_26",
+   "y": 270
+  },
+  "facing=west,picture=26,pose=left": {
+   "model": "hogwarts_saga:block/portrait_26",
+   "y": 270
+  },
+  "facing=west,picture=26,pose=right": {
+   "model": "hogwarts_saga:block/portrait_26",
+   "y": 270
+  },
+  "facing=west,picture=26,pose=asleep": {
+   "model": "hogwarts_saga:block/portrait_26",
+   "y": 270
+  },
+  "facing=west,picture=27,pose=ahead": {
+   "model": "hogwarts_saga:block/portrait_27",
+   "y": 270
+  },
+  "facing=west,picture=27,pose=left": {
+   "model": "hogwarts_saga:block/portrait_27",
+   "y": 270
+  },
+  "facing=west,picture=27,pose=right": {
+   "model": "hogwarts_saga:block/portrait_27",
+   "y": 270
+  },
+  "facing=west,picture=27,pose=asleep": {
+   "model": "hogwarts_saga:block/portrait_27",
+   "y": 270
+  },
+  "facing=west,picture=28,pose=ahead": {
+   "model": "hogwarts_saga:block/portrait_28",
+   "y": 270
+  },
+  "facing=west,picture=28,pose=left": {
+   "model": "hogwarts_saga:block/portrait_28",
+   "y": 270
+  },
+  "facing=west,picture=28,pose=right": {
+   "model": "hogwarts_saga:block/portrait_28",
+   "y": 270
+  },
+  "facing=west,picture=28,pose=asleep": {
+   "model": "hogwarts_saga:block/portrait_28",
+   "y": 270
+  },
+  "facing=west,picture=29,pose=ahead": {
+   "model": "hogwarts_saga:block/portrait_29",
+   "y": 270
+  },
+  "facing=west,picture=29,pose=left": {
+   "model": "hogwarts_saga:block/portrait_29",
+   "y": 270
+  },
+  "facing=west,picture=29,pose=right": {
+   "model": "hogwarts_saga:block/portrait_29",
+   "y": 270
+  },
+  "facing=west,picture=29,pose=asleep": {
+   "model": "hogwarts_saga:block/portrait_29",
+   "y": 270
+  },
+  "facing=west,picture=30,pose=ahead": {
+   "model": "hogwarts_saga:block/portrait_30",
+   "y": 270
+  },
+  "facing=west,picture=30,pose=left": {
+   "model": "hogwarts_saga:block/portrait_30",
+   "y": 270
+  },
+  "facing=west,picture=30,pose=right": {
+   "model": "hogwarts_saga:block/portrait_30",
+   "y": 270
+  },
+  "facing=west,picture=30,pose=asleep": {
+   "model": "hogwarts_saga:block/portrait_30",
+   "y": 270
+  },
+  "facing=west,picture=31,pose=ahead": {
+   "model": "hogwarts_saga:block/portrait_31",
+   "y": 270
+  },
+  "facing=west,picture=31,pose=left": {
+   "model": "hogwarts_saga:block/portrait_31",
+   "y": 270
+  },
+  "facing=west,picture=31,pose=right": {
+   "model": "hogwarts_saga:block/portrait_31",
+   "y": 270
+  },
+  "facing=west,picture=31,pose=asleep": {
+   "model": "hogwarts_saga:block/portrait_31",
+   "y": 270
+  }
+ }
+}

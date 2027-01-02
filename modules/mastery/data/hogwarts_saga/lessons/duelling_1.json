@@ -1,0 +1,28 @@
+{
+ "subject": "duelling",
+ "room": "duelling",
+ "face": "",
+ "radius": 18,
+ "lanes": 1,
+ "number": 1,
+ "rounds": [
+  {
+   "game": "bout",
+   "to": 2,
+   "wind": 34,
+   "club": true
+  },
+  {
+   "game": "bout",
+   "to": 3,
+   "wind": 30,
+   "club": true
+  },
+  {
+   "game": "bout",
+   "to": 3,
+   "wind": 25,
+   "club": true
+  }
+ ]
+}

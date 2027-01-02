@@ -1,0 +1,10 @@
+{
+ "values": [
+  "minecraft:tnt",
+  "minecraft:piston",
+  "minecraft:sticky_piston",
+  "minecraft:dispenser",
+  "minecraft:respawn_anchor",
+  "minecraft:spawner"
+ ]
+}

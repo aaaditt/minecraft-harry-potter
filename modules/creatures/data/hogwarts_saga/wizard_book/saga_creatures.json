@@ -1,0 +1,339 @@
+{
+ "order": 71,
+ "icon": "hogwarts_saga:sketchbook",
+ "title": {
+  "en": "Creatures of Hogwarts"
+ },
+ "pages": [
+  {
+   "type": "text",
+   "text": {
+    "en": "Who lives in the castle, the lake and the forest. A page is written when you have seen the creature with your own eyes.\n\nWith the Creature Sketchbook in your hand, five quiet seconds make a drawing."
+   }
+  },
+  {
+   "type": "creature",
+   "entity": "hogwarts_saga:centaur",
+   "title": {
+    "en": "Centaur"
+   },
+   "danger": 3,
+   "health": 60,
+   "habitat": {
+    "en": "Circle of stones in the forest"
+   },
+   "weakness": {
+    "en": "Respect"
+   },
+   "text": {
+    "en": "They read the sky and answer in riddles. Hit one and the first arrow misses you on purpose. The next ones come for twenty seconds."
+   }
+  },
+  {
+   "type": "creature",
+   "entity": "hogwarts_saga:unicorn",
+   "title": {
+    "en": "Unicorn"
+   },
+   "danger": 0,
+   "health": 50,
+   "habitat": {
+    "en": "Moonlit glade in the forest"
+   },
+   "weakness": {
+    "en": "Walk, stand still, wait"
+   },
+   "text": {
+    "en": "It runs from everybody who runs or rides. Walk up, stop, and let it come to a decision. Apples, carrots and sugar are good arguments. A hair hangs in the grass of its glade for whoever comes quietly."
+   }
+  },
+  {
+   "type": "creature",
+   "entity": "hogwarts_saga:bowtruckle",
+   "title": {
+    "en": "Bowtruckle"
+   },
+   "danger": 0,
+   "health": 6,
+   "habitat": {
+    "en": "Old trees for wand wood"
+   },
+   "weakness": {
+    "en": "A stick"
+   },
+   "text": {
+    "en": "Guards trees, looks like one. Give it a stick and it moves to your shoulder. Sneak and use an empty hand on a lock: it opens one every ten minutes."
+   }
+  },
+  {
+   "type": "creature",
+   "entity": "hogwarts_saga:cornish_pixie",
+   "title": {
+    "en": "Cornish Pixie"
+   },
+   "danger": 1,
+   "health": 6,
+   "habitat": {
+    "en": "Eaves of the Astronomy Tower"
+   },
+   "weakness": {
+    "en": "Immobulus"
+   },
+   "text": {
+    "en": "Five at a time. They steal the hat from your head and give it back when they are frozen, hit, or bored after forty seconds. Immobulus stops the whole swarm."
+   }
+  },
+  {
+   "type": "creature",
+   "entity": "hogwarts_saga:boggart",
+   "title": {
+    "en": "Boggart"
+   },
+   "danger": 2,
+   "health": 30,
+   "habitat": {
+    "en": "Wardrobe in the Defence classroom"
+   },
+   "weakness": {
+    "en": "Riddikulus, three times"
+   },
+   "text": {
+    "en": "It becomes what defeated you last. With two people it keeps changing its mind. Blows do nothing; laughter does."
+   }
+  },
+  {
+   "type": "creature",
+   "entity": "hogwarts_saga:phoenix",
+   "title": {
+    "en": "Phoenix"
+   },
+   "danger": 0,
+   "health": 40,
+   "habitat": {
+    "en": "Headmaster's office"
+   },
+   "weakness": {
+    "en": "Come hurt"
+   },
+   "text": {
+    "en": "Its tears heal you completely, once a day. It gives one feather to each friend."
+   }
+  },
+  {
+   "type": "creature",
+   "entity": "hogwarts_saga:house_elf",
+   "title": {
+    "en": "House-Elf"
+   },
+   "danger": 0,
+   "health": 20,
+   "habitat": {
+    "en": "Kitchens"
+   },
+   "weakness": {
+    "en": "Politeness"
+   },
+   "text": {
+    "en": "One warm plate every five minutes. Whoever hits an elf eats elsewhere: it snaps its fingers and is gone."
+   }
+  },
+  {
+   "type": "creature",
+   "entity": "hogwarts_saga:ghost",
+   "title": {
+    "en": "Ghost"
+   },
+   "danger": 0,
+   "health": 20,
+   "habitat": {
+    "en": "Corridors, through every wall"
+   },
+   "weakness": {
+    "en": "None"
+   },
+   "text": {
+    "en": "Five ghosts, each with a road of its own. They say something new in every chapter of the year. Peeves is afraid of the Baron."
+   }
+  },
+  {
+   "type": "creature",
+   "entity": "hogwarts_saga:owl",
+   "title": {
+    "en": "Owl"
+   },
+   "danger": 0,
+   "health": 6,
+   "habitat": {
+    "en": "Owlery"
+   },
+   "weakness": {
+    "en": "An empty hand"
+   },
+   "text": {
+    "en": "It sits on your arm when you ask with an empty hand and flies home when you ask again."
+   }
+  },
+  {
+   "type": "creature",
+   "entity": "hogwarts_saga:merperson",
+   "title": {
+    "en": "Merperson"
+   },
+   "danger": 2,
+   "health": 30,
+   "habitat": {
+    "en": "Bottom of the lake"
+   },
+   "weakness": {
+    "en": "Keep your wand down"
+   },
+   "text": {
+    "en": "Guards with spears. They point the way for a polite visitor and all turn on a rude one."
+   }
+  },
+  {
+   "type": "creature",
+   "entity": "hogwarts_saga:grindylow",
+   "title": {
+    "en": "Grindylow"
+   },
+   "danger": 2,
+   "health": 10,
+   "habitat": {
+    "en": "Weeds of the lake"
+   },
+   "weakness": {
+    "en": "Relashio"
+   },
+   "text": {
+    "en": "It grabs an ankle and pulls for up to eight seconds. Relashio, or two hits, and the fingers open."
+   }
+  },
+  {
+   "type": "creature",
+   "entity": "hogwarts_saga:fire_crab",
+   "title": {
+    "en": "Fire Crab"
+   },
+   "danger": 2,
+   "health": 24,
+   "habitat": {
+    "en": "Pen at Hagrid's hut"
+   },
+   "weakness": {
+    "en": "Kelp or fish, or step aside"
+   },
+   "text": {
+    "en": "When it turns its back to you, do not feel ignored. One second later it fires. Do not run at it."
+   }
+  },
+  {
+   "type": "creature",
+   "entity": "hogwarts_saga:fluffy",
+   "title": {
+    "en": "Fluffy"
+   },
+   "danger": 4,
+   "health": 150,
+   "habitat": {
+    "en": "Locked corridor, third floor"
+   },
+   "weakness": {
+    "en": "Music"
+   },
+   "text": {
+    "en": "The harp beside it, a horn, a whistle, a note block or a record sends it to sleep for a minute and a half, and a record for as long as it turns. It reaches five and a half blocks from its post."
+   }
+  },
+  {
+   "type": "creature",
+   "entity": "hogwarts_saga:giant_squid",
+   "title": {
+    "en": "Giant Squid"
+   },
+   "danger": 0,
+   "health": 200,
+   "habitat": {
+    "en": "The Black Lake"
+   },
+   "weakness": {
+    "en": "None"
+   },
+   "text": {
+    "en": "It carries up whoever is about to drown. Nobody has ever thanked it properly."
+   }
+  },
+  {
+   "type": "creature",
+   "entity": "hogwarts_saga:peeves",
+   "title": {
+    "en": "Peeves"
+   },
+   "danger": 1,
+   "health": 20,
+   "habitat": {
+    "en": "The castle, now and then"
+   },
+   "weakness": {
+    "en": "Riddikulus, Silencio, the Baron"
+   },
+   "text": {
+    "en": "Throws water and chalk and rhymes about your last defeat. In the worst night he throws at the others."
+   }
+  },
+  {
+   "type": "creature",
+   "entity": "hogwarts_saga:fang",
+   "title": {
+    "en": "Fang"
+   },
+   "danger": 0,
+   "health": 40,
+   "habitat": {
+    "en": "Hagrid's hut"
+   },
+   "weakness": {
+    "en": "Meat"
+   },
+   "text": {
+    "en": "Comes along for five minutes for a piece of meat. When he hides behind you, look where he is looking."
+   }
+  },
+  {
+   "type": "creature",
+   "entity": "hogwarts_saga:blast_ended_skrewt",
+   "title": {
+    "en": "Blast-Ended Skrewt"
+   },
+   "danger": 4,
+   "health": 40,
+   "habitat": {
+    "en": "The pen, from the fifth year; the maze"
+   },
+   "weakness": {
+    "en": "Turn it over"
+   },
+   "text": {
+    "en": "Its armour throws spells back. Flipendo, Depulso or any lifting charm shows you the soft side for five seconds."
+   }
+  },
+  {
+   "type": "creature",
+   "entity": "hogwarts_saga:aragog",
+   "title": {
+    "en": "Aragog"
+   },
+   "danger": 5,
+   "health": 200,
+   "habitat": {
+    "en": "Webbed hollow"
+   },
+   "weakness": {
+    "en": "None: listen, then leave"
+   },
+   "text": {
+    "en": "Blind and polite. Two questions, then his children are allowed to eat you."
+   }
+  }
+ ]
+}

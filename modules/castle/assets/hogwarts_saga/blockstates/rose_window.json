@@ -1,0 +1,739 @@
+{
+ "variants": {
+  "facing=north,variant=0": {
+   "model": "hogwarts_saga:block/rose_window_0"
+  },
+  "facing=north,variant=1": {
+   "model": "hogwarts_saga:block/rose_window_1"
+  },
+  "facing=north,variant=2": {
+   "model": "hogwarts_saga:block/rose_window_2"
+  },
+  "facing=north,variant=3": {
+   "model": "hogwarts_saga:block/rose_window_3"
+  },
+  "facing=north,variant=4": {
+   "model": "hogwarts_saga:block/rose_window_4"
+  },
+  "facing=north,variant=5": {
+   "model": "hogwarts_saga:block/rose_window_5"
+  },
+  "facing=north,variant=6": {
+   "model": "hogwarts_saga:block/rose_window_6"
+  },
+  "facing=north,variant=7": {
+   "model": "hogwarts_saga:block/rose_window_7"
+  },
+  "facing=north,variant=8": {
+   "model": "hogwarts_saga:block/rose_window_8"
+  },
+  "facing=north,variant=9": {
+   "model": "hogwarts_saga:block/rose_window_9"
+  },
+  "facing=north,variant=10": {
+   "model": "hogwarts_saga:block/rose_window_10"
+  },
+  "facing=north,variant=11": {
+   "model": "hogwarts_saga:block/rose_window_11"
+  },
+  "facing=north,variant=12": {
+   "model": "hogwarts_saga:block/rose_window_12"
+  },
+  "facing=north,variant=13": {
+   "model": "hogwarts_saga:block/rose_window_13"
+  },
+  "facing=north,variant=14": {
+   "model": "hogwarts_saga:block/rose_window_14"
+  },
+  "facing=north,variant=15": {
+   "model": "hogwarts_saga:block/rose_window_15"
+  },
+  "facing=north,variant=16": {
+   "model": "hogwarts_saga:block/rose_window_16"
+  },
+  "facing=north,variant=17": {
+   "model": "hogwarts_saga:block/rose_window_17"
+  },
+  "facing=north,variant=18": {
+   "model": "hogwarts_saga:block/rose_window_18"
+  },
+  "facing=north,variant=19": {
+   "model": "hogwarts_saga:block/rose_window_19"
+  },
+  "facing=north,variant=20": {
+   "model": "hogwarts_saga:block/rose_window_20"
+  },
+  "facing=north,variant=21": {
+   "model": "hogwarts_saga:block/rose_window_21"
+  },
+  "facing=north,variant=22": {
+   "model": "hogwarts_saga:block/rose_window_22"
+  },
+  "facing=north,variant=23": {
+   "model": "hogwarts_saga:block/rose_window_23"
+  },
+  "facing=north,variant=24": {
+   "model": "hogwarts_saga:block/rose_window_24"
+  },
+  "facing=north,variant=25": {
+   "model": "hogwarts_saga:block/rose_window_25"
+  },
+  "facing=north,variant=26": {
+   "model": "hogwarts_saga:block/rose_window_26"
+  },
+  "facing=north,variant=27": {
+   "model": "hogwarts_saga:block/rose_window_27"
+  },
+  "facing=north,variant=28": {
+   "model": "hogwarts_saga:block/rose_window_28"
+  },
+  "facing=north,variant=29": {
+   "model": "hogwarts_saga:block/rose_window_29"
+  },
+  "facing=north,variant=30": {
+   "model": "hogwarts_saga:block/rose_window_30"
+  },
+  "facing=north,variant=31": {
+   "model": "hogwarts_saga:block/rose_window_31"
+  },
+  "facing=north,variant=32": {
+   "model": "hogwarts_saga:block/rose_window_32"
+  },
+  "facing=north,variant=33": {
+   "model": "hogwarts_saga:block/rose_window_33"
+  },
+  "facing=north,variant=34": {
+   "model": "hogwarts_saga:block/rose_window_34"
+  },
+  "facing=north,variant=35": {
+   "model": "hogwarts_saga:block/rose_window_35"
+  },
+  "facing=north,variant=36": {
+   "model": "hogwarts_saga:block/rose_window_36"
+  },
+  "facing=north,variant=37": {
+   "model": "hogwarts_saga:block/rose_window_37"
+  },
+  "facing=north,variant=38": {
+   "model": "hogwarts_saga:block/rose_window_38"
+  },
+  "facing=north,variant=39": {
+   "model": "hogwarts_saga:block/rose_window_39"
+  },
+  "facing=north,variant=40": {
+   "model": "hogwarts_saga:block/rose_window_40"
+  },
+  "facing=north,variant=41": {
+   "model": "hogwarts_saga:block/rose_window_41"
+  },
+  "facing=north,variant=42": {
+   "model": "hogwarts_saga:block/rose_window_42"
+  },
+  "facing=north,variant=43": {
+   "model": "hogwarts_saga:block/rose_window_43"
+  },
+  "facing=north,variant=44": {
+   "model": "hogwarts_saga:block/rose_window_44"
+  },
+  "facing=north,variant=45": {
+   "model": "hogwarts_saga:block/rose_window_45"
+  },
+  "facing=north,variant=46": {
+   "model": "hogwarts_saga:block/rose_window_46"
+  },
+  "facing=north,variant=47": {
+   "model": "hogwarts_saga:block/rose_window_47"
+  },
+  "facing=north,variant=48": {
+   "model": "hogwarts_saga:block/rose_window_48"
+  },
+  "facing=east,variant=0": {
+   "model": "hogwarts_saga:block/rose_window_0",
+   "y": 90
+  },
+  "facing=east,variant=1": {
+   "model": "hogwarts_saga:block/rose_window_1",
+   "y": 90
+  },
+  "facing=east,variant=2": {
+   "model": "hogwarts_saga:block/rose_window_2",
+   "y": 90
+  },
+  "facing=east,variant=3": {
+   "model": "hogwarts_saga:block/rose_window_3",
+   "y": 90
+  },
+  "facing=east,variant=4": {
+   "model": "hogwarts_saga:block/rose_window_4",
+   "y": 90
+  },
+  "facing=east,variant=5": {
+   "model": "hogwarts_saga:block/rose_window_5",
+   "y": 90
+  },
+  "facing=east,variant=6": {
+   "model": "hogwarts_saga:block/rose_window_6",
+   "y": 90
+  },
+  "facing=east,variant=7": {
+   "model": "hogwarts_saga:block/rose_window_7",
+   "y": 90
+  },
+  "facing=east,variant=8": {
+   "model": "hogwarts_saga:block/rose_window_8",
+   "y": 90
+  },
+  "facing=east,variant=9": {
+   "model": "hogwarts_saga:block/rose_window_9",
+   "y": 90
+  },
+  "facing=east,variant=10": {
+   "model": "hogwarts_saga:block/rose_window_10",
+   "y": 90
+  },
+  "facing=east,variant=11": {
+   "model": "hogwarts_saga:block/rose_window_11",
+   "y": 90
+  },
+  "facing=east,variant=12": {
+   "model": "hogwarts_saga:block/rose_window_12",
+   "y": 90
+  },
+  "facing=east,variant=13": {
+   "model": "hogwarts_saga:block/rose_window_13",
+   "y": 90
+  },
+  "facing=east,variant=14": {
+   "model": "hogwarts_saga:block/rose_window_14",
+   "y": 90
+  },
+  "facing=east,variant=15": {
+   "model": "hogwarts_saga:block/rose_window_15",
+   "y": 90
+  },
+  "facing=east,variant=16": {
+   "model": "hogwarts_saga:block/rose_window_16",
+   "y": 90
+  },
+  "facing=east,variant=17": {
+   "model": "hogwarts_saga:block/rose_window_17",
+   "y": 90
+  },
+  "facing=east,variant=18": {
+   "model": "hogwarts_saga:block/rose_window_18",
+   "y": 90
+  },
+  "facing=east,variant=19": {
+   "model": "hogwarts_saga:block/rose_window_19",
+   "y": 90
+  },
+  "facing=east,variant=20": {
+   "model": "hogwarts_saga:block/rose_window_20",
+   "y": 90
+  },
+  "facing=east,variant=21": {
+   "model": "hogwarts_saga:block/rose_window_21",
+   "y": 90
+  },
+  "facing=east,variant=22": {
+   "model": "hogwarts_saga:block/rose_window_22",
+   "y": 90
+  },
+  "facing=east,variant=23": {
+   "model": "hogwarts_saga:block/rose_window_23",
+   "y": 90
+  },
+  "facing=east,variant=24": {
+   "model": "hogwarts_saga:block/rose_window_24",
+   "y": 90
+  },
+  "facing=east,variant=25": {
+   "model": "hogwarts_saga:block/rose_window_25",
+   "y": 90
+  },
+  "facing=east,variant=26": {
+   "model": "hogwarts_saga:block/rose_window_26",
+   "y": 90
+  },
+  "facing=east,variant=27": {
+   "model": "hogwarts_saga:block/rose_window_27",
+   "y": 90
+  },
+  "facing=east,variant=28": {
+   "model": "hogwarts_saga:block/rose_window_28",
+   "y": 90
+  },
+  "facing=east,variant=29": {
+   "model": "hogwarts_saga:block/rose_window_29",
+   "y": 90
+  },
+  "facing=east,variant=30": {
+   "model": "hogwarts_saga:block/rose_window_30",
+   "y": 90
+  },
+  "facing=east,variant=31": {
+   "model": "hogwarts_saga:block/rose_window_31",
+   "y": 90
+  },
+  "facing=east,variant=32": {
+   "model": "hogwarts_saga:block/rose_window_32",
+   "y": 90
+  },
+  "facing=east,variant=33": {
+   "model": "hogwarts_saga:block/rose_window_33",
+   "y": 90
+  },
+  "facing=east,variant=34": {
+   "model": "hogwarts_saga:block/rose_window_34",
+   "y": 90
+  },
+  "facing=east,variant=35": {
+   "model": "hogwarts_saga:block/rose_window_35",
+   "y": 90
+  },
+  "facing=east,variant=36": {
+   "model": "hogwarts_saga:block/rose_window_36",
+   "y": 90
+  },
+  "facing=east,variant=37": {
+   "model": "hogwarts_saga:block/rose_window_37",
+   "y": 90
+  },
+  "facing=east,variant=38": {
+   "model": "hogwarts_saga:block/rose_window_38",
+   "y": 90
+  },
+  "facing=east,variant=39": {
+   "model": "hogwarts_saga:block/rose_window_39",
+   "y": 90
+  },
+  "facing=east,variant=40": {
+   "model": "hogwarts_saga:block/rose_window_40",
+   "y": 90
+  },
+  "facing=east,variant=41": {
+   "model": "hogwarts_saga:block/rose_window_41",
+   "y": 90
+  },
+  "facing=east,variant=42": {
+   "model": "hogwarts_saga:block/rose_window_42",
+   "y": 90
+  },
+  "facing=east,variant=43": {
+   "model": "hogwarts_saga:block/rose_window_43",
+   "y": 90
+  },
+  "facing=east,variant=44": {
+   "model": "hogwarts_saga:block/rose_window_44",
+   "y": 90
+  },
+  "facing=east,variant=45": {
+   "model": "hogwarts_saga:block/rose_window_45",
+   "y": 90
+  },
+  "facing=east,variant=46": {
+   "model": "hogwarts_saga:block/rose_window_46",
+   "y": 90
+  },
+  "facing=east,variant=47": {
+   "model": "hogwarts_saga:block/rose_window_47",
+   "y": 90
+  },
+  "facing=east,variant=48": {
+   "model": "hogwarts_saga:block/rose_window_48",
+   "y": 90
+  },
+  "facing=south,variant=0": {
+   "model": "hogwarts_saga:block/rose_window_0",
+   "y": 180
+  },
+  "facing=south,variant=1": {
+   "model": "hogwarts_saga:block/rose_window_1",
+   "y": 180
+  },
+  "facing=south,variant=2": {
+   "model": "hogwarts_saga:block/rose_window_2",
+   "y": 180
+  },
+  "facing=south,variant=3": {
+   "model": "hogwarts_saga:block/rose_window_3",
+   "y": 180
+  },
+  "facing=south,variant=4": {
+   "model": "hogwarts_saga:block/rose_window_4",
+   "y": 180
+  },
+  "facing=south,variant=5": {
+   "model": "hogwarts_saga:block/rose_window_5",
+   "y": 180
+  },
+  "facing=south,variant=6": {
+   "model": "hogwarts_saga:block/rose_window_6",
+   "y": 180
+  },
+  "facing=south,variant=7": {
+   "model": "hogwarts_saga:block/rose_window_7",
+   "y": 180
+  },
+  "facing=south,variant=8": {
+   "model": "hogwarts_saga:block/rose_window_8",
+   "y": 180
+  },
+  "facing=south,variant=9": {
+   "model": "hogwarts_saga:block/rose_window_9",
+   "y": 180
+  },
+  "facing=south,variant=10": {
+   "model": "hogwarts_saga:block/rose_window_10",
+   "y": 180
+  },
+  "facing=south,variant=11": {
+   "model": "hogwarts_saga:block/rose_window_11",
+   "y": 180
+  },
+  "facing=south,variant=12": {
+   "model": "hogwarts_saga:block/rose_window_12",
+   "y": 180
+  },
+  "facing=south,variant=13": {
+   "model": "hogwarts_saga:block/rose_window_13",
+   "y": 180
+  },
+  "facing=south,variant=14": {
+   "model": "hogwarts_saga:block/rose_window_14",
+   "y": 180
+  },
+  "facing=south,variant=15": {
+   "model": "hogwarts_saga:block/rose_window_15",
+   "y": 180
+  },
+  "facing=south,variant=16": {
+   "model": "hogwarts_saga:block/rose_window_16",
+   "y": 180
+  },
+  "facing=south,variant=17": {
+   "model": "hogwarts_saga:block/rose_window_17",
+   "y": 180
+  },
+  "facing=south,variant=18": {
+   "model": "hogwarts_saga:block/rose_window_18",
+   "y": 180
+  },
+  "facing=south,variant=19": {
+   "model": "hogwarts_saga:block/rose_window_19",
+   "y": 180
+  },
+  "facing=south,variant=20": {
+   "model": "hogwarts_saga:block/rose_window_20",
+   "y": 180
+  },
+  "facing=south,variant=21": {
+   "model": "hogwarts_saga:block/rose_window_21",
+   "y": 180
+  },
+  "facing=south,variant=22": {
+   "model": "hogwarts_saga:block/rose_window_22",
+   "y": 180
+  },
+  "facing=south,variant=23": {
+   "model": "hogwarts_saga:block/rose_window_23",
+   "y": 180
+  },
+  "facing=south,variant=24": {
+   "model": "hogwarts_saga:block/rose_window_24",
+   "y": 180
+  },
+  "facing=south,variant=25": {
+   "model": "hogwarts_saga:block/rose_window_25",
+   "y": 180
+  },
+  "facing=south,variant=26": {
+   "model": "hogwarts_saga:block/rose_window_26",
+   "y": 180
+  },
+  "facing=south,variant=27": {
+   "model": "hogwarts_saga:block/rose_window_27",
+   "y": 180
+  },
+  "facing=south,variant=28": {
+   "model": "hogwarts_saga:block/rose_window_28",
+   "y": 180
+  },
+  "facing=south,variant=29": {
+   "model": "hogwarts_saga:block/rose_window_29",
+   "y": 180
+  },
+  "facing=south,variant=30": {
+   "model": "hogwarts_saga:block/rose_window_30",
+   "y": 180
+  },
+  "facing=south,variant=31": {
+   "model": "hogwarts_saga:block/rose_window_31",
+   "y": 180
+  },
+  "facing=south,variant=32": {
+   "model": "hogwarts_saga:block/rose_window_32",
+   "y": 180
+  },
+  "facing=south,variant=33": {
+   "model": "hogwarts_saga:block/rose_window_33",
+   "y": 180
+  },
+  "facing=south,variant=34": {
+   "model": "hogwarts_saga:block/rose_window_34",
+   "y": 180
+  },
+  "facing=south,variant=35": {
+   "model": "hogwarts_saga:block/rose_window_35",
+   "y": 180
+  },
+  "facing=south,variant=36": {
+   "model": "hogwarts_saga:block/rose_window_36",
+   "y": 180
+  },
+  "facing=south,variant=37": {
+   "model": "hogwarts_saga:block/rose_window_37",
+   "y": 180
+  },
+  "facing=south,variant=38": {
+   "model": "hogwarts_saga:block/rose_window_38",
+   "y": 180
+  },
+  "facing=south,variant=39": {
+   "model": "hogwarts_saga:block/rose_window_39",
+   "y": 180
+  },
+  "facing=south,variant=40": {
+   "model": "hogwarts_saga:block/rose_window_40",
+   "y": 180
+  },
+  "facing=south,variant=41": {
+   "model": "hogwarts_saga:block/rose_window_41",
+   "y": 180
+  },
+  "facing=south,variant=42": {
+   "model": "hogwarts_saga:block/rose_window_42",
+   "y": 180
+  },
+  "facing=south,variant=43": {
+   "model": "hogwarts_saga:block/rose_window_43",
+   "y": 180
+  },
+  "facing=south,variant=44": {
+   "model": "hogwarts_saga:block/rose_window_44",
+   "y": 180
+  },
+  "facing=south,variant=45": {
+   "model": "hogwarts_saga:block/rose_window_45",
+   "y": 180
+  },
+  "facing=south,variant=46": {
+   "model": "hogwarts_saga:block/rose_window_46",
+   "y": 180
+  },
+  "facing=south,variant=47": {
+   "model": "hogwarts_saga:block/rose_window_47",
+   "y": 180
+  },
+  "facing=south,variant=48": {
+   "model": "hogwarts_saga:block/rose_window_48",
+   "y": 180
+  },
+  "facing=west,variant=0": {
+   "model": "hogwarts_saga:block/rose_window_0",
+   "y": 270
+  },
+  "facing=west,variant=1": {
+   "model": "hogwarts_saga:block/rose_window_1",
+   "y": 270
+  },
+  "facing=west,variant=2": {
+   "model": "hogwarts_saga:block/rose_window_2",
+   "y": 270
+  },
+  "facing=west,variant=3": {
+   "model": "hogwarts_saga:block/rose_window_3",
+   "y": 270
+  },
+  "facing=west,variant=4": {
+   "model": "hogwarts_saga:block/rose_window_4",
+   "y": 270
+  },
+  "facing=west,variant=5": {
+   "model": "hogwarts_saga:block/rose_window_5",
+   "y": 270
+  },
+  "facing=west,variant=6": {
+   "model": "hogwarts_saga:block/rose_window_6",
+   "y": 270
+  },
+  "facing=west,variant=7": {
+   "model": "hogwarts_saga:block/rose_window_7",
+   "y": 270
+  },
+  "facing=west,variant=8": {
+   "model": "hogwarts_saga:block/rose_window_8",
+   "y": 270
+  },
+  "facing=west,variant=9": {
+   "model": "hogwarts_saga:block/rose_window_9",
+   "y": 270
+  },
+  "facing=west,variant=10": {
+   "model": "hogwarts_saga:block/rose_window_10",
+   "y": 270
+  },
+  "facing=west,variant=11": {
+   "model": "hogwarts_saga:block/rose_window_11",
+   "y": 270
+  },
+  "facing=west,variant=12": {
+   "model": "hogwarts_saga:block/rose_window_12",
+   "y": 270
+  },
+  "facing=west,variant=13": {
+   "model": "hogwarts_saga:block/rose_window_13",
+   "y": 270
+  },
+  "facing=west,variant=14": {
+   "model": "hogwarts_saga:block/rose_window_14",
+   "y": 270
+  },
+  "facing=west,variant=15": {
+   "model": "hogwarts_saga:block/rose_window_15",
+   "y": 270
+  },
+  "facing=west,variant=16": {
+   "model": "hogwarts_saga:block/rose_window_16",
+   "y": 270
+  },
+  "facing=west,variant=17": {
+   "model": "hogwarts_saga:block/rose_window_17",
+   "y": 270
+  },
+  "facing=west,variant=18": {
+   "model": "hogwarts_saga:block/rose_window_18",
+   "y": 270
+  },
+  "facing=west,variant=19": {
+   "model": "hogwarts_saga:block/rose_window_19",
+   "y": 270
+  },
+  "facing=west,variant=20": {
+   "model": "hogwarts_saga:block/rose_window_20",
+   "y": 270
+  },
+  "facing=west,variant=21": {
+   "model": "hogwarts_saga:block/rose_window_21",
+   "y": 270
+  },
+  "facing=west,variant=22": {
+   "model": "hogwarts_saga:block/rose_window_22",
+   "y": 270
+  },
+  "facing=west,variant=23": {
+   "model": "hogwarts_saga:block/rose_window_23",
+   "y": 270
+  },
+  "facing=west,variant=24": {
+   "model": "hogwarts_saga:block/rose_window_24",
+   "y": 270
+  },
+  "facing=west,variant=25": {
+   "model": "hogwarts_saga:block/rose_window_25",
+   "y": 270
+  },
+  "facing=west,variant=26": {
+   "model": "hogwarts_saga:block/rose_window_26",
+   "y": 270
+  },
+  "facing=west,variant=27": {
+   "model": "hogwarts_saga:block/rose_window_27",
+   "y": 270
+  },
+  "facing=west,variant=28": {
+   "model": "hogwarts_saga:block/rose_window_28",
+   "y": 270
+  },
+  "facing=west,variant=29": {
+   "model": "hogwarts_saga:block/rose_window_29",
+   "y": 270
+  },
+  "facing=west,variant=30": {
+   "model": "hogwarts_saga:block/rose_window_30",
+   "y": 270
+  },
+  "facing=west,variant=31": {
+   "model": "hogwarts_saga:block/rose_window_31",
+   "y": 270
+  },
+  "facing=west,variant=32": {
+   "model": "hogwarts_saga:block/rose_window_32",
+   "y": 270
+  },
+  "facing=west,variant=33": {
+   "model": "hogwarts_saga:block/rose_window_33",
+   "y": 270
+  },
+  "facing=west,variant=34": {
+   "model": "hogwarts_saga:block/rose_window_34",
+   "y": 270
+  },
+  "facing=west,variant=35": {
+   "model": "hogwarts_saga:block/rose_window_35",
+   "y": 270
+  },
+  "facing=west,variant=36": {
+   "model": "hogwarts_saga:block/rose_window_36",
+   "y": 270
+  },
+  "facing=west,variant=37": {
+   "model": "hogwarts_saga:block/rose_window_37",
+   "y": 270
+  },
+  "facing=west,variant=38": {
+   "model": "hogwarts_saga:block/rose_window_38",
+   "y": 270
+  },
+  "facing=west,variant=39": {
+   "model": "hogwarts_saga:block/rose_window_39",
+   "y": 270
+  },
+  "facing=west,variant=40": {
+   "model": "hogwarts_saga:block/rose_window_40",
+   "y": 270
+  },
+  "facing=west,variant=41": {
+   "model": "hogwarts_saga:block/rose_window_41",
+   "y": 270
+  },
+  "facing=west,variant=42": {
+   "model": "hogwarts_saga:block/rose_window_42",
+   "y": 270
+  },
+  "facing=west,variant=43": {
+   "model": "hogwarts_saga:block/rose_window_43",
+   "y": 270
+  },
+  "facing=west,variant=44": {
+   "model": "hogwarts_saga:block/rose_window_44",
+   "y": 270
+  },
+  "facing=west,variant=45": {
+   "model": "hogwarts_saga:block/rose_window_45",
+   "y": 270
+  },
+  "facing=west,variant=46": {
+   "model": "hogwarts_saga:block/rose_window_46",
+   "y": 270
+  },
+  "facing=west,variant=47": {
+   "model": "hogwarts_saga:block/rose_window_47",
+   "y": 270
+  },
+  "facing=west,variant=48": {
+   "model": "hogwarts_saga:block/rose_window_48",
+   "y": 270
+  }
+ }
+}

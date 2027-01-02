@@ -1,0 +1,63 @@
+{
+ "parent": "hogwarts_saga:bosses/rematch",
+ "display": {
+  "icon": {
+   "id": "minecraft:netherite_sword"
+  },
+  "title": {
+   "translate": "advancement.hogwarts_saga.bosses.all"
+  },
+  "description": {
+   "translate": "advancement.hogwarts_saga.bosses.all.desc"
+  },
+  "frame": "challenge",
+  "show_toast": true,
+  "announce_to_chat": true
+ },
+ "criteria": {
+  "troll": {
+   "trigger": "minecraft:impossible"
+  },
+  "basilisk": {
+   "trigger": "minecraft:impossible"
+  },
+  "dementors": {
+   "trigger": "minecraft:impossible"
+  },
+  "dragon": {
+   "trigger": "minecraft:impossible"
+  },
+  "voldemort_return": {
+   "trigger": "minecraft:impossible"
+  },
+  "nagini": {
+   "trigger": "minecraft:impossible"
+  },
+  "voldemort_final": {
+   "trigger": "minecraft:impossible"
+  }
+ },
+ "requirements": [
+  [
+   "troll"
+  ],
+  [
+   "basilisk"
+  ],
+  [
+   "dementors"
+  ],
+  [
+   "dragon"
+  ],
+  [
+   "voldemort_return"
+  ],
+  [
+   "nagini"
+  ],
+  [
+   "voldemort_final"
+  ]
+ ]
+}

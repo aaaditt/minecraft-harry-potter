@@ -1,0 +1,17 @@
+{
+ "spell.four_houses.desmaius": "Stupefy",
+ "spell.four_houses.patronus": "Expecto Patronum",
+ "spell.four_houses.flipendo.desc": "Knocks the target back, 1 damage.",
+ "spell.four_houses.diffindo.desc": "Cutting bolt, 4 damage; cuts ropes, webs and vines.",
+ "spell.four_houses.expelliarmus.desc": "Target drops its held item.",
+ "spell.four_houses.desmaius.desc": "0.5 damage, push, Slowness IV 5 s.",
+ "spell.four_houses.protego.desc": "8 s dome, Resistance III, reflects projectiles.",
+ "spell.four_houses.petrificus_totalus.desc": "Freezes 7 s.",
+ "spell.four_houses.patronus.desc": "Your own silver animal charges and dementors flee. With no enemy near it runs to your friend and carries your last ping.",
+ "spell.four_houses.incendio.desc": "3 damage, burns 5 s, lights candles, burns webs.",
+ "spell.four_houses.confringo.desc": "Explosion, 10 damage, radius 3, no block damage.",
+ "spell.four_houses.sectumsempra.desc": "6 damage and bleeding 8 s.",
+ "spell.four_houses.crucio.desc": "Wither II, Slowness III 6 s.",
+ "spell.four_houses.imperio.desc": "Controls a creature 60 s.",
+ "spell.four_houses.avada_kedavra.desc": "Kills, bosses take 20."
+}

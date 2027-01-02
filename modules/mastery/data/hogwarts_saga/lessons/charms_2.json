@@ -1,0 +1,42 @@
+{
+ "subject": "charms",
+ "room": "lesson.charms.floor",
+ "face": "lesson.charms.board",
+ "radius": 16,
+ "lanes": 2,
+ "number": 2,
+ "casts": [
+  {
+   "spell": "depulso",
+   "model": "cushion",
+   "push": true
+  }
+ ],
+ "teach": [
+  "depulso",
+  "alohomora"
+ ],
+ "rounds": [
+  {
+   "game": "trace",
+   "points": 4,
+   "beat": 18,
+   "memory": true,
+   "board": true
+  },
+  {
+   "game": "trace",
+   "points": 5,
+   "beat": 17,
+   "memory": true,
+   "board": true
+  },
+  {
+   "game": "trace",
+   "points": 6,
+   "beat": 16,
+   "memory": true,
+   "board": true
+  }
+ ]
+}

@@ -1,0 +1,43 @@
+{
+ "subject": "charms",
+ "room": "lesson.charms.floor",
+ "face": "lesson.charms.board",
+ "radius": 16,
+ "lanes": 2,
+ "number": 1,
+ "casts": [
+  {
+   "spell": "lumos",
+   "model": "sign"
+  },
+  {
+   "spell": "wingardium_leviosa",
+   "model": "feather",
+   "lift": true
+  }
+ ],
+ "teach": [
+  "lumos",
+  "wingardium_leviosa"
+ ],
+ "rounds": [
+  {
+   "game": "trace",
+   "points": 5,
+   "beat": 18,
+   "board": true
+  },
+  {
+   "game": "trace",
+   "points": 6,
+   "beat": 15,
+   "board": true
+  },
+  {
+   "game": "trace",
+   "points": 7,
+   "beat": 12,
+   "board": true
+  }
+ ]
+}

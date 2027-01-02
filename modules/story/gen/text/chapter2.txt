@@ -1,0 +1,187 @@
+task.c2_writing.way = Go to the library corridor, first floor
+task.c2_writing.look = Look closely: the writing, the puddle, the hand mirror (use)
+task.c2_writing.imogen = Tell Imogen what you saw
+label.writing = Wet letters on the wall
+label.puddle = Puddle
+label.handmirror = Ottilie's hand mirror
+[c2_writing.see]
+imogen/stern: Stay where you are. Do not step in the water.
+imogen/neutral: She is alive. Madam Pomfrey says so. She is only ... very still.
+[c2_writing.stone]
+ottilie/neutral: ...
+[c2_writing.caspian]
+caspian/cold: What are you looking at me for? I was in the library. Reading. People do that.
+[c2_writing.writing]
+glass/neutral: THE WALLS REMEMBER WHO BUILT THEM. ASK WHO LET ME OUT.
+[c2_writing.puddle]
+glass/neutral: Water, a long way from any tap. Something wet lay here, and it was as wide as the corridor.
+[c2_writing.handmirror]
+glass/neutral: She was holding it up to look round the corner. So she never saw it straight.
+[c2_writing.imogen]
+imogen/neutral: Round the corner, with a mirror. Clever girl. Stupid, clever girl.
+imogen/stern: The Defence teacher wants every first-year tomorrow morning. For once I agree with him.
+[c2_writing.glass_a]
+glass/cold: I am sorry about Ottilie, {name}. I would have warned her, had she been kind to me.
+glass/cold: {friend} told me where you sleep. I thought you should know that {friend} tells me things.
+[c2_writing.glass_b]
+glass/cold: I am sorry about Ottilie, {name}. I would have warned her, had she been kind to me.
+glass/cold: {friend} is more afraid than you are. Better not mention it.
+[c2_writing.glass]
+glass/cold: I am sorry about your friend, {name}. I would have warned her, had she been kind to me.
+
+task.c2_defence.lesson = Take your first Defence lesson with Professor Crane, first floor
+task.c2_defence.after = Professor Crane has a question for you
+[c2_defence.crane]
+crane/neutral: No books today. Something in this school turns people to stone, and I want you to stand up to it.
+crane/warm: A ward, first. Then how to take a wand away. Never the other way round.
+[c2_defence.after]
+crane/warm: Well done. Better than I was.
+crane/neutral: The mirror. It has not ... said anything, has it? Old glass does, sometimes.
+? No
+? It told me the way to the troll
+? Should it?
+[c2_defence.sleeve]
+crane/neutral: Good. That is good. Off you go.
+glass/neutral: His hand is shaking. He sees you see it, and puts it into his sleeve.
+
+task.c2_clues.way = Meet Professor Flitwick in the library, first floor
+task.c2_clues.flitwick = Talk to Professor Flitwick
+task.c2_clues_page.find = Library: cast Revelio at the shelves by the window
+task.c2_clues_spiders.hagrid = Hagrid's hut: ask Hagrid about the spiders
+task.c2_clues_spiders.trail = Follow the line of spiders
+task.c2_clues_ghost.myrtle = Ruined bathroom, ground floor: talk to the ghost
+label.page = Something is not on the shelf that should be
+[c2_clues.flitwick]
+flitwick/neutral: Three places, and no time. If there are two of you, split up; you will hear of each other.
+flitwick/warm: Revelio! It shows what does not want to be seen. Somebody hid a page among these shelves.
+flitwick/neutral: Then the hut, where the spiders are packing. And the bathroom nobody uses. She cries there.
+[c2_clues.page]
+glass/neutral: A torn page. "It kills by its look. A look at its picture only turns to stone. Spiders flee from it."
+caspian/cold: Somebody must have dropped that. Not me. I would have folded it properly.
+[c2_clues.hagrid]
+hagrid/afraid: Spiders! All of them, out the window in one line. I left them biscuits and everything.
+hagrid/neutral: Follow them a bit, would you? I'd like to know they're all right.
+[c2_clues.spiders]
+hagrid/neutral: Straight for the forest, away from the castle. Only one thing they run from like that.
+hagrid/afraid: And they don't even like to say its name. A snake. A very old, very big snake.
+[c2_clues.myrtle]
+myrtle/afraid: Go on, laugh. Everybody comes here to laugh, or to be sick.
+? We only want to know what you saw
+? Would you like some company first?
+? Who was sick?
+[c2_clues.ghost]
+myrtle/neutral: Eyes. Big, yellow, by that sink. Then I was dead. Nobody ever asks what I was doing before.
+[c2_clues.ghost_kind]
+myrtle/warm: Oh. You may sit there. It is only a little wet.
+myrtle/neutral: Eyes. Big, yellow, by that sink. The taps sang before it came. Four notes, like a lullaby.
+[c2_clues.sum]
+flitwick/afraid: A snake that kills with a look, spiders in flight, and a sink that sings. A basilisk!
+flitwick/neutral: She looked at it in a mirror, and it only turned her to stone. There is a cure for that.
+
+task.c2_remedy_potions.lesson = Potions dungeon: brew the cure with Professor Snape
+task.c2_remedy_herbology.lesson = Or in the greenhouse: repot a mandrake with Professor Sprout
+[c2_remedy.pomfrey]
+pomfrey/neutral: Mandrake Restorative. It needs a brewer or a gardener, and I have neither. One will do.
+[c2_remedy.snape]
+snape/cold: You wish to cure a friend. How touching. The mandrake does not care, and nor does the cauldron.
+snape/neutral: Watch the colour, not me. When it turns, you have one breath.
+[c2_remedy.sprout]
+sprout/warm: Earmuffs on! Both ears! These are babies, they only knock you out for an hour or two.
+sprout/neutral: Grip, pull, pot, soil. And do not feel sorry for it, it can tell.
+[c2_remedy.done]
+pomfrey/warm: That is exactly the right shade of horrible. Keep it safe. It has to rest until morning.
+pomfrey/neutral: By morning, if whatever did this has not come back for the rest of us.
+
+task.c2_entrance.way = Go to the ruined bathroom, ground floor
+task.c2_entrance.taps_tune = Listen to the four notes, then touch the taps in that order
+task.c2_entrance.taps_myrtle = Or ask Myrtle: she has heard it before
+[c2_entrance.listen]
+myrtle/afraid: It is starting. Do you hear? The taps. Low, and then ... I am going to hide in the pipes. No! Not the pipes!
+[c2_entrance.myrtle_kind]
+myrtle/warm: You sat with me. Nobody else did. ... It goes like this. Hm, hm, hm, hmmm. I have hummed it every night for fifty years.
+myrtle/afraid: There. It is listening. Do not blame me.
+[c2_entrance.myrtle]
+myrtle/stern: Oh, NOW you want something from me.
+myrtle/neutral: Hm, hm, hm, hmmm. That is all. Fifty years, and nobody ever asked me to sing.
+[hint.c2_entrance.taps_tune]
+glass/cold: Allow me. Third, first, last, second. You owe me nothing for it.
+[c2_entrance.open]
+myrtle/afraid: There is a hole where the sink was. If you die in there, you may share my window.
+
+task.c2_descent.way = Step into the opening behind the sinks
+task.c2_descent.eyes = Cross the hall of snakes. Look at the floor, never into the eyes
+task.c2_descent.web = Cut the web that blocks the way
+task.c2_descent.diary = A small black book lies on the last step
+label.web = A pupil's satchel, hanging in a web
+[c2_descent.dark]
+glass/neutral: Bones crunch under your shoes. A light would help. Lumos.
+glass/cold: The snakes are stone. Their eyes are not. Look down, {name}. I should hate to lose you.
+[hint.c2_descent.eyes]
+glass/cold: Down. At the floor. The next light is always straight ahead of your feet.
+[c2_descent.satchel]
+glass/neutral: The satchel falls. Inside: a dry sandwich, a pressed flower, and notes on a cutting charm. Diffindo.
+[c2_descent.diary]
+diary/cold: You read by wand light. So did I, in this very place.
+diary/cold: There is a snake behind that door. I can call it off. I only want you to write to me. Every day.
+? No
+? Who are you?
+? Leave the book closed and step over it
+[c2_descent.answer]
+diary/cold: As you like. It has not eaten since the last one who said that.
+
+task.c2_basilisk.boss = Defeat the basilisk. Watch its picture in the dark pools
+[c2_basilisk.before]
+glass/cold: Listen for bubbles, {name}. It comes where the water moves.
+[hint.c2_basilisk.boss]
+glass/neutral: The pools show it, and a picture cannot hurt you. When it strikes, stand in front of a pipe.
+[absent.basilisk]
+glass/neutral: The great snake lies across the hall. It is old skin, and a fang. The rest went back into the dark.
+[c2_basilisk.crack]
+glass/neutral: The fang goes through the book. The ink screams. Then it is only a wet old diary.
+glass/neutral: In your pocket the mirror gives a small, dry click. A crack runs from one edge to the middle.
+
+task.c2_waking.way = Bring the cure to the hospital wing, first floor
+task.c2_waking.hand = Talk to Dumbledore at Ottilie's bed
+task.c2_waking.cure = Give Ottilie the Restorative (use)
+task.c2_waking.ottilie = Talk to Ottilie
+task.c2_waking.favourite = Tell Dumbledore which subject you like best
+[c2_waking.snape]
+snape/cold: Wet. Bleeding. Out of bed. In a corridor that has been closed since Tuesday.
+snape/neutral: I see nobody here. Walk faster.
+[c2_waking.dumbledore]
+dumbledore/warm: Cold hands make cold magic. So first I do this. Rub them. Yes, like an old man at a stove.
+dumbledore/neutral: It is not in any book. My sister taught me. Now, I believe you have brought something.
+[c2_waking.ottilie]
+ottilie/afraid: Did I miss the spelling test? Why is everybody looking at me like that?
+ottilie/neutral: I did not see the snake. I saw a face. Behind it, in the mirror. A boy, and he was smiling.
+[c2_waking.end]
+dumbledore/neutral: A boy who smiled. I see.
+dumbledore/warm: Professor Hooch is waiting at the pitch. There is an hour of sun left, and it would be a pity.
+[favourite.1]
+dumbledore/warm: Something lighter. Which lesson would you go to if nobody made you?
+? Charms
+? Defence Against the Dark Arts
+? Flying
+? Something else ...
+[favourite.2]
+dumbledore/warm: No? Then perhaps one of those that need patience.
+? Potions
+? Herbology
+? Care of Magical Creatures
+? Something else ...
+[favourite.3]
+dumbledore/warm: Ah. One of those that need stubbornness.
+? Astronomy
+? Transfiguration
+? Duelling
+? Let me hear the first ones again
+
+task.c2_flight.lesson = Meet Madam Hooch at the Quidditch pitch
+task.c2_flight.circuit = One free lap: fly through the rings round the towers
+[c2_flight.hooch]
+hooch/stern: Feet down, eyes up, and hold it as if it were a friend, not a rope.
+hooch/warm: The brooms are yours from today. If one bucks, it only wants to know whether you mean it.
+[c2_flight.lap]
+hooch/warm: That will do! Now fly one round for yourselves. The towers are best when the sun is low.
+[c2_flight.picture]
+glass/warm: Hold still. There. I shall keep this one.

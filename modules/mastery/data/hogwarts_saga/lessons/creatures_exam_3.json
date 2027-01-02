@@ -1,0 +1,18 @@
+{
+ "subject": "creatures",
+ "room": "exam.sky_gates",
+ "face": "",
+ "radius": 600,
+ "number": 3,
+ "exam": true,
+ "rounds": [
+  {
+   "game": "course",
+   "path": "exam.sky_gates",
+   "gates": 10,
+   "mount": "hippogriff",
+   "limit": 120,
+   "slack": 1.8
+  }
+ ]
+}

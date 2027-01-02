@@ -1,0 +1,7 @@
+{
+ "required": true,
+ "package": "dev.saga.magic.mixin.client",
+ "compatibilityLevel": "JAVA_25",
+ "client": ["ModKeysMixin", "CameraMixin", "BroomClientMixin", "AvatarRendererMixin", "LivingRendererMixin", "HandMixin", "MapHandsMixin", "PlayerModelMixin", "WheelMixin", "BroomRendererMixin", "ItemPropertiesMixin"],
+ "injectors": { "defaultRequire": 1 }
+}

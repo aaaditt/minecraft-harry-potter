@@ -1,0 +1,326 @@
+{
+ "module": "creatures",
+ "entities": [
+  {
+   "id": "hogwarts_saga:thestral",
+   "name": "Thestral",
+   "health": 40,
+   "immortal": false,
+   "danger": 1,
+   "where": "Clearing in the forest; in front of the carriages",
+   "approach": "Raw meat",
+   "text": "Nobody sees it before the night on the Astronomy Tower. Fed with raw meat it carries you, faster in the air than a hippogriff."
+  },
+  {
+   "id": "hogwarts_saga:centaur",
+   "name": "Centaur",
+   "health": 60,
+   "immortal": false,
+   "danger": 3,
+   "where": "Circle of stones in the forest",
+   "approach": "Respect",
+   "text": "They read the sky and answer in riddles. Hit one and the first arrow misses you on purpose. The next ones come for twenty seconds."
+  },
+  {
+   "id": "hogwarts_saga:unicorn",
+   "name": "Unicorn",
+   "health": 50,
+   "immortal": false,
+   "danger": 0,
+   "where": "Moonlit glade in the forest",
+   "approach": "Walk, stand still, wait",
+   "text": "It runs from everybody who runs or rides. Walk up, stop, and let it come to a decision. Apples, carrots and sugar are good arguments. A hair hangs in the grass of its glade for whoever comes quietly."
+  },
+  {
+   "id": "hogwarts_saga:bowtruckle",
+   "name": "Bowtruckle",
+   "health": 6,
+   "immortal": false,
+   "danger": 0,
+   "where": "Old trees for wand wood",
+   "approach": "A stick",
+   "text": "Guards trees, looks like one. Give it a stick and it moves to your shoulder. Sneak and use an empty hand on a lock: it opens one every ten minutes."
+  },
+  {
+   "id": "hogwarts_saga:cornish_pixie",
+   "name": "Cornish Pixie",
+   "health": 6,
+   "immortal": false,
+   "danger": 1,
+   "where": "Eaves of the Astronomy Tower",
+   "approach": "Immobulus",
+   "text": "Five at a time. They steal the hat from your head and give it back when they are frozen, hit, or bored after forty seconds. Immobulus stops the whole swarm."
+  },
+  {
+   "id": "hogwarts_saga:boggart",
+   "name": "Boggart",
+   "health": 30,
+   "immortal": true,
+   "danger": 2,
+   "where": "Wardrobe in the Defence classroom",
+   "approach": "Riddikulus, three times",
+   "text": "It becomes what defeated you last. With two people it keeps changing its mind. Blows do nothing; laughter does."
+  },
+  {
+   "id": "hogwarts_saga:phoenix",
+   "name": "Phoenix",
+   "health": 40,
+   "immortal": true,
+   "danger": 0,
+   "where": "Headmaster's office",
+   "approach": "Come hurt",
+   "text": "Its tears heal you completely, once a day. It gives one feather to each friend."
+  },
+  {
+   "id": "hogwarts_saga:house_elf",
+   "name": "House-Elf",
+   "health": 20,
+   "immortal": true,
+   "danger": 0,
+   "where": "Kitchens",
+   "approach": "Politeness",
+   "text": "One warm plate every five minutes. Whoever hits an elf eats elsewhere: it snaps its fingers and is gone."
+  },
+  {
+   "id": "hogwarts_saga:ghost",
+   "name": "Ghost",
+   "health": 20,
+   "immortal": true,
+   "danger": 0,
+   "where": "Corridors, through every wall",
+   "approach": "None",
+   "text": "Five ghosts, each with a road of its own. They say something new in every chapter of the year. Peeves is afraid of the Baron."
+  },
+  {
+   "id": "hogwarts_saga:owl",
+   "name": "Owl",
+   "health": 6,
+   "immortal": false,
+   "danger": 0,
+   "where": "Owlery",
+   "approach": "An empty hand",
+   "text": "It sits on your arm when you ask with an empty hand and flies home when you ask again."
+  },
+  {
+   "id": "hogwarts_saga:student",
+   "name": "Student",
+   "health": 20,
+   "immortal": true,
+   "danger": 0,
+   "where": "Corridors, halls and courtyard, by the timetable",
+   "approach": "None",
+   "text": "Twelve faces. They look at spells, cheer for points of their house and wave at housemates."
+  },
+  {
+   "id": "hogwarts_saga:merperson",
+   "name": "Merperson",
+   "health": 30,
+   "immortal": false,
+   "danger": 2,
+   "where": "Bottom of the lake",
+   "approach": "Keep your wand down",
+   "text": "Guards with spears. They point the way for a polite visitor and all turn on a rude one."
+  },
+  {
+   "id": "hogwarts_saga:grindylow",
+   "name": "Grindylow",
+   "health": 10,
+   "immortal": false,
+   "danger": 2,
+   "where": "Weeds of the lake",
+   "approach": "Relashio",
+   "text": "It grabs an ankle and pulls for up to eight seconds. Relashio, or two hits, and the fingers open."
+  },
+  {
+   "id": "hogwarts_saga:fire_crab",
+   "name": "Fire Crab",
+   "health": 24,
+   "immortal": false,
+   "danger": 2,
+   "where": "Pen at Hagrid's hut",
+   "approach": "Kelp or fish, or step aside",
+   "text": "When it turns its back to you, do not feel ignored. One second later it fires. Do not run at it."
+  },
+  {
+   "id": "hogwarts_saga:fluffy",
+   "name": "Fluffy",
+   "health": 150,
+   "immortal": true,
+   "danger": 4,
+   "where": "Locked corridor, third floor",
+   "approach": "Music",
+   "text": "The harp beside it, a horn, a whistle, a note block or a record sends it to sleep for a minute and a half, and a record for as long as it turns. It reaches five and a half blocks from its post."
+  },
+  {
+   "id": "hogwarts_saga:giant_squid",
+   "name": "Giant Squid",
+   "health": 200,
+   "immortal": true,
+   "danger": 0,
+   "where": "The Black Lake",
+   "approach": "None",
+   "text": "It carries up whoever is about to drown. Nobody has ever thanked it properly."
+  },
+  {
+   "id": "hogwarts_saga:peeves",
+   "name": "Peeves",
+   "health": 20,
+   "immortal": true,
+   "danger": 1,
+   "where": "The castle, now and then",
+   "approach": "Riddikulus, Silencio, the Baron",
+   "text": "Throws water and chalk and rhymes about your last defeat. In the worst night he throws at the others."
+  },
+  {
+   "id": "hogwarts_saga:fang",
+   "name": "Fang",
+   "health": 40,
+   "immortal": true,
+   "danger": 0,
+   "where": "Hagrid's hut",
+   "approach": "Meat",
+   "text": "Comes along for five minutes for a piece of meat. When he hides behind you, look where he is looking."
+  },
+  {
+   "id": "hogwarts_saga:blast_ended_skrewt",
+   "name": "Blast-Ended Skrewt",
+   "health": 40,
+   "immortal": false,
+   "danger": 4,
+   "where": "The pen, from the fifth year; the maze",
+   "approach": "Turn it over",
+   "text": "Its armour throws spells back. Flipendo, Depulso or any lifting charm shows you the soft side for five seconds."
+  },
+  {
+   "id": "hogwarts_saga:aragog",
+   "name": "Aragog",
+   "health": 200,
+   "immortal": true,
+   "danger": 5,
+   "where": "Webbed hollow",
+   "approach": "None: listen, then leave",
+   "text": "Blind and polite. Two questions, then his children are allowed to eat you."
+  }
+ ],
+ "items": [
+  {
+   "id": "hogwarts_saga:niffler_treat",
+   "name": "Shiny Button",
+   "text": "Throw it: nifflers cannot leave it alone"
+  },
+  {
+   "id": "hogwarts_saga:creature_whistle",
+   "name": "Silver Whistle",
+   "text": "Calls a hippogriff or thestral that trusts you",
+   "needs": "Creatures rank 2"
+  },
+  {
+   "id": "hogwarts_saga:sketchbook",
+   "name": "Creature Sketchbook",
+   "text": "Hold it and watch a creature for five seconds",
+   "needs": "Creatures rank 1"
+  }
+ ],
+ "mounts": [
+  {
+   "id": "hogwarts_saga:thestral",
+   "top_speed_blocks_per_tick": 1.0
+  }
+ ],
+ "limits": {
+  "creatures": 40,
+  "students": 14,
+  "appear_within": 60,
+  "gone_beyond": 84
+ },
+ "ghosts": [
+  {
+   "name": "Nearly Headless Nick",
+   "lines": 16
+  },
+  {
+   "name": "The Bloody Baron",
+   "lines": 16
+  },
+  {
+   "name": "The Fat Friar",
+   "lines": 16
+  },
+  {
+   "name": "The Grey Lady",
+   "lines": 16
+  },
+  {
+   "name": "Myrtle",
+   "lines": 16
+  }
+ ],
+ "events": [
+  "creature.bowtruckle.fed",
+  "creature.bowtruckle.friend",
+  "creature.fang.fed",
+  "creature.fang.friend",
+  "creature.fire_crab.fed",
+  "creature.fire_crab.friend",
+  "creature.giant_squid.friend",
+  "creature.hippogriff.friend",
+  "creature.house_elf.friend",
+  "creature.owl.friend",
+  "creature.phoenix.friend",
+  "creature.seen.<id>",
+  "creature.thestral.fed",
+  "creature.thestral.friend",
+  "creature.unicorn.fed",
+  "creature.unicorn.friend",
+  "niffler.returned",
+  "sketch.<id>"
+ ],
+ "tags": {
+  "saga_scene": "stands still, no behaviour",
+  "saga_foe": "attacks people",
+  "saga_letter": "owl: brings a letter"
+ },
+ "sounds": [
+  "hogwarts_saga:creatures.thestral",
+  "hogwarts_saga:creatures.thestral_flap",
+  "hogwarts_saga:creatures.snort",
+  "hogwarts_saga:creatures.unicorn",
+  "hogwarts_saga:creatures.centaur",
+  "hogwarts_saga:creatures.centaur_bow",
+  "hogwarts_saga:creatures.bowtruckle",
+  "hogwarts_saga:creatures.pixie",
+  "hogwarts_saga:creatures.pixie_buzz",
+  "hogwarts_saga:creatures.boggart",
+  "hogwarts_saga:creatures.boggart_change",
+  "hogwarts_saga:creatures.boggart_pop",
+  "hogwarts_saga:creatures.phoenix_song",
+  "hogwarts_saga:creatures.phoenix",
+  "hogwarts_saga:creatures.house_elf",
+  "hogwarts_saga:creatures.elf_snap",
+  "hogwarts_saga:creatures.ghost",
+  "hogwarts_saga:creatures.myrtle_sob",
+  "hogwarts_saga:creatures.owl",
+  "hogwarts_saga:creatures.owl_screech",
+  "hogwarts_saga:creatures.student",
+  "hogwarts_saga:creatures.merperson",
+  "hogwarts_saga:creatures.grindylow",
+  "hogwarts_saga:creatures.fuse",
+  "hogwarts_saga:creatures.blast",
+  "hogwarts_saga:creatures.fluffy_growl",
+  "hogwarts_saga:creatures.fluffy_bark",
+  "hogwarts_saga:creatures.fluffy_snore",
+  "hogwarts_saga:creatures.fluffy_yawn",
+  "hogwarts_saga:creatures.fang",
+  "hogwarts_saga:creatures.fang_whine",
+  "hogwarts_saga:creatures.squid",
+  "hogwarts_saga:creatures.squid_splash",
+  "hogwarts_saga:creatures.peeves",
+  "hogwarts_saga:creatures.peeves_raspberry",
+  "hogwarts_saga:creatures.skrewt",
+  "hogwarts_saga:creatures.aragog",
+  "hogwarts_saga:creatures.whistle",
+  "hogwarts_saga:creatures.button",
+  "hogwarts_saga:creatures.sketch",
+  "hogwarts_saga:creatures.friend"
+ ]
+}

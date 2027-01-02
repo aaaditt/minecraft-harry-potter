@@ -1,0 +1,17 @@
+{
+ "subject": "flying",
+ "room": "anchor:courtyard",
+ "face": "",
+ "radius": 600,
+ "number": 4,
+ "exam": true,
+ "rounds": [
+  {
+   "game": "course",
+   "path": "path.flying.circuit",
+   "gates": 14,
+   "laps": 3,
+   "ghost": 1.25
+  }
+ ]
+}

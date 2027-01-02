@@ -1,0 +1,22 @@
+{
+ "subject": "flying",
+ "room": "quidditch.centre",
+ "face": "",
+ "radius": 170,
+ "number": 1,
+ "rounds": [
+  {
+   "game": "hover"
+  },
+  {
+   "game": "course",
+   "gates": 8
+  },
+  {
+   "game": "course",
+   "gates": 8,
+   "limit": 45,
+   "slack": 1.9
+  }
+ ]
+}

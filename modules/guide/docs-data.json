@@ -1,0 +1,3200 @@
+{
+ "module": "guide",
+ "advancements": [
+  {
+   "id": "story/root",
+   "parent": null,
+   "title": "Hogwarts Saga",
+   "text": "Read the letter the owl dropped (right-click it)",
+   "icon": "hogwarts_saga:acceptance_letter",
+   "frame": "task",
+   "criteria": [
+    "done"
+   ]
+  },
+  {
+   "id": "story/c1_letter",
+   "parent": "story/root",
+   "title": "An Owl at the Window",
+   "text": "Next: Go through the brick wall and let Ollivander find your wand",
+   "icon": "hogwarts_saga:acceptance_letter",
+   "frame": "task",
+   "criteria": [
+    "done"
+   ]
+  },
+  {
+   "id": "story/c1_wand",
+   "parent": "story/c1_letter",
+   "title": "The Wand Chooses",
+   "text": "Next: Catch the night train, then talk to Hagrid on the platform",
+   "icon": "four_houses:phoenix_feather_wand",
+   "frame": "task",
+   "criteria": [
+    "done"
+   ]
+  },
+  {
+   "id": "story/c1_station",
+   "parent": "story/c1_wand",
+   "title": "Mind the Gap",
+   "text": "Next: Take a lantern boat across the lake",
+   "icon": "minecraft:rail",
+   "frame": "task",
+   "criteria": [
+    "done"
+   ]
+  },
+  {
+   "id": "story/c1_crossing",
+   "parent": "story/c1_station",
+   "title": "First Sight",
+   "text": "Next: Walk up to the Sorting Hat in the Great Hall",
+   "icon": "minecraft:lantern",
+   "frame": "task",
+   "criteria": [
+    "done"
+   ]
+  },
+  {
+   "id": "story/c1_sorting",
+   "parent": "story/c1_crossing",
+   "title": "Better Be...",
+   "text": "Next: Go to Charms: ground floor, west corridor, feathers on the carpet",
+   "icon": "four_houses:sorting_hat",
+   "frame": "task",
+   "criteria": [
+    "done"
+   ]
+  },
+  {
+   "id": "story/c1_charms",
+   "parent": "story/c1_sorting",
+   "title": "Swish and Flick",
+   "text": "Next: Visit Professor Crane, then find your house's common room and your bed",
+   "icon": "minecraft:feather",
+   "frame": "task",
+   "criteria": [
+    "done"
+   ]
+  },
+  {
+   "id": "story/c1_mirror",
+   "parent": "story/c1_charms",
+   "title": "A Gift for Two",
+   "text": "Sleep well. Tomorrow evening: the pumpkin feast in the Great Hall",
+   "icon": "hogwarts_saga:mirror_shard",
+   "frame": "task",
+   "criteria": [
+    "done"
+   ]
+  },
+  {
+   "id": "story/c1_troll",
+   "parent": "story/c1_mirror",
+   "title": "Pumpkins and Thunder",
+   "text": "Next: Something happened outside the library, first floor. Look closely",
+   "icon": "minecraft:carved_pumpkin",
+   "frame": "goal",
+   "criteria": [
+    "done"
+   ]
+  },
+  {
+   "id": "story/c2_writing",
+   "parent": "story/c1_troll",
+   "title": "Written in the Damp",
+   "text": "Next: Take your first Defence lesson with Professor Crane, first floor",
+   "icon": "minecraft:ink_sac",
+   "frame": "task",
+   "criteria": [
+    "done"
+   ]
+  },
+  {
+   "id": "story/c2_defence",
+   "parent": "story/c2_writing",
+   "title": "Tell and Answer",
+   "text": "Next: Find three clues: library, Hagrid's hut and the ruined bathroom",
+   "icon": "minecraft:shield",
+   "frame": "task",
+   "criteria": [
+    "done"
+   ]
+  },
+  {
+   "id": "story/c2_clues",
+   "parent": "story/c2_defence",
+   "title": "Follow the Spiders",
+   "text": "Next: Help make a cure: Potions with Snape, or Herbology with Sprout",
+   "icon": "minecraft:spider_eye",
+   "frame": "task",
+   "criteria": [
+    "done"
+   ]
+  },
+  {
+   "id": "story/c2_remedy",
+   "parent": "story/c2_clues",
+   "title": "A Bitter Remedy",
+   "text": "Next: Go to the ruined bathroom and repeat the tune of the taps",
+   "icon": "hogwarts_saga:mandrake",
+   "frame": "task",
+   "criteria": [
+    "done"
+   ]
+  },
+  {
+   "id": "story/c2_entrance",
+   "parent": "story/c2_remedy",
+   "title": "The Tune in the Pipes",
+   "text": "Next: Cross the hall of snakes. Do not look into the eyes",
+   "icon": "minecraft:copper_trapdoor",
+   "frame": "task",
+   "criteria": [
+    "done"
+   ]
+  },
+  {
+   "id": "story/c2_descent",
+   "parent": "story/c2_entrance",
+   "title": "Eyes Down",
+   "text": "Next: Defeat the basilisk. Watch its reflection in the dark pools",
+   "icon": "minecraft:snow_block",
+   "frame": "task",
+   "criteria": [
+    "done"
+   ]
+  },
+  {
+   "id": "story/c2_basilisk",
+   "parent": "story/c2_descent",
+   "title": "The King of Serpents",
+   "text": "Next: Bring the cure to Ottilie in the hospital wing, first floor",
+   "icon": "hogwarts_saga:basilisk_fang",
+   "frame": "goal",
+   "criteria": [
+    "done"
+   ]
+  },
+  {
+   "id": "story/c2_waking",
+   "parent": "story/c2_basilisk",
+   "title": "Warm Hands",
+   "text": "Next: Meet Madam Hooch at the Quidditch pitch before the sun is down",
+   "icon": "minecraft:golden_carrot",
+   "frame": "task",
+   "criteria": [
+    "done"
+   ]
+  },
+  {
+   "id": "story/c2_flight",
+   "parent": "story/c2_waking",
+   "title": "Up!",
+   "text": "Next: Play your first match against Caspian's team",
+   "icon": "four_houses:shooting_star",
+   "frame": "task",
+   "criteria": [
+    "done"
+   ]
+  },
+  {
+   "id": "story/c3_match",
+   "parent": "story/c2_flight",
+   "title": "First to Thirty",
+   "text": "Next: Light the braziers and bring four villagers into the Three Broomsticks",
+   "icon": "hogwarts_saga:quaffle",
+   "frame": "task",
+   "criteria": [
+    "done"
+   ]
+  },
+  {
+   "id": "story/c3_lights",
+   "parent": "story/c3_match",
+   "title": "Lights Out",
+   "text": "Next: Learn the Patronus from Professor Crane, first floor",
+   "icon": "hogwarts_saga:butterbeer",
+   "frame": "task",
+   "criteria": [
+    "done"
+   ]
+  },
+  {
+   "id": "story/c3_patronus",
+   "parent": "story/c3_lights",
+   "title": "Something Happy",
+   "text": "Next: Take the blank parchment from Filch's office, ground floor, unseen",
+   "icon": "minecraft:end_rod",
+   "frame": "task",
+   "criteria": [
+    "done"
+   ]
+  },
+  {
+   "id": "story/c3_map",
+   "parent": "story/c3_patronus",
+   "title": "Up to No Good",
+   "text": "Next: Meet Hagrid and win Buckbeak's trust, then follow the name on the map",
+   "icon": "hogwarts_saga:marauders_map",
+   "frame": "task",
+   "criteria": [
+    "done"
+   ]
+  },
+  {
+   "id": "story/c3_forest",
+   "parent": "story/c3_map",
+   "title": "The Dead Man's Name",
+   "text": "Next: Freeze the Whomping Willow: press the knot at its foot",
+   "icon": "minecraft:lead",
+   "frame": "task",
+   "criteria": [
+    "done"
+   ]
+  },
+  {
+   "id": "story/c3_willow",
+   "parent": "story/c3_forest",
+   "title": "It Hits Back",
+   "text": "Go through the tunnel. Somebody is upstairs",
+   "icon": "minecraft:pale_oak_sapling",
+   "frame": "task",
+   "criteria": [
+    "done"
+   ]
+  },
+  {
+   "id": "story/c3_shack",
+   "parent": "story/c3_willow",
+   "title": "A Voice in the Shack",
+   "text": "Next: Protect everyone at the lake shore. Your Patronus is the only thing that works",
+   "icon": "minecraft:lantern",
+   "frame": "task",
+   "criteria": [
+    "done"
+   ]
+  },
+  {
+   "id": "story/c3_lake",
+   "parent": "story/c3_shack",
+   "title": "Expecto",
+   "text": "Sleep first. Then go to the hospital wing, first floor",
+   "icon": "minecraft:white_dye",
+   "frame": "goal",
+   "criteria": [
+    "done"
+   ]
+  },
+  {
+   "id": "story/c3_truth",
+   "parent": "story/c3_lake",
+   "title": "Morning in the Hospital Wing",
+   "text": "Turn it once, at the lake",
+   "icon": "minecraft:white_bed",
+   "frame": "task",
+   "criteria": [
+    "done"
+   ]
+  },
+  {
+   "id": "story/c3_shore",
+   "parent": "story/c3_truth",
+   "title": "One More Turn",
+   "text": "Next: Go to the Great Hall for the choosing of the champions",
+   "icon": "hogwarts_saga:time_turner",
+   "frame": "task",
+   "criteria": [
+    "done"
+   ]
+  },
+  {
+   "id": "story/c4_names",
+   "parent": "story/c3_shore",
+   "title": "We Did Not Put Them In",
+   "text": "Next: Train with Madam Hooch at the pitch, then race Bram",
+   "icon": "minecraft:soul_campfire",
+   "frame": "task",
+   "criteria": [
+    "done"
+   ]
+  },
+  {
+   "id": "story/c4_flying",
+   "parent": "story/c4_names",
+   "title": "Off the Ground",
+   "text": "Next: Enter the arena and take the golden egg from the dragon",
+   "icon": "four_houses:nimbus_2000",
+   "frame": "task",
+   "criteria": [
+    "done"
+   ]
+  },
+  {
+   "id": "story/c4_dragon",
+   "parent": "story/c4_flying",
+   "title": "The Egg",
+   "text": "Next: Go to the winter ball in the Great Hall, or wish everybody good night",
+   "icon": "hogwarts_saga:golden_egg",
+   "frame": "goal",
+   "criteria": [
+    "done"
+   ]
+  },
+  {
+   "id": "story/c4_ball",
+   "parent": "story/c4_dragon",
+   "title": "One Dance",
+   "text": "Next: Open the egg under water, then free the two hostages in the lake",
+   "icon": "minecraft:snowball",
+   "frame": "task",
+   "criteria": [
+    "done"
+   ]
+  },
+  {
+   "id": "story/c4_lake",
+   "parent": "story/c4_ball",
+   "title": "An Hour Underwater",
+   "text": "Next: Find the cup at the centre of the maze",
+   "icon": "hogwarts_saga:gillyweed",
+   "frame": "task",
+   "criteria": [
+    "done"
+   ]
+  },
+  {
+   "id": "story/c4_maze",
+   "parent": "story/c4_lake",
+   "title": "Every Hedge Moves",
+   "text": "Take the cup, all of you",
+   "icon": "minecraft:oak_leaves",
+   "frame": "task",
+   "criteria": [
+    "done"
+   ]
+  },
+  {
+   "id": "story/c4_graveyard",
+   "parent": "story/c4_maze",
+   "title": "The Third Task",
+   "text": "Next: Tell Dumbledore. The stair is behind the gargoyle, seventh floor",
+   "icon": "minecraft:gold_block",
+   "frame": "goal",
+   "criteria": [
+    "done"
+   ]
+  },
+  {
+   "id": "story/c4_return",
+   "parent": "story/c4_graveyard",
+   "title": "Believed by One",
+   "text": "Next: Read the decree on the Great Hall door, then warn one teacher",
+   "icon": "minecraft:amethyst_cluster",
+   "frame": "task",
+   "criteria": [
+    "done"
+   ]
+  },
+  {
+   "id": "story/c5_decree",
+   "parent": "story/c4_return",
+   "title": "By Order",
+   "text": "Next: Go to Transfiguration, ground floor, east side. Professor McGonagall teaches all the same",
+   "icon": "minecraft:paper",
+   "frame": "task",
+   "criteria": [
+    "done"
+   ]
+  },
+  {
+   "id": "story/c5_lesson",
+   "parent": "story/c5_decree",
+   "title": "Behind a Locked Door",
+   "text": "Next: On the seventh floor, walk past the blank wall three times",
+   "icon": "minecraft:goat_horn",
+   "frame": "task",
+   "criteria": [
+    "done"
+   ]
+  },
+  {
+   "id": "story/c5_room",
+   "parent": "story/c5_lesson",
+   "title": "A Door That Was Not There",
+   "text": "Next: Recruit four students for the club",
+   "icon": "minecraft:dark_oak_door",
+   "frame": "task",
+   "criteria": [
+    "done"
+   ]
+  },
+  {
+   "id": "story/c5_recruit",
+   "parent": "story/c5_room",
+   "title": "Four of Us Is an Army",
+   "text": "Next: Teach the club in the hidden room, seventh floor (one of you needs any subject at Adept)",
+   "icon": "hogwarts_saga:da_coin",
+   "frame": "task",
+   "criteria": [
+    "done"
+   ]
+  },
+  {
+   "id": "story/c5_club",
+   "parent": "story/c5_recruit",
+   "title": "Lesson Plan",
+   "text": "Next: Follow the vision to the dungeon and get Lupin out",
+   "icon": "minecraft:target",
+   "frame": "task",
+   "criteria": [
+    "done"
+   ]
+  },
+  {
+   "id": "story/c5_vision",
+   "parent": "story/c5_club",
+   "title": "Someone Else's Eyes",
+   "text": "Next: Win the club final in the hidden room, seventh floor",
+   "icon": "minecraft:ender_eye",
+   "frame": "task",
+   "criteria": [
+    "done"
+   ]
+  },
+  {
+   "id": "story/c5_tournament",
+   "parent": "story/c5_vision",
+   "title": "En Garde",
+   "text": "Celebrate. Something is knocking in the wall",
+   "icon": "hogwarts_saga:duelling_medal",
+   "frame": "task",
+   "criteria": [
+    "done"
+   ]
+  },
+  {
+   "id": "story/c5_breach",
+   "parent": "story/c5_tournament",
+   "title": "After the Final",
+   "text": "There is a green light over the Astronomy Tower. Climb",
+   "icon": "minecraft:cake",
+   "frame": "task",
+   "criteria": [
+    "done"
+   ]
+  },
+  {
+   "id": "story/c5_tower",
+   "parent": "story/c5_breach",
+   "title": "Up the Astronomy Tower",
+   "text": "Next: Go up to the headmaster's office: behind the gargoyle, seventh floor",
+   "icon": "minecraft:spyglass",
+   "frame": "task",
+   "criteria": [
+    "done"
+   ]
+  },
+  {
+   "id": "story/c6_bequest",
+   "parent": "story/c5_tower",
+   "title": "What He Left",
+   "text": "Something silver is waiting at the forest edge, at night",
+   "icon": "hogwarts_saga:deluminator",
+   "frame": "task",
+   "criteria": [
+    "done"
+   ]
+  },
+  {
+   "id": "story/c6_doe",
+   "parent": "story/c6_bequest",
+   "title": "A Light Between the Trees",
+   "text": "Next: Find and destroy the locket, the cup and the diadem, in any order",
+   "icon": "minecraft:white_dye",
+   "frame": "task",
+   "criteria": [
+    "done"
+   ]
+  },
+  {
+   "id": "story/c6_relics",
+   "parent": "story/c6_doe",
+   "title": "Three Bad Heirlooms",
+   "text": "Next: Pour the silver memory into the pensieve in the headmaster's office",
+   "icon": "four_houses:slytherin_locket",
+   "frame": "task",
+   "criteria": [
+    "done"
+   ]
+  },
+  {
+   "id": "story/c6_memory",
+   "parent": "story/c6_relics",
+   "title": "The Boy with the Glass",
+   "text": "Somebody is calling from the Shrieking Shack",
+   "icon": "minecraft:light_blue_dye",
+   "frame": "task",
+   "criteria": [
+    "done"
+   ]
+  },
+  {
+   "id": "story/c6_nagini",
+   "parent": "story/c6_memory",
+   "title": "A Voice You Know",
+   "text": "Come back to the courtyard. Look at the windows",
+   "icon": "minecraft:goat_horn",
+   "frame": "goal",
+   "criteria": [
+    "done"
+   ]
+  },
+  {
+   "id": "story/c6_mirror",
+   "parent": "story/c6_nagini",
+   "title": "One Line Crossed Out",
+   "text": "Next: Answer the bell: gather in the Great Hall",
+   "icon": "minecraft:paper",
+   "frame": "task",
+   "criteria": [
+    "done"
+   ]
+  },
+  {
+   "id": "story/c7_bell",
+   "parent": "story/c6_mirror",
+   "title": "All Who Came",
+   "text": "Next: Set up three defences, then ring the courtyard bell",
+   "icon": "minecraft:bell",
+   "frame": "task",
+   "criteria": [
+    "done"
+   ]
+  },
+  {
+   "id": "story/c7_prepare",
+   "parent": "story/c7_bell",
+   "title": "Every Lesson Counts",
+   "text": "Next: Hold the bridge gate and the west gate",
+   "icon": "minecraft:iron_block",
+   "frame": "task",
+   "criteria": [
+    "done"
+   ]
+  },
+  {
+   "id": "story/c7_gates",
+   "parent": "story/c7_prepare",
+   "title": "Not One Step",
+   "text": "An hour of quiet. There is a light in the boathouse",
+   "icon": "minecraft:iron_door",
+   "frame": "task",
+   "criteria": [
+    "done"
+   ]
+  },
+  {
+   "id": "story/c7_truce",
+   "parent": "story/c7_gates",
+   "title": "A Light in the Boathouse",
+   "text": "He has sent a message. You know whom he wants",
+   "icon": "minecraft:soul_lantern",
+   "frame": "task",
+   "criteria": [
+    "done"
+   ]
+  },
+  {
+   "id": "story/c7_goodbye",
+   "parent": "story/c7_truce",
+   "title": "Nobody Asks",
+   "text": "Go to the edge of the forest",
+   "icon": "minecraft:lantern",
+   "frame": "task",
+   "criteria": [
+    "done"
+   ]
+  },
+  {
+   "id": "story/c7_forest",
+   "parent": "story/c7_goodbye",
+   "title": "The Quiet Walk",
+   "text": "Wait",
+   "icon": "minecraft:dark_oak_sapling",
+   "frame": "task",
+   "criteria": [
+    "done"
+   ]
+  },
+  {
+   "id": "story/c7_station",
+   "parent": "story/c7_forest",
+   "title": "Between Trains",
+   "text": "Next: Finish it, in the courtyard",
+   "icon": "minecraft:white_stained_glass",
+   "frame": "task",
+   "criteria": [
+    "done"
+   ]
+  },
+  {
+   "id": "story/c7_final",
+   "parent": "story/c7_station",
+   "title": "Only a Man",
+   "text": "Next: Go in to breakfast",
+   "icon": "four_houses:elder_wand",
+   "frame": "challenge",
+   "criteria": [
+    "done"
+   ]
+  },
+  {
+   "id": "story/c7_dawn",
+   "parent": "story/c7_final",
+   "title": "Morning",
+   "text": "Next: The castle is yours. Open the menu to see what is left to find",
+   "icon": "hogwarts_saga:order_medal",
+   "frame": "challenge",
+   "criteria": [
+    "done"
+   ]
+  },
+  {
+   "id": "classes/root",
+   "parent": "story/root",
+   "title": "Nine Subjects",
+   "text": "Learn it in class, use it outside, prove it in the exam. Open the menu (H), then Skills",
+   "icon": "minecraft:lectern",
+   "frame": "task",
+   "criteria": [
+    "done"
+   ]
+  },
+  {
+   "id": "classes/charms/open",
+   "parent": "classes/root",
+   "title": "Charms",
+   "text": "Visit Professor Flitwick (Charms classroom, ground floor) and take Lesson 1",
+   "icon": "minecraft:feather",
+   "frame": "task",
+   "criteria": [
+    "done"
+   ]
+  },
+  {
+   "id": "classes/charms/student",
+   "parent": "classes/charms/open",
+   "title": "Charms: Student",
+   "text": "Lumos and Wingardium Leviosa are yours. Next: Lesson 2 with Professor Flitwick, then the Adept exam",
+   "icon": "minecraft:feather",
+   "frame": "task",
+   "criteria": [
+    "done"
+   ]
+  },
+  {
+   "id": "classes/charms/adept",
+   "parent": "classes/charms/student",
+   "title": "Charms: Adept",
+   "text": "Lumos now shows secrets. Next: Lesson 3 with Professor Flitwick, then the Expert exam",
+   "icon": "minecraft:feather",
+   "frame": "task",
+   "criteria": [
+    "done"
+   ]
+  },
+  {
+   "id": "classes/charms/expert",
+   "parent": "classes/charms/adept",
+   "title": "Charms: Expert",
+   "text": "Choose Lightbringer or Conductor. Next: the Master trial. You can hold three Masteries",
+   "icon": "minecraft:feather",
+   "frame": "goal",
+   "criteria": [
+    "done"
+   ]
+  },
+  {
+   "id": "classes/charms/master",
+   "parent": "classes/charms/expert",
+   "title": "Charms: Master",
+   "text": "Charms reach more targets. With Expert in all nine, or after the story, every subject can be mastered",
+   "icon": "minecraft:feather",
+   "frame": "challenge",
+   "criteria": [
+    "done"
+   ]
+  },
+  {
+   "id": "classes/charms/notes",
+   "parent": "classes/charms/student",
+   "title": "Charms: Field Notes",
+   "text": "Eight things to try outside class. The list is on the subject's page in Skills",
+   "icon": "minecraft:writable_book",
+   "frame": "goal",
+   "criteria": [
+    "lumos_chamber",
+    "float_troll",
+    "push_ledge",
+    "candles",
+    "hidden_sign",
+    "lift_friend",
+    "push_two",
+    "old_locks"
+   ]
+  },
+  {
+   "id": "classes/defence/open",
+   "parent": "classes/root",
+   "title": "Defence Against the Dark Arts",
+   "text": "Visit the Defence teacher (Defence classroom, first floor) and take Lesson 1",
+   "icon": "minecraft:shield",
+   "frame": "task",
+   "criteria": [
+    "done"
+   ]
+  },
+  {
+   "id": "classes/defence/student",
+   "parent": "classes/defence/open",
+   "title": "Defence Against the Dark Arts: Student",
+   "text": "Spells hit a little harder. Next: Lesson 2 with the Defence teacher, then the Adept exam",
+   "icon": "minecraft:shield",
+   "frame": "task",
+   "criteria": [
+    "done"
+   ]
+  },
+  {
+   "id": "classes/defence/adept",
+   "parent": "classes/defence/student",
+   "title": "Defence Against the Dark Arts: Adept",
+   "text": "Your Patronus is stronger. Next: Lesson 3 with the Defence teacher, then the Expert exam",
+   "icon": "minecraft:shield",
+   "frame": "task",
+   "criteria": [
+    "done"
+   ]
+  },
+  {
+   "id": "classes/defence/expert",
+   "parent": "classes/defence/adept",
+   "title": "Defence Against the Dark Arts: Expert",
+   "text": "Choose Guardian or Hunter. Next: the Master trial. You can hold three Masteries",
+   "icon": "minecraft:shield",
+   "frame": "goal",
+   "criteria": [
+    "done"
+   ]
+  },
+  {
+   "id": "classes/defence/master",
+   "parent": "classes/defence/expert",
+   "title": "Defence Against the Dark Arts: Master",
+   "text": "Protego covers your friend. With Expert in all nine, or after the story, every subject can be mastered",
+   "icon": "minecraft:shield",
+   "frame": "challenge",
+   "criteria": [
+    "done"
+   ]
+  },
+  {
+   "id": "classes/defence/notes",
+   "parent": "classes/defence/student",
+   "title": "Defence Against the Dark Arts: Field Notes",
+   "text": "Eight things to try outside class. The list is on the subject's page in Skills",
+   "icon": "minecraft:writable_book",
+   "frame": "goal",
+   "criteria": [
+    "drive_dementor",
+    "reflect",
+    "clean_duel",
+    "sidestep_slam",
+    "patronus_save",
+    "into_water",
+    "block_curse",
+    "shack_night"
+   ]
+  },
+  {
+   "id": "classes/flying/open",
+   "parent": "classes/root",
+   "title": "Flying",
+   "text": "Visit Madam Hooch (Quidditch pitch) and take Lesson 1",
+   "icon": "four_houses:shooting_star",
+   "frame": "task",
+   "criteria": [
+    "done"
+   ]
+  },
+  {
+   "id": "classes/flying/student",
+   "parent": "classes/flying/open",
+   "title": "Flying: Student",
+   "text": "Tighter turns and a quicker boost. Next: Lesson 2 with Madam Hooch, then the Adept exam",
+   "icon": "four_houses:shooting_star",
+   "frame": "task",
+   "criteria": [
+    "done"
+   ]
+  },
+  {
+   "id": "classes/flying/adept",
+   "parent": "classes/flying/student",
+   "title": "Flying: Adept",
+   "text": "A second boost. Next: Lesson 3 with Madam Hooch, then the Expert exam",
+   "icon": "four_houses:shooting_star",
+   "frame": "task",
+   "criteria": [
+    "done"
+   ]
+  },
+  {
+   "id": "classes/flying/expert",
+   "parent": "classes/flying/adept",
+   "title": "Flying: Expert",
+   "text": "Barrel roll (Left Alt). Next: the Master trial. You can hold three Masteries",
+   "icon": "four_houses:shooting_star",
+   "frame": "goal",
+   "criteria": [
+    "done"
+   ]
+  },
+  {
+   "id": "classes/flying/master",
+   "parent": "classes/flying/expert",
+   "title": "Flying: Master",
+   "text": "A longer boost, and your broom comes at once. With Expert in all nine, or after the story, every subject can be mastered",
+   "icon": "four_houses:shooting_star",
+   "frame": "challenge",
+   "criteria": [
+    "done"
+   ]
+  },
+  {
+   "id": "classes/flying/notes",
+   "parent": "classes/flying/student",
+   "title": "Flying: Field Notes",
+   "text": "Eight things to try outside class. The list is on the subject's page in Skills",
+   "icon": "minecraft:writable_book",
+   "frame": "goal",
+   "criteria": [
+    "under_bridge",
+    "tower_landing",
+    "big_dive",
+    "win_match",
+    "snitch",
+    "shack_flight",
+    "lake_skim",
+    "wingman"
+   ]
+  },
+  {
+   "id": "classes/potions/open",
+   "parent": "classes/root",
+   "title": "Potions",
+   "text": "Visit Professor Snape (Potions dungeon) and take Lesson 1",
+   "icon": "four_houses:cauldron",
+   "frame": "task",
+   "criteria": [
+    "done"
+   ]
+  },
+  {
+   "id": "classes/potions/student",
+   "parent": "classes/potions/open",
+   "title": "Potions: Student",
+   "text": "The spoon shows the next turn. Next: Lesson 2 with Professor Snape, then the Adept exam",
+   "icon": "four_houses:cauldron",
+   "frame": "task",
+   "criteria": [
+    "done"
+   ]
+  },
+  {
+   "id": "classes/potions/adept",
+   "parent": "classes/potions/student",
+   "title": "Potions: Adept",
+   "text": "Your potions are Fine. Next: Lesson 3 with Professor Snape, then the Expert exam",
+   "icon": "four_houses:cauldron",
+   "frame": "task",
+   "criteria": [
+    "done"
+   ]
+  },
+  {
+   "id": "classes/potions/expert",
+   "parent": "classes/potions/adept",
+   "title": "Potions: Expert",
+   "text": "Four bottles from a clean brew. Next: the Master trial. You can hold three Masteries",
+   "icon": "four_houses:cauldron",
+   "frame": "goal",
+   "criteria": [
+    "done"
+   ]
+  },
+  {
+   "id": "classes/potions/master",
+   "parent": "classes/potions/expert",
+   "title": "Potions: Master",
+   "text": "Your potions are Perfect. With Expert in all nine, or after the story, every subject can be mastered",
+   "icon": "four_houses:cauldron",
+   "frame": "challenge",
+   "criteria": [
+    "done"
+   ]
+  },
+  {
+   "id": "classes/potions/notes",
+   "parent": "classes/potions/student",
+   "title": "Potions: Field Notes",
+   "text": "Eight things to try outside class. The list is on the subject's page in Skills",
+   "icon": "minecraft:writable_book",
+   "frame": "goal",
+   "criteria": [
+    "brew_4",
+    "brew_8",
+    "brew_all",
+    "heal_friend",
+    "cure_fight",
+    "double_blast",
+    "own_herbs",
+    "hidden_page"
+   ]
+  },
+  {
+   "id": "classes/herbology/open",
+   "parent": "classes/root",
+   "title": "Herbology",
+   "text": "Visit Professor Sprout (greenhouse on the west lawn, ground level) and take Lesson 1",
+   "icon": "hogwarts_saga:mandrake",
+   "frame": "task",
+   "criteria": [
+    "done"
+   ]
+  },
+  {
+   "id": "classes/herbology/student",
+   "parent": "classes/herbology/open",
+   "title": "Herbology: Student",
+   "text": "Sprout keeps a bed for you. Next: Lesson 2 with Professor Sprout, then the Adept exam",
+   "icon": "hogwarts_saga:mandrake",
+   "frame": "task",
+   "criteria": [
+    "done"
+   ]
+  },
+  {
+   "id": "classes/herbology/adept",
+   "parent": "classes/herbology/student",
+   "title": "Herbology: Adept",
+   "text": "Mandrakes to throw. Next: Lesson 3 with Professor Sprout, then the Expert exam",
+   "icon": "hogwarts_saga:mandrake",
+   "frame": "task",
+   "criteria": [
+    "done"
+   ]
+  },
+  {
+   "id": "classes/herbology/expert",
+   "parent": "classes/herbology/adept",
+   "title": "Herbology: Expert",
+   "text": "Vines and webs hold you less. Next: the Master trial. You can hold three Masteries",
+   "icon": "hogwarts_saga:mandrake",
+   "frame": "goal",
+   "criteria": [
+    "done"
+   ]
+  },
+  {
+   "id": "classes/herbology/master",
+   "parent": "classes/herbology/expert",
+   "title": "Herbology: Master",
+   "text": "Snare seeds. With Expert in all nine, or after the story, every subject can be mastered",
+   "icon": "hogwarts_saga:mandrake",
+   "frame": "challenge",
+   "criteria": [
+    "done"
+   ]
+  },
+  {
+   "id": "classes/herbology/notes",
+   "parent": "classes/herbology/student",
+   "title": "Herbology: Field Notes",
+   "text": "Eight things to try outside class. The list is on the subject's page in Skills",
+   "icon": "minecraft:writable_book",
+   "frame": "goal",
+   "criteria": [
+    "harvest",
+    "three_herbs",
+    "free_creature",
+    "willow",
+    "mandrake_stun",
+    "bowtruckle",
+    "share_herb",
+    "save_web"
+   ]
+  },
+  {
+   "id": "classes/creatures/open",
+   "parent": "classes/root",
+   "title": "Care of Magical Creatures",
+   "text": "Visit Hagrid (paddock at Hagrid's hut) and take Lesson 1",
+   "icon": "hogwarts_saga:sketchbook",
+   "frame": "task",
+   "criteria": [
+    "done"
+   ]
+  },
+  {
+   "id": "classes/creatures/student",
+   "parent": "classes/creatures/open",
+   "title": "Care of Magical Creatures: Student",
+   "text": "Hippogriffs bow sooner. Next: Lesson 2 with Hagrid, then the Adept exam",
+   "icon": "hogwarts_saga:sketchbook",
+   "frame": "task",
+   "criteria": [
+    "done"
+   ]
+  },
+  {
+   "id": "classes/creatures/adept",
+   "parent": "classes/creatures/student",
+   "title": "Care of Magical Creatures: Adept",
+   "text": "A whistle for your hippogriff. Next: Lesson 3 with Hagrid, then the Expert exam",
+   "icon": "hogwarts_saga:sketchbook",
+   "frame": "task",
+   "criteria": [
+    "done"
+   ]
+  },
+  {
+   "id": "classes/creatures/expert",
+   "parent": "classes/creatures/adept",
+   "title": "Care of Magical Creatures: Expert",
+   "text": "Stronger mounts. Next: the Master trial. You can hold three Masteries",
+   "icon": "hogwarts_saga:sketchbook",
+   "frame": "goal",
+   "criteria": [
+    "done"
+   ]
+  },
+  {
+   "id": "classes/creatures/master",
+   "parent": "classes/creatures/expert",
+   "title": "Care of Magical Creatures: Master",
+   "text": "A companion joins fights. With Expert in all nine, or after the story, every subject can be mastered",
+   "icon": "hogwarts_saga:sketchbook",
+   "frame": "challenge",
+   "criteria": [
+    "done"
+   ]
+  },
+  {
+   "id": "classes/creatures/notes",
+   "parent": "classes/creatures/student",
+   "title": "Care of Magical Creatures: Field Notes",
+   "text": "Eight things to try outside class. The list is on the subject's page in Skills",
+   "icon": "minecraft:writable_book",
+   "frame": "goal",
+   "criteria": [
+    "wild_trust",
+    "niffler_back",
+    "feed_three",
+    "thestral",
+    "unicorn",
+    "sketch_six",
+    "ride_together",
+    "spare_spider"
+   ]
+  },
+  {
+   "id": "classes/astronomy/open",
+   "parent": "classes/root",
+   "title": "Astronomy",
+   "text": "Visit Professor Sinistra (Astronomy Tower) and take Lesson 1",
+   "icon": "hogwarts_saga:star_chart",
+   "frame": "task",
+   "criteria": [
+    "done"
+   ]
+  },
+  {
+   "id": "classes/astronomy/student",
+   "parent": "classes/astronomy/open",
+   "title": "Astronomy: Student",
+   "text": "The star compass. Next: Lesson 2 with Professor Sinistra, then the Adept exam",
+   "icon": "hogwarts_saga:star_chart",
+   "frame": "task",
+   "criteria": [
+    "done"
+   ]
+  },
+  {
+   "id": "classes/astronomy/adept",
+   "parent": "classes/astronomy/student",
+   "title": "Astronomy: Adept",
+   "text": "You see better at night. Next: Lesson 3 with Professor Sinistra, then the Expert exam",
+   "icon": "hogwarts_saga:star_chart",
+   "frame": "task",
+   "criteria": [
+    "done"
+   ]
+  },
+  {
+   "id": "classes/astronomy/expert",
+   "parent": "classes/astronomy/adept",
+   "title": "Astronomy: Expert",
+   "text": "Aligned: a quick next spell. Next: the Master trial. You can hold three Masteries",
+   "icon": "hogwarts_saga:star_chart",
+   "frame": "goal",
+   "criteria": [
+    "done"
+   ]
+  },
+  {
+   "id": "classes/astronomy/master",
+   "parent": "classes/astronomy/expert",
+   "title": "Astronomy: Master",
+   "text": "Clear sight in boss fights. With Expert in all nine, or after the story, every subject can be mastered",
+   "icon": "hogwarts_saga:star_chart",
+   "frame": "challenge",
+   "criteria": [
+    "done"
+   ]
+  },
+  {
+   "id": "classes/astronomy/notes",
+   "parent": "classes/astronomy/student",
+   "title": "Astronomy: Field Notes",
+   "text": "Eight things to try outside class. The list is on the subject's page in Skills",
+   "icon": "minecraft:writable_book",
+   "frame": "goal",
+   "criteria": [
+    "full_night",
+    "star_marks",
+    "shack_by_stars",
+    "dark_mark",
+    "prophecy",
+    "cache",
+    "chart",
+    "stargaze"
+   ]
+  },
+  {
+   "id": "classes/transfiguration/open",
+   "parent": "classes/root",
+   "title": "Transfiguration",
+   "text": "Visit Professor McGonagall (Transfiguration classroom, ground floor, east side) and take Lesson 1",
+   "icon": "minecraft:goat_horn",
+   "frame": "task",
+   "criteria": [
+    "done"
+   ]
+  },
+  {
+   "id": "classes/transfiguration/student",
+   "parent": "classes/transfiguration/open",
+   "title": "Transfiguration: Student",
+   "text": "Reparo is yours. Next: Lesson 2 with Professor McGonagall, then the Adept exam",
+   "icon": "minecraft:goat_horn",
+   "frame": "task",
+   "criteria": [
+    "done"
+   ]
+  },
+  {
+   "id": "classes/transfiguration/adept",
+   "parent": "classes/transfiguration/student",
+   "title": "Transfiguration: Adept",
+   "text": "Wider Diffindo. Next: Lesson 3 with Professor McGonagall, then the Expert exam",
+   "icon": "minecraft:goat_horn",
+   "frame": "task",
+   "criteria": [
+    "done"
+   ]
+  },
+  {
+   "id": "classes/transfiguration/expert",
+   "parent": "classes/transfiguration/adept",
+   "title": "Transfiguration: Expert",
+   "text": "Choose Mender or Shaper. Next: the Master trial. You can hold three Masteries",
+   "icon": "minecraft:goat_horn",
+   "frame": "goal",
+   "criteria": [
+    "done"
+   ]
+  },
+  {
+   "id": "classes/transfiguration/master",
+   "parent": "classes/transfiguration/expert",
+   "title": "Transfiguration: Master",
+   "text": "You can become an animal (empty hand, hold sneak and use). With Expert in all nine, or after the story, every subject can be mastered",
+   "icon": "minecraft:goat_horn",
+   "frame": "challenge",
+   "criteria": [
+    "done"
+   ]
+  },
+  {
+   "id": "classes/transfiguration/notes",
+   "parent": "classes/transfiguration/student",
+   "title": "Transfiguration: Field Notes",
+   "text": "Eight things to try outside class. The list is on the subject's page in Skills",
+   "icon": "minecraft:writable_book",
+   "frame": "goal",
+   "criteria": [
+    "bridge",
+    "cut_rope",
+    "five_creatures",
+    "stone_cover",
+    "fix_gear",
+    "living_statue",
+    "gallery",
+    "passage"
+   ]
+  },
+  {
+   "id": "classes/duelling/open",
+   "parent": "classes/root",
+   "title": "Duelling",
+   "text": "Visit Professor Flitwick (Great Hall stage, later the hidden room) and take Lesson 1",
+   "icon": "hogwarts_saga:duelling_medal",
+   "frame": "task",
+   "criteria": [
+    "done"
+   ]
+  },
+  {
+   "id": "classes/duelling/student",
+   "parent": "classes/duelling/open",
+   "title": "Duelling: Student",
+   "text": "Sidestep (Left Alt). Next: Lesson 2 with Professor Flitwick, then the Adept exam",
+   "icon": "hogwarts_saga:duelling_medal",
+   "frame": "task",
+   "criteria": [
+    "done"
+   ]
+  },
+  {
+   "id": "classes/duelling/adept",
+   "parent": "classes/duelling/student",
+   "title": "Duelling: Adept",
+   "text": "Your disarm brings you the weapon. Next: Lesson 3 with Professor Flitwick, then the Expert exam",
+   "icon": "hogwarts_saga:duelling_medal",
+   "frame": "task",
+   "criteria": [
+    "done"
+   ]
+  },
+  {
+   "id": "classes/duelling/expert",
+   "parent": "classes/duelling/adept",
+   "title": "Duelling: Expert",
+   "text": "Choose Duellist or Tactician. Next: the Master trial. You can hold three Masteries",
+   "icon": "hogwarts_saga:duelling_medal",
+   "frame": "goal",
+   "criteria": [
+    "done"
+   ]
+  },
+  {
+   "id": "classes/duelling/master",
+   "parent": "classes/duelling/expert",
+   "title": "Duelling: Master",
+   "text": "You hold a disarmed weapon. With Expert in all nine, or after the story, every subject can be mastered",
+   "icon": "hogwarts_saga:duelling_medal",
+   "frame": "challenge",
+   "criteria": [
+    "done"
+   ]
+  },
+  {
+   "id": "classes/duelling/notes",
+   "parent": "classes/duelling/student",
+   "title": "Duelling: Field Notes",
+   "text": "Eight things to try outside class. The list is on the subject's page in Skills",
+   "icon": "minecraft:writable_book",
+   "frame": "goal",
+   "criteria": [
+    "disarm_eater",
+    "return_spell",
+    "beam",
+    "only_disarm",
+    "friend_duel",
+    "comeback",
+    "petrify_cast",
+    "untouched"
+   ]
+  },
+  {
+   "id": "houses/root",
+   "parent": "story/root",
+   "title": "House Colours",
+   "text": "You have a house. Earn it points: lessons, quests and kindness count. See the hourglasses in the entrance hall",
+   "icon": "hogwarts_saga:house_scarf",
+   "frame": "task",
+   "criteria": [
+    "done"
+   ]
+  },
+  {
+   "id": "houses/first_100",
+   "parent": "houses/root",
+   "title": "A Good Term",
+   "text": "Your house has 100 points. Next: 300",
+   "icon": "minecraft:gold_nugget",
+   "frame": "task",
+   "criteria": [
+    "done"
+   ]
+  },
+  {
+   "id": "houses/first_300",
+   "parent": "houses/first_100",
+   "title": "The Hourglass Fills",
+   "text": "300 points. Off the story, and after its ending, every 500 points win the cup",
+   "icon": "minecraft:gold_ingot",
+   "frame": "goal",
+   "criteria": [
+    "done"
+   ]
+  },
+  {
+   "id": "houses/cup",
+   "parent": "houses/first_300",
+   "title": "House Cup",
+   "text": "Your house won the cup. Put it where everybody can see it",
+   "icon": "hogwarts_saga:house_cup",
+   "frame": "challenge",
+   "criteria": [
+    "done"
+   ]
+  },
+  {
+   "id": "houses/common_rooms",
+   "parent": "houses/root",
+   "title": "A Knock at Every Door",
+   "text": "Enter all four common rooms: a password, a riddle, a rhythm and a wall",
+   "icon": "minecraft:oak_door",
+   "frame": "goal",
+   "criteria": [
+    "gryffindor",
+    "hufflepuff",
+    "ravenclaw",
+    "slytherin"
+   ]
+  },
+  {
+   "id": "spells/root",
+   "parent": "story/root",
+   "title": "A Spellbook of Your Own",
+   "text": "Hold Z for the spell book. Learn 5 spells from lessons, scrolls and people",
+   "icon": "four_houses:spell_scroll",
+   "frame": "task",
+   "criteria": [
+    "done"
+   ]
+  },
+  {
+   "id": "spells/ten",
+   "parent": "spells/root",
+   "title": "Ten Incantations",
+   "text": "Next: 20 spells. Barnaby sells some, side quests give the odd ones",
+   "icon": "minecraft:book",
+   "frame": "task",
+   "criteria": [
+    "done"
+   ]
+  },
+  {
+   "id": "spells/twenty",
+   "parent": "spells/ten",
+   "title": "Well Read",
+   "text": "Next: 35 spells. Ask the portraits",
+   "icon": "minecraft:writable_book",
+   "frame": "goal",
+   "criteria": [
+    "done"
+   ]
+  },
+  {
+   "id": "spells/thirty_five",
+   "parent": "spells/twenty",
+   "title": "Walking Library",
+   "text": "Next: all 57 spells that Hogwarts will teach",
+   "icon": "minecraft:enchanted_book",
+   "frame": "goal",
+   "criteria": [
+    "done"
+   ]
+  },
+  {
+   "id": "spells/all",
+   "parent": "spells/thirty_five",
+   "title": "Every Word There Is",
+   "text": "You know every spell except the ones nobody should",
+   "icon": "hogwarts_saga:time_turner",
+   "frame": "challenge",
+   "criteria": [
+    "done"
+   ]
+  },
+  {
+   "id": "spells/bench",
+   "parent": "spells/root",
+   "title": "Wandmaker",
+   "text": "Make a wand at the Wandmaker's Bench: any wood, one core, three strokes",
+   "icon": "hogwarts_saga:wandmakers_bench",
+   "frame": "task",
+   "criteria": [
+    "done"
+   ]
+  },
+  {
+   "id": "spells/combo",
+   "parent": "spells/root",
+   "title": "Two Wands, One Idea",
+   "text": "Land a pair spell within 3 s: the spell book marks which spells fit together",
+   "icon": "minecraft:fire_charge",
+   "frame": "goal",
+   "criteria": [
+    "done"
+   ]
+  },
+  {
+   "id": "spells/beam",
+   "parent": "spells/combo",
+   "title": "Priori",
+   "text": "Win a beam struggle",
+   "icon": "minecraft:blaze_rod",
+   "frame": "goal",
+   "criteria": [
+    "done"
+   ]
+  },
+  {
+   "id": "spells/dark",
+   "parent": "spells/all",
+   "title": "The Ones Nobody Should",
+   "text": "You found a cursed scroll. You may put it back",
+   "icon": "minecraft:wither_rose",
+   "frame": "challenge",
+   "criteria": [
+    "done"
+   ]
+  },
+  {
+   "id": "brooms/root",
+   "parent": "story/root",
+   "title": "A Broom of Your Own",
+   "text": "You own a broom. Press B to call it, W to fly, look down to dive, sprint to boost. Hooch has more to teach at the pitch",
+   "icon": "four_houses:shooting_star",
+   "frame": "task",
+   "criteria": [
+    "done"
+   ]
+  },
+  {
+   "id": "brooms/dive",
+   "parent": "brooms/root",
+   "title": "Out of the Sun",
+   "text": "Dive to 1.6 times your broom's cruising speed for a second. Next: a full match at the pitch",
+   "icon": "minecraft:feather",
+   "frame": "task",
+   "criteria": [
+    "done"
+   ]
+  },
+  {
+   "id": "brooms/nimbus",
+   "parent": "brooms/root",
+   "title": "A Better Broom",
+   "text": "Fly a Nimbus 2000 or better. Mirabel in Hogsmeade sells them",
+   "icon": "four_houses:nimbus_2001",
+   "frame": "task",
+   "criteria": [
+    "done"
+   ]
+  },
+  {
+   "id": "brooms/firebolt",
+   "parent": "brooms/nimbus",
+   "title": "The Fastest There Is",
+   "text": "Fly a Firebolt. Save 80 galleons, or win the Quidditch cup: it is the prize",
+   "icon": "four_houses:firebolt",
+   "frame": "challenge",
+   "criteria": [
+    "done"
+   ]
+  },
+  {
+   "id": "brooms/match",
+   "parent": "brooms/dive",
+   "title": "Quidditch Player",
+   "text": "Finish a full match. Start one at the crate on the pitch. Next: win",
+   "icon": "hogwarts_saga:quaffle",
+   "frame": "task",
+   "criteria": [
+    "done"
+   ]
+  },
+  {
+   "id": "brooms/win",
+   "parent": "brooms/match",
+   "title": "Ten Points at a Time",
+   "text": "Win a match. Next: catch the Snitch yourself",
+   "icon": "hogwarts_saga:quidditch_crate",
+   "frame": "goal",
+   "criteria": [
+    "done"
+   ]
+  },
+  {
+   "id": "brooms/snitch",
+   "parent": "brooms/match",
+   "title": "Seeker",
+   "text": "Catch the Golden Snitch",
+   "icon": "hogwarts_saga:golden_snitch",
+   "frame": "goal",
+   "criteria": [
+    "done"
+   ]
+  },
+  {
+   "id": "brooms/cup",
+   "parent": "brooms/win",
+   "title": "The Quidditch Cup",
+   "text": "Beat all three other houses in full matches. The prize is a Firebolt",
+   "icon": "four_houses:hogwarts_badge",
+   "frame": "challenge",
+   "criteria": [
+    "done"
+   ]
+  },
+  {
+   "id": "potions/root",
+   "parent": "story/root",
+   "title": "Bubble",
+   "text": "Brew any potion in a cauldron: water, fire, ingredients, then stir as the screen shows",
+   "icon": "four_houses:cauldron",
+   "frame": "task",
+   "criteria": [
+    "done"
+   ]
+  },
+  {
+   "id": "potions/five",
+   "parent": "potions/root",
+   "title": "Shelf Space",
+   "text": "Brew 5 kinds. The Wizard's Book lists the recipes",
+   "icon": "four_houses:essence_of_dittany",
+   "frame": "task",
+   "criteria": [
+    "done"
+   ]
+  },
+  {
+   "id": "potions/fine",
+   "parent": "potions/five",
+   "title": "Clear to the Bottom",
+   "text": "Brew a Fine potion (Potions Adept)",
+   "icon": "four_houses:wit_sharpening_potion",
+   "frame": "goal",
+   "criteria": [
+    "done"
+   ]
+  },
+  {
+   "id": "potions/polyjuice",
+   "parent": "potions/five",
+   "title": "Not Yourself Today",
+   "text": "Brew or drink Polyjuice",
+   "icon": "hogwarts_saga:polyjuice_potion",
+   "frame": "goal",
+   "criteria": [
+    "done"
+   ]
+  },
+  {
+   "id": "potions/felix",
+   "parent": "potions/fine",
+   "title": "Liquid Luck",
+   "text": "Brew Felix Felicis (Potions Master)",
+   "icon": "hogwarts_saga:felix_felicis",
+   "frame": "challenge",
+   "criteria": [
+    "done"
+   ]
+  },
+  {
+   "id": "creatures/root",
+   "parent": "story/root",
+   "title": "Something in the Water",
+   "text": "You have seen a magical creature. Look at more: the Wizard's Book keeps a page for each",
+   "icon": "hogwarts_saga:sketchbook",
+   "frame": "task",
+   "criteria": [
+    "done"
+   ]
+  },
+  {
+   "id": "creatures/hippogriff",
+   "parent": "creatures/root",
+   "title": "Manners",
+   "text": "Bow to a hippogriff (sneak and look) and ride it. Next: find the forest's shy ones",
+   "icon": "minecraft:lead",
+   "frame": "task",
+   "criteria": [
+    "done"
+   ]
+  },
+  {
+   "id": "creatures/niffler",
+   "parent": "creatures/root",
+   "title": "Light Fingers",
+   "text": "Get your gold back from a niffler",
+   "icon": "hogwarts_saga:niffler_treat",
+   "frame": "task",
+   "criteria": [
+    "done"
+   ]
+  },
+  {
+   "id": "creatures/unicorn",
+   "parent": "creatures/hippogriff",
+   "title": "Slowly, Slowly",
+   "text": "Walk, never run, up to the unicorn in its glade",
+   "icon": "minecraft:white_dye",
+   "frame": "goal",
+   "criteria": [
+    "done"
+   ]
+  },
+  {
+   "id": "creatures/thestral",
+   "parent": "creatures/hippogriff",
+   "title": "Now You See Them",
+   "text": "Something pulls the carriages. Look at the harness between the gate and the station",
+   "icon": "minecraft:bone",
+   "frame": "goal",
+   "criteria": [
+    "done"
+   ]
+  },
+  {
+   "id": "creatures/centaur",
+   "parent": "creatures/unicorn",
+   "title": "Mars Is Bright",
+   "text": "Hear the centaurs out at their circle",
+   "icon": "minecraft:bow",
+   "frame": "goal",
+   "criteria": [
+    "done"
+   ]
+  },
+  {
+   "id": "creatures/fluffy",
+   "parent": "creatures/niffler",
+   "title": "Three Heads, One Lullaby",
+   "text": "Put the third-floor guard to sleep with music",
+   "icon": "minecraft:note_block",
+   "frame": "challenge",
+   "criteria": [
+    "done"
+   ]
+  },
+  {
+   "id": "creatures/bestiary",
+   "parent": "creatures/centaur",
+   "title": "Fantastic, All of Them",
+   "text": "Sketch 20 kinds of creature",
+   "icon": "minecraft:spyglass",
+   "frame": "challenge",
+   "criteria": [
+    "done"
+   ]
+  },
+  {
+   "id": "relics/root",
+   "parent": "story/c6_doe",
+   "title": "Founders' Things",
+   "text": "The Sword is yours for good. Four founders left four treasures. The headmaster's office has a book about them",
+   "icon": "four_houses:godric_gryffindor_sword",
+   "frame": "task",
+   "criteria": [
+    "done"
+   ]
+  },
+  {
+   "id": "relics/sword",
+   "parent": "relics/root",
+   "title": "Worthy",
+   "text": "Carry the Sword: it takes in what makes it stronger",
+   "icon": "four_houses:godric_gryffindor_sword",
+   "frame": "goal",
+   "criteria": [
+    "done"
+   ]
+  },
+  {
+   "id": "relics/locket",
+   "parent": "relics/root",
+   "title": "A Quiet Locket",
+   "text": "Destroy the locket, then mend it with Reparo to wear it safely",
+   "icon": "four_houses:slytherin_locket",
+   "frame": "goal",
+   "criteria": [
+    "done"
+   ]
+  },
+  {
+   "id": "relics/cup",
+   "parent": "relics/root",
+   "title": "A Clean Cup",
+   "text": "Destroy the cup, then mend it: a drink from it heals once a day",
+   "icon": "four_houses:helga_hufflepuff_cup",
+   "frame": "goal",
+   "criteria": [
+    "done"
+   ]
+  },
+  {
+   "id": "relics/diadem",
+   "parent": "relics/root",
+   "title": "A Clear Head",
+   "text": "Destroy the diadem, then mend it: spells recover faster",
+   "icon": "four_houses:ravenclaw_diadem",
+   "frame": "goal",
+   "criteria": [
+    "done"
+   ]
+  },
+  {
+   "id": "relics/all",
+   "parent": "relics/diadem",
+   "title": "Four Founders",
+   "text": "Hold all four treasures, clean",
+   "icon": "minecraft:nether_star",
+   "frame": "challenge",
+   "criteria": [
+    "sword",
+    "locket",
+    "cup",
+    "diadem"
+   ]
+  },
+  {
+   "id": "relics/hallows",
+   "parent": "story/c7_dawn",
+   "title": "Master of Nothing Much",
+   "text": "Three things people die for: the Cloak, the Stone and the Wand. Having held them is enough",
+   "icon": "four_houses:elder_wand",
+   "frame": "challenge",
+   "criteria": [
+    "cloak",
+    "stone",
+    "wand"
+   ]
+  },
+  {
+   "id": "explore/root",
+   "parent": "story/root",
+   "title": "Wander",
+   "text": "Visit 5 places. Each place you reach can be travelled to from the menu (H)",
+   "icon": "minecraft:map",
+   "frame": "task",
+   "criteria": [
+    "done"
+   ]
+  },
+  {
+   "id": "relics/cloak",
+   "parent": "explore/root",
+   "title": "Hidden in Plain Sight",
+   "text": "Find the Cloak. The tall mirror on the fifth floor of the Odd Stair knows",
+   "icon": "hogwarts_saga:invisibility_cloak",
+   "frame": "goal",
+   "criteria": [
+    "done"
+   ]
+  },
+  {
+   "id": "explore/fifteen",
+   "parent": "explore/root",
+   "title": "Knows the Way",
+   "text": "Visit 15 places",
+   "icon": "minecraft:compass",
+   "frame": "task",
+   "criteria": [
+    "done"
+   ]
+  },
+  {
+   "id": "explore/all",
+   "parent": "explore/fifteen",
+   "title": "Every Stone",
+   "text": "Visit every place, the Chamber too",
+   "icon": "minecraft:recovery_compass",
+   "frame": "goal",
+   "criteria": [
+    "done"
+   ]
+  },
+  {
+   "id": "explore/hogsmeade",
+   "parent": "explore/root",
+   "title": "Butterbeer Weather",
+   "text": "Have a butterbeer in the Three Broomsticks. Next: Honeydukes, and its cellar",
+   "icon": "hogwarts_saga:butterbeer",
+   "frame": "task",
+   "criteria": [
+    "done"
+   ]
+  },
+  {
+   "id": "explore/passages",
+   "parent": "explore/hogsmeade",
+   "title": "Mischief Managed",
+   "text": "Use four secret passages: behind the witch, behind the mirror, under the willow, behind Gregory",
+   "icon": "hogwarts_saga:marauders_map",
+   "frame": "goal",
+   "criteria": [
+    "witch",
+    "mirror",
+    "willow",
+    "gregory"
+   ]
+  },
+  {
+   "id": "explore/kitchens",
+   "parent": "explore/root",
+   "title": "Tickle the Pear",
+   "text": "Find the kitchens under the Great Hall",
+   "icon": "minecraft:bowl",
+   "frame": "task",
+   "criteria": [
+    "done"
+   ]
+  },
+  {
+   "id": "explore/forest",
+   "parent": "explore/root",
+   "title": "Off the Path",
+   "text": "Find six places in the Forbidden Forest: car, circle, glade, thestrals, hollow, still pool",
+   "icon": "minecraft:dark_oak_sapling",
+   "frame": "goal",
+   "criteria": [
+    "car",
+    "circle",
+    "glade",
+    "thestrals",
+    "hollow",
+    "pool"
+   ]
+  },
+  {
+   "id": "secrets/root",
+   "parent": "explore/root",
+   "title": "Something Behind It",
+   "text": "You found a secret. There are 40 in all. Revelio and Lumos help",
+   "icon": "minecraft:lantern",
+   "frame": "task",
+   "criteria": [
+    "done"
+   ]
+  },
+  {
+   "id": "secrets/twenty",
+   "parent": "secrets/root",
+   "title": "Curious",
+   "text": "20 secrets. Astronomy's star compass points to the next",
+   "icon": "minecraft:clock",
+   "frame": "goal",
+   "criteria": [
+    "done"
+   ]
+  },
+  {
+   "id": "secrets/forty",
+   "parent": "secrets/twenty",
+   "title": "Nothing Left to Hide",
+   "text": "All 40 secrets",
+   "icon": "minecraft:end_crystal",
+   "frame": "challenge",
+   "criteria": [
+    "done"
+   ]
+  },
+  {
+   "id": "secrets/cards",
+   "parent": "secrets/root",
+   "title": "Collector",
+   "text": "Fill the album: 24 famous wizard cards from chocolate frogs",
+   "icon": "hogwarts_saga:frog_card",
+   "frame": "goal",
+   "criteria": [
+    "done"
+   ]
+  },
+  {
+   "id": "secrets/post",
+   "parent": "secrets/root",
+   "title": "Owl Post",
+   "text": "Send a letter. The owlery is up the west tower",
+   "icon": "hogwarts_saga:enchanted_letter",
+   "frame": "task",
+   "criteria": [
+    "done"
+   ]
+  },
+  {
+   "id": "side/root",
+   "parent": "story/root",
+   "title": "People Have Lives",
+   "text": "Help somebody. A quill over a head means they need something",
+   "icon": "minecraft:feather",
+   "frame": "task",
+   "criteria": [
+    "done"
+   ]
+  },
+  {
+   "id": "side/five",
+   "parent": "side/root",
+   "title": "Good Neighbour",
+   "text": "Finish 5 side quests",
+   "icon": "minecraft:cookie",
+   "frame": "task",
+   "criteria": [
+    "done"
+   ]
+  },
+  {
+   "id": "side/all",
+   "parent": "side/five",
+   "title": "Everybody Knows You",
+   "text": "Finish all 15 side quests",
+   "icon": "minecraft:cake",
+   "frame": "challenge",
+   "criteria": [
+    "done"
+   ]
+  },
+  {
+   "id": "bosses/rematch",
+   "parent": "story/c7_dawn",
+   "title": "Once More",
+   "text": "Beat any boss again from the menu. Next: all seven",
+   "icon": "minecraft:iron_sword",
+   "frame": "goal",
+   "criteria": [
+    "done"
+   ]
+  },
+  {
+   "id": "bosses/all",
+   "parent": "bosses/rematch",
+   "title": "Undefeated",
+   "text": "Beat all seven bosses again after the ending",
+   "icon": "minecraft:netherite_sword",
+   "frame": "challenge",
+   "criteria": [
+    "troll",
+    "basilisk",
+    "dementors",
+    "dragon",
+    "voldemort_return",
+    "nagini",
+    "voldemort_final"
+   ]
+  },
+  {
+   "id": "wandlore/root",
+   "parent": "spells/bench",
+   "title": "The Other Wandmakers",
+   "text": "Only with the Wizarding World mod: craft its Wand Crafting Table (diamond, amethyst, book, planks)",
+   "icon": "minecraft:amethyst_shard",
+   "frame": "task",
+   "criteria": [
+    "done"
+   ]
+  }
+ ],
+ "recipes": [
+  {
+   "id": "portkey",
+   "type": "minecraft:crafting_shaped",
+   "key": {
+    "L": "minecraft:leather",
+    "E": "minecraft:ender_pearl"
+   },
+   "pattern": [
+    "L L",
+    "LEL",
+    "LLL"
+   ],
+   "result": {
+    "id": "hogwarts_saga:portkey"
+   }
+  },
+  {
+   "id": "wandmakers_bench",
+   "type": "minecraft:crafting_shaped",
+   "key": {
+    "S": "minecraft:stick",
+    "A": "minecraft:amethyst_shard",
+    "W": "#minecraft:planks",
+    "P": "minecraft:dark_oak_log"
+   },
+   "pattern": [
+    "SAS",
+    "WWW",
+    "P P"
+   ],
+   "result": {
+    "id": "hogwarts_saga:wandmakers_bench"
+   }
+  },
+  {
+   "id": "wand_core_unicorn_hair",
+   "type": "minecraft:crafting_shaped",
+   "key": {
+    "S": "minecraft:string",
+    "G": "minecraft:ghast_tear"
+   },
+   "pattern": [
+    " S ",
+    "SGS",
+    " S "
+   ],
+   "result": {
+    "id": "hogwarts_saga:wand_core_unicorn_hair"
+   }
+  },
+  {
+   "id": "wand_core_dragon_heartstring",
+   "type": "minecraft:crafting_shaped",
+   "key": {
+    "B": "minecraft:blaze_powder",
+    "M": "minecraft:magma_cream"
+   },
+   "pattern": [
+    " B ",
+    "BMB",
+    " B "
+   ],
+   "result": {
+    "id": "hogwarts_saga:wand_core_dragon_heartstring"
+   }
+  },
+  {
+   "id": "wand_core_phoenix_feather",
+   "type": "minecraft:crafting_shaped",
+   "key": {
+    "G": "minecraft:gold_nugget",
+    "F": "minecraft:feather"
+   },
+   "pattern": [
+    " G ",
+    "GFG",
+    " G "
+   ],
+   "result": {
+    "id": "hogwarts_saga:wand_core_phoenix_feather"
+   }
+  },
+  {
+   "id": "broom_twigs",
+   "type": "minecraft:crafting_shaped",
+   "key": {
+    "T": "minecraft:stick",
+    "S": "minecraft:string"
+   },
+   "pattern": [
+    "TTT",
+    "TST"
+   ],
+   "result": {
+    "id": "hogwarts_saga:broom_twigs"
+   }
+  },
+  {
+   "id": "broom_kit",
+   "type": "minecraft:crafting_shaped",
+   "key": {
+    "H": "minecraft:honeycomb",
+    "L": "minecraft:leather",
+    "T": "hogwarts_saga:broom_twigs"
+   },
+   "pattern": [
+    " H ",
+    "LTL"
+   ],
+   "result": {
+    "id": "hogwarts_saga:broom_kit"
+   }
+  },
+  {
+   "id": "house_scarf",
+   "type": "minecraft:crafting_shaped",
+   "key": {
+    "W": "#minecraft:wool"
+   },
+   "pattern": [
+    "WWW",
+    "W W"
+   ],
+   "result": {
+    "id": "hogwarts_saga:house_scarf"
+   }
+  },
+  {
+   "id": "school_robe",
+   "type": "minecraft:crafting_shaped",
+   "key": {
+    "B": "minecraft:black_wool",
+    "W": "#minecraft:wool"
+   },
+   "pattern": [
+    "B B",
+    "BWB",
+    "BBB"
+   ],
+   "result": {
+    "id": "hogwarts_saga:school_robe"
+   }
+  },
+  {
+   "id": "pumpkin_juice",
+   "type": "minecraft:crafting_shapeless",
+   "ingredients": [
+    "minecraft:pumpkin",
+    "minecraft:sugar",
+    "minecraft:glass_bottle"
+   ],
+   "result": {
+    "id": "hogwarts_saga:pumpkin_juice"
+   }
+  },
+  {
+   "id": "earmuffs",
+   "type": "minecraft:crafting_shaped",
+   "key": {
+    "W": "minecraft:pink_wool",
+    "I": "minecraft:iron_ingot"
+   },
+   "pattern": [
+    "WIW",
+    "W W"
+   ],
+   "result": {
+    "id": "hogwarts_saga:earmuffs"
+   }
+  },
+  {
+   "id": "quidditch_crate",
+   "type": "minecraft:crafting_shaped",
+   "key": {
+    "L": "minecraft:oak_log",
+    "Q": "minecraft:leather"
+   },
+   "pattern": [
+    "LLL",
+    "LQL",
+    "LLL"
+   ],
+   "result": {
+    "id": "hogwarts_saga:quidditch_crate"
+   }
+  },
+  {
+   "id": "owl_post_box",
+   "type": "minecraft:crafting_shaped",
+   "key": {
+    "F": "minecraft:feather",
+    "P": "#minecraft:planks",
+    "C": "minecraft:chest"
+   },
+   "pattern": [
+    " F ",
+    "PCP",
+    "PPP"
+   ],
+   "result": {
+    "id": "hogwarts_saga:owl_post_box"
+   }
+  },
+  {
+   "id": "enchanted_letter",
+   "type": "minecraft:crafting_shapeless",
+   "ingredients": [
+    "minecraft:paper",
+    "minecraft:feather",
+    "minecraft:ink_sac"
+   ],
+   "result": {
+    "id": "hogwarts_saga:enchanted_letter"
+   }
+  },
+  {
+   "id": "dragonhide_coat",
+   "type": "minecraft:crafting_shaped",
+   "key": {
+    "S": "hogwarts_saga:dragon_scale",
+    "L": "minecraft:leather_chestplate"
+   },
+   "pattern": [
+    "SLS"
+   ],
+   "result": {
+    "id": "hogwarts_saga:dragonhide_coat"
+   }
+  },
+  {
+   "id": "floating_candle",
+   "type": "minecraft:crafting_shaped",
+   "key": {
+    "C": "minecraft:candle",
+    "G": "minecraft:glowstone_dust"
+   },
+   "pattern": [
+    " C ",
+    " G "
+   ],
+   "result": {
+    "id": "hogwarts_saga:floating_candle",
+    "count": 8
+   }
+  },
+  {
+   "id": "house_banner_gryffindor",
+   "type": "minecraft:crafting_shaped",
+   "key": {
+    "W": "minecraft:red_wool",
+    "G": "minecraft:gold_nugget",
+    "S": "minecraft:stick"
+   },
+   "pattern": [
+    "WWW",
+    "WGW",
+    " S "
+   ],
+   "result": {
+    "id": "hogwarts_saga:house_banner_gryffindor"
+   }
+  },
+  {
+   "id": "house_banner_hufflepuff",
+   "type": "minecraft:crafting_shaped",
+   "key": {
+    "W": "minecraft:yellow_wool",
+    "G": "minecraft:gold_nugget",
+    "S": "minecraft:stick"
+   },
+   "pattern": [
+    "WWW",
+    "WGW",
+    " S "
+   ],
+   "result": {
+    "id": "hogwarts_saga:house_banner_hufflepuff"
+   }
+  },
+  {
+   "id": "house_banner_ravenclaw",
+   "type": "minecraft:crafting_shaped",
+   "key": {
+    "W": "minecraft:blue_wool",
+    "G": "minecraft:gold_nugget",
+    "S": "minecraft:stick"
+   },
+   "pattern": [
+    "WWW",
+    "WGW",
+    " S "
+   ],
+   "result": {
+    "id": "hogwarts_saga:house_banner_ravenclaw"
+   }
+  },
+  {
+   "id": "house_banner_slytherin",
+   "type": "minecraft:crafting_shaped",
+   "key": {
+    "W": "minecraft:green_wool",
+    "G": "minecraft:gold_nugget",
+    "S": "minecraft:stick"
+   },
+   "pattern": [
+    "WWW",
+    "WGW",
+    " S "
+   ],
+   "result": {
+    "id": "hogwarts_saga:house_banner_slytherin"
+   }
+  },
+  {
+   "id": "niffler_treat",
+   "type": "minecraft:crafting_shapeless",
+   "ingredients": [
+    "minecraft:gold_nugget",
+    "minecraft:iron_nugget"
+   ],
+   "result": {
+    "id": "hogwarts_saga:niffler_treat",
+    "count": 4
+   }
+  },
+  {
+   "id": "enchanted_ceiling",
+   "type": "minecraft:crafting_shaped",
+   "key": {
+    "G": "minecraft:glass",
+    "E": "minecraft:ender_eye"
+   },
+   "pattern": [
+    "GGG",
+    "GEG",
+    "GGG"
+   ],
+   "result": {
+    "id": "hogwarts_saga:enchanted_ceiling",
+    "count": 8
+   }
+  },
+  {
+   "id": "school_trunk",
+   "type": "minecraft:crafting_shaped",
+   "key": {
+    "L": "minecraft:leather",
+    "C": "minecraft:chest",
+    "I": "minecraft:iron_ingot"
+   },
+   "pattern": [
+    "LLL",
+    "LCL",
+    "III"
+   ],
+   "result": {
+    "id": "hogwarts_saga:school_trunk"
+   }
+  }
+ ],
+ "chapters": [
+  {
+   "number": 1,
+   "title": "The Letter",
+   "stages": [
+    {
+     "id": "c1_letter",
+     "title": "An Owl at the Window",
+     "spoiler": false,
+     "objective": "Read the letter the owl dropped (right-click it)",
+     "minutes": 1.0,
+     "rest": true
+    },
+    {
+     "id": "c1_wand",
+     "title": "The Wand Chooses",
+     "spoiler": false,
+     "objective": "Go through the brick wall and let Ollivander find your wand",
+     "minutes": 2.5,
+     "rest": false
+    },
+    {
+     "id": "c1_station",
+     "title": "Mind the Gap",
+     "spoiler": false,
+     "objective": "Catch the night train, then talk to Hagrid on the platform",
+     "minutes": 3.0,
+     "rest": false
+    },
+    {
+     "id": "c1_crossing",
+     "title": "First Sight",
+     "spoiler": false,
+     "objective": "Take a lantern boat across the lake",
+     "minutes": 1.5,
+     "rest": false
+    },
+    {
+     "id": "c1_sorting",
+     "title": "Better Be...",
+     "spoiler": false,
+     "objective": "Walk up to the Sorting Hat in the Great Hall",
+     "minutes": 2.0,
+     "rest": false
+    },
+    {
+     "id": "c1_charms",
+     "title": "Swish and Flick",
+     "spoiler": false,
+     "objective": "Go to Charms: ground floor, west corridor, feathers on the carpet",
+     "minutes": 2.5,
+     "rest": false
+    },
+    {
+     "id": "c1_mirror",
+     "title": "A Gift for Two",
+     "spoiler": false,
+     "objective": "Visit Professor Crane, then find your house's common room and your bed",
+     "minutes": 2.5,
+     "rest": false
+    },
+    {
+     "id": "c1_troll",
+     "title": "Bigger Than It Smells",
+     "spoiler": true,
+     "objective": "A troll is loose. Go down to the undercroft beside the Potions dungeon: Ottilie is there",
+     "minutes": 4.0,
+     "rest": false
+    }
+   ]
+  },
+  {
+   "number": 2,
+   "title": "What the Walls Remember",
+   "stages": [
+    {
+     "id": "c2_writing",
+     "title": "Written in the Damp",
+     "spoiler": false,
+     "objective": "Something happened outside the library, first floor. Look closely",
+     "minutes": 1.5,
+     "rest": true
+    },
+    {
+     "id": "c2_defence",
+     "title": "Tell and Answer",
+     "spoiler": false,
+     "objective": "Take your first Defence lesson with Professor Crane, first floor",
+     "minutes": 2.5,
+     "rest": false
+    },
+    {
+     "id": "c2_clues",
+     "title": "Follow the Spiders",
+     "spoiler": false,
+     "objective": "Find three clues: library, Hagrid's hut and the ruined bathroom",
+     "minutes": 4.0,
+     "rest": false
+    },
+    {
+     "id": "c2_remedy",
+     "title": "A Bitter Remedy",
+     "spoiler": false,
+     "objective": "Help make a cure: Potions with Snape, or Herbology with Sprout",
+     "minutes": 2.5,
+     "rest": false
+    },
+    {
+     "id": "c2_entrance",
+     "title": "The Tune in the Pipes",
+     "spoiler": false,
+     "objective": "Go to the ruined bathroom and repeat the tune of the taps",
+     "minutes": 1.0,
+     "rest": false
+    },
+    {
+     "id": "c2_descent",
+     "title": "Eyes Down",
+     "spoiler": false,
+     "objective": "Cross the hall of snakes. Do not look into the eyes",
+     "minutes": 2.0,
+     "rest": false
+    },
+    {
+     "id": "c2_basilisk",
+     "title": "The King of Serpents",
+     "spoiler": false,
+     "objective": "Defeat the basilisk. Watch its reflection in the dark pools",
+     "minutes": 4.5,
+     "rest": false
+    },
+    {
+     "id": "c2_waking",
+     "title": "Warm Hands",
+     "spoiler": false,
+     "objective": "Bring the cure to Ottilie in the hospital wing, first floor",
+     "minutes": 1.5,
+     "rest": false
+    },
+    {
+     "id": "c2_flight",
+     "title": "Up!",
+     "spoiler": false,
+     "objective": "Meet Madam Hooch at the Quidditch pitch before the sun is down",
+     "minutes": 2.5,
+     "rest": false
+    }
+   ]
+  },
+  {
+   "number": 3,
+   "title": "The Cold",
+   "stages": [
+    {
+     "id": "c3_match",
+     "title": "First to Thirty",
+     "spoiler": false,
+     "objective": "Play your first match against Caspian's team",
+     "minutes": 3.0,
+     "rest": true
+    },
+    {
+     "id": "c3_lights",
+     "title": "Lights Out",
+     "spoiler": false,
+     "objective": "Light the braziers and bring four villagers into the Three Broomsticks",
+     "minutes": 3.0,
+     "rest": false
+    },
+    {
+     "id": "c3_patronus",
+     "title": "Something Happy",
+     "spoiler": false,
+     "objective": "Learn the Patronus from Professor Crane, first floor",
+     "minutes": 2.5,
+     "rest": false
+    },
+    {
+     "id": "c3_map",
+     "title": "Up to No Good",
+     "spoiler": false,
+     "objective": "Take the blank parchment from Filch's office, ground floor, unseen",
+     "minutes": 3.0,
+     "rest": false
+    },
+    {
+     "id": "c3_forest",
+     "title": "The Dead Man's Name",
+     "spoiler": false,
+     "objective": "Meet Hagrid and win Buckbeak's trust, then follow the name on the map",
+     "minutes": 3.0,
+     "rest": false
+    },
+    {
+     "id": "c3_willow",
+     "title": "It Hits Back",
+     "spoiler": false,
+     "objective": "Freeze the Whomping Willow: press the knot at its foot",
+     "minutes": 1.0,
+     "rest": false
+    },
+    {
+     "id": "c3_shack",
+     "title": "Two Stories",
+     "spoiler": true,
+     "objective": "Search the Shrieking Shack",
+     "minutes": 2.0,
+     "rest": false
+    },
+    {
+     "id": "c3_lake",
+     "title": "Expecto",
+     "spoiler": false,
+     "objective": "Protect everyone at the lake shore. Your Patronus is the only thing that works",
+     "minutes": 4.0,
+     "rest": false
+    },
+    {
+     "id": "c3_truth",
+     "title": "What We Did",
+     "spoiler": true,
+     "objective": "Speak to Lupin in the hospital wing, first floor",
+     "minutes": 1.5,
+     "rest": false
+    },
+    {
+     "id": "c3_shore",
+     "title": "Somebody Has To",
+     "spoiler": true,
+     "objective": "Nobody else is coming. Cast your Patronus across the lake",
+     "minutes": 2.0,
+     "rest": false
+    }
+   ]
+  },
+  {
+   "number": 4,
+   "title": "The Goblet Burns Twice",
+   "stages": [
+    {
+     "id": "c4_names",
+     "title": "We Did Not Put Them In",
+     "spoiler": false,
+     "objective": "Go to the Great Hall for the choosing of the champions",
+     "minutes": 1.5,
+     "rest": true
+    },
+    {
+     "id": "c4_flying",
+     "title": "Off the Ground",
+     "spoiler": false,
+     "objective": "Train with Madam Hooch at the pitch, then race Bram",
+     "minutes": 3.0,
+     "rest": false
+    },
+    {
+     "id": "c4_dragon",
+     "title": "The Egg",
+     "spoiler": false,
+     "objective": "Enter the arena and take the golden egg from the dragon",
+     "minutes": 3.0,
+     "rest": false
+    },
+    {
+     "id": "c4_ball",
+     "title": "One Dance",
+     "spoiler": false,
+     "objective": "Go to the winter ball in the Great Hall, or wish everybody good night",
+     "minutes": 2.5,
+     "rest": false
+    },
+    {
+     "id": "c4_lake",
+     "title": "An Hour Underwater",
+     "spoiler": false,
+     "objective": "Open the egg under water, then free the two hostages in the lake",
+     "minutes": 4.0,
+     "rest": false
+    },
+    {
+     "id": "c4_maze",
+     "title": "Every Hedge Moves",
+     "spoiler": false,
+     "objective": "Find the cup at the centre of the maze",
+     "minutes": 1.5,
+     "rest": false
+    },
+    {
+     "id": "c4_graveyard",
+     "title": "He Is Back",
+     "spoiler": true,
+     "objective": "Survive. When the cup glows, reach it",
+     "minutes": 3.0,
+     "rest": false
+    },
+    {
+     "id": "c4_return",
+     "title": "Believed by One",
+     "spoiler": false,
+     "objective": "Tell Dumbledore. The stair is behind the gargoyle, seventh floor",
+     "minutes": 1.5,
+     "rest": false
+    }
+   ]
+  },
+  {
+   "number": 5,
+   "title": "The Room That Was Needed",
+   "stages": [
+    {
+     "id": "c5_decree",
+     "title": "By Order",
+     "spoiler": false,
+     "objective": "Read the decree on the Great Hall door, then warn one teacher",
+     "minutes": 2.0,
+     "rest": true
+    },
+    {
+     "id": "c5_lesson",
+     "title": "Behind a Locked Door",
+     "spoiler": false,
+     "objective": "Go to Transfiguration, ground floor, east side. Professor McGonagall teaches all the same",
+     "minutes": 2.5,
+     "rest": false
+    },
+    {
+     "id": "c5_room",
+     "title": "A Door That Was Not There",
+     "spoiler": false,
+     "objective": "On the seventh floor, walk past the blank wall three times",
+     "minutes": 1.0,
+     "rest": false
+    },
+    {
+     "id": "c5_recruit",
+     "title": "Four of Us Is an Army",
+     "spoiler": false,
+     "objective": "Recruit four students for the club",
+     "minutes": 4.5,
+     "rest": false
+    },
+    {
+     "id": "c5_club",
+     "title": "Lesson Plan",
+     "spoiler": false,
+     "objective": "Teach the club in the hidden room, seventh floor (one of you needs any subject at Adept)",
+     "minutes": 2.5,
+     "rest": false
+    },
+    {
+     "id": "c5_vision",
+     "title": "Someone Else's Eyes",
+     "spoiler": false,
+     "objective": "Follow the vision to the dungeon and get Lupin out",
+     "minutes": 3.5,
+     "rest": false
+    },
+    {
+     "id": "c5_tournament",
+     "title": "En Garde",
+     "spoiler": false,
+     "objective": "Win the club final in the hidden room, seventh floor",
+     "minutes": 2.0,
+     "rest": false
+    },
+    {
+     "id": "c5_breach",
+     "title": "Ninety Seconds",
+     "spoiler": true,
+     "objective": "Hold the hidden room until everybody is out",
+     "minutes": 2.5,
+     "rest": false
+    },
+    {
+     "id": "c5_tower",
+     "title": "The Longest Stair",
+     "spoiler": true,
+     "objective": "The dark mark is over the Astronomy Tower. Climb",
+     "minutes": 4.5,
+     "rest": false
+    }
+   ]
+  },
+  {
+   "number": 6,
+   "title": "Seven Pieces",
+   "stages": [
+    {
+     "id": "c6_bequest",
+     "title": "What He Left",
+     "spoiler": false,
+     "objective": "Go up to the headmaster's office: behind the gargoyle, seventh floor",
+     "minutes": 2.0,
+     "rest": true
+    },
+    {
+     "id": "c6_doe",
+     "title": "Whose Is She",
+     "spoiler": true,
+     "objective": "Follow the silver doe from the forest edge. Put out your light",
+     "minutes": 3.0,
+     "rest": false
+    },
+    {
+     "id": "c6_relics",
+     "title": "Three Bad Heirlooms",
+     "spoiler": false,
+     "objective": "Find and destroy the locket, the cup and the diadem, in any order",
+     "minutes": 14.0,
+     "rest": false
+    },
+    {
+     "id": "c6_memory",
+     "title": "The Boy with the Glass",
+     "spoiler": false,
+     "objective": "Pour the silver memory into the pensieve in the headmaster's office",
+     "minutes": 2.0,
+     "rest": true
+    },
+    {
+     "id": "c6_nagini",
+     "title": "Not Ottilie",
+     "spoiler": true,
+     "objective": "Someone is calling from the Shrieking Shack",
+     "minutes": 4.5,
+     "rest": false
+    },
+    {
+     "id": "c6_mirror",
+     "title": "The Seventh Piece",
+     "spoiler": true,
+     "objective": "Bring the two halves together in the courtyard",
+     "minutes": 1.0,
+     "rest": false
+    }
+   ]
+  },
+  {
+   "number": 7,
+   "title": "The Battle of Hogwarts",
+   "stages": [
+    {
+     "id": "c7_bell",
+     "title": "All Who Came",
+     "spoiler": false,
+     "objective": "Answer the bell: gather in the Great Hall",
+     "minutes": 2.0,
+     "rest": true
+    },
+    {
+     "id": "c7_prepare",
+     "title": "Every Lesson Counts",
+     "spoiler": false,
+     "objective": "Set up three defences, then ring the courtyard bell",
+     "minutes": 3.5,
+     "rest": false
+    },
+    {
+     "id": "c7_gates",
+     "title": "Not One Step",
+     "spoiler": false,
+     "objective": "Hold the bridge gate and the west gate",
+     "minutes": 6.0,
+     "rest": false
+    },
+    {
+     "id": "c7_truce",
+     "title": "What He Did Not Say",
+     "spoiler": true,
+     "objective": "Somebody left a light in the boathouse below the castle",
+     "minutes": 2.0,
+     "rest": true
+    },
+    {
+     "id": "c7_goodbye",
+     "title": "Nobody Asks",
+     "spoiler": true,
+     "objective": "Leave the Great Hall quietly. You may stop on the way",
+     "minutes": 2.0,
+     "rest": false
+    },
+    {
+     "id": "c7_forest",
+     "title": "The Quiet Walk",
+     "spoiler": true,
+     "objective": "Walk into the forest. Hold the Snitch",
+     "minutes": 4.0,
+     "rest": false
+    },
+    {
+     "id": "c7_station",
+     "title": "Between Trains",
+     "spoiler": true,
+     "objective": "Sit down with the boy on the bench",
+     "minutes": 2.0,
+     "rest": false
+    },
+    {
+     "id": "c7_final",
+     "title": "Only a Man",
+     "spoiler": false,
+     "objective": "Finish it, in the courtyard",
+     "minutes": 7.5,
+     "rest": false
+    },
+    {
+     "id": "c7_dawn",
+     "title": "Morning",
+     "spoiler": false,
+     "objective": "Go in to breakfast",
+     "minutes": 3.0,
+     "rest": false
+    }
+   ]
+  },
+  {
+   "number": 8,
+   "title": "After",
+   "stages": [
+    {
+     "id": "c8_after",
+     "title": "And Then",
+     "spoiler": false,
+     "objective": "The castle is yours. Open the menu to see what is left to find",
+     "minutes": 0.0,
+     "rest": true
+    }
+   ]
+  }
+ ],
+ "side_quests": [
+  {
+   "id": "restless_portrait",
+   "title": "A Better Wall",
+   "giver": "Sir Osric Penhale, a portrait",
+   "place": "Gallery, third floor",
+   "task": "Carry the portrait to three better walls. He will tell you what is wrong with each.",
+   "opens_after": null
+  },
+  {
+   "id": "sleepwalker",
+   "title": "Do Not Wake Him",
+   "giver": "Imogen Vale, Head Girl",
+   "place": "Ravenclaw stair, seventh floor",
+   "task": "Bring a sleepwalking prefect back to bed. Open doors and clear the steps, but never touch him.",
+   "opens_after": null
+  },
+  {
+   "id": "light_fingers",
+   "title": "Light Fingers at Flume's",
+   "giver": "Ambrosius Flume",
+   "place": "Honeydukes, Hogsmeade",
+   "task": "Three nifflers are loose in the sweet shop. Catch them, then decide who gets the loot.",
+   "opens_after": null
+  },
+  {
+   "id": "second_witness",
+   "title": "The Second Witness",
+   "giver": "The Grey Lady and Sir Cadmus",
+   "place": "Trophy room, third floor",
+   "task": "Watch two ghosts fight their old duel and say who drew first.",
+   "opens_after": null
+  },
+  {
+   "id": "stubborn_broom",
+   "title": "A Broom with Opinions",
+   "giver": "Madam Hooch",
+   "place": "Quidditch pitch",
+   "task": "Ride a broom that refuses its owner. For one lap, do what it wants.",
+   "opens_after": null
+  },
+  {
+   "id": "midnight_menu",
+   "title": "The Midnight Menu",
+   "giver": "Tansy, a house-elf",
+   "place": "Kitchens, dungeon",
+   "task": "Gather five dishes during the feast without being seen.",
+   "opens_after": null
+  },
+  {
+   "id": "shy_letters",
+   "title": "Two Shy Letters",
+   "giver": "Wendeline, post clerk",
+   "place": "Owl post, Hogsmeade",
+   "task": "Two letters were swapped. Read them and choose the words that go back.",
+   "opens_after": null
+  },
+  {
+   "id": "missing_star",
+   "title": "One Star Short",
+   "giver": "Orivane, a centaur",
+   "place": "Centaur circle, forest",
+   "task": "One star is missing from his chart. Look for it from the Astronomy Tower.",
+   "opens_after": null
+  },
+  {
+   "id": "boggart_cupboard",
+   "title": "What Rattles",
+   "giver": "Pim, the caretaker's assistant",
+   "place": "Staff room, first floor",
+   "task": "Something sits in the staff-room wardrobe. Find out what it is afraid of.",
+   "opens_after": null
+  },
+  {
+   "id": "cleaning_day",
+   "title": "Cleaning Day",
+   "giver": "Argus Filch",
+   "place": "Trophy room, third floor",
+   "task": "Clean what the nifflers and you left behind, before the hour is over.",
+   "opens_after": null
+  },
+  {
+   "id": "hidden_page",
+   "title": "Notes in the Margin",
+   "giver": "A page in small handwriting",
+   "place": "Potions dungeon",
+   "task": "Try three scribbled spells where they cannot hurt anybody.",
+   "opens_after": null
+  },
+  {
+   "id": "sprouts_bouquet",
+   "title": "Say It with Flowers",
+   "giver": "Professor Sprout",
+   "place": "Greenhouse, west lawn",
+   "task": "Grow three flowers whose colours are a message.",
+   "opens_after": null
+  },
+  {
+   "id": "wolfsbane",
+   "title": "Before the Moon",
+   "giver": "Madam Pomfrey",
+   "place": "Hospital wing, first floor",
+   "task": "Brew a potion and bring it before the moon is up.",
+   "opens_after": null
+  },
+  {
+   "id": "bram_apology",
+   "title": "The Hardest Word",
+   "giver": "Bram Ashdown",
+   "place": "Quidditch pitch",
+   "task": "Help Bram practise the one thing he cannot do.",
+   "opens_after": null
+  },
+  {
+   "id": "pixie_outbreak",
+   "title": "Twenty Pixies",
+   "giver": "Luna Lovegood",
+   "place": "Defence classroom, first floor",
+   "task": "Twenty pixies are out. Freeze them in the air and put them back.",
+   "opens_after": null
+  }
+ ],
+ "cards": [
+  {
+   "number": 1,
+   "name": "Merlin",
+   "text": "Advised one king and was blamed for all of them.\nHis beard has a chair of its own in the archive."
+  },
+  {
+   "number": 2,
+   "name": "Morgan le Fay",
+   "text": "Healer, half-sister, terrible dinner guest.\nCould turn into a bird, and did so during speeches."
+  },
+  {
+   "number": 3,
+   "name": "Godric Gryffindor",
+   "text": "Asked every pupil one question: what would you do?\nNever wrote down the right answer."
+  },
+  {
+   "number": 4,
+   "name": "Helga Hufflepuff",
+   "text": "Taught whoever was left standing at the door.\nHalf the kitchen recipes are still hers."
+  },
+  {
+   "number": 5,
+   "name": "Rowena Ravenclaw",
+   "text": "Drew the plan of a staircase that would not keep still.\nShe called it a feature."
+  },
+  {
+   "number": 6,
+   "name": "Salazar Slytherin",
+   "text": "Built one room more than he told the others about.\nLeft early, and in a mood."
+  },
+  {
+   "number": 7,
+   "name": "Albus Dumbledore",
+   "text": "Headmaster. Collects warm socks and awkward silences.\nForgives everybody except himself."
+  },
+  {
+   "number": 8,
+   "name": "Nicolas Flamel",
+   "text": "Made one stone and then six centuries of breakfast.\nSays the secret was the breakfast."
+  },
+  {
+   "number": 9,
+   "name": "Circe",
+   "text": "Lived on an island with many well-fed pigs.\nVisitors were asked to wipe their feet."
+  },
+  {
+   "number": 10,
+   "name": "Paracelsus",
+   "text": "Said that the dose makes the poison.\nTested it on himself, with notes."
+  },
+  {
+   "number": 11,
+   "name": "Cliodna",
+   "text": "Kept three birds whose song cures the sick.\nThe birds never agreed on the tune."
+  },
+  {
+   "number": 12,
+   "name": "Agrippa",
+   "text": "Was locked up for a book that nobody had read.\nIt sold very well after that."
+  },
+  {
+   "number": 13,
+   "name": "Ptolemy",
+   "text": "Mapped the sky with the Earth in the middle.\nHis charts still work if you squint."
+  },
+  {
+   "number": 14,
+   "name": "Hengist of Woodcroft",
+   "text": "Was chased from home and founded a village instead.\nNo one has chased anybody out of Hogsmeade since."
+  },
+  {
+   "number": 15,
+   "name": "Bowman Wright",
+   "text": "Hammered a small gold ball that did not want to be caught.\nHe lost the first four."
+  },
+  {
+   "number": 16,
+   "name": "Newt Scamander",
+   "text": "Never travelled with fewer than nine creatures.\nHis luggage had to be fed."
+  },
+  {
+   "number": 17,
+   "name": "Bertie Bott",
+   "text": "Dropped a sock into the toffee by mistake.\nHe tasted it, nodded, and wrote it down."
+  },
+  {
+   "number": 18,
+   "name": "Wendelin the Weird",
+   "text": "Found that a freezing charm makes fire tickle.\nWas caught, on purpose, forty-seven times."
+  },
+  {
+   "number": 19,
+   "name": "Uric the Oddball",
+   "text": "Wore a jellyfish for a hat.\nThe jellyfish was the sensible one."
+  },
+  {
+   "number": 20,
+   "name": "Gunhilda of Gorsemoor",
+   "text": "Cured dragon pox with one good eye.\nHer statue hides something behind the hump."
+  },
+  {
+   "number": 21,
+   "name": "Bridget Wenlock",
+   "text": "Showed that seven is the strongest number.\nShe owned seven identical hats to prove it."
+  },
+  {
+   "number": 22,
+   "name": "Ignatia Wildsmith",
+   "text": "Was tired of cold journeys and invented a warm one.\nGreen flames, very little soot."
+  },
+  {
+   "number": 23,
+   "name": "Glanmore Peakes",
+   "text": "Fought a sea serpent and won on points.\nThe serpent asked for a rematch."
+  },
+  {
+   "number": 24,
+   "name": "Mirabella Plunkett",
+   "text": "Loved a merman and moved in with him, as a fish.\nPostcards arrive damp, but often."
+  }
+ ],
+ "keys": [
+  {
+   "key": "H",
+   "does": "menu"
+  },
+  {
+   "key": "J",
+   "does": "journal"
+  },
+  {
+   "key": "Y",
+   "does": "point something out; yes, while a question is on screen"
+  },
+  {
+   "key": "N",
+   "does": "no, while a question is on screen"
+  }
+ ],
+ "settings": {
+  "file": "config/hogwarts_saga.json",
+  "options": [
+   "hud_size",
+   "subtitle_size",
+   "text_speed",
+   "waypoint",
+   "tasks_outside",
+   "motion",
+   "camera_roll",
+   "camera_shake",
+   "fov_change",
+   "flashes",
+   "blur",
+   "particles",
+   "dread_screen",
+   "jump_scares",
+   "whispers",
+   "struggle"
+  ]
+ }
+}

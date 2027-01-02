@@ -1,0 +1,1 @@
+{"schemaVersion": 1, "id": "saga_creatures_view", "version": "1", "name": "Saga creatures in view", "entrypoints": {"client": ["dev.saga.creatures.View::initClient"]}, "depends": {"hogwarts_saga": "*"}}

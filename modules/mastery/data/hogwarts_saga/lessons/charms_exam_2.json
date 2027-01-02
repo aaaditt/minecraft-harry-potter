@@ -1,0 +1,30 @@
+{
+ "subject": "charms",
+ "room": "exam.late_corridor",
+ "face": "",
+ "radius": 600,
+ "lanes": 1,
+ "number": 2,
+ "exam": true,
+ "teach": [
+  "silencio",
+  "finite_incantatem"
+ ],
+ "rounds": [
+  {
+   "game": "route",
+   "path": "exam.late_corridor",
+   "spells": [
+    "lumos",
+    "wingardium_leviosa",
+    "depulso"
+   ],
+   "models": [
+    "sign",
+    "weight",
+    "bell"
+   ],
+   "time": 90
+  }
+ ]
+}

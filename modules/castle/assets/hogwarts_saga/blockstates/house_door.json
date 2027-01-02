@@ -1,0 +1,1444 @@
+{
+ "variants": {
+  "facing=north,house=0,open=false,part=0": {
+   "model": "hogwarts_saga:block/door_gryffindor_0"
+  },
+  "facing=north,house=0,open=true,part=0": {
+   "model": "hogwarts_saga:block/door_gone"
+  },
+  "facing=east,house=0,open=false,part=0": {
+   "model": "hogwarts_saga:block/door_gryffindor_0",
+   "y": 90
+  },
+  "facing=east,house=0,open=true,part=0": {
+   "model": "hogwarts_saga:block/door_gone",
+   "y": 90
+  },
+  "facing=south,house=0,open=false,part=0": {
+   "model": "hogwarts_saga:block/door_gryffindor_0",
+   "y": 180
+  },
+  "facing=south,house=0,open=true,part=0": {
+   "model": "hogwarts_saga:block/door_gone",
+   "y": 180
+  },
+  "facing=west,house=0,open=false,part=0": {
+   "model": "hogwarts_saga:block/door_gryffindor_0",
+   "y": 270
+  },
+  "facing=west,house=0,open=true,part=0": {
+   "model": "hogwarts_saga:block/door_gone",
+   "y": 270
+  },
+  "facing=north,house=0,open=false,part=1": {
+   "model": "hogwarts_saga:block/door_gryffindor_1"
+  },
+  "facing=north,house=0,open=true,part=1": {
+   "model": "hogwarts_saga:block/door_gone"
+  },
+  "facing=east,house=0,open=false,part=1": {
+   "model": "hogwarts_saga:block/door_gryffindor_1",
+   "y": 90
+  },
+  "facing=east,house=0,open=true,part=1": {
+   "model": "hogwarts_saga:block/door_gone",
+   "y": 90
+  },
+  "facing=south,house=0,open=false,part=1": {
+   "model": "hogwarts_saga:block/door_gryffindor_1",
+   "y": 180
+  },
+  "facing=south,house=0,open=true,part=1": {
+   "model": "hogwarts_saga:block/door_gone",
+   "y": 180
+  },
+  "facing=west,house=0,open=false,part=1": {
+   "model": "hogwarts_saga:block/door_gryffindor_1",
+   "y": 270
+  },
+  "facing=west,house=0,open=true,part=1": {
+   "model": "hogwarts_saga:block/door_gone",
+   "y": 270
+  },
+  "facing=north,house=0,open=false,part=2": {
+   "model": "hogwarts_saga:block/door_gryffindor_2"
+  },
+  "facing=north,house=0,open=true,part=2": {
+   "model": "hogwarts_saga:block/door_gone"
+  },
+  "facing=east,house=0,open=false,part=2": {
+   "model": "hogwarts_saga:block/door_gryffindor_2",
+   "y": 90
+  },
+  "facing=east,house=0,open=true,part=2": {
+   "model": "hogwarts_saga:block/door_gone",
+   "y": 90
+  },
+  "facing=south,house=0,open=false,part=2": {
+   "model": "hogwarts_saga:block/door_gryffindor_2",
+   "y": 180
+  },
+  "facing=south,house=0,open=true,part=2": {
+   "model": "hogwarts_saga:block/door_gone",
+   "y": 180
+  },
+  "facing=west,house=0,open=false,part=2": {
+   "model": "hogwarts_saga:block/door_gryffindor_2",
+   "y": 270
+  },
+  "facing=west,house=0,open=true,part=2": {
+   "model": "hogwarts_saga:block/door_gone",
+   "y": 270
+  },
+  "facing=north,house=0,open=false,part=3": {
+   "model": "hogwarts_saga:block/door_gryffindor_3"
+  },
+  "facing=north,house=0,open=true,part=3": {
+   "model": "hogwarts_saga:block/door_gone"
+  },
+  "facing=east,house=0,open=false,part=3": {
+   "model": "hogwarts_saga:block/door_gryffindor_3",
+   "y": 90
+  },
+  "facing=east,house=0,open=true,part=3": {
+   "model": "hogwarts_saga:block/door_gone",
+   "y": 90
+  },
+  "facing=south,house=0,open=false,part=3": {
+   "model": "hogwarts_saga:block/door_gryffindor_3",
+   "y": 180
+  },
+  "facing=south,house=0,open=true,part=3": {
+   "model": "hogwarts_saga:block/door_gone",
+   "y": 180
+  },
+  "facing=west,house=0,open=false,part=3": {
+   "model": "hogwarts_saga:block/door_gryffindor_3",
+   "y": 270
+  },
+  "facing=west,house=0,open=true,part=3": {
+   "model": "hogwarts_saga:block/door_gone",
+   "y": 270
+  },
+  "facing=north,house=0,open=false,part=4": {
+   "model": "hogwarts_saga:block/door_gryffindor_4"
+  },
+  "facing=north,house=0,open=true,part=4": {
+   "model": "hogwarts_saga:block/door_gone"
+  },
+  "facing=east,house=0,open=false,part=4": {
+   "model": "hogwarts_saga:block/door_gryffindor_4",
+   "y": 90
+  },
+  "facing=east,house=0,open=true,part=4": {
+   "model": "hogwarts_saga:block/door_gone",
+   "y": 90
+  },
+  "facing=south,house=0,open=false,part=4": {
+   "model": "hogwarts_saga:block/door_gryffindor_4",
+   "y": 180
+  },
+  "facing=south,house=0,open=true,part=4": {
+   "model": "hogwarts_saga:block/door_gone",
+   "y": 180
+  },
+  "facing=west,house=0,open=false,part=4": {
+   "model": "hogwarts_saga:block/door_gryffindor_4",
+   "y": 270
+  },
+  "facing=west,house=0,open=true,part=4": {
+   "model": "hogwarts_saga:block/door_gone",
+   "y": 270
+  },
+  "facing=north,house=0,open=false,part=5": {
+   "model": "hogwarts_saga:block/door_gryffindor_5"
+  },
+  "facing=north,house=0,open=true,part=5": {
+   "model": "hogwarts_saga:block/door_gone"
+  },
+  "facing=east,house=0,open=false,part=5": {
+   "model": "hogwarts_saga:block/door_gryffindor_5",
+   "y": 90
+  },
+  "facing=east,house=0,open=true,part=5": {
+   "model": "hogwarts_saga:block/door_gone",
+   "y": 90
+  },
+  "facing=south,house=0,open=false,part=5": {
+   "model": "hogwarts_saga:block/door_gryffindor_5",
+   "y": 180
+  },
+  "facing=south,house=0,open=true,part=5": {
+   "model": "hogwarts_saga:block/door_gone",
+   "y": 180
+  },
+  "facing=west,house=0,open=false,part=5": {
+   "model": "hogwarts_saga:block/door_gryffindor_5",
+   "y": 270
+  },
+  "facing=west,house=0,open=true,part=5": {
+   "model": "hogwarts_saga:block/door_gone",
+   "y": 270
+  },
+  "facing=north,house=0,open=false,part=6": {
+   "model": "hogwarts_saga:block/door_gryffindor_6"
+  },
+  "facing=north,house=0,open=true,part=6": {
+   "model": "hogwarts_saga:block/door_gone"
+  },
+  "facing=east,house=0,open=false,part=6": {
+   "model": "hogwarts_saga:block/door_gryffindor_6",
+   "y": 90
+  },
+  "facing=east,house=0,open=true,part=6": {
+   "model": "hogwarts_saga:block/door_gone",
+   "y": 90
+  },
+  "facing=south,house=0,open=false,part=6": {
+   "model": "hogwarts_saga:block/door_gryffindor_6",
+   "y": 180
+  },
+  "facing=south,house=0,open=true,part=6": {
+   "model": "hogwarts_saga:block/door_gone",
+   "y": 180
+  },
+  "facing=west,house=0,open=false,part=6": {
+   "model": "hogwarts_saga:block/door_gryffindor_6",
+   "y": 270
+  },
+  "facing=west,house=0,open=true,part=6": {
+   "model": "hogwarts_saga:block/door_gone",
+   "y": 270
+  },
+  "facing=north,house=0,open=false,part=7": {
+   "model": "hogwarts_saga:block/door_gryffindor_7"
+  },
+  "facing=north,house=0,open=true,part=7": {
+   "model": "hogwarts_saga:block/door_gone"
+  },
+  "facing=east,house=0,open=false,part=7": {
+   "model": "hogwarts_saga:block/door_gryffindor_7",
+   "y": 90
+  },
+  "facing=east,house=0,open=true,part=7": {
+   "model": "hogwarts_saga:block/door_gone",
+   "y": 90
+  },
+  "facing=south,house=0,open=false,part=7": {
+   "model": "hogwarts_saga:block/door_gryffindor_7",
+   "y": 180
+  },
+  "facing=south,house=0,open=true,part=7": {
+   "model": "hogwarts_saga:block/door_gone",
+   "y": 180
+  },
+  "facing=west,house=0,open=false,part=7": {
+   "model": "hogwarts_saga:block/door_gryffindor_7",
+   "y": 270
+  },
+  "facing=west,house=0,open=true,part=7": {
+   "model": "hogwarts_saga:block/door_gone",
+   "y": 270
+  },
+  "facing=north,house=0,open=false,part=8": {
+   "model": "hogwarts_saga:block/door_gryffindor_8"
+  },
+  "facing=north,house=0,open=true,part=8": {
+   "model": "hogwarts_saga:block/door_gone"
+  },
+  "facing=east,house=0,open=false,part=8": {
+   "model": "hogwarts_saga:block/door_gryffindor_8",
+   "y": 90
+  },
+  "facing=east,house=0,open=true,part=8": {
+   "model": "hogwarts_saga:block/door_gone",
+   "y": 90
+  },
+  "facing=south,house=0,open=false,part=8": {
+   "model": "hogwarts_saga:block/door_gryffindor_8",
+   "y": 180
+  },
+  "facing=south,house=0,open=true,part=8": {
+   "model": "hogwarts_saga:block/door_gone",
+   "y": 180
+  },
+  "facing=west,house=0,open=false,part=8": {
+   "model": "hogwarts_saga:block/door_gryffindor_8",
+   "y": 270
+  },
+  "facing=west,house=0,open=true,part=8": {
+   "model": "hogwarts_saga:block/door_gone",
+   "y": 270
+  },
+  "facing=north,house=0,open=false,part=9": {
+   "model": "hogwarts_saga:block/door_gryffindor_9"
+  },
+  "facing=north,house=0,open=true,part=9": {
+   "model": "hogwarts_saga:block/door_gone"
+  },
+  "facing=east,house=0,open=false,part=9": {
+   "model": "hogwarts_saga:block/door_gryffindor_9",
+   "y": 90
+  },
+  "facing=east,house=0,open=true,part=9": {
+   "model": "hogwarts_saga:block/door_gone",
+   "y": 90
+  },
+  "facing=south,house=0,open=false,part=9": {
+   "model": "hogwarts_saga:block/door_gryffindor_9",
+   "y": 180
+  },
+  "facing=south,house=0,open=true,part=9": {
+   "model": "hogwarts_saga:block/door_gone",
+   "y": 180
+  },
+  "facing=west,house=0,open=false,part=9": {
+   "model": "hogwarts_saga:block/door_gryffindor_9",
+   "y": 270
+  },
+  "facing=west,house=0,open=true,part=9": {
+   "model": "hogwarts_saga:block/door_gone",
+   "y": 270
+  },
+  "facing=north,house=0,open=false,part=10": {
+   "model": "hogwarts_saga:block/door_gryffindor_10"
+  },
+  "facing=north,house=0,open=true,part=10": {
+   "model": "hogwarts_saga:block/door_gone"
+  },
+  "facing=east,house=0,open=false,part=10": {
+   "model": "hogwarts_saga:block/door_gryffindor_10",
+   "y": 90
+  },
+  "facing=east,house=0,open=true,part=10": {
+   "model": "hogwarts_saga:block/door_gone",
+   "y": 90
+  },
+  "facing=south,house=0,open=false,part=10": {
+   "model": "hogwarts_saga:block/door_gryffindor_10",
+   "y": 180
+  },
+  "facing=south,house=0,open=true,part=10": {
+   "model": "hogwarts_saga:block/door_gone",
+   "y": 180
+  },
+  "facing=west,house=0,open=false,part=10": {
+   "model": "hogwarts_saga:block/door_gryffindor_10",
+   "y": 270
+  },
+  "facing=west,house=0,open=true,part=10": {
+   "model": "hogwarts_saga:block/door_gone",
+   "y": 270
+  },
+  "facing=north,house=0,open=false,part=11": {
+   "model": "hogwarts_saga:block/door_gryffindor_11"
+  },
+  "facing=north,house=0,open=true,part=11": {
+   "model": "hogwarts_saga:block/door_gone"
+  },
+  "facing=east,house=0,open=false,part=11": {
+   "model": "hogwarts_saga:block/door_gryffindor_11",
+   "y": 90
+  },
+  "facing=east,house=0,open=true,part=11": {
+   "model": "hogwarts_saga:block/door_gone",
+   "y": 90
+  },
+  "facing=south,house=0,open=false,part=11": {
+   "model": "hogwarts_saga:block/door_gryffindor_11",
+   "y": 180
+  },
+  "facing=south,house=0,open=true,part=11": {
+   "model": "hogwarts_saga:block/door_gone",
+   "y": 180
+  },
+  "facing=west,house=0,open=false,part=11": {
+   "model": "hogwarts_saga:block/door_gryffindor_11",
+   "y": 270
+  },
+  "facing=west,house=0,open=true,part=11": {
+   "model": "hogwarts_saga:block/door_gone",
+   "y": 270
+  },
+  "facing=north,house=1,open=false,part=0": {
+   "model": "hogwarts_saga:block/door_hufflepuff_0"
+  },
+  "facing=north,house=1,open=true,part=0": {
+   "model": "hogwarts_saga:block/door_gone"
+  },
+  "facing=east,house=1,open=false,part=0": {
+   "model": "hogwarts_saga:block/door_hufflepuff_0",
+   "y": 90
+  },
+  "facing=east,house=1,open=true,part=0": {
+   "model": "hogwarts_saga:block/door_gone",
+   "y": 90
+  },
+  "facing=south,house=1,open=false,part=0": {
+   "model": "hogwarts_saga:block/door_hufflepuff_0",
+   "y": 180
+  },
+  "facing=south,house=1,open=true,part=0": {
+   "model": "hogwarts_saga:block/door_gone",
+   "y": 180
+  },
+  "facing=west,house=1,open=false,part=0": {
+   "model": "hogwarts_saga:block/door_hufflepuff_0",
+   "y": 270
+  },
+  "facing=west,house=1,open=true,part=0": {
+   "model": "hogwarts_saga:block/door_gone",
+   "y": 270
+  },
+  "facing=north,house=1,open=false,part=1": {
+   "model": "hogwarts_saga:block/door_hufflepuff_1"
+  },
+  "facing=north,house=1,open=true,part=1": {
+   "model": "hogwarts_saga:block/door_gone"
+  },
+  "facing=east,house=1,open=false,part=1": {
+   "model": "hogwarts_saga:block/door_hufflepuff_1",
+   "y": 90
+  },
+  "facing=east,house=1,open=true,part=1": {
+   "model": "hogwarts_saga:block/door_gone",
+   "y": 90
+  },
+  "facing=south,house=1,open=false,part=1": {
+   "model": "hogwarts_saga:block/door_hufflepuff_1",
+   "y": 180
+  },
+  "facing=south,house=1,open=true,part=1": {
+   "model": "hogwarts_saga:block/door_gone",
+   "y": 180
+  },
+  "facing=west,house=1,open=false,part=1": {
+   "model": "hogwarts_saga:block/door_hufflepuff_1",
+   "y": 270
+  },
+  "facing=west,house=1,open=true,part=1": {
+   "model": "hogwarts_saga:block/door_gone",
+   "y": 270
+  },
+  "facing=north,house=1,open=false,part=2": {
+   "model": "hogwarts_saga:block/door_hufflepuff_2"
+  },
+  "facing=north,house=1,open=true,part=2": {
+   "model": "hogwarts_saga:block/door_gone"
+  },
+  "facing=east,house=1,open=false,part=2": {
+   "model": "hogwarts_saga:block/door_hufflepuff_2",
+   "y": 90
+  },
+  "facing=east,house=1,open=true,part=2": {
+   "model": "hogwarts_saga:block/door_gone",
+   "y": 90
+  },
+  "facing=south,house=1,open=false,part=2": {
+   "model": "hogwarts_saga:block/door_hufflepuff_2",
+   "y": 180
+  },
+  "facing=south,house=1,open=true,part=2": {
+   "model": "hogwarts_saga:block/door_gone",
+   "y": 180
+  },
+  "facing=west,house=1,open=false,part=2": {
+   "model": "hogwarts_saga:block/door_hufflepuff_2",
+   "y": 270
+  },
+  "facing=west,house=1,open=true,part=2": {
+   "model": "hogwarts_saga:block/door_gone",
+   "y": 270
+  },
+  "facing=north,house=1,open=false,part=3": {
+   "model": "hogwarts_saga:block/door_hufflepuff_3"
+  },
+  "facing=north,house=1,open=true,part=3": {
+   "model": "hogwarts_saga:block/door_gone"
+  },
+  "facing=east,house=1,open=false,part=3": {
+   "model": "hogwarts_saga:block/door_hufflepuff_3",
+   "y": 90
+  },
+  "facing=east,house=1,open=true,part=3": {
+   "model": "hogwarts_saga:block/door_gone",
+   "y": 90
+  },
+  "facing=south,house=1,open=false,part=3": {
+   "model": "hogwarts_saga:block/door_hufflepuff_3",
+   "y": 180
+  },
+  "facing=south,house=1,open=true,part=3": {
+   "model": "hogwarts_saga:block/door_gone",
+   "y": 180
+  },
+  "facing=west,house=1,open=false,part=3": {
+   "model": "hogwarts_saga:block/door_hufflepuff_3",
+   "y": 270
+  },
+  "facing=west,house=1,open=true,part=3": {
+   "model": "hogwarts_saga:block/door_gone",
+   "y": 270
+  },
+  "facing=north,house=1,open=false,part=4": {
+   "model": "hogwarts_saga:block/door_hufflepuff_4"
+  },
+  "facing=north,house=1,open=true,part=4": {
+   "model": "hogwarts_saga:block/door_gone"
+  },
+  "facing=east,house=1,open=false,part=4": {
+   "model": "hogwarts_saga:block/door_hufflepuff_4",
+   "y": 90
+  },
+  "facing=east,house=1,open=true,part=4": {
+   "model": "hogwarts_saga:block/door_gone",
+   "y": 90
+  },
+  "facing=south,house=1,open=false,part=4": {
+   "model": "hogwarts_saga:block/door_hufflepuff_4",
+   "y": 180
+  },
+  "facing=south,house=1,open=true,part=4": {
+   "model": "hogwarts_saga:block/door_gone",
+   "y": 180
+  },
+  "facing=west,house=1,open=false,part=4": {
+   "model": "hogwarts_saga:block/door_hufflepuff_4",
+   "y": 270
+  },
+  "facing=west,house=1,open=true,part=4": {
+   "model": "hogwarts_saga:block/door_gone",
+   "y": 270
+  },
+  "facing=north,house=1,open=false,part=5": {
+   "model": "hogwarts_saga:block/door_hufflepuff_5"
+  },
+  "facing=north,house=1,open=true,part=5": {
+   "model": "hogwarts_saga:block/door_gone"
+  },
+  "facing=east,house=1,open=false,part=5": {
+   "model": "hogwarts_saga:block/door_hufflepuff_5",
+   "y": 90
+  },
+  "facing=east,house=1,open=true,part=5": {
+   "model": "hogwarts_saga:block/door_gone",
+   "y": 90
+  },
+  "facing=south,house=1,open=false,part=5": {
+   "model": "hogwarts_saga:block/door_hufflepuff_5",
+   "y": 180
+  },
+  "facing=south,house=1,open=true,part=5": {
+   "model": "hogwarts_saga:block/door_gone",
+   "y": 180
+  },
+  "facing=west,house=1,open=false,part=5": {
+   "model": "hogwarts_saga:block/door_hufflepuff_5",
+   "y": 270
+  },
+  "facing=west,house=1,open=true,part=5": {
+   "model": "hogwarts_saga:block/door_gone",
+   "y": 270
+  },
+  "facing=north,house=1,open=false,part=6": {
+   "model": "hogwarts_saga:block/door_hufflepuff_6"
+  },
+  "facing=north,house=1,open=true,part=6": {
+   "model": "hogwarts_saga:block/door_gone"
+  },
+  "facing=east,house=1,open=false,part=6": {
+   "model": "hogwarts_saga:block/door_hufflepuff_6",
+   "y": 90
+  },
+  "facing=east,house=1,open=true,part=6": {
+   "model": "hogwarts_saga:block/door_gone",
+   "y": 90
+  },
+  "facing=south,house=1,open=false,part=6": {
+   "model": "hogwarts_saga:block/door_hufflepuff_6",
+   "y": 180
+  },
+  "facing=south,house=1,open=true,part=6": {
+   "model": "hogwarts_saga:block/door_gone",
+   "y": 180
+  },
+  "facing=west,house=1,open=false,part=6": {
+   "model": "hogwarts_saga:block/door_hufflepuff_6",
+   "y": 270
+  },
+  "facing=west,house=1,open=true,part=6": {
+   "model": "hogwarts_saga:block/door_gone",
+   "y": 270
+  },
+  "facing=north,house=1,open=false,part=7": {
+   "model": "hogwarts_saga:block/door_hufflepuff_7"
+  },
+  "facing=north,house=1,open=true,part=7": {
+   "model": "hogwarts_saga:block/door_gone"
+  },
+  "facing=east,house=1,open=false,part=7": {
+   "model": "hogwarts_saga:block/door_hufflepuff_7",
+   "y": 90
+  },
+  "facing=east,house=1,open=true,part=7": {
+   "model": "hogwarts_saga:block/door_gone",
+   "y": 90
+  },
+  "facing=south,house=1,open=false,part=7": {
+   "model": "hogwarts_saga:block/door_hufflepuff_7",
+   "y": 180
+  },
+  "facing=south,house=1,open=true,part=7": {
+   "model": "hogwarts_saga:block/door_gone",
+   "y": 180
+  },
+  "facing=west,house=1,open=false,part=7": {
+   "model": "hogwarts_saga:block/door_hufflepuff_7",
+   "y": 270
+  },
+  "facing=west,house=1,open=true,part=7": {
+   "model": "hogwarts_saga:block/door_gone",
+   "y": 270
+  },
+  "facing=north,house=1,open=false,part=8": {
+   "model": "hogwarts_saga:block/door_hufflepuff_8"
+  },
+  "facing=north,house=1,open=true,part=8": {
+   "model": "hogwarts_saga:block/door_gone"
+  },
+  "facing=east,house=1,open=false,part=8": {
+   "model": "hogwarts_saga:block/door_hufflepuff_8",
+   "y": 90
+  },
+  "facing=east,house=1,open=true,part=8": {
+   "model": "hogwarts_saga:block/door_gone",
+   "y": 90
+  },
+  "facing=south,house=1,open=false,part=8": {
+   "model": "hogwarts_saga:block/door_hufflepuff_8",
+   "y": 180
+  },
+  "facing=south,house=1,open=true,part=8": {
+   "model": "hogwarts_saga:block/door_gone",
+   "y": 180
+  },
+  "facing=west,house=1,open=false,part=8": {
+   "model": "hogwarts_saga:block/door_hufflepuff_8",
+   "y": 270
+  },
+  "facing=west,house=1,open=true,part=8": {
+   "model": "hogwarts_saga:block/door_gone",
+   "y": 270
+  },
+  "facing=north,house=1,open=false,part=9": {
+   "model": "hogwarts_saga:block/door_hufflepuff_9"
+  },
+  "facing=north,house=1,open=true,part=9": {
+   "model": "hogwarts_saga:block/door_gone"
+  },
+  "facing=east,house=1,open=false,part=9": {
+   "model": "hogwarts_saga:block/door_hufflepuff_9",
+   "y": 90
+  },
+  "facing=east,house=1,open=true,part=9": {
+   "model": "hogwarts_saga:block/door_gone",
+   "y": 90
+  },
+  "facing=south,house=1,open=false,part=9": {
+   "model": "hogwarts_saga:block/door_hufflepuff_9",
+   "y": 180
+  },
+  "facing=south,house=1,open=true,part=9": {
+   "model": "hogwarts_saga:block/door_gone",
+   "y": 180
+  },
+  "facing=west,house=1,open=false,part=9": {
+   "model": "hogwarts_saga:block/door_hufflepuff_9",
+   "y": 270
+  },
+  "facing=west,house=1,open=true,part=9": {
+   "model": "hogwarts_saga:block/door_gone",
+   "y": 270
+  },
+  "facing=north,house=1,open=false,part=10": {
+   "model": "hogwarts_saga:block/door_hufflepuff_10"
+  },
+  "facing=north,house=1,open=true,part=10": {
+   "model": "hogwarts_saga:block/door_gone"
+  },
+  "facing=east,house=1,open=false,part=10": {
+   "model": "hogwarts_saga:block/door_hufflepuff_10",
+   "y": 90
+  },
+  "facing=east,house=1,open=true,part=10": {
+   "model": "hogwarts_saga:block/door_gone",
+   "y": 90
+  },
+  "facing=south,house=1,open=false,part=10": {
+   "model": "hogwarts_saga:block/door_hufflepuff_10",
+   "y": 180
+  },
+  "facing=south,house=1,open=true,part=10": {
+   "model": "hogwarts_saga:block/door_gone",
+   "y": 180
+  },
+  "facing=west,house=1,open=false,part=10": {
+   "model": "hogwarts_saga:block/door_hufflepuff_10",
+   "y": 270
+  },
+  "facing=west,house=1,open=true,part=10": {
+   "model": "hogwarts_saga:block/door_gone",
+   "y": 270
+  },
+  "facing=north,house=1,open=false,part=11": {
+   "model": "hogwarts_saga:block/door_hufflepuff_11"
+  },
+  "facing=north,house=1,open=true,part=11": {
+   "model": "hogwarts_saga:block/door_gone"
+  },
+  "facing=east,house=1,open=false,part=11": {
+   "model": "hogwarts_saga:block/door_hufflepuff_11",
+   "y": 90
+  },
+  "facing=east,house=1,open=true,part=11": {
+   "model": "hogwarts_saga:block/door_gone",
+   "y": 90
+  },
+  "facing=south,house=1,open=false,part=11": {
+   "model": "hogwarts_saga:block/door_hufflepuff_11",
+   "y": 180
+  },
+  "facing=south,house=1,open=true,part=11": {
+   "model": "hogwarts_saga:block/door_gone",
+   "y": 180
+  },
+  "facing=west,house=1,open=false,part=11": {
+   "model": "hogwarts_saga:block/door_hufflepuff_11",
+   "y": 270
+  },
+  "facing=west,house=1,open=true,part=11": {
+   "model": "hogwarts_saga:block/door_gone",
+   "y": 270
+  },
+  "facing=north,house=2,open=false,part=0": {
+   "model": "hogwarts_saga:block/door_ravenclaw_0"
+  },
+  "facing=north,house=2,open=true,part=0": {
+   "model": "hogwarts_saga:block/door_gone"
+  },
+  "facing=east,house=2,open=false,part=0": {
+   "model": "hogwarts_saga:block/door_ravenclaw_0",
+   "y": 90
+  },
+  "facing=east,house=2,open=true,part=0": {
+   "model": "hogwarts_saga:block/door_gone",
+   "y": 90
+  },
+  "facing=south,house=2,open=false,part=0": {
+   "model": "hogwarts_saga:block/door_ravenclaw_0",
+   "y": 180
+  },
+  "facing=south,house=2,open=true,part=0": {
+   "model": "hogwarts_saga:block/door_gone",
+   "y": 180
+  },
+  "facing=west,house=2,open=false,part=0": {
+   "model": "hogwarts_saga:block/door_ravenclaw_0",
+   "y": 270
+  },
+  "facing=west,house=2,open=true,part=0": {
+   "model": "hogwarts_saga:block/door_gone",
+   "y": 270
+  },
+  "facing=north,house=2,open=false,part=1": {
+   "model": "hogwarts_saga:block/door_ravenclaw_1"
+  },
+  "facing=north,house=2,open=true,part=1": {
+   "model": "hogwarts_saga:block/door_gone"
+  },
+  "facing=east,house=2,open=false,part=1": {
+   "model": "hogwarts_saga:block/door_ravenclaw_1",
+   "y": 90
+  },
+  "facing=east,house=2,open=true,part=1": {
+   "model": "hogwarts_saga:block/door_gone",
+   "y": 90
+  },
+  "facing=south,house=2,open=false,part=1": {
+   "model": "hogwarts_saga:block/door_ravenclaw_1",
+   "y": 180
+  },
+  "facing=south,house=2,open=true,part=1": {
+   "model": "hogwarts_saga:block/door_gone",
+   "y": 180
+  },
+  "facing=west,house=2,open=false,part=1": {
+   "model": "hogwarts_saga:block/door_ravenclaw_1",
+   "y": 270
+  },
+  "facing=west,house=2,open=true,part=1": {
+   "model": "hogwarts_saga:block/door_gone",
+   "y": 270
+  },
+  "facing=north,house=2,open=false,part=2": {
+   "model": "hogwarts_saga:block/door_ravenclaw_2"
+  },
+  "facing=north,house=2,open=true,part=2": {
+   "model": "hogwarts_saga:block/door_gone"
+  },
+  "facing=east,house=2,open=false,part=2": {
+   "model": "hogwarts_saga:block/door_ravenclaw_2",
+   "y": 90
+  },
+  "facing=east,house=2,open=true,part=2": {
+   "model": "hogwarts_saga:block/door_gone",
+   "y": 90
+  },
+  "facing=south,house=2,open=false,part=2": {
+   "model": "hogwarts_saga:block/door_ravenclaw_2",
+   "y": 180
+  },
+  "facing=south,house=2,open=true,part=2": {
+   "model": "hogwarts_saga:block/door_gone",
+   "y": 180
+  },
+  "facing=west,house=2,open=false,part=2": {
+   "model": "hogwarts_saga:block/door_ravenclaw_2",
+   "y": 270
+  },
+  "facing=west,house=2,open=true,part=2": {
+   "model": "hogwarts_saga:block/door_gone",
+   "y": 270
+  },
+  "facing=north,house=2,open=false,part=3": {
+   "model": "hogwarts_saga:block/door_ravenclaw_3"
+  },
+  "facing=north,house=2,open=true,part=3": {
+   "model": "hogwarts_saga:block/door_gone"
+  },
+  "facing=east,house=2,open=false,part=3": {
+   "model": "hogwarts_saga:block/door_ravenclaw_3",
+   "y": 90
+  },
+  "facing=east,house=2,open=true,part=3": {
+   "model": "hogwarts_saga:block/door_gone",
+   "y": 90
+  },
+  "facing=south,house=2,open=false,part=3": {
+   "model": "hogwarts_saga:block/door_ravenclaw_3",
+   "y": 180
+  },
+  "facing=south,house=2,open=true,part=3": {
+   "model": "hogwarts_saga:block/door_gone",
+   "y": 180
+  },
+  "facing=west,house=2,open=false,part=3": {
+   "model": "hogwarts_saga:block/door_ravenclaw_3",
+   "y": 270
+  },
+  "facing=west,house=2,open=true,part=3": {
+   "model": "hogwarts_saga:block/door_gone",
+   "y": 270
+  },
+  "facing=north,house=2,open=false,part=4": {
+   "model": "hogwarts_saga:block/door_ravenclaw_4"
+  },
+  "facing=north,house=2,open=true,part=4": {
+   "model": "hogwarts_saga:block/door_gone"
+  },
+  "facing=east,house=2,open=false,part=4": {
+   "model": "hogwarts_saga:block/door_ravenclaw_4",
+   "y": 90
+  },
+  "facing=east,house=2,open=true,part=4": {
+   "model": "hogwarts_saga:block/door_gone",
+   "y": 90
+  },
+  "facing=south,house=2,open=false,part=4": {
+   "model": "hogwarts_saga:block/door_ravenclaw_4",
+   "y": 180
+  },
+  "facing=south,house=2,open=true,part=4": {
+   "model": "hogwarts_saga:block/door_gone",
+   "y": 180
+  },
+  "facing=west,house=2,open=false,part=4": {
+   "model": "hogwarts_saga:block/door_ravenclaw_4",
+   "y": 270
+  },
+  "facing=west,house=2,open=true,part=4": {
+   "model": "hogwarts_saga:block/door_gone",
+   "y": 270
+  },
+  "facing=north,house=2,open=false,part=5": {
+   "model": "hogwarts_saga:block/door_ravenclaw_5"
+  },
+  "facing=north,house=2,open=true,part=5": {
+   "model": "hogwarts_saga:block/door_gone"
+  },
+  "facing=east,house=2,open=false,part=5": {
+   "model": "hogwarts_saga:block/door_ravenclaw_5",
+   "y": 90
+  },
+  "facing=east,house=2,open=true,part=5": {
+   "model": "hogwarts_saga:block/door_gone",
+   "y": 90
+  },
+  "facing=south,house=2,open=false,part=5": {
+   "model": "hogwarts_saga:block/door_ravenclaw_5",
+   "y": 180
+  },
+  "facing=south,house=2,open=true,part=5": {
+   "model": "hogwarts_saga:block/door_gone",
+   "y": 180
+  },
+  "facing=west,house=2,open=false,part=5": {
+   "model": "hogwarts_saga:block/door_ravenclaw_5",
+   "y": 270
+  },
+  "facing=west,house=2,open=true,part=5": {
+   "model": "hogwarts_saga:block/door_gone",
+   "y": 270
+  },
+  "facing=north,house=2,open=false,part=6": {
+   "model": "hogwarts_saga:block/door_ravenclaw_6"
+  },
+  "facing=north,house=2,open=true,part=6": {
+   "model": "hogwarts_saga:block/door_gone"
+  },
+  "facing=east,house=2,open=false,part=6": {
+   "model": "hogwarts_saga:block/door_ravenclaw_6",
+   "y": 90
+  },
+  "facing=east,house=2,open=true,part=6": {
+   "model": "hogwarts_saga:block/door_gone",
+   "y": 90
+  },
+  "facing=south,house=2,open=false,part=6": {
+   "model": "hogwarts_saga:block/door_ravenclaw_6",
+   "y": 180
+  },
+  "facing=south,house=2,open=true,part=6": {
+   "model": "hogwarts_saga:block/door_gone",
+   "y": 180
+  },
+  "facing=west,house=2,open=false,part=6": {
+   "model": "hogwarts_saga:block/door_ravenclaw_6",
+   "y": 270
+  },
+  "facing=west,house=2,open=true,part=6": {
+   "model": "hogwarts_saga:block/door_gone",
+   "y": 270
+  },
+  "facing=north,house=2,open=false,part=7": {
+   "model": "hogwarts_saga:block/door_ravenclaw_7"
+  },
+  "facing=north,house=2,open=true,part=7": {
+   "model": "hogwarts_saga:block/door_gone"
+  },
+  "facing=east,house=2,open=false,part=7": {
+   "model": "hogwarts_saga:block/door_ravenclaw_7",
+   "y": 90
+  },
+  "facing=east,house=2,open=true,part=7": {
+   "model": "hogwarts_saga:block/door_gone",
+   "y": 90
+  },
+  "facing=south,house=2,open=false,part=7": {
+   "model": "hogwarts_saga:block/door_ravenclaw_7",
+   "y": 180
+  },
+  "facing=south,house=2,open=true,part=7": {
+   "model": "hogwarts_saga:block/door_gone",
+   "y": 180
+  },
+  "facing=west,house=2,open=false,part=7": {
+   "model": "hogwarts_saga:block/door_ravenclaw_7",
+   "y": 270
+  },
+  "facing=west,house=2,open=true,part=7": {
+   "model": "hogwarts_saga:block/door_gone",
+   "y": 270
+  },
+  "facing=north,house=2,open=false,part=8": {
+   "model": "hogwarts_saga:block/door_ravenclaw_8"
+  },
+  "facing=north,house=2,open=true,part=8": {
+   "model": "hogwarts_saga:block/door_gone"
+  },
+  "facing=east,house=2,open=false,part=8": {
+   "model": "hogwarts_saga:block/door_ravenclaw_8",
+   "y": 90
+  },
+  "facing=east,house=2,open=true,part=8": {
+   "model": "hogwarts_saga:block/door_gone",
+   "y": 90
+  },
+  "facing=south,house=2,open=false,part=8": {
+   "model": "hogwarts_saga:block/door_ravenclaw_8",
+   "y": 180
+  },
+  "facing=south,house=2,open=true,part=8": {
+   "model": "hogwarts_saga:block/door_gone",
+   "y": 180
+  },
+  "facing=west,house=2,open=false,part=8": {
+   "model": "hogwarts_saga:block/door_ravenclaw_8",
+   "y": 270
+  },
+  "facing=west,house=2,open=true,part=8": {
+   "model": "hogwarts_saga:block/door_gone",
+   "y": 270
+  },
+  "facing=north,house=2,open=false,part=9": {
+   "model": "hogwarts_saga:block/door_ravenclaw_9"
+  },
+  "facing=north,house=2,open=true,part=9": {
+   "model": "hogwarts_saga:block/door_gone"
+  },
+  "facing=east,house=2,open=false,part=9": {
+   "model": "hogwarts_saga:block/door_ravenclaw_9",
+   "y": 90
+  },
+  "facing=east,house=2,open=true,part=9": {
+   "model": "hogwarts_saga:block/door_gone",
+   "y": 90
+  },
+  "facing=south,house=2,open=false,part=9": {
+   "model": "hogwarts_saga:block/door_ravenclaw_9",
+   "y": 180
+  },
+  "facing=south,house=2,open=true,part=9": {
+   "model": "hogwarts_saga:block/door_gone",
+   "y": 180
+  },
+  "facing=west,house=2,open=false,part=9": {
+   "model": "hogwarts_saga:block/door_ravenclaw_9",
+   "y": 270
+  },
+  "facing=west,house=2,open=true,part=9": {
+   "model": "hogwarts_saga:block/door_gone",
+   "y": 270
+  },
+  "facing=north,house=2,open=false,part=10": {
+   "model": "hogwarts_saga:block/door_ravenclaw_10"
+  },
+  "facing=north,house=2,open=true,part=10": {
+   "model": "hogwarts_saga:block/door_gone"
+  },
+  "facing=east,house=2,open=false,part=10": {
+   "model": "hogwarts_saga:block/door_ravenclaw_10",
+   "y": 90
+  },
+  "facing=east,house=2,open=true,part=10": {
+   "model": "hogwarts_saga:block/door_gone",
+   "y": 90
+  },
+  "facing=south,house=2,open=false,part=10": {
+   "model": "hogwarts_saga:block/door_ravenclaw_10",
+   "y": 180
+  },
+  "facing=south,house=2,open=true,part=10": {
+   "model": "hogwarts_saga:block/door_gone",
+   "y": 180
+  },
+  "facing=west,house=2,open=false,part=10": {
+   "model": "hogwarts_saga:block/door_ravenclaw_10",
+   "y": 270
+  },
+  "facing=west,house=2,open=true,part=10": {
+   "model": "hogwarts_saga:block/door_gone",
+   "y": 270
+  },
+  "facing=north,house=2,open=false,part=11": {
+   "model": "hogwarts_saga:block/door_ravenclaw_11"
+  },
+  "facing=north,house=2,open=true,part=11": {
+   "model": "hogwarts_saga:block/door_gone"
+  },
+  "facing=east,house=2,open=false,part=11": {
+   "model": "hogwarts_saga:block/door_ravenclaw_11",
+   "y": 90
+  },
+  "facing=east,house=2,open=true,part=11": {
+   "model": "hogwarts_saga:block/door_gone",
+   "y": 90
+  },
+  "facing=south,house=2,open=false,part=11": {
+   "model": "hogwarts_saga:block/door_ravenclaw_11",
+   "y": 180
+  },
+  "facing=south,house=2,open=true,part=11": {
+   "model": "hogwarts_saga:block/door_gone",
+   "y": 180
+  },
+  "facing=west,house=2,open=false,part=11": {
+   "model": "hogwarts_saga:block/door_ravenclaw_11",
+   "y": 270
+  },
+  "facing=west,house=2,open=true,part=11": {
+   "model": "hogwarts_saga:block/door_gone",
+   "y": 270
+  },
+  "facing=north,house=3,open=false,part=0": {
+   "model": "hogwarts_saga:block/door_slytherin_0"
+  },
+  "facing=north,house=3,open=true,part=0": {
+   "model": "hogwarts_saga:block/door_gone"
+  },
+  "facing=east,house=3,open=false,part=0": {
+   "model": "hogwarts_saga:block/door_slytherin_0",
+   "y": 90
+  },
+  "facing=east,house=3,open=true,part=0": {
+   "model": "hogwarts_saga:block/door_gone",
+   "y": 90
+  },
+  "facing=south,house=3,open=false,part=0": {
+   "model": "hogwarts_saga:block/door_slytherin_0",
+   "y": 180
+  },
+  "facing=south,house=3,open=true,part=0": {
+   "model": "hogwarts_saga:block/door_gone",
+   "y": 180
+  },
+  "facing=west,house=3,open=false,part=0": {
+   "model": "hogwarts_saga:block/door_slytherin_0",
+   "y": 270
+  },
+  "facing=west,house=3,open=true,part=0": {
+   "model": "hogwarts_saga:block/door_gone",
+   "y": 270
+  },
+  "facing=north,house=3,open=false,part=1": {
+   "model": "hogwarts_saga:block/door_slytherin_1"
+  },
+  "facing=north,house=3,open=true,part=1": {
+   "model": "hogwarts_saga:block/door_gone"
+  },
+  "facing=east,house=3,open=false,part=1": {
+   "model": "hogwarts_saga:block/door_slytherin_1",
+   "y": 90
+  },
+  "facing=east,house=3,open=true,part=1": {
+   "model": "hogwarts_saga:block/door_gone",
+   "y": 90
+  },
+  "facing=south,house=3,open=false,part=1": {
+   "model": "hogwarts_saga:block/door_slytherin_1",
+   "y": 180
+  },
+  "facing=south,house=3,open=true,part=1": {
+   "model": "hogwarts_saga:block/door_gone",
+   "y": 180
+  },
+  "facing=west,house=3,open=false,part=1": {
+   "model": "hogwarts_saga:block/door_slytherin_1",
+   "y": 270
+  },
+  "facing=west,house=3,open=true,part=1": {
+   "model": "hogwarts_saga:block/door_gone",
+   "y": 270
+  },
+  "facing=north,house=3,open=false,part=2": {
+   "model": "hogwarts_saga:block/door_slytherin_2"
+  },
+  "facing=north,house=3,open=true,part=2": {
+   "model": "hogwarts_saga:block/door_gone"
+  },
+  "facing=east,house=3,open=false,part=2": {
+   "model": "hogwarts_saga:block/door_slytherin_2",
+   "y": 90
+  },
+  "facing=east,house=3,open=true,part=2": {
+   "model": "hogwarts_saga:block/door_gone",
+   "y": 90
+  },
+  "facing=south,house=3,open=false,part=2": {
+   "model": "hogwarts_saga:block/door_slytherin_2",
+   "y": 180
+  },
+  "facing=south,house=3,open=true,part=2": {
+   "model": "hogwarts_saga:block/door_gone",
+   "y": 180
+  },
+  "facing=west,house=3,open=false,part=2": {
+   "model": "hogwarts_saga:block/door_slytherin_2",
+   "y": 270
+  },
+  "facing=west,house=3,open=true,part=2": {
+   "model": "hogwarts_saga:block/door_gone",
+   "y": 270
+  },
+  "facing=north,house=3,open=false,part=3": {
+   "model": "hogwarts_saga:block/door_slytherin_3"
+  },
+  "facing=north,house=3,open=true,part=3": {
+   "model": "hogwarts_saga:block/door_gone"
+  },
+  "facing=east,house=3,open=false,part=3": {
+   "model": "hogwarts_saga:block/door_slytherin_3",
+   "y": 90
+  },
+  "facing=east,house=3,open=true,part=3": {
+   "model": "hogwarts_saga:block/door_gone",
+   "y": 90
+  },
+  "facing=south,house=3,open=false,part=3": {
+   "model": "hogwarts_saga:block/door_slytherin_3",
+   "y": 180
+  },
+  "facing=south,house=3,open=true,part=3": {
+   "model": "hogwarts_saga:block/door_gone",
+   "y": 180
+  },
+  "facing=west,house=3,open=false,part=3": {
+   "model": "hogwarts_saga:block/door_slytherin_3",
+   "y": 270
+  },
+  "facing=west,house=3,open=true,part=3": {
+   "model": "hogwarts_saga:block/door_gone",
+   "y": 270
+  },
+  "facing=north,house=3,open=false,part=4": {
+   "model": "hogwarts_saga:block/door_slytherin_4"
+  },
+  "facing=north,house=3,open=true,part=4": {
+   "model": "hogwarts_saga:block/door_gone"
+  },
+  "facing=east,house=3,open=false,part=4": {
+   "model": "hogwarts_saga:block/door_slytherin_4",
+   "y": 90
+  },
+  "facing=east,house=3,open=true,part=4": {
+   "model": "hogwarts_saga:block/door_gone",
+   "y": 90
+  },
+  "facing=south,house=3,open=false,part=4": {
+   "model": "hogwarts_saga:block/door_slytherin_4",
+   "y": 180
+  },
+  "facing=south,house=3,open=true,part=4": {
+   "model": "hogwarts_saga:block/door_gone",
+   "y": 180
+  },
+  "facing=west,house=3,open=false,part=4": {
+   "model": "hogwarts_saga:block/door_slytherin_4",
+   "y": 270
+  },
+  "facing=west,house=3,open=true,part=4": {
+   "model": "hogwarts_saga:block/door_gone",
+   "y": 270
+  },
+  "facing=north,house=3,open=false,part=5": {
+   "model": "hogwarts_saga:block/door_slytherin_5"
+  },
+  "facing=north,house=3,open=true,part=5": {
+   "model": "hogwarts_saga:block/door_gone"
+  },
+  "facing=east,house=3,open=false,part=5": {
+   "model": "hogwarts_saga:block/door_slytherin_5",
+   "y": 90
+  },
+  "facing=east,house=3,open=true,part=5": {
+   "model": "hogwarts_saga:block/door_gone",
+   "y": 90
+  },
+  "facing=south,house=3,open=false,part=5": {
+   "model": "hogwarts_saga:block/door_slytherin_5",
+   "y": 180
+  },
+  "facing=south,house=3,open=true,part=5": {
+   "model": "hogwarts_saga:block/door_gone",
+   "y": 180
+  },
+  "facing=west,house=3,open=false,part=5": {
+   "model": "hogwarts_saga:block/door_slytherin_5",
+   "y": 270
+  },
+  "facing=west,house=3,open=true,part=5": {
+   "model": "hogwarts_saga:block/door_gone",
+   "y": 270
+  },
+  "facing=north,house=3,open=false,part=6": {
+   "model": "hogwarts_saga:block/door_slytherin_6"
+  },
+  "facing=north,house=3,open=true,part=6": {
+   "model": "hogwarts_saga:block/door_gone"
+  },
+  "facing=east,house=3,open=false,part=6": {
+   "model": "hogwarts_saga:block/door_slytherin_6",
+   "y": 90
+  },
+  "facing=east,house=3,open=true,part=6": {
+   "model": "hogwarts_saga:block/door_gone",
+   "y": 90
+  },
+  "facing=south,house=3,open=false,part=6": {
+   "model": "hogwarts_saga:block/door_slytherin_6",
+   "y": 180
+  },
+  "facing=south,house=3,open=true,part=6": {
+   "model": "hogwarts_saga:block/door_gone",
+   "y": 180
+  },
+  "facing=west,house=3,open=false,part=6": {
+   "model": "hogwarts_saga:block/door_slytherin_6",
+   "y": 270
+  },
+  "facing=west,house=3,open=true,part=6": {
+   "model": "hogwarts_saga:block/door_gone",
+   "y": 270
+  },
+  "facing=north,house=3,open=false,part=7": {
+   "model": "hogwarts_saga:block/door_slytherin_7"
+  },
+  "facing=north,house=3,open=true,part=7": {
+   "model": "hogwarts_saga:block/door_gone"
+  },
+  "facing=east,house=3,open=false,part=7": {
+   "model": "hogwarts_saga:block/door_slytherin_7",
+   "y": 90
+  },
+  "facing=east,house=3,open=true,part=7": {
+   "model": "hogwarts_saga:block/door_gone",
+   "y": 90
+  },
+  "facing=south,house=3,open=false,part=7": {
+   "model": "hogwarts_saga:block/door_slytherin_7",
+   "y": 180
+  },
+  "facing=south,house=3,open=true,part=7": {
+   "model": "hogwarts_saga:block/door_gone",
+   "y": 180
+  },
+  "facing=west,house=3,open=false,part=7": {
+   "model": "hogwarts_saga:block/door_slytherin_7",
+   "y": 270
+  },
+  "facing=west,house=3,open=true,part=7": {
+   "model": "hogwarts_saga:block/door_gone",
+   "y": 270
+  },
+  "facing=north,house=3,open=false,part=8": {
+   "model": "hogwarts_saga:block/door_slytherin_8"
+  },
+  "facing=north,house=3,open=true,part=8": {
+   "model": "hogwarts_saga:block/door_gone"
+  },
+  "facing=east,house=3,open=false,part=8": {
+   "model": "hogwarts_saga:block/door_slytherin_8",
+   "y": 90
+  },
+  "facing=east,house=3,open=true,part=8": {
+   "model": "hogwarts_saga:block/door_gone",
+   "y": 90
+  },
+  "facing=south,house=3,open=false,part=8": {
+   "model": "hogwarts_saga:block/door_slytherin_8",
+   "y": 180
+  },
+  "facing=south,house=3,open=true,part=8": {
+   "model": "hogwarts_saga:block/door_gone",
+   "y": 180
+  },
+  "facing=west,house=3,open=false,part=8": {
+   "model": "hogwarts_saga:block/door_slytherin_8",
+   "y": 270
+  },
+  "facing=west,house=3,open=true,part=8": {
+   "model": "hogwarts_saga:block/door_gone",
+   "y": 270
+  },
+  "facing=north,house=3,open=false,part=9": {
+   "model": "hogwarts_saga:block/door_slytherin_9"
+  },
+  "facing=north,house=3,open=true,part=9": {
+   "model": "hogwarts_saga:block/door_gone"
+  },
+  "facing=east,house=3,open=false,part=9": {
+   "model": "hogwarts_saga:block/door_slytherin_9",
+   "y": 90
+  },
+  "facing=east,house=3,open=true,part=9": {
+   "model": "hogwarts_saga:block/door_gone",
+   "y": 90
+  },
+  "facing=south,house=3,open=false,part=9": {
+   "model": "hogwarts_saga:block/door_slytherin_9",
+   "y": 180
+  },
+  "facing=south,house=3,open=true,part=9": {
+   "model": "hogwarts_saga:block/door_gone",
+   "y": 180
+  },
+  "facing=west,house=3,open=false,part=9": {
+   "model": "hogwarts_saga:block/door_slytherin_9",
+   "y": 270
+  },
+  "facing=west,house=3,open=true,part=9": {
+   "model": "hogwarts_saga:block/door_gone",
+   "y": 270
+  },
+  "facing=north,house=3,open=false,part=10": {
+   "model": "hogwarts_saga:block/door_slytherin_10"
+  },
+  "facing=north,house=3,open=true,part=10": {
+   "model": "hogwarts_saga:block/door_gone"
+  },
+  "facing=east,house=3,open=false,part=10": {
+   "model": "hogwarts_saga:block/door_slytherin_10",
+   "y": 90
+  },
+  "facing=east,house=3,open=true,part=10": {
+   "model": "hogwarts_saga:block/door_gone",
+   "y": 90
+  },
+  "facing=south,house=3,open=false,part=10": {
+   "model": "hogwarts_saga:block/door_slytherin_10",
+   "y": 180
+  },
+  "facing=south,house=3,open=true,part=10": {
+   "model": "hogwarts_saga:block/door_gone",
+   "y": 180
+  },
+  "facing=west,house=3,open=false,part=10": {
+   "model": "hogwarts_saga:block/door_slytherin_10",
+   "y": 270
+  },
+  "facing=west,house=3,open=true,part=10": {
+   "model": "hogwarts_saga:block/door_gone",
+   "y": 270
+  },
+  "facing=north,house=3,open=false,part=11": {
+   "model": "hogwarts_saga:block/door_slytherin_11"
+  },
+  "facing=north,house=3,open=true,part=11": {
+   "model": "hogwarts_saga:block/door_gone"
+  },
+  "facing=east,house=3,open=false,part=11": {
+   "model": "hogwarts_saga:block/door_slytherin_11",
+   "y": 90
+  },
+  "facing=east,house=3,open=true,part=11": {
+   "model": "hogwarts_saga:block/door_gone",
+   "y": 90
+  },
+  "facing=south,house=3,open=false,part=11": {
+   "model": "hogwarts_saga:block/door_slytherin_11",
+   "y": 180
+  },
+  "facing=south,house=3,open=true,part=11": {
+   "model": "hogwarts_saga:block/door_gone",
+   "y": 180
+  },
+  "facing=west,house=3,open=false,part=11": {
+   "model": "hogwarts_saga:block/door_slytherin_11",
+   "y": 270
+  },
+  "facing=west,house=3,open=true,part=11": {
+   "model": "hogwarts_saga:block/door_gone",
+   "y": 270
+  }
+ }
+}

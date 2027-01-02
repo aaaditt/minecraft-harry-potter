@@ -1,0 +1,1149 @@
+{
+ "module": "grounds",
+ "blocks": [
+  {
+   "id": "hogwarts_saga:train_window",
+   "name": "Train Window",
+   "light": 4,
+   "item": true,
+   "text": "A passing night, eight blocks wide and two high. Blocks set side by side along x continue the picture"
+  },
+  {
+   "id": "hogwarts_saga:bar_shelf",
+   "name": "Shelf of Bottles",
+   "looks": 3,
+   "item": true
+  },
+  {
+   "id": "hogwarts_saga:bar_stool",
+   "name": "Bar Stool",
+   "looks": 1,
+   "item": true
+  },
+  {
+   "id": "hogwarts_saga:bare_twigs",
+   "name": "Bare Twigs",
+   "looks": 6,
+   "item": true
+  },
+  {
+   "id": "hogwarts_saga:bean_barrel",
+   "name": "Barrel of Every Flavour Beans",
+   "looks": 1,
+   "item": true
+  },
+  {
+   "id": "hogwarts_saga:booth_bench",
+   "name": "Booth Bench",
+   "looks": 3,
+   "item": true
+  },
+  {
+   "id": "hogwarts_saga:bow_window",
+   "name": "Bow Window",
+   "looks": 5,
+   "item": true
+  },
+  {
+   "id": "hogwarts_saga:broken_piano",
+   "name": "Broken Piano",
+   "looks": 8,
+   "item": true
+  },
+  {
+   "id": "hogwarts_saga:broken_tracery",
+   "name": "Broken Church Window",
+   "looks": 14,
+   "item": true
+  },
+  {
+   "id": "hogwarts_saga:broom_rack",
+   "name": "Rack of Brooms",
+   "looks": 1,
+   "item": true
+  },
+  {
+   "id": "hogwarts_saga:buffer_stop",
+   "name": "Buffer Stop",
+   "looks": 10,
+   "item": true
+  },
+  {
+   "id": "hogwarts_saga:butterbeer_mugs",
+   "name": "Mugs of Butterbeer",
+   "looks": 3,
+   "item": true
+  },
+  {
+   "id": "hogwarts_saga:canopy_column",
+   "name": "Iron Canopy Column",
+   "looks": 9,
+   "item": true
+  },
+  {
+   "id": "hogwarts_saga:carriage_bogie",
+   "name": "Carriage Wheels",
+   "looks": 6,
+   "item": true
+  },
+  {
+   "id": "hogwarts_saga:carriage_end",
+   "name": "Carriage End",
+   "looks": 26,
+   "item": true
+  },
+  {
+   "id": "hogwarts_saga:carriage_name",
+   "name": "Carriage Lettering",
+   "looks": 1,
+   "item": true
+  },
+  {
+   "id": "hogwarts_saga:carriage_roof",
+   "name": "Carriage Roof",
+   "looks": 4,
+   "item": true
+  },
+  {
+   "id": "hogwarts_saga:carriage_wall",
+   "name": "Carriage Wall",
+   "looks": 27,
+   "item": true
+  },
+  {
+   "id": "hogwarts_saga:chimney_pot",
+   "name": "Smoking Chimney Pot",
+   "looks": 3,
+   "item": true
+  },
+  {
+   "id": "hogwarts_saga:claw_marks",
+   "name": "Claw Marks",
+   "looks": 2,
+   "item": true
+  },
+  {
+   "id": "hogwarts_saga:clock_hand",
+   "name": "Clock Hand",
+   "looks": 2,
+   "item": true
+  },
+  {
+   "id": "hogwarts_saga:commentator_desk",
+   "name": "Commentator's Desk",
+   "looks": 1,
+   "item": true
+  },
+  {
+   "id": "hogwarts_saga:copper_kettle",
+   "name": "Great Copper Kettle",
+   "looks": 1,
+   "item": true
+  },
+  {
+   "id": "hogwarts_saga:cracked_gravestone",
+   "name": "Cracked Gravestone",
+   "looks": 32,
+   "item": true
+  },
+  {
+   "id": "hogwarts_saga:dagger_board",
+   "name": "Dagger Board",
+   "looks": 1,
+   "item": true
+  },
+  {
+   "id": "hogwarts_saga:dog_basket",
+   "name": "Fang's Basket",
+   "looks": 1,
+   "item": true
+  },
+  {
+   "id": "hogwarts_saga:dragon_egg_model",
+   "name": "Dragon Egg",
+   "looks": 3,
+   "item": true
+  },
+  {
+   "id": "hogwarts_saga:dragon_nest",
+   "name": "Dragon Nest",
+   "looks": 5,
+   "item": true
+  },
+  {
+   "id": "hogwarts_saga:driftwood",
+   "name": "Driftwood and Pebbles",
+   "looks": 3,
+   "item": true
+  },
+  {
+   "id": "hogwarts_saga:fallen_bell",
+   "name": "Fallen Bell",
+   "looks": 1,
+   "item": true
+  },
+  {
+   "id": "hogwarts_saga:finger_post",
+   "name": "Finger Post",
+   "looks": 8,
+   "item": true
+  },
+  {
+   "id": "hogwarts_saga:fire_bowl",
+   "name": "Great Fire Bowl",
+   "looks": 2,
+   "item": true
+  },
+  {
+   "id": "hogwarts_saga:folded_cloaks",
+   "name": "Shelf of Folded Cloaks",
+   "looks": 3,
+   "item": true
+  },
+  {
+   "id": "hogwarts_saga:frog_boxes",
+   "name": "Stack of Chocolate Frogs",
+   "looks": 1,
+   "item": true
+  },
+  {
+   "id": "hogwarts_saga:garden_row",
+   "name": "Vegetable Row",
+   "looks": 3,
+   "item": true
+  },
+  {
+   "id": "hogwarts_saga:giant_boots",
+   "name": "Hagrid's Boots",
+   "looks": 1,
+   "item": true
+  },
+  {
+   "id": "hogwarts_saga:giant_pumpkin",
+   "name": "Giant Pumpkin",
+   "looks": 6,
+   "item": true
+  },
+  {
+   "id": "hogwarts_saga:giant_tentacle",
+   "name": "Tentacle of the Giant Squid",
+   "looks": 2,
+   "item": true
+  },
+  {
+   "id": "hogwarts_saga:girl_portrait",
+   "name": "Portrait of a Fair-haired Girl",
+   "looks": 1,
+   "item": true
+  },
+  {
+   "id": "hogwarts_saga:grave_lamp",
+   "name": "Rusty Lamp",
+   "looks": 1,
+   "item": true
+  },
+  {
+   "id": "hogwarts_saga:grave_railing",
+   "name": "Wrought Iron Railing",
+   "looks": 1,
+   "item": true
+  },
+  {
+   "id": "hogwarts_saga:gravestone",
+   "name": "Old Gravestone",
+   "looks": 32,
+   "item": true
+  },
+  {
+   "id": "hogwarts_saga:graveyard_gate",
+   "name": "Graveyard Gate",
+   "looks": 28,
+   "item": true
+  },
+  {
+   "id": "hogwarts_saga:guy_rope",
+   "name": "Guy Rope and Peg",
+   "looks": 1,
+   "item": true
+  },
+  {
+   "id": "hogwarts_saga:hagrid_armchair",
+   "name": "Enormous Armchair",
+   "looks": 16,
+   "item": true
+  },
+  {
+   "id": "hogwarts_saga:hagrid_bed",
+   "name": "Enormous Bed",
+   "looks": 19,
+   "item": true
+  },
+  {
+   "id": "hogwarts_saga:hagrid_door",
+   "name": "Hagrid's Door",
+   "looks": 16,
+   "item": true
+  },
+  {
+   "id": "hogwarts_saga:hagrid_table",
+   "name": "Table with Rock Cakes",
+   "looks": 13,
+   "item": true
+  },
+  {
+   "id": "hogwarts_saga:hand_cart",
+   "name": "Handcart",
+   "looks": 21,
+   "item": true
+  },
+  {
+   "id": "hogwarts_saga:hat_stand",
+   "name": "Stand of Pointed Hats",
+   "looks": 1,
+   "item": true
+  },
+  {
+   "id": "hogwarts_saga:heavy_chain",
+   "name": "Heavy Chain",
+   "looks": 1,
+   "item": true
+  },
+  {
+   "id": "hogwarts_saga:hogwarts_express",
+   "name": "Hogwarts Express",
+   "looks": 87,
+   "item": true
+  },
+  {
+   "id": "hogwarts_saga:house_flag",
+   "name": "House Flag",
+   "looks": 4,
+   "item": true
+  },
+  {
+   "id": "hogwarts_saga:house_flag_cloth",
+   "name": "Strip of a Flag",
+   "looks": 24,
+   "item": true
+  },
+  {
+   "id": "hogwarts_saga:icicles",
+   "name": "Icicles",
+   "looks": 4,
+   "item": true
+  },
+  {
+   "id": "hogwarts_saga:inn_chair",
+   "name": "Inn Chair",
+   "looks": 4,
+   "item": true
+  },
+  {
+   "id": "hogwarts_saga:inn_table",
+   "name": "Inn Table",
+   "looks": 3,
+   "item": true
+  },
+  {
+   "id": "hogwarts_saga:jetty_things",
+   "name": "Jetty Things",
+   "looks": 6,
+   "item": true
+  },
+  {
+   "id": "hogwarts_saga:joke_goods",
+   "name": "Zonko's Wares",
+   "looks": 5,
+   "item": true
+  },
+  {
+   "id": "hogwarts_saga:joke_shelf",
+   "name": "Shelf of Jokes",
+   "looks": 3,
+   "item": true
+  },
+  {
+   "id": "hogwarts_saga:lake_post",
+   "name": "Rope-wound Lake Post",
+   "looks": 4,
+   "item": true
+  },
+  {
+   "id": "hogwarts_saga:lake_reed",
+   "name": "Lake Reeds",
+   "looks": 6,
+   "item": true
+  },
+  {
+   "id": "hogwarts_saga:lake_ruin",
+   "name": "Carved Lake Stone",
+   "looks": 3,
+   "item": true
+  },
+  {
+   "id": "hogwarts_saga:lake_weed",
+   "name": "Long Lake Weed",
+   "looks": 3,
+   "item": true
+  },
+  {
+   "id": "hogwarts_saga:lollipop_stand",
+   "name": "Lollipop Tree",
+   "looks": 1,
+   "item": true
+  },
+  {
+   "id": "hogwarts_saga:lost_property",
+   "name": "Lost Property",
+   "looks": 1,
+   "item": true
+  },
+  {
+   "id": "hogwarts_saga:luggage_rack",
+   "name": "Luggage Rack",
+   "looks": 3,
+   "item": true
+  },
+  {
+   "id": "hogwarts_saga:luggage_trolley",
+   "name": "Luggage Trolley",
+   "looks": 1,
+   "item": true
+  },
+  {
+   "id": "hogwarts_saga:market_stall",
+   "name": "Market Stall",
+   "looks": 24,
+   "item": true
+  },
+  {
+   "id": "hogwarts_saga:model_dragon",
+   "name": "Model Dragon",
+   "looks": 4,
+   "item": true
+  },
+  {
+   "id": "hogwarts_saga:moor_plants",
+   "name": "Heather and Thistle",
+   "looks": 3,
+   "item": true
+  },
+  {
+   "id": "hogwarts_saga:mossy_gravestone",
+   "name": "Mossy Gravestone",
+   "looks": 32,
+   "item": true
+  },
+  {
+   "id": "hogwarts_saga:mounted_broom",
+   "name": "Broom on a Wall",
+   "looks": 1,
+   "item": true
+  },
+  {
+   "id": "hogwarts_saga:mug_beam",
+   "name": "Beam with Mugs and Greens",
+   "looks": 1,
+   "item": true
+  },
+  {
+   "id": "hogwarts_saga:nailed_boards",
+   "name": "Nailed Boards",
+   "looks": 2,
+   "item": true
+  },
+  {
+   "id": "hogwarts_saga:owl_carving",
+   "name": "Owl Carved in Stone",
+   "looks": 1,
+   "item": true
+  },
+  {
+   "id": "hogwarts_saga:owl_litter",
+   "name": "Feathers and Droppings",
+   "looks": 1,
+   "item": true
+  },
+  {
+   "id": "hogwarts_saga:owl_perch",
+   "name": "Hanging Perch",
+   "looks": 1,
+   "item": true
+  },
+  {
+   "id": "hogwarts_saga:owl_stand",
+   "name": "Owl Stand",
+   "looks": 1,
+   "item": true
+  },
+  {
+   "id": "hogwarts_saga:park_bench",
+   "name": "Long Bench",
+   "looks": 3,
+   "item": true
+  },
+  {
+   "id": "hogwarts_saga:perched_owl",
+   "name": "Resting Owl",
+   "looks": 8,
+   "item": true
+  },
+  {
+   "id": "hogwarts_saga:pink_umbrella",
+   "name": "Pink Flowery Umbrella",
+   "looks": 1,
+   "item": true
+  },
+  {
+   "id": "hogwarts_saga:post_pigeonholes",
+   "name": "Pigeonholes",
+   "looks": 4,
+   "item": true
+  },
+  {
+   "id": "hogwarts_saga:post_things",
+   "name": "Parcels and Scales",
+   "looks": 2,
+   "item": true
+  },
+  {
+   "id": "hogwarts_saga:quidditch_hoop",
+   "name": "Quidditch Goal Hoop",
+   "looks": 29,
+   "item": true
+  },
+  {
+   "id": "hogwarts_saga:quill_shelf",
+   "name": "Shelf of Ink and Parchment",
+   "looks": 2,
+   "item": true
+  },
+  {
+   "id": "hogwarts_saga:rafter_stores",
+   "name": "Hams and Herbs",
+   "looks": 3,
+   "item": true
+  },
+  {
+   "id": "hogwarts_saga:railway_track",
+   "name": "Railway Track",
+   "looks": 2,
+   "item": true
+  },
+  {
+   "id": "hogwarts_saga:riddle_statue",
+   "name": "Winged Statue with a Scythe",
+   "looks": 49,
+   "item": true
+  },
+  {
+   "id": "hogwarts_saga:ripped_bed",
+   "name": "Ripped Four-poster",
+   "looks": 14,
+   "item": true
+  },
+  {
+   "id": "hogwarts_saga:road_lamp",
+   "name": "Crook Lamp",
+   "looks": 5,
+   "item": true
+  },
+  {
+   "id": "hogwarts_saga:robe_rack",
+   "name": "Rack of Robes",
+   "looks": 3,
+   "item": true
+  },
+  {
+   "id": "hogwarts_saga:roof_scallop",
+   "name": "Scalloped Roof Edge",
+   "looks": 4,
+   "item": true
+  },
+  {
+   "id": "hogwarts_saga:roofed_well",
+   "name": "Village Well",
+   "looks": 18,
+   "item": true
+  },
+  {
+   "id": "hogwarts_saga:round_pumpkin",
+   "name": "Round Pumpkin",
+   "looks": 3,
+   "item": true
+  },
+  {
+   "id": "hogwarts_saga:rowing_boat",
+   "name": "Rowing Boat",
+   "looks": 4,
+   "item": true
+  },
+  {
+   "id": "hogwarts_saga:scarecrow",
+   "name": "Scarecrow",
+   "looks": 5,
+   "item": true
+  },
+  {
+   "id": "hogwarts_saga:shop_fascia",
+   "name": "Painted Shop Board",
+   "looks": 13,
+   "item": true
+  },
+  {
+   "id": "hogwarts_saga:shop_sign",
+   "name": "Wrought Iron Sign",
+   "looks": 9,
+   "item": true
+  },
+  {
+   "id": "hogwarts_saga:shop_sign_body",
+   "name": "Hanging Shop Sign",
+   "looks": 9,
+   "item": true
+  },
+  {
+   "id": "hogwarts_saga:sitting_crow",
+   "name": "Crow",
+   "looks": 3,
+   "item": true
+  },
+  {
+   "id": "hogwarts_saga:sledge",
+   "name": "Sledge",
+   "looks": 1,
+   "item": true
+  },
+  {
+   "id": "hogwarts_saga:smoke_vent",
+   "name": "Smoke Vent",
+   "looks": 1,
+   "item": true
+  },
+  {
+   "id": "hogwarts_saga:snowy_stile",
+   "name": "Snowy Stile",
+   "looks": 1,
+   "item": true
+  },
+  {
+   "id": "hogwarts_saga:sock_basket",
+   "name": "Basket of Odd Socks",
+   "looks": 1,
+   "item": true
+  },
+  {
+   "id": "hogwarts_saga:stadium_banner",
+   "name": "Tall House Banner",
+   "looks": 92,
+   "item": true
+  },
+  {
+   "id": "hogwarts_saga:stadium_board",
+   "name": "Stadium Board",
+   "looks": 22,
+   "item": true
+  },
+  {
+   "id": "hogwarts_saga:stand_bench",
+   "name": "Grandstand Bench",
+   "looks": 2,
+   "item": true
+  },
+  {
+   "id": "hogwarts_saga:station_board",
+   "name": "Hogsmeade Name Board",
+   "looks": 1,
+   "item": true
+  },
+  {
+   "id": "hogwarts_saga:station_clock",
+   "name": "Station Clock",
+   "looks": 1,
+   "item": true
+  },
+  {
+   "id": "hogwarts_saga:stone_lamp",
+   "name": "Low Stone Lamp",
+   "looks": 1,
+   "item": true
+  },
+  {
+   "id": "hogwarts_saga:street_bill",
+   "name": "Bill on the Wall",
+   "looks": 4,
+   "item": true
+  },
+  {
+   "id": "hogwarts_saga:street_lamp",
+   "name": "Village Street Lamp",
+   "looks": 4,
+   "item": true
+  },
+  {
+   "id": "hogwarts_saga:sugar_quills",
+   "name": "Glasses of Sugar Quills",
+   "looks": 1,
+   "item": true
+  },
+  {
+   "id": "hogwarts_saga:sweet_jars",
+   "name": "Shelf of Sweet Jars",
+   "looks": 4,
+   "item": true
+  },
+  {
+   "id": "hogwarts_saga:sweet_table",
+   "name": "Table of Fudge and Cakes",
+   "looks": 3,
+   "item": true
+  },
+  {
+   "id": "hogwarts_saga:tailors_dummy",
+   "name": "Tailor's Dummy",
+   "looks": 1,
+   "item": true
+  },
+  {
+   "id": "hogwarts_saga:tapped_cask",
+   "name": "Tapped Cask",
+   "looks": 1,
+   "item": true
+  },
+  {
+   "id": "hogwarts_saga:tent_bunk",
+   "name": "Tent Bunk",
+   "looks": 1,
+   "item": true
+  },
+  {
+   "id": "hogwarts_saga:ticket_window",
+   "name": "Ticket Window",
+   "looks": 9,
+   "item": true
+  },
+  {
+   "id": "hogwarts_saga:timetable",
+   "name": "Timetable",
+   "looks": 1,
+   "item": true
+  },
+  {
+   "id": "hogwarts_saga:torn_wallpaper",
+   "name": "Torn Wallpaper",
+   "looks": 3,
+   "item": true
+  },
+  {
+   "id": "hogwarts_saga:train_seat",
+   "name": "Buttoned Train Seat",
+   "looks": 3,
+   "item": true
+  },
+  {
+   "id": "hogwarts_saga:trunk_pile",
+   "name": "Pile of Trunks",
+   "looks": 3,
+   "item": true
+  },
+  {
+   "id": "hogwarts_saga:turf_slab",
+   "name": "Turf Slab",
+   "looks": 2,
+   "item": true
+  },
+  {
+   "id": "hogwarts_saga:wall_crossbow",
+   "name": "Hagrid's Crossbow",
+   "looks": 1,
+   "item": true
+  },
+  {
+   "id": "hogwarts_saga:wall_ivy",
+   "name": "Ivy",
+   "looks": 3,
+   "item": true
+  },
+  {
+   "id": "hogwarts_saga:wall_lining",
+   "name": "Wall Panelling",
+   "looks": 6,
+   "item": true
+  },
+  {
+   "id": "hogwarts_saga:wand_boxes",
+   "name": "Shelf of Wand Boxes",
+   "looks": 3,
+   "item": true
+  },
+  {
+   "id": "hogwarts_saga:wand_cushion",
+   "name": "A Single Wand",
+   "looks": 1,
+   "item": true
+  },
+  {
+   "id": "hogwarts_saga:weathered_boards",
+   "name": "Weathered Boards",
+   "looks": 1,
+   "item": true
+  },
+  {
+   "id": "hogwarts_saga:winged_boar",
+   "name": "Winged Boar Pillar",
+   "looks": 14,
+   "item": true
+  },
+  {
+   "id": "hogwarts_saga:winter_garland",
+   "name": "Winter Garland",
+   "looks": 2,
+   "item": true
+  },
+  {
+   "id": "hogwarts_saga:withered_grass",
+   "name": "Withered Grass",
+   "looks": 4,
+   "item": true
+  }
+ ],
+ "entities": [
+  {
+   "id": "hogwarts_saga:carriage",
+   "name": "Horseless Carriage",
+   "seats": 4,
+   "ride_seconds": 40,
+   "leaves_after_seconds": 3,
+   "from_chapter": 2,
+   "closed": "during the siege in chapter 7",
+   "stops": [
+    "Hogsmeade Station",
+    "castle gate"
+   ],
+   "text": "Right-click to sit, sneak to get off. It leaves by itself"
+  }
+ ],
+ "locations": [
+  {
+   "id": "diagon",
+   "name": "Diagon Alley",
+   "pos": [
+    0,
+    12,
+    220
+   ]
+  },
+  {
+   "id": "hagrid",
+   "name": "Hagrid's hut",
+   "pos": [
+    -145,
+    64,
+    60
+   ]
+  },
+  {
+   "id": "quidditch",
+   "name": "Quidditch pitch",
+   "pos": [
+    230,
+    64,
+    0
+   ]
+  },
+  {
+   "id": "hogsmeade",
+   "name": "Hogsmeade, village square",
+   "pos": [
+    0,
+    64,
+    300
+   ]
+  },
+  {
+   "id": "shop",
+   "name": "Hogsmeade, wand shop",
+   "pos": [
+    20,
+    64,
+    300
+   ]
+  },
+  {
+   "id": "station",
+   "name": "Hogsmeade Station",
+   "pos": [
+    90,
+    64,
+    330
+   ]
+  },
+  {
+   "id": "shack",
+   "name": "Shrieking Shack",
+   "pos": [
+    150,
+    64,
+    270
+   ]
+  },
+  {
+   "id": "graveyard",
+   "name": "Old graveyard",
+   "pos": [
+    -250,
+    64,
+    260
+   ]
+  },
+  {
+   "id": "lake",
+   "name": "Black Lake, eastern shore",
+   "pos": [
+    170,
+    64,
+    140
+   ]
+  },
+  {
+   "id": "dragon",
+   "name": "Dragon arena",
+   "pos": [
+    330,
+    64,
+    200
+   ]
+  },
+  {
+   "id": "secret.boathouse_boat",
+   "pos": [
+    53,
+    64,
+    138
+   ],
+   "secret": true
+  },
+  {
+   "id": "secret.dragon_eggshell",
+   "pos": [
+    322,
+    64,
+    220
+   ],
+   "secret": true
+  },
+  {
+   "id": "secret.graveyard_crypt",
+   "pos": [
+    -258,
+    59,
+    242
+   ],
+   "secret": true
+  },
+  {
+   "id": "secret.hagrid_garden",
+   "pos": [
+    -131,
+    64,
+    51
+   ],
+   "secret": true
+  },
+  {
+   "id": "secret.hogs_head_portrait",
+   "pos": [
+    -58,
+    64,
+    317
+   ],
+   "secret": true
+  },
+  {
+   "id": "secret.honeydukes_cellar",
+   "pos": [
+    15,
+    58,
+    317
+   ],
+   "secret": true
+  },
+  {
+   "id": "secret.lake_grotto",
+   "pos": [
+    121,
+    58,
+    158
+   ],
+   "secret": true
+  },
+  {
+   "id": "secret.pitch_locker",
+   "pos": [
+    184,
+    64,
+    -10
+   ],
+   "secret": true
+  },
+  {
+   "id": "secret.shack_wallpaper",
+   "pos": [
+    149,
+    70,
+    275
+   ],
+   "secret": true
+  },
+  {
+   "id": "secret.station_platform",
+   "pos": [
+    112,
+    64,
+    326
+   ],
+   "secret": true
+  }
+ ],
+ "shops": [
+  {
+   "id": "hogsmeade.broomsticks",
+   "name": "The Three Broomsticks",
+   "pos": [
+    0,
+    64,
+    282
+   ],
+   "text": "Two floors, bar, fireplace and guest rooms upstairs"
+  },
+  {
+   "id": "hogsmeade.honeydukes",
+   "name": "Honeydukes",
+   "pos": [
+    18,
+    64,
+    315
+   ],
+   "text": "Sweet shop; the cellar hides the end of a passage from the castle"
+  },
+  {
+   "id": "hogsmeade.zonko",
+   "name": "Zonko's Joke Shop",
+   "pos": [
+    -15,
+    64,
+    313
+   ]
+  },
+  {
+   "id": "hogsmeade.post",
+   "name": "Hogsmeade Owl Post",
+   "pos": [
+    -36,
+    64,
+    285
+   ]
+  },
+  {
+   "id": "hogsmeade.gladrags",
+   "name": "Gladrags Wizardwear",
+   "pos": [
+    32,
+    64,
+    317
+   ]
+  },
+  {
+   "id": "hogsmeade.hogshead",
+   "name": "The Hog's Head",
+   "pos": [
+    -58,
+    64,
+    313
+   ],
+   "text": "The portrait on the side wall is a door for those who know"
+  },
+  {
+   "id": "hogsmeade.ollivander",
+   "name": "Ollivander's, village branch",
+   "pos": [
+    26,
+    64,
+    291
+   ],
+   "text": "Four Houses shop"
+  },
+  {
+   "id": "hogsmeade.brooms",
+   "name": "Broom shop",
+   "pos": [
+    68,
+    64,
+    300
+   ],
+   "text": "Four Houses shop"
+  },
+  {
+   "id": "hogsmeade.scrolls",
+   "name": "Scroll shop",
+   "pos": [
+    38,
+    64,
+    289
+   ],
+   "text": "Four Houses shop"
+  },
+  {
+   "id": "hogsmeade.gringotts",
+   "name": "Gringotts, village branch",
+   "pos": [
+    49,
+    66,
+    314
+   ],
+   "text": "Four Houses bank; a vault lies below"
+  }
+ ],
+ "loot": [
+  {
+   "table": "hogwarts_saga:chests/grounds_cupboard",
+   "where": "Chests in houses, at the station and on the pitch",
+   "items": [
+    "minecraft:bread",
+    "minecraft:apple",
+    "minecraft:candle",
+    "minecraft:string",
+    "minecraft:paper",
+    "minecraft:white_wool",
+    "minecraft:honey_bottle",
+    "minecraft:book",
+    "four_houses:knut"
+   ]
+  },
+  {
+   "table": "hogwarts_saga:chests/grounds_secret",
+   "where": "The bank vault, the lake grotto and the nook behind the mirror passage",
+   "items": [
+    "four_houses:knut",
+    "four_houses:sickle",
+    "minecraft:amethyst_shard",
+    "minecraft:glow_berries",
+    "minecraft:map",
+    "minecraft:nautilus_shell",
+    "minecraft:experience_bottle"
+   ]
+  }
+ ],
+ "map": {
+  "templates": 2253,
+  "markers": 298,
+  "lamps": 176
+ },
+ "rules": [
+  {
+   "id": "edge_wind",
+   "name": "Wind at the edge of the map",
+   "text": "Behind the first slopes of the hills a wind blows walkers and brooms back. It starts 18 blocks outside the map and nobody gets further than about 40"
+  }
+ ]
+}

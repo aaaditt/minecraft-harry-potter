@@ -1,0 +1,29 @@
+{
+ "subject": "herbology",
+ "room": "lesson.herbology.start",
+ "face": "lesson.herbology.pods",
+ "radius": 36,
+ "number": 3,
+ "teach": [
+  "lumos_solem"
+ ],
+ "rounds": [
+  {
+   "game": "creep",
+   "pods_wanted": 3,
+   "move": 30,
+   "spread": 20,
+   "listen": 60,
+   "lanterns": 4
+  },
+  {
+   "game": "creep",
+   "pods_wanted": 4,
+   "skip": 2,
+   "move": 28,
+   "spread": 16,
+   "listen": 70,
+   "lanterns": 4
+  }
+ ]
+}

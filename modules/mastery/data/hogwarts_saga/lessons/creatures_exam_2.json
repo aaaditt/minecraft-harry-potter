@@ -1,0 +1,16 @@
+{
+ "subject": "creatures",
+ "room": "exam.tracks",
+ "face": "",
+ "radius": 600,
+ "number": 2,
+ "exam": true,
+ "lives": 3,
+ "rounds": [
+  {
+   "game": "tracks",
+   "path": "exam.tracks",
+   "time": 180
+  }
+ ]
+}

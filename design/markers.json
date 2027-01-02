@@ -1,0 +1,932 @@
+[
+ {
+  "id": "story.arrival",
+  "owner": "castle",
+  "near": "0 81 110",
+  "what": "where travel puts new arrivals"
+ },
+ {
+  "id": "story.train_stop",
+  "owner": "grounds",
+  "near": "90 64 330",
+  "what": "village platform, where the train ride ends"
+ },
+ {
+  "id": "story.hagrid_platform",
+  "owner": "grounds",
+  "near": "94 64 330",
+  "what": "Hagrid with a lantern"
+ },
+ {
+  "id": "story.toad",
+  "owner": "grounds",
+  "near": "100 63 334",
+  "what": "gap under the train, reachable"
+ },
+ {
+  "id": "story.wand_counter",
+  "owner": "grounds",
+  "near": "0 12 212",
+  "what": "Ollivander's counter in Diagon Alley, 3x3 clear in front, shelves that can fall"
+ },
+ {
+  "id": "path.crossing",
+  "owner": "grounds",
+  "near": "lake jetty to boathouse",
+  "what": "12 to 20 points for the guided boat, 45 s at 0.25 blocks a tick"
+ },
+ {
+  "id": "story.boathouse",
+  "owner": "grounds",
+  "near": "60 64 130",
+  "what": "where the boat lands; dark basin 5x5 and 3 deep beside it; bench for c7_truce; stairs lead up to the castle"
+ },
+ {
+  "id": "story.hat",
+  "owner": "castle",
+  "near": "40 82 -24",
+  "what": "Sorting Hat stool on the dais"
+ },
+ {
+  "id": "story.goblet",
+  "owner": "castle",
+  "near": "40 82 -22",
+  "what": "goblet pedestal"
+ },
+ {
+  "id": "story.decree",
+  "owner": "castle",
+  "near": "40 82 8",
+  "what": "board beside the Great Hall door"
+ },
+ {
+  "id": "story.crane_desk",
+  "owner": "castle",
+  "near": "-45 91 13",
+  "what": "Defence teacher's desk"
+ },
+ {
+  "id": "story.common.gryffindor",
+  "owner": "castle",
+  "near": "70 111 -60",
+  "what": "fireside seat"
+ },
+ {
+  "id": "story.common.hufflepuff",
+  "owner": "castle",
+  "near": "70 71 0",
+  "what": "fireside seat"
+ },
+ {
+  "id": "story.common.ravenclaw",
+  "owner": "castle",
+  "near": "-70 111 -60",
+  "what": "fireside seat"
+ },
+ {
+  "id": "story.common.slytherin",
+  "owner": "castle",
+  "near": "-70 66 0",
+  "what": "fireside seat"
+ },
+ {
+  "id": "story.troll_trail",
+  "owner": "castle",
+  "near": "0 81 50 to -40 71 -40",
+  "what": "5 points with breakable doors and claw marks"
+ },
+ {
+  "id": "story.ottilie_undercroft",
+  "owner": "castle",
+  "near": "-40 71 -52",
+  "what": "behind bars or barrels, visible from the arena"
+ },
+ {
+  "id": "story.writing",
+  "owner": "castle",
+  "near": "45 91 28",
+  "what": "wall 5 wide; three inspect points 1 to 3 blocks apart"
+ },
+ {
+  "id": "story.clue_page",
+  "owner": "castle",
+  "near": "52 91 48",
+  "what": "hidden shelf gap in the library"
+ },
+ {
+  "id": "story.clue_spiders",
+  "owner": "grounds",
+  "near": "-150 64 72",
+  "what": "line of 4 points leaving Hagrid's hut"
+ },
+ {
+  "id": "story.clue_ghost",
+  "owner": "castle",
+  "near": "20 81 -44",
+  "what": "ruined bathroom, ground floor, by the window"
+ },
+ {
+  "id": "story.taps",
+  "owner": "castle",
+  "near": "20 82 -48",
+  "what": "four sinks in a row, 1 point each"
+ },
+ {
+  "id": "story.pipe_top",
+  "owner": "castle",
+  "near": "20 81 -50",
+  "what": "hole that opens"
+ },
+ {
+  "id": "story.pipe_bottom",
+  "owner": "castle",
+  "near": "20 31 -18",
+  "what": "landing on sand, water or slime"
+ },
+ {
+  "id": "story.snake_hall",
+  "owner": "castle",
+  "near": "18 30 -18 to 0 30 -18",
+  "what": "4 points, stone snakes either side"
+ },
+ {
+  "id": "story.diary",
+  "owner": "castle",
+  "near": "6 30 -19",
+  "what": "last step before the arena doors"
+ },
+ {
+  "id": "story.hospital_bed",
+  "owner": "castle",
+  "near": "0 91 6",
+  "what": "bed with standing space on both sides"
+ },
+ {
+  "id": "story.street_lamps",
+  "owner": "grounds",
+  "near": "60 67 300 to -45 67 300",
+  "what": "10 lamps, light goes out one by one"
+ },
+ {
+  "id": "story.broomsticks_door",
+  "owner": "grounds",
+  "near": "0 64 292",
+  "what": "door of the Three Broomsticks"
+ },
+ {
+  "id": "story.filch_office",
+  "owner": "castle",
+  "near": "0 81 -20",
+  "what": "9x9 room, ground floor, two doors, drawer block"
+ },
+ {
+  "id": "path.filch",
+  "owner": "castle",
+  "near": "round that office",
+  "what": "loop of 6 to 10 points"
+ },
+ {
+  "id": "story.forest_tracks",
+  "owner": "forest",
+  "near": "-170 64 40 to -260 64 0",
+  "what": "8 points"
+ },
+ {
+  "id": "story.hippogriff",
+  "owner": "grounds",
+  "near": "-150 64 48",
+  "what": "where the hippogriff waits"
+ },
+ {
+  "id": "story.clearing_landing",
+  "owner": "forest",
+  "near": "-260 64 0",
+  "what": "9x9 clear of trees up to y 110"
+ },
+ {
+  "id": "story.willow_trunk",
+  "owner": "forest",
+  "near": "-150 64 -120",
+  "what": "centre of the trunk"
+ },
+ {
+  "id": "story.willow_knot",
+  "owner": "forest",
+  "near": "-147 65 -117",
+  "what": "the knot, visible and pressable"
+ },
+ {
+  "id": "story.tunnel_a",
+  "owner": "forest",
+  "near": "-150 60 -120",
+  "what": "squeeze point at the willow end"
+ },
+ {
+  "id": "story.tunnel_b",
+  "owner": "grounds",
+  "near": "150 58 262",
+  "what": "squeeze point at the shack end"
+ },
+ {
+  "id": "story.shack_room",
+  "owner": "grounds",
+  "near": "150 70 270",
+  "what": "upstairs room, at least 9x9"
+ },
+ {
+  "id": "story.shore_patients",
+  "owner": "grounds",
+  "near": "165 64 146",
+  "what": "three spots: the free lamp holder, the bound one, Buckbeak"
+ },
+ {
+  "id": "secret.prefects_bath",
+  "owner": "castle",
+  "near": "Odd Stair, fifth floor",
+  "what": "bath with water 3 deep; the egg can be opened here too"
+ },
+ {
+  "id": "story.hostages",
+  "owner": "grounds",
+  "near": "200 44 150",
+  "what": "two spots on the lake floor, lake at least 18 deep here"
+ },
+ {
+  "id": "path.maze",
+  "owner": "grounds",
+  "near": "on the pitch",
+  "what": "entry, 3 encounter rooms, cup. Hedges are display and blocks placed for the scene and removed after it"
+ },
+ {
+  "id": "story.cup",
+  "owner": "grounds",
+  "near": "230 64 -40",
+  "what": "cup pedestal inside the maze"
+ },
+ {
+  "id": "story.gargoyle",
+  "owner": "castle",
+  "near": "0 101 -58",
+  "what": "seventh floor, foot of the spiral stair that turns up to the headmaster's office"
+ },
+ {
+  "id": "story.blank_wall",
+  "owner": "castle",
+  "near": "-20 101 -56",
+  "what": "seventh floor corridor 12 long in front of a wall 5 wide"
+ },
+ {
+  "id": "story.vision",
+  "owner": "castle",
+  "near": "-45 71 -52",
+  "what": "corridor for the c5 vision fight, 5 wide, 20 long"
+ },
+ {
+  "id": "story.tower_curtain",
+  "owner": "castle",
+  "near": "86 141 -4",
+  "what": "hiding place with a view of the parapet"
+ },
+ {
+  "id": "story.parapet",
+  "owner": "castle",
+  "near": "94 141 0",
+  "what": "Dumbledore's last place; drop outside"
+ },
+ {
+  "id": "story.pensieve",
+  "owner": "castle",
+  "near": "6 121 -74",
+  "what": "pensieve stand"
+ },
+ {
+  "id": "story.portrait",
+  "owner": "castle",
+  "near": "0 124 -79",
+  "what": "wall for a 2x3 portrait"
+ },
+ {
+  "id": "story.relic_locket",
+  "owner": "forest",
+  "near": "-330 64 -60",
+  "what": "webbed hollow heart, outside Aragog's clearing"
+ },
+ {
+  "id": "story.relic_cup",
+  "owner": "grounds",
+  "near": "45 58 312",
+  "what": "vault under the Gringotts counter"
+ },
+ {
+  "id": "story.relic_diadem",
+  "owner": "castle",
+  "near": "-20 101 -84",
+  "what": "hidden-things side of the Room"
+ },
+ {
+  "id": "story.bell",
+  "owner": "castle",
+  "near": "0 85 38",
+  "what": "bell in a free-standing arch, north side of the courtyard, on the axis of the castle doors; pressable"
+ },
+ {
+  "id": "story.gate_bridge",
+  "owner": "castle",
+  "near": "0 81 100",
+  "what": "centre of the bridge gate, 9 wide"
+ },
+ {
+  "id": "story.gate_west",
+  "owner": "castle",
+  "near": "-60 81 90",
+  "what": "centre of the west lawn gate, 9 wide"
+ },
+ {
+  "id": "story.defences",
+  "owner": "castle",
+  "near": "courtyard",
+  "what": "9 points in Subject order"
+ },
+ {
+  "id": "story.waves",
+  "owner": "grounds",
+  "near": "0 64 160, -110 64 130",
+  "what": "spawn points outside the two gates"
+ },
+ {
+  "id": "story.kings_cross",
+  "owner": "grounds",
+  "near": "90 12 330",
+  "what": "white platform room, sealed, 31x15x9, bench and a second platform across the rails"
+ },
+ {
+  "id": "story.memorial",
+  "owner": "castle",
+  "near": "22 81 60",
+  "what": "east cloister; the stone appears in c7_dawn"
+ },
+ {
+  "id": "boss.troll",
+  "owner": "castle",
+  "near": "-40 71 -44",
+  "what": "undercroft 21x21x9, 4 pillars, 3 chandelier marks"
+ },
+ {
+  "id": "boss.troll.chandelier",
+  "owner": "castle",
+  "near": "in the undercroft",
+  "what": "3 points, hanging 6 above the floor"
+ },
+ {
+  "id": "boss.basilisk",
+  "owner": "castle",
+  "near": "0 30 -20",
+  "what": "centre of the hall, radius 28"
+ },
+ {
+  "id": "boss.basilisk.pool",
+  "owner": "castle",
+  "near": "in the hall",
+  "what": "4 dark basins 5x5, water one deep over black floor: Fx.reflect draws here"
+ },
+ {
+  "id": "boss.basilisk.pipe",
+  "owner": "castle",
+  "near": "round the hall",
+  "what": "6 pipe mouths, 5 wide"
+ },
+ {
+  "id": "boss.dementors",
+  "owner": "grounds",
+  "near": "165 64 140",
+  "what": "shore, flat radius 20"
+ },
+ {
+  "id": "boss.dragon",
+  "owner": "grounds",
+  "near": "330 64 200",
+  "what": "arena centre, 8 rocks 4 wide and 4 high as cover"
+ },
+ {
+  "id": "boss.dragon.nest",
+  "owner": "grounds",
+  "near": "330 64 178",
+  "what": "egg"
+ },
+ {
+  "id": "boss.voldemort_return",
+  "owner": "grounds",
+  "near": "-250 64 260",
+  "what": "between the graves, radius 20"
+ },
+ {
+  "id": "boss.voldemort_return.cup",
+  "owner": "grounds",
+  "near": "-262 64 272",
+  "what": "where the cup lies"
+ },
+ {
+  "id": "boss.nagini",
+  "owner": "grounds",
+  "near": "150 64 270",
+  "what": "shack ground floor"
+ },
+ {
+  "id": "boss.nagini.hole",
+  "owner": "grounds",
+  "near": "in the shack",
+  "what": "4 to 6 points, 2 wide and 2 high"
+ },
+ {
+  "id": "boss.voldemort_final",
+  "owner": "castle",
+  "near": "0 81 60",
+  "what": "courtyard centre, radial paving 41 wide, flat, radius 25; two fountains at story.fountain"
+ },
+ {
+  "id": "lesson.charms.board",
+  "owner": "castle",
+  "near": "-45 83 13",
+  "what": "centre of the 5x4 point plane; pupil stands 6 south"
+ },
+ {
+  "id": "lesson.charms.floor",
+  "owner": "castle",
+  "near": "-45 81 20",
+  "what": "centre of 15x15 clear floor"
+ },
+ {
+  "id": "lesson.defence.wardrobe",
+  "owner": "castle",
+  "near": "-45 91 13",
+  "what": "wardrobe"
+ },
+ {
+  "id": "lesson.defence.floor",
+  "owner": "castle",
+  "near": "-45 91 20",
+  "what": "centre of 15x15 clear floor"
+ },
+ {
+  "id": "lesson.potions.cauldrons",
+  "owner": "castle",
+  "near": "-40 71 -30",
+  "what": "4 FH cauldrons, 3 apart"
+ },
+ {
+  "id": "lesson.potions.shelves",
+  "owner": "castle",
+  "near": "-48 72 -30",
+  "what": "6 labelled shelf spots"
+ },
+ {
+  "id": "lesson.transfiguration.stand",
+  "owner": "castle",
+  "near": "55 82 14",
+  "what": "centre of the 3x3 pattern stand"
+ },
+ {
+  "id": "lesson.transfiguration.floor",
+  "owner": "castle",
+  "near": "55 81 20",
+  "what": "centre of 15x15 clear floor"
+ },
+ {
+  "id": "lesson.herbology.start",
+  "owner": "castle",
+  "near": "-85 81 70",
+  "what": "south end of an 11x24 greenhouse"
+ },
+ {
+  "id": "lesson.herbology.pods",
+  "owner": "castle",
+  "near": "in the greenhouse",
+  "what": "8 points"
+ },
+ {
+  "id": "lesson.astronomy.orrery",
+  "owner": "castle",
+  "near": "90 141 0",
+  "what": "orrery 7x7"
+ },
+ {
+  "id": "lesson.duelling.strip",
+  "owner": "castle",
+  "near": "40 81 -10",
+  "what": "two ends of a 3x15 strip"
+ },
+ {
+  "id": "lesson.duelling.strip2",
+  "owner": "castle",
+  "near": "-20 101 -70",
+  "what": "the same in the Room of Requirement"
+ },
+ {
+  "id": "lesson.creatures.pen",
+  "owner": "grounds",
+  "near": "-158 64 60",
+  "what": "13x13 fenced pen"
+ },
+ {
+  "id": "path.flying.rings",
+  "owner": "grounds",
+  "near": "round the pitch",
+  "what": "14 points for lesson rings"
+ },
+ {
+  "id": "path.flying.circuit",
+  "owner": "castle",
+  "near": "round the towers",
+  "what": "14 gates, one under the bridge"
+ },
+ {
+  "id": "exam.late_corridor",
+  "owner": "castle",
+  "near": "charms wing",
+  "what": "6 points"
+ },
+ {
+  "id": "exam.night_patrol",
+  "owner": "castle",
+  "near": "ground floor to Filch",
+  "what": "6 points, 60 blocks"
+ },
+ {
+  "id": "exam.gallery",
+  "owner": "castle",
+  "near": "third floor",
+  "what": "5 broken things"
+ },
+ {
+  "id": "exam.forest_gathering",
+  "owner": "forest",
+  "near": "edge",
+  "what": "8 plant spots, 4 used"
+ },
+ {
+  "id": "exam.tracks",
+  "owner": "forest",
+  "near": "edge",
+  "what": "10 points over 80 blocks"
+ },
+ {
+  "id": "exam.circle",
+  "owner": "forest",
+  "near": "-230 64 -90",
+  "what": "centaur stone circle"
+ },
+ {
+  "id": "exam.sky_gates",
+  "owner": "forest",
+  "near": "above the canopy",
+  "what": "10 gates"
+ },
+ {
+  "id": "quidditch.centre",
+  "owner": "grounds",
+  "near": "230 65 0",
+  "what": "crate spot"
+ },
+ {
+  "id": "quidditch.hoops_north",
+  "owner": "grounds",
+  "near": "230 73 -46",
+  "what": "3 hoops, 3 inner radius, heights 7, 10, 7"
+ },
+ {
+  "id": "quidditch.hoops_south",
+  "owner": "grounds",
+  "near": "230 73 46",
+  "what": "the same"
+ },
+ {
+  "id": "quidditch.stands",
+  "owner": "grounds",
+  "near": "round the pitch",
+  "what": "12 seats points for spectators"
+ },
+ {
+  "id": "hogsmeade.ollivander",
+  "owner": "grounds",
+  "near": "20 64 300",
+  "what": "FH wand shop NPC spot: Ollivander's village branch"
+ },
+ {
+  "id": "hogsmeade.broomsticks",
+  "owner": "grounds",
+  "near": "0 64 286",
+  "what": "bar counter"
+ },
+ {
+  "id": "hogsmeade.honeydukes",
+  "owner": "grounds",
+  "near": "18 64 314",
+  "what": "counter"
+ },
+ {
+  "id": "hogsmeade.zonko",
+  "owner": "grounds",
+  "near": "-12 64 314",
+  "what": "counter"
+ },
+ {
+  "id": "hogsmeade.gladrags",
+  "owner": "grounds",
+  "near": "44 64 314",
+  "what": "counter"
+ },
+ {
+  "id": "hogsmeade.post",
+  "owner": "grounds",
+  "near": "-34 64 286",
+  "what": "owl post counter"
+ },
+ {
+  "id": "hogsmeade.brooms",
+  "owner": "grounds",
+  "near": "62 64 300",
+  "what": "Mirabel"
+ },
+ {
+  "id": "hogsmeade.scrolls",
+  "owner": "grounds",
+  "near": "36 64 286",
+  "what": "Barnaby"
+ },
+ {
+  "id": "hogsmeade.gringotts",
+  "owner": "grounds",
+  "near": "45 64 314",
+  "what": "exchange counter"
+ },
+ {
+  "id": "passage.witch.a",
+  "owner": "castle",
+  "near": "third floor",
+  "what": "behind the one-eyed witch"
+ },
+ {
+  "id": "passage.witch.b",
+  "owner": "grounds",
+  "near": "Honeydukes cellar",
+  "what": "trapdoor"
+ },
+ {
+  "id": "passage.mirror.a",
+  "owner": "castle",
+  "near": "Odd Stair, fourth floor",
+  "what": "behind the mirror"
+ },
+ {
+  "id": "passage.mirror.b",
+  "owner": "grounds",
+  "near": "cave-in nook",
+  "what": "treasure nook"
+ },
+ {
+  "id": "passage.gregory.a",
+  "owner": "castle",
+  "near": "east wing",
+  "what": "behind the statue"
+ },
+ {
+  "id": "passage.gregory.b",
+  "owner": "castle",
+  "near": "outer east wall",
+  "what": "postern"
+ },
+ {
+  "id": "scroll.colloportus",
+  "owner": "castle",
+  "near": "60 91 30",
+  "what": "lectern with the scroll"
+ },
+ {
+  "id": "scroll.muffliato",
+  "owner": "castle",
+  "near": "-30 71 -10",
+  "what": "half-burnt note"
+ },
+ {
+  "id": "scroll.diffindo",
+  "owner": "castle",
+  "near": "14 30 -14",
+  "what": "satchel of a lost pupil"
+ },
+ {
+  "id": "safe.castle",
+  "owner": "castle",
+  "near": "0 91 10",
+  "what": "hospital wing bed: return point after death in the castle"
+ },
+ {
+  "id": "safe.grounds",
+  "owner": "grounds",
+  "near": "-140 64 60",
+  "what": "Hagrid's fire: return point after death outside"
+ },
+ {
+  "id": "story.brick_wall",
+  "owner": "grounds",
+  "near": "0 12 236",
+  "what": "yard with the wall of bricks; a 5x5 part opens (block displays)"
+ },
+ {
+  "id": "story.pillar",
+  "owner": "grounds",
+  "near": "86 12 222",
+  "what": "brick pillar you run through; fades to story.train"
+ },
+ {
+  "id": "story.train",
+  "owner": "grounds",
+  "near": "80 12 208",
+  "what": "carriage set 7x40, sealed, 4 compartments, scrolling windows, one is the late mirror"
+ },
+ {
+  "id": "story.troll_door",
+  "owner": "castle",
+  "near": "40 81 8",
+  "what": "Great Hall doors that burst open"
+ },
+ {
+  "id": "view.headland",
+  "owner": "grounds",
+  "near": "84 64 150",
+  "what": "lake point where a cliff stops hiding the castle; the boat slows for 6 s"
+ },
+ {
+  "id": "view.reveal_end",
+  "owner": "grounds",
+  "near": "70 64 138",
+  "what": "end of the slow part"
+ },
+ {
+  "id": "story.trophy_shield",
+  "owner": "castle",
+  "near": "third floor",
+  "what": "shield with the name Corvin Thale"
+ },
+ {
+  "id": "story.thale_stone",
+  "owner": "grounds",
+  "near": "-240 64 252",
+  "what": "gravestone, the same name"
+ },
+ {
+  "id": "story.braziers",
+  "owner": "grounds",
+  "near": "40 64 300 to -30 64 300",
+  "what": "4 braziers on the street"
+ },
+ {
+  "id": "story.far_shore",
+  "owner": "grounds",
+  "near": "205 64 172",
+  "what": "flat ledge opposite boss.dementors, line of sight over water"
+ },
+ {
+  "id": "story.ball_floor",
+  "owner": "castle",
+  "near": "40 81 -8",
+  "what": "11x11 dance floor when the tables are away"
+ },
+ {
+  "id": "story.pink_office",
+  "owner": "castle",
+  "near": "-58 91 20",
+  "what": "Umbridge's office behind the Defence classroom; confiscated brooms"
+ },
+ {
+  "id": "story.cabinet",
+  "owner": "castle",
+  "near": "-30 101 -84",
+  "what": "the vanishing cabinet"
+ },
+ {
+  "id": "story.tower_landings",
+  "owner": "castle",
+  "near": "90 111 0 to 90 131 0",
+  "what": "three landings, 7 wide"
+ },
+ {
+  "id": "story.tower_foot",
+  "owner": "castle",
+  "near": "90 81 26",
+  "what": "lawn below the tower, room for 14 people in a ring"
+ },
+ {
+  "id": "story.white_tomb",
+  "owner": "grounds",
+  "near": "110 65 150",
+  "what": "white tomb on the shore, appears after c5_tower"
+ },
+ {
+  "id": "story.doe_path",
+  "owner": "forest",
+  "near": "-195 64 20 to -300 64 40",
+  "what": "12 points"
+ },
+ {
+  "id": "story.still_pool",
+  "owner": "forest",
+  "near": "-300 64 40",
+  "what": "pool 7x7, 4 deep, ice, Sword at the bottom"
+ },
+ {
+  "id": "story.memory",
+  "owner": "grounds",
+  "near": "140 12 330",
+  "what": "sealed stage 21x21 for memories, dressed per scene"
+ },
+ {
+  "id": "story.fountain",
+  "owner": "castle",
+  "near": "-14 81 60, 14 81 60",
+  "what": "two courtyard fountains"
+ },
+ {
+  "id": "story.goodbye",
+  "owner": "castle",
+  "near": "40 81 -20 to 0 81 90",
+  "what": "4 people and the side door"
+ },
+ {
+  "id": "story.stone_walk",
+  "owner": "forest",
+  "near": "-200 64 0 to -250 64 0",
+  "what": "60 blocks of quiet path"
+ },
+ {
+  "id": "story.crane_kneel",
+  "owner": "forest",
+  "near": "-258 64 2",
+  "what": "where the two lie and he kneels"
+ },
+ {
+  "id": "story.umbridge_run",
+  "owner": "grounds",
+  "near": "0 64 128 to -190 64 60",
+  "what": "8 points across the lawn to the forest edge"
+ },
+ {
+  "id": "door.gryffindor",
+  "owner": "castle",
+  "near": "62 101 -52",
+  "what": "portrait hole, seventh floor, stair up to the common room"
+ },
+ {
+  "id": "door.ravenclaw",
+  "owner": "castle",
+  "near": "-62 101 -52",
+  "what": "eagle knocker, seventh floor, stair up"
+ },
+ {
+  "id": "door.hufflepuff",
+  "owner": "castle",
+  "near": "62 71 -4",
+  "what": "barrels beside the kitchens"
+ },
+ {
+  "id": "door.slytherin",
+  "owner": "castle",
+  "near": "-62 66 4",
+  "what": "damp wall"
+ },
+ {
+  "id": "dorm.gryffindor",
+  "owner": "castle",
+  "near": "above the common room",
+  "what": "beds with name plates, trunks"
+ },
+ {
+  "id": "dorm.hufflepuff",
+  "owner": "castle",
+  "near": "beside the common room",
+  "what": "the same"
+ },
+ {
+  "id": "dorm.ravenclaw",
+  "owner": "castle",
+  "near": "above the common room",
+  "what": "the same"
+ },
+ {
+  "id": "dorm.slytherin",
+  "owner": "castle",
+  "near": "beside the common room",
+  "what": "the same"
+ },
+ {
+  "id": "path.carriage",
+  "owner": "grounds",
+  "near": "station to castle gate",
+  "what": "20 points for the horseless carriages"
+ },
+ {
+  "id": "path.odd_stair",
+  "owner": "castle",
+  "near": "the moving stair",
+  "what": "its four landings: second, fourth, fifth, sixth floor"
+ }
+]

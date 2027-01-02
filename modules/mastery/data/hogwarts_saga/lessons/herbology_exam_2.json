@@ -1,0 +1,16 @@
+{
+ "subject": "herbology",
+ "room": "exam.forest_gathering",
+ "face": "",
+ "radius": 600,
+ "number": 2,
+ "exam": true,
+ "lives": 3,
+ "rounds": [
+  {
+   "game": "gather",
+   "wanted": 4,
+   "time": 150
+  }
+ ]
+}

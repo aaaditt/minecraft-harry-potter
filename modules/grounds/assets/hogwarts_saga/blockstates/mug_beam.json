@@ -1,0 +1,19 @@
+{
+ "variants": {
+  "facing=north": {
+   "model": "hogwarts_saga:block/g/mug_beam"
+  },
+  "facing=east": {
+   "model": "hogwarts_saga:block/g/mug_beam",
+   "y": 90
+  },
+  "facing=south": {
+   "model": "hogwarts_saga:block/g/mug_beam",
+   "y": 180
+  },
+  "facing=west": {
+   "model": "hogwarts_saga:block/g/mug_beam",
+   "y": 270
+  }
+ }
+}

@@ -1,0 +1,706 @@
+[
+ {
+  "id": "story/root",
+  "parent": ""
+ },
+ {
+  "id": "story/c1_letter",
+  "parent": "story/root"
+ },
+ {
+  "id": "story/c1_wand",
+  "parent": "story/c1_letter"
+ },
+ {
+  "id": "story/c1_station",
+  "parent": "story/c1_wand"
+ },
+ {
+  "id": "story/c1_crossing",
+  "parent": "story/c1_station"
+ },
+ {
+  "id": "story/c1_sorting",
+  "parent": "story/c1_crossing"
+ },
+ {
+  "id": "story/c1_charms",
+  "parent": "story/c1_sorting"
+ },
+ {
+  "id": "story/c1_mirror",
+  "parent": "story/c1_charms"
+ },
+ {
+  "id": "story/c1_troll",
+  "parent": "story/c1_mirror"
+ },
+ {
+  "id": "story/c2_writing",
+  "parent": "story/c1_troll"
+ },
+ {
+  "id": "story/c2_defence",
+  "parent": "story/c2_writing"
+ },
+ {
+  "id": "story/c2_clues",
+  "parent": "story/c2_defence"
+ },
+ {
+  "id": "story/c2_remedy",
+  "parent": "story/c2_clues"
+ },
+ {
+  "id": "story/c2_entrance",
+  "parent": "story/c2_remedy"
+ },
+ {
+  "id": "story/c2_descent",
+  "parent": "story/c2_entrance"
+ },
+ {
+  "id": "story/c2_basilisk",
+  "parent": "story/c2_descent"
+ },
+ {
+  "id": "story/c2_waking",
+  "parent": "story/c2_basilisk"
+ },
+ {
+  "id": "story/c2_flight",
+  "parent": "story/c2_waking"
+ },
+ {
+  "id": "story/c3_match",
+  "parent": "story/c2_flight"
+ },
+ {
+  "id": "story/c3_lights",
+  "parent": "story/c3_match"
+ },
+ {
+  "id": "story/c3_patronus",
+  "parent": "story/c3_lights"
+ },
+ {
+  "id": "story/c3_map",
+  "parent": "story/c3_patronus"
+ },
+ {
+  "id": "story/c3_forest",
+  "parent": "story/c3_map"
+ },
+ {
+  "id": "story/c3_willow",
+  "parent": "story/c3_forest"
+ },
+ {
+  "id": "story/c3_shack",
+  "parent": "story/c3_willow"
+ },
+ {
+  "id": "story/c3_lake",
+  "parent": "story/c3_shack"
+ },
+ {
+  "id": "story/c3_truth",
+  "parent": "story/c3_lake"
+ },
+ {
+  "id": "story/c3_shore",
+  "parent": "story/c3_truth"
+ },
+ {
+  "id": "story/c4_names",
+  "parent": "story/c3_shore"
+ },
+ {
+  "id": "story/c4_flying",
+  "parent": "story/c4_names"
+ },
+ {
+  "id": "story/c4_dragon",
+  "parent": "story/c4_flying"
+ },
+ {
+  "id": "story/c4_ball",
+  "parent": "story/c4_dragon"
+ },
+ {
+  "id": "story/c4_lake",
+  "parent": "story/c4_ball"
+ },
+ {
+  "id": "story/c4_maze",
+  "parent": "story/c4_lake"
+ },
+ {
+  "id": "story/c4_graveyard",
+  "parent": "story/c4_maze"
+ },
+ {
+  "id": "story/c4_return",
+  "parent": "story/c4_graveyard"
+ },
+ {
+  "id": "story/c5_decree",
+  "parent": "story/c4_return"
+ },
+ {
+  "id": "story/c5_lesson",
+  "parent": "story/c5_decree"
+ },
+ {
+  "id": "story/c5_room",
+  "parent": "story/c5_lesson"
+ },
+ {
+  "id": "story/c5_recruit",
+  "parent": "story/c5_room"
+ },
+ {
+  "id": "story/c5_club",
+  "parent": "story/c5_recruit"
+ },
+ {
+  "id": "story/c5_vision",
+  "parent": "story/c5_club"
+ },
+ {
+  "id": "story/c5_tournament",
+  "parent": "story/c5_vision"
+ },
+ {
+  "id": "story/c5_breach",
+  "parent": "story/c5_tournament"
+ },
+ {
+  "id": "story/c5_tower",
+  "parent": "story/c5_breach"
+ },
+ {
+  "id": "story/c6_bequest",
+  "parent": "story/c5_tower"
+ },
+ {
+  "id": "story/c6_doe",
+  "parent": "story/c6_bequest"
+ },
+ {
+  "id": "story/c6_relics",
+  "parent": "story/c6_doe"
+ },
+ {
+  "id": "story/c6_memory",
+  "parent": "story/c6_relics"
+ },
+ {
+  "id": "story/c6_nagini",
+  "parent": "story/c6_memory"
+ },
+ {
+  "id": "story/c6_mirror",
+  "parent": "story/c6_nagini"
+ },
+ {
+  "id": "story/c7_bell",
+  "parent": "story/c6_mirror"
+ },
+ {
+  "id": "story/c7_prepare",
+  "parent": "story/c7_bell"
+ },
+ {
+  "id": "story/c7_gates",
+  "parent": "story/c7_prepare"
+ },
+ {
+  "id": "story/c7_truce",
+  "parent": "story/c7_gates"
+ },
+ {
+  "id": "story/c7_goodbye",
+  "parent": "story/c7_truce"
+ },
+ {
+  "id": "story/c7_forest",
+  "parent": "story/c7_goodbye"
+ },
+ {
+  "id": "story/c7_station",
+  "parent": "story/c7_forest"
+ },
+ {
+  "id": "story/c7_final",
+  "parent": "story/c7_station"
+ },
+ {
+  "id": "story/c7_dawn",
+  "parent": "story/c7_final"
+ },
+ {
+  "id": "classes/root",
+  "parent": "story/root"
+ },
+ {
+  "id": "classes/charms/open",
+  "parent": "classes/root"
+ },
+ {
+  "id": "classes/charms/student",
+  "parent": "classes/charms/open"
+ },
+ {
+  "id": "classes/charms/adept",
+  "parent": "classes/charms/student"
+ },
+ {
+  "id": "classes/charms/expert",
+  "parent": "classes/charms/adept"
+ },
+ {
+  "id": "classes/charms/master",
+  "parent": "classes/charms/expert"
+ },
+ {
+  "id": "classes/charms/notes",
+  "parent": "classes/charms/student"
+ },
+ {
+  "id": "classes/defence/open",
+  "parent": "classes/root"
+ },
+ {
+  "id": "classes/defence/student",
+  "parent": "classes/defence/open"
+ },
+ {
+  "id": "classes/defence/adept",
+  "parent": "classes/defence/student"
+ },
+ {
+  "id": "classes/defence/expert",
+  "parent": "classes/defence/adept"
+ },
+ {
+  "id": "classes/defence/master",
+  "parent": "classes/defence/expert"
+ },
+ {
+  "id": "classes/defence/notes",
+  "parent": "classes/defence/student"
+ },
+ {
+  "id": "classes/flying/open",
+  "parent": "classes/root"
+ },
+ {
+  "id": "classes/flying/student",
+  "parent": "classes/flying/open"
+ },
+ {
+  "id": "classes/flying/adept",
+  "parent": "classes/flying/student"
+ },
+ {
+  "id": "classes/flying/expert",
+  "parent": "classes/flying/adept"
+ },
+ {
+  "id": "classes/flying/master",
+  "parent": "classes/flying/expert"
+ },
+ {
+  "id": "classes/flying/notes",
+  "parent": "classes/flying/student"
+ },
+ {
+  "id": "classes/potions/open",
+  "parent": "classes/root"
+ },
+ {
+  "id": "classes/potions/student",
+  "parent": "classes/potions/open"
+ },
+ {
+  "id": "classes/potions/adept",
+  "parent": "classes/potions/student"
+ },
+ {
+  "id": "classes/potions/expert",
+  "parent": "classes/potions/adept"
+ },
+ {
+  "id": "classes/potions/master",
+  "parent": "classes/potions/expert"
+ },
+ {
+  "id": "classes/potions/notes",
+  "parent": "classes/potions/student"
+ },
+ {
+  "id": "classes/herbology/open",
+  "parent": "classes/root"
+ },
+ {
+  "id": "classes/herbology/student",
+  "parent": "classes/herbology/open"
+ },
+ {
+  "id": "classes/herbology/adept",
+  "parent": "classes/herbology/student"
+ },
+ {
+  "id": "classes/herbology/expert",
+  "parent": "classes/herbology/adept"
+ },
+ {
+  "id": "classes/herbology/master",
+  "parent": "classes/herbology/expert"
+ },
+ {
+  "id": "classes/herbology/notes",
+  "parent": "classes/herbology/student"
+ },
+ {
+  "id": "classes/creatures/open",
+  "parent": "classes/root"
+ },
+ {
+  "id": "classes/creatures/student",
+  "parent": "classes/creatures/open"
+ },
+ {
+  "id": "classes/creatures/adept",
+  "parent": "classes/creatures/student"
+ },
+ {
+  "id": "classes/creatures/expert",
+  "parent": "classes/creatures/adept"
+ },
+ {
+  "id": "classes/creatures/master",
+  "parent": "classes/creatures/expert"
+ },
+ {
+  "id": "classes/creatures/notes",
+  "parent": "classes/creatures/student"
+ },
+ {
+  "id": "classes/astronomy/open",
+  "parent": "classes/root"
+ },
+ {
+  "id": "classes/astronomy/student",
+  "parent": "classes/astronomy/open"
+ },
+ {
+  "id": "classes/astronomy/adept",
+  "parent": "classes/astronomy/student"
+ },
+ {
+  "id": "classes/astronomy/expert",
+  "parent": "classes/astronomy/adept"
+ },
+ {
+  "id": "classes/astronomy/master",
+  "parent": "classes/astronomy/expert"
+ },
+ {
+  "id": "classes/astronomy/notes",
+  "parent": "classes/astronomy/student"
+ },
+ {
+  "id": "classes/transfiguration/open",
+  "parent": "classes/root"
+ },
+ {
+  "id": "classes/transfiguration/student",
+  "parent": "classes/transfiguration/open"
+ },
+ {
+  "id": "classes/transfiguration/adept",
+  "parent": "classes/transfiguration/student"
+ },
+ {
+  "id": "classes/transfiguration/expert",
+  "parent": "classes/transfiguration/adept"
+ },
+ {
+  "id": "classes/transfiguration/master",
+  "parent": "classes/transfiguration/expert"
+ },
+ {
+  "id": "classes/transfiguration/notes",
+  "parent": "classes/transfiguration/student"
+ },
+ {
+  "id": "classes/duelling/open",
+  "parent": "classes/root"
+ },
+ {
+  "id": "classes/duelling/student",
+  "parent": "classes/duelling/open"
+ },
+ {
+  "id": "classes/duelling/adept",
+  "parent": "classes/duelling/student"
+ },
+ {
+  "id": "classes/duelling/expert",
+  "parent": "classes/duelling/adept"
+ },
+ {
+  "id": "classes/duelling/master",
+  "parent": "classes/duelling/expert"
+ },
+ {
+  "id": "classes/duelling/notes",
+  "parent": "classes/duelling/student"
+ },
+ {
+  "id": "houses/root",
+  "parent": "story/root"
+ },
+ {
+  "id": "houses/first_100",
+  "parent": "houses/root"
+ },
+ {
+  "id": "houses/first_300",
+  "parent": "houses/first_100"
+ },
+ {
+  "id": "houses/cup",
+  "parent": "houses/first_300"
+ },
+ {
+  "id": "houses/common_rooms",
+  "parent": "houses/root"
+ },
+ {
+  "id": "spells/root",
+  "parent": "story/root"
+ },
+ {
+  "id": "spells/ten",
+  "parent": "spells/root"
+ },
+ {
+  "id": "spells/twenty",
+  "parent": "spells/ten"
+ },
+ {
+  "id": "spells/thirty_five",
+  "parent": "spells/twenty"
+ },
+ {
+  "id": "spells/all",
+  "parent": "spells/thirty_five"
+ },
+ {
+  "id": "spells/bench",
+  "parent": "spells/root"
+ },
+ {
+  "id": "spells/combo",
+  "parent": "spells/root"
+ },
+ {
+  "id": "spells/beam",
+  "parent": "spells/combo"
+ },
+ {
+  "id": "spells/dark",
+  "parent": "spells/all"
+ },
+ {
+  "id": "brooms/root",
+  "parent": "story/root"
+ },
+ {
+  "id": "brooms/dive",
+  "parent": "brooms/root"
+ },
+ {
+  "id": "brooms/nimbus",
+  "parent": "brooms/root"
+ },
+ {
+  "id": "brooms/firebolt",
+  "parent": "brooms/nimbus"
+ },
+ {
+  "id": "brooms/match",
+  "parent": "brooms/dive"
+ },
+ {
+  "id": "brooms/win",
+  "parent": "brooms/match"
+ },
+ {
+  "id": "brooms/snitch",
+  "parent": "brooms/match"
+ },
+ {
+  "id": "brooms/cup",
+  "parent": "brooms/win"
+ },
+ {
+  "id": "potions/root",
+  "parent": "story/root"
+ },
+ {
+  "id": "potions/five",
+  "parent": "potions/root"
+ },
+ {
+  "id": "potions/fine",
+  "parent": "potions/five"
+ },
+ {
+  "id": "potions/polyjuice",
+  "parent": "potions/five"
+ },
+ {
+  "id": "potions/felix",
+  "parent": "potions/fine"
+ },
+ {
+  "id": "creatures/root",
+  "parent": "story/root"
+ },
+ {
+  "id": "creatures/hippogriff",
+  "parent": "creatures/root"
+ },
+ {
+  "id": "creatures/niffler",
+  "parent": "creatures/root"
+ },
+ {
+  "id": "creatures/unicorn",
+  "parent": "creatures/hippogriff"
+ },
+ {
+  "id": "creatures/thestral",
+  "parent": "creatures/hippogriff"
+ },
+ {
+  "id": "creatures/centaur",
+  "parent": "creatures/unicorn"
+ },
+ {
+  "id": "creatures/fluffy",
+  "parent": "creatures/niffler"
+ },
+ {
+  "id": "creatures/bestiary",
+  "parent": "creatures/centaur"
+ },
+ {
+  "id": "relics/root",
+  "parent": "story/c6_doe"
+ },
+ {
+  "id": "relics/sword",
+  "parent": "relics/root"
+ },
+ {
+  "id": "relics/locket",
+  "parent": "relics/root"
+ },
+ {
+  "id": "relics/cup",
+  "parent": "relics/root"
+ },
+ {
+  "id": "relics/diadem",
+  "parent": "relics/root"
+ },
+ {
+  "id": "relics/all",
+  "parent": "relics/diadem"
+ },
+ {
+  "id": "relics/hallows",
+  "parent": "story/c7_dawn"
+ },
+ {
+  "id": "explore/root",
+  "parent": "story/root"
+ },
+ {
+  "id": "relics/cloak",
+  "parent": "explore/root"
+ },
+ {
+  "id": "explore/fifteen",
+  "parent": "explore/root"
+ },
+ {
+  "id": "explore/all",
+  "parent": "explore/fifteen"
+ },
+ {
+  "id": "explore/hogsmeade",
+  "parent": "explore/root"
+ },
+ {
+  "id": "explore/passages",
+  "parent": "explore/hogsmeade"
+ },
+ {
+  "id": "explore/kitchens",
+  "parent": "explore/root"
+ },
+ {
+  "id": "explore/forest",
+  "parent": "explore/root"
+ },
+ {
+  "id": "secrets/root",
+  "parent": "explore/root"
+ },
+ {
+  "id": "secrets/twenty",
+  "parent": "secrets/root"
+ },
+ {
+  "id": "secrets/forty",
+  "parent": "secrets/twenty"
+ },
+ {
+  "id": "secrets/cards",
+  "parent": "secrets/root"
+ },
+ {
+  "id": "secrets/post",
+  "parent": "secrets/root"
+ },
+ {
+  "id": "side/root",
+  "parent": "story/root"
+ },
+ {
+  "id": "side/five",
+  "parent": "side/root"
+ },
+ {
+  "id": "side/all",
+  "parent": "side/five"
+ },
+ {
+  "id": "bosses/rematch",
+  "parent": "story/c7_dawn"
+ },
+ {
+  "id": "bosses/all",
+  "parent": "bosses/rematch"
+ },
+ {
+  "id": "wandlore/root",
+  "parent": "spells/bench"
+ }
+]

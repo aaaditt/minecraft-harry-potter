@@ -1,0 +1,23 @@
+{
+ "subject": "astronomy",
+ "room": "anchor:forest",
+ "face": "south",
+ "radius": 600,
+ "number": 3,
+ "exam": true,
+ "rounds": [
+  {
+   "game": "walk",
+   "legs": [
+    "exam.circle"
+   ],
+   "limit": 150
+  },
+  {
+   "game": "orrery",
+   "turns": 5,
+   "here": "exam.circle",
+   "time": 150
+  }
+ ]
+}

@@ -1,0 +1,18 @@
+{
+ "subject": "defence",
+ "room": "lesson.defence.floor",
+ "face": "lesson.defence.wardrobe",
+ "radius": 16,
+ "lanes": 2,
+ "number": 1,
+ "repeat": true,
+ "rounds": [
+  {
+   "game": "bout",
+   "to": 5,
+   "wind": 30,
+   "habit": "guarder",
+   "rival": "teacher"
+  }
+ ]
+}

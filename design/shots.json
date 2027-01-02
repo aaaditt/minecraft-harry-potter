@@ -1,0 +1,178 @@
+[
+ {
+  "id": "headland",
+  "pos": "84 66 150",
+  "yaw": "157",
+  "pitch": "-14",
+  "fov": "60",
+  "time": "NIGHT",
+  "mood": "lamplight",
+  "stage": "c1_crossing",
+  "focus": "the whole castle above the cliff, windows doubled in the lake"
+ },
+ {
+  "id": "bridge",
+  "pos": "0 84 128",
+  "yaw": "180",
+  "pitch": "-14",
+  "fov": "65",
+  "time": "DUSK",
+  "mood": "festival",
+  "stage": "c1_sorting",
+  "focus": "gate, clock tower behind it, two depth planes at each side"
+ },
+ {
+  "id": "entrance_hall",
+  "pos": "0 83 34",
+  "yaw": "180",
+  "pitch": "-8",
+  "fov": "75",
+  "time": "NIGHT",
+  "mood": "lamplight",
+  "stage": "c1_sorting",
+  "focus": "hourglasses, both stairs and the dungeon door in one view"
+ },
+ {
+  "id": "great_hall_door",
+  "pos": "40 83 8",
+  "yaw": "180",
+  "pitch": "-10",
+  "fov": "70",
+  "time": "NIGHT",
+  "mood": "lamplight",
+  "stage": "c1_sorting",
+  "focus": "candles in depth, the dais window, real sky above"
+ },
+ {
+  "id": "great_hall_dais",
+  "pos": "40 84 -26",
+  "yaw": "0",
+  "pitch": "-5",
+  "fov": "75",
+  "time": "DAWN",
+  "mood": "dawn",
+  "stage": "c7_dawn",
+  "focus": "long tables and the doors, sun through the ceiling"
+ },
+ {
+  "id": "common_room",
+  "pos": "70 113 -52",
+  "yaw": "180",
+  "pitch": "5",
+  "fov": "75",
+  "time": "NIGHT",
+  "mood": "storm",
+  "stage": "c1_mirror",
+  "focus": "the fire"
+ },
+ {
+  "id": "library",
+  "pos": "45 99 50",
+  "yaw": "180",
+  "pitch": "25",
+  "fov": "75",
+  "time": "DUSK",
+  "mood": "damp",
+  "stage": "c2_writing",
+  "focus": "three storeys of shelves with one bright desk"
+ },
+ {
+  "id": "potions",
+  "pos": "-40 73 -22",
+  "yaw": "180",
+  "pitch": "0",
+  "fov": "75",
+  "time": "NOON",
+  "mood": "damp",
+  "stage": "c2_remedy",
+  "focus": "coloured bottle light on wet stone"
+ },
+ {
+  "id": "chamber",
+  "pos": "0 33 14",
+  "yaw": "180",
+  "pitch": "-8",
+  "fov": "70",
+  "time": "-",
+  "mood": "damp",
+  "stage": "c2_basilisk",
+  "focus": "the face at the end, one shaft of green light"
+ },
+ {
+  "id": "hogsmeade",
+  "pos": "-48 69 300",
+  "yaw": "270",
+  "pitch": "0",
+  "fov": "65",
+  "time": "DUSK",
+  "mood": "cold",
+  "stage": "c3_lights",
+  "focus": "crooked roofs in snow, the inn sign"
+ },
+ {
+  "id": "forest_deep",
+  "pos": "-300 66 20",
+  "yaw": "90",
+  "pitch": "-8",
+  "fov": "70",
+  "time": "NIGHT",
+  "mood": "rust",
+  "stage": "c6_doe",
+  "focus": "one silver light between trunks"
+ },
+ {
+  "id": "willow",
+  "pos": "-128 66 -88",
+  "yaw": "135",
+  "pitch": "-18",
+  "fov": "65",
+  "time": "DUSK",
+  "mood": "cold",
+  "stage": "c3_willow",
+  "focus": "the tree against the sky"
+ },
+ {
+  "id": "pitch",
+  "pos": "230 100 60",
+  "yaw": "180",
+  "pitch": "20",
+  "fov": "75",
+  "time": "NOON",
+  "mood": "festival",
+  "stage": "c3_match",
+  "focus": "hoops and house stands, castle behind"
+ },
+ {
+  "id": "tower_mark",
+  "pos": "94 143 6",
+  "yaw": "210",
+  "pitch": "-40",
+  "fov": "70",
+  "time": "MIDNIGHT",
+  "mood": "dark_mark",
+  "stage": "c5_tower",
+  "focus": "the mark, green light on the parapet"
+ },
+ {
+  "id": "clearing",
+  "pos": "-246 66 10",
+  "yaw": "120",
+  "pitch": "-5",
+  "fov": "60",
+  "time": "MIDNIGHT",
+  "mood": "truce",
+  "stage": "c7_forest",
+  "focus": "four figures and the dark between them"
+ },
+ {
+  "id": "courtyard_dawn",
+  "pos": "0 84 86",
+  "yaw": "180",
+  "pitch": "-12",
+  "fov": "65",
+  "time": "DAWN",
+  "mood": "dawn",
+  "stage": "c7_dawn",
+  "focus": "the bell arch, scaffolding, first sun on the roofs"
+ }
+]

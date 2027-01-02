@@ -1,0 +1,27 @@
+{
+ "parent": "hogwarts_saga:brooms/root",
+ "display": {
+  "icon": {
+   "id": "minecraft:feather"
+  },
+  "title": {
+   "translate": "advancement.hogwarts_saga.brooms.dive"
+  },
+  "description": {
+   "translate": "advancement.hogwarts_saga.brooms.dive.desc"
+  },
+  "frame": "task",
+  "show_toast": true,
+  "announce_to_chat": false
+ },
+ "criteria": {
+  "done": {
+   "trigger": "minecraft:impossible"
+  }
+ },
+ "requirements": [
+  [
+   "done"
+  ]
+ ]
+}

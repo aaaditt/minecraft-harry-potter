@@ -1,0 +1,27 @@
+{
+ "subject": "astronomy",
+ "room": "anchor:astronomy",
+ "face": "south",
+ "radius": 22,
+ "number": 2,
+ "rounds": [
+  {
+   "game": "stars",
+   "charts": 2,
+   "stars": 7,
+   "seconds": 24
+  },
+  {
+   "game": "stars",
+   "charts": 2,
+   "stars": 9,
+   "seconds": 22
+  },
+  {
+   "game": "stars",
+   "charts": 1,
+   "stars": 12,
+   "seconds": 24
+  }
+ ]
+}

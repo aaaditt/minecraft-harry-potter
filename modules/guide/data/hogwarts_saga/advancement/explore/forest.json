@@ -1,0 +1,57 @@
+{
+ "parent": "hogwarts_saga:explore/root",
+ "display": {
+  "icon": {
+   "id": "minecraft:dark_oak_sapling"
+  },
+  "title": {
+   "translate": "advancement.hogwarts_saga.explore.forest"
+  },
+  "description": {
+   "translate": "advancement.hogwarts_saga.explore.forest.desc"
+  },
+  "frame": "goal",
+  "show_toast": true,
+  "announce_to_chat": true
+ },
+ "criteria": {
+  "car": {
+   "trigger": "minecraft:impossible"
+  },
+  "circle": {
+   "trigger": "minecraft:impossible"
+  },
+  "glade": {
+   "trigger": "minecraft:impossible"
+  },
+  "thestrals": {
+   "trigger": "minecraft:impossible"
+  },
+  "hollow": {
+   "trigger": "minecraft:impossible"
+  },
+  "pool": {
+   "trigger": "minecraft:impossible"
+  }
+ },
+ "requirements": [
+  [
+   "car"
+  ],
+  [
+   "circle"
+  ],
+  [
+   "glade"
+  ],
+  [
+   "thestrals"
+  ],
+  [
+   "hollow"
+  ],
+  [
+   "pool"
+  ]
+ ]
+}

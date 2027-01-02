@@ -1,0 +1,529 @@
+{
+ "variants": {
+  "facing=north,variant=0": {
+   "model": "hogwarts_saga:block/window_five_0"
+  },
+  "facing=north,variant=1": {
+   "model": "hogwarts_saga:block/window_five_1"
+  },
+  "facing=north,variant=2": {
+   "model": "hogwarts_saga:block/window_five_2"
+  },
+  "facing=north,variant=3": {
+   "model": "hogwarts_saga:block/window_five_3"
+  },
+  "facing=north,variant=4": {
+   "model": "hogwarts_saga:block/window_five_4"
+  },
+  "facing=north,variant=5": {
+   "model": "hogwarts_saga:block/window_five_5"
+  },
+  "facing=north,variant=6": {
+   "model": "hogwarts_saga:block/window_five_6"
+  },
+  "facing=north,variant=7": {
+   "model": "hogwarts_saga:block/window_five_7"
+  },
+  "facing=north,variant=8": {
+   "model": "hogwarts_saga:block/window_five_8"
+  },
+  "facing=north,variant=9": {
+   "model": "hogwarts_saga:block/window_five_9"
+  },
+  "facing=north,variant=10": {
+   "model": "hogwarts_saga:block/window_five_10"
+  },
+  "facing=north,variant=11": {
+   "model": "hogwarts_saga:block/window_five_11"
+  },
+  "facing=north,variant=12": {
+   "model": "hogwarts_saga:block/window_five_12"
+  },
+  "facing=north,variant=13": {
+   "model": "hogwarts_saga:block/window_five_13"
+  },
+  "facing=north,variant=14": {
+   "model": "hogwarts_saga:block/window_five_14"
+  },
+  "facing=north,variant=15": {
+   "model": "hogwarts_saga:block/window_five_15"
+  },
+  "facing=north,variant=16": {
+   "model": "hogwarts_saga:block/window_five_16"
+  },
+  "facing=north,variant=17": {
+   "model": "hogwarts_saga:block/window_five_17"
+  },
+  "facing=north,variant=18": {
+   "model": "hogwarts_saga:block/window_five_18"
+  },
+  "facing=north,variant=19": {
+   "model": "hogwarts_saga:block/window_five_19"
+  },
+  "facing=north,variant=20": {
+   "model": "hogwarts_saga:block/window_five_20"
+  },
+  "facing=north,variant=21": {
+   "model": "hogwarts_saga:block/window_five_21"
+  },
+  "facing=north,variant=22": {
+   "model": "hogwarts_saga:block/window_five_22"
+  },
+  "facing=north,variant=23": {
+   "model": "hogwarts_saga:block/window_five_23"
+  },
+  "facing=north,variant=24": {
+   "model": "hogwarts_saga:block/window_five_24"
+  },
+  "facing=north,variant=25": {
+   "model": "hogwarts_saga:block/window_five_25"
+  },
+  "facing=north,variant=26": {
+   "model": "hogwarts_saga:block/window_five_26"
+  },
+  "facing=north,variant=27": {
+   "model": "hogwarts_saga:block/window_five_27"
+  },
+  "facing=north,variant=28": {
+   "model": "hogwarts_saga:block/window_five_28"
+  },
+  "facing=north,variant=29": {
+   "model": "hogwarts_saga:block/window_five_29"
+  },
+  "facing=north,variant=30": {
+   "model": "hogwarts_saga:block/window_five_30"
+  },
+  "facing=north,variant=31": {
+   "model": "hogwarts_saga:block/window_five_31"
+  },
+  "facing=north,variant=32": {
+   "model": "hogwarts_saga:block/window_five_32"
+  },
+  "facing=north,variant=33": {
+   "model": "hogwarts_saga:block/window_five_33"
+  },
+  "facing=north,variant=34": {
+   "model": "hogwarts_saga:block/window_five_34"
+  },
+  "facing=east,variant=0": {
+   "model": "hogwarts_saga:block/window_five_0",
+   "y": 90
+  },
+  "facing=east,variant=1": {
+   "model": "hogwarts_saga:block/window_five_1",
+   "y": 90
+  },
+  "facing=east,variant=2": {
+   "model": "hogwarts_saga:block/window_five_2",
+   "y": 90
+  },
+  "facing=east,variant=3": {
+   "model": "hogwarts_saga:block/window_five_3",
+   "y": 90
+  },
+  "facing=east,variant=4": {
+   "model": "hogwarts_saga:block/window_five_4",
+   "y": 90
+  },
+  "facing=east,variant=5": {
+   "model": "hogwarts_saga:block/window_five_5",
+   "y": 90
+  },
+  "facing=east,variant=6": {
+   "model": "hogwarts_saga:block/window_five_6",
+   "y": 90
+  },
+  "facing=east,variant=7": {
+   "model": "hogwarts_saga:block/window_five_7",
+   "y": 90
+  },
+  "facing=east,variant=8": {
+   "model": "hogwarts_saga:block/window_five_8",
+   "y": 90
+  },
+  "facing=east,variant=9": {
+   "model": "hogwarts_saga:block/window_five_9",
+   "y": 90
+  },
+  "facing=east,variant=10": {
+   "model": "hogwarts_saga:block/window_five_10",
+   "y": 90
+  },
+  "facing=east,variant=11": {
+   "model": "hogwarts_saga:block/window_five_11",
+   "y": 90
+  },
+  "facing=east,variant=12": {
+   "model": "hogwarts_saga:block/window_five_12",
+   "y": 90
+  },
+  "facing=east,variant=13": {
+   "model": "hogwarts_saga:block/window_five_13",
+   "y": 90
+  },
+  "facing=east,variant=14": {
+   "model": "hogwarts_saga:block/window_five_14",
+   "y": 90
+  },
+  "facing=east,variant=15": {
+   "model": "hogwarts_saga:block/window_five_15",
+   "y": 90
+  },
+  "facing=east,variant=16": {
+   "model": "hogwarts_saga:block/window_five_16",
+   "y": 90
+  },
+  "facing=east,variant=17": {
+   "model": "hogwarts_saga:block/window_five_17",
+   "y": 90
+  },
+  "facing=east,variant=18": {
+   "model": "hogwarts_saga:block/window_five_18",
+   "y": 90
+  },
+  "facing=east,variant=19": {
+   "model": "hogwarts_saga:block/window_five_19",
+   "y": 90
+  },
+  "facing=east,variant=20": {
+   "model": "hogwarts_saga:block/window_five_20",
+   "y": 90
+  },
+  "facing=east,variant=21": {
+   "model": "hogwarts_saga:block/window_five_21",
+   "y": 90
+  },
+  "facing=east,variant=22": {
+   "model": "hogwarts_saga:block/window_five_22",
+   "y": 90
+  },
+  "facing=east,variant=23": {
+   "model": "hogwarts_saga:block/window_five_23",
+   "y": 90
+  },
+  "facing=east,variant=24": {
+   "model": "hogwarts_saga:block/window_five_24",
+   "y": 90
+  },
+  "facing=east,variant=25": {
+   "model": "hogwarts_saga:block/window_five_25",
+   "y": 90
+  },
+  "facing=east,variant=26": {
+   "model": "hogwarts_saga:block/window_five_26",
+   "y": 90
+  },
+  "facing=east,variant=27": {
+   "model": "hogwarts_saga:block/window_five_27",
+   "y": 90
+  },
+  "facing=east,variant=28": {
+   "model": "hogwarts_saga:block/window_five_28",
+   "y": 90
+  },
+  "facing=east,variant=29": {
+   "model": "hogwarts_saga:block/window_five_29",
+   "y": 90
+  },
+  "facing=east,variant=30": {
+   "model": "hogwarts_saga:block/window_five_30",
+   "y": 90
+  },
+  "facing=east,variant=31": {
+   "model": "hogwarts_saga:block/window_five_31",
+   "y": 90
+  },
+  "facing=east,variant=32": {
+   "model": "hogwarts_saga:block/window_five_32",
+   "y": 90
+  },
+  "facing=east,variant=33": {
+   "model": "hogwarts_saga:block/window_five_33",
+   "y": 90
+  },
+  "facing=east,variant=34": {
+   "model": "hogwarts_saga:block/window_five_34",
+   "y": 90
+  },
+  "facing=south,variant=0": {
+   "model": "hogwarts_saga:block/window_five_0",
+   "y": 180
+  },
+  "facing=south,variant=1": {
+   "model": "hogwarts_saga:block/window_five_1",
+   "y": 180
+  },
+  "facing=south,variant=2": {
+   "model": "hogwarts_saga:block/window_five_2",
+   "y": 180
+  },
+  "facing=south,variant=3": {
+   "model": "hogwarts_saga:block/window_five_3",
+   "y": 180
+  },
+  "facing=south,variant=4": {
+   "model": "hogwarts_saga:block/window_five_4",
+   "y": 180
+  },
+  "facing=south,variant=5": {
+   "model": "hogwarts_saga:block/window_five_5",
+   "y": 180
+  },
+  "facing=south,variant=6": {
+   "model": "hogwarts_saga:block/window_five_6",
+   "y": 180
+  },
+  "facing=south,variant=7": {
+   "model": "hogwarts_saga:block/window_five_7",
+   "y": 180
+  },
+  "facing=south,variant=8": {
+   "model": "hogwarts_saga:block/window_five_8",
+   "y": 180
+  },
+  "facing=south,variant=9": {
+   "model": "hogwarts_saga:block/window_five_9",
+   "y": 180
+  },
+  "facing=south,variant=10": {
+   "model": "hogwarts_saga:block/window_five_10",
+   "y": 180
+  },
+  "facing=south,variant=11": {
+   "model": "hogwarts_saga:block/window_five_11",
+   "y": 180
+  },
+  "facing=south,variant=12": {
+   "model": "hogwarts_saga:block/window_five_12",
+   "y": 180
+  },
+  "facing=south,variant=13": {
+   "model": "hogwarts_saga:block/window_five_13",
+   "y": 180
+  },
+  "facing=south,variant=14": {
+   "model": "hogwarts_saga:block/window_five_14",
+   "y": 180
+  },
+  "facing=south,variant=15": {
+   "model": "hogwarts_saga:block/window_five_15",
+   "y": 180
+  },
+  "facing=south,variant=16": {
+   "model": "hogwarts_saga:block/window_five_16",
+   "y": 180
+  },
+  "facing=south,variant=17": {
+   "model": "hogwarts_saga:block/window_five_17",
+   "y": 180
+  },
+  "facing=south,variant=18": {
+   "model": "hogwarts_saga:block/window_five_18",
+   "y": 180
+  },
+  "facing=south,variant=19": {
+   "model": "hogwarts_saga:block/window_five_19",
+   "y": 180
+  },
+  "facing=south,variant=20": {
+   "model": "hogwarts_saga:block/window_five_20",
+   "y": 180
+  },
+  "facing=south,variant=21": {
+   "model": "hogwarts_saga:block/window_five_21",
+   "y": 180
+  },
+  "facing=south,variant=22": {
+   "model": "hogwarts_saga:block/window_five_22",
+   "y": 180
+  },
+  "facing=south,variant=23": {
+   "model": "hogwarts_saga:block/window_five_23",
+   "y": 180
+  },
+  "facing=south,variant=24": {
+   "model": "hogwarts_saga:block/window_five_24",
+   "y": 180
+  },
+  "facing=south,variant=25": {
+   "model": "hogwarts_saga:block/window_five_25",
+   "y": 180
+  },
+  "facing=south,variant=26": {
+   "model": "hogwarts_saga:block/window_five_26",
+   "y": 180
+  },
+  "facing=south,variant=27": {
+   "model": "hogwarts_saga:block/window_five_27",
+   "y": 180
+  },
+  "facing=south,variant=28": {
+   "model": "hogwarts_saga:block/window_five_28",
+   "y": 180
+  },
+  "facing=south,variant=29": {
+   "model": "hogwarts_saga:block/window_five_29",
+   "y": 180
+  },
+  "facing=south,variant=30": {
+   "model": "hogwarts_saga:block/window_five_30",
+   "y": 180
+  },
+  "facing=south,variant=31": {
+   "model": "hogwarts_saga:block/window_five_31",
+   "y": 180
+  },
+  "facing=south,variant=32": {
+   "model": "hogwarts_saga:block/window_five_32",
+   "y": 180
+  },
+  "facing=south,variant=33": {
+   "model": "hogwarts_saga:block/window_five_33",
+   "y": 180
+  },
+  "facing=south,variant=34": {
+   "model": "hogwarts_saga:block/window_five_34",
+   "y": 180
+  },
+  "facing=west,variant=0": {
+   "model": "hogwarts_saga:block/window_five_0",
+   "y": 270
+  },
+  "facing=west,variant=1": {
+   "model": "hogwarts_saga:block/window_five_1",
+   "y": 270
+  },
+  "facing=west,variant=2": {
+   "model": "hogwarts_saga:block/window_five_2",
+   "y": 270
+  },
+  "facing=west,variant=3": {
+   "model": "hogwarts_saga:block/window_five_3",
+   "y": 270
+  },
+  "facing=west,variant=4": {
+   "model": "hogwarts_saga:block/window_five_4",
+   "y": 270
+  },
+  "facing=west,variant=5": {
+   "model": "hogwarts_saga:block/window_five_5",
+   "y": 270
+  },
+  "facing=west,variant=6": {
+   "model": "hogwarts_saga:block/window_five_6",
+   "y": 270
+  },
+  "facing=west,variant=7": {
+   "model": "hogwarts_saga:block/window_five_7",
+   "y": 270
+  },
+  "facing=west,variant=8": {
+   "model": "hogwarts_saga:block/window_five_8",
+   "y": 270
+  },
+  "facing=west,variant=9": {
+   "model": "hogwarts_saga:block/window_five_9",
+   "y": 270
+  },
+  "facing=west,variant=10": {
+   "model": "hogwarts_saga:block/window_five_10",
+   "y": 270
+  },
+  "facing=west,variant=11": {
+   "model": "hogwarts_saga:block/window_five_11",
+   "y": 270
+  },
+  "facing=west,variant=12": {
+   "model": "hogwarts_saga:block/window_five_12",
+   "y": 270
+  },
+  "facing=west,variant=13": {
+   "model": "hogwarts_saga:block/window_five_13",
+   "y": 270
+  },
+  "facing=west,variant=14": {
+   "model": "hogwarts_saga:block/window_five_14",
+   "y": 270
+  },
+  "facing=west,variant=15": {
+   "model": "hogwarts_saga:block/window_five_15",
+   "y": 270
+  },
+  "facing=west,variant=16": {
+   "model": "hogwarts_saga:block/window_five_16",
+   "y": 270
+  },
+  "facing=west,variant=17": {
+   "model": "hogwarts_saga:block/window_five_17",
+   "y": 270
+  },
+  "facing=west,variant=18": {
+   "model": "hogwarts_saga:block/window_five_18",
+   "y": 270
+  },
+  "facing=west,variant=19": {
+   "model": "hogwarts_saga:block/window_five_19",
+   "y": 270
+  },
+  "facing=west,variant=20": {
+   "model": "hogwarts_saga:block/window_five_20",
+   "y": 270
+  },
+  "facing=west,variant=21": {
+   "model": "hogwarts_saga:block/window_five_21",
+   "y": 270
+  },
+  "facing=west,variant=22": {
+   "model": "hogwarts_saga:block/window_five_22",
+   "y": 270
+  },
+  "facing=west,variant=23": {
+   "model": "hogwarts_saga:block/window_five_23",
+   "y": 270
+  },
+  "facing=west,variant=24": {
+   "model": "hogwarts_saga:block/window_five_24",
+   "y": 270
+  },
+  "facing=west,variant=25": {
+   "model": "hogwarts_saga:block/window_five_25",
+   "y": 270
+  },
+  "facing=west,variant=26": {
+   "model": "hogwarts_saga:block/window_five_26",
+   "y": 270
+  },
+  "facing=west,variant=27": {
+   "model": "hogwarts_saga:block/window_five_27",
+   "y": 270
+  },
+  "facing=west,variant=28": {
+   "model": "hogwarts_saga:block/window_five_28",
+   "y": 270
+  },
+  "facing=west,variant=29": {
+   "model": "hogwarts_saga:block/window_five_29",
+   "y": 270
+  },
+  "facing=west,variant=30": {
+   "model": "hogwarts_saga:block/window_five_30",
+   "y": 270
+  },
+  "facing=west,variant=31": {
+   "model": "hogwarts_saga:block/window_five_31",
+   "y": 270
+  },
+  "facing=west,variant=32": {
+   "model": "hogwarts_saga:block/window_five_32",
+   "y": 270
+  },
+  "facing=west,variant=33": {
+   "model": "hogwarts_saga:block/window_five_33",
+   "y": 270
+  },
+  "facing=west,variant=34": {
+   "model": "hogwarts_saga:block/window_five_34",
+   "y": 270
+  }
+ }
+}

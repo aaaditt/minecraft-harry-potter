@@ -1,0 +1,69 @@
+{
+ "parent": "hogwarts_saga:classes/creatures/student",
+ "display": {
+  "icon": {
+   "id": "minecraft:writable_book"
+  },
+  "title": {
+   "translate": "advancement.hogwarts_saga.classes.creatures.notes"
+  },
+  "description": {
+   "translate": "advancement.hogwarts_saga.classes.creatures.notes.desc"
+  },
+  "frame": "goal",
+  "show_toast": true,
+  "announce_to_chat": true
+ },
+ "criteria": {
+  "wild_trust": {
+   "trigger": "minecraft:impossible"
+  },
+  "niffler_back": {
+   "trigger": "minecraft:impossible"
+  },
+  "feed_three": {
+   "trigger": "minecraft:impossible"
+  },
+  "thestral": {
+   "trigger": "minecraft:impossible"
+  },
+  "unicorn": {
+   "trigger": "minecraft:impossible"
+  },
+  "sketch_six": {
+   "trigger": "minecraft:impossible"
+  },
+  "ride_together": {
+   "trigger": "minecraft:impossible"
+  },
+  "spare_spider": {
+   "trigger": "minecraft:impossible"
+  }
+ },
+ "requirements": [
+  [
+   "wild_trust"
+  ],
+  [
+   "niffler_back"
+  ],
+  [
+   "feed_three"
+  ],
+  [
+   "thestral"
+  ],
+  [
+   "unicorn"
+  ],
+  [
+   "sketch_six"
+  ],
+  [
+   "ride_together"
+  ],
+  [
+   "spare_spider"
+  ]
+ ]
+}

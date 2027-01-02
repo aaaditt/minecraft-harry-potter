@@ -1,0 +1,27 @@
+{
+ "order": 12,
+ "icon": "minecraft:oak_sign",
+ "title": {
+  "en": "Keys"
+ },
+ "pages": [
+  {
+   "type": "text",
+   "title": {
+    "en": "With a wand"
+   },
+   "text": {
+    "en": "Use: cast the chosen spell.\nAttack: a quick bolt.\nSneak and use: a ward that stops one hit from the front. In its first moment it throws a spell back.\n\nV: next spell. Hold V and press 1 to 4: cast that one at once.\nN: next set of spells.\nHold Z: the spell book."
+   }
+  },
+  {
+   "type": "text",
+   "title": {
+    "en": "Everything else"
+   },
+   "text": {
+    "en": "H: menu.\nJ: journal.\nB: call your broom, or put it away.\nLeft Alt: sidestep, once you have learned it.\nY: point something out.\n\nEvery key can be changed in Options, Controls."
+   }
+  }
+ ]
+}

@@ -1,0 +1,19 @@
+{
+ "variants": {
+  "facing=north": {
+   "model": "hogwarts_saga:block/enchanted_ceiling"
+  },
+  "facing=east": {
+   "model": "hogwarts_saga:block/enchanted_ceiling",
+   "y": 90
+  },
+  "facing=south": {
+   "model": "hogwarts_saga:block/enchanted_ceiling",
+   "y": 180
+  },
+  "facing=west": {
+   "model": "hogwarts_saga:block/enchanted_ceiling",
+   "y": 270
+  }
+ }
+}

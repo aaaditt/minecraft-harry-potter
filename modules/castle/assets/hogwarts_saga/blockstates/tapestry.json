@@ -1,0 +1,94 @@
+{
+ "variants": {
+  "facing=north,variant=0": {
+   "model": "hogwarts_saga:block/tapestry_0"
+  },
+  "facing=north,variant=1": {
+   "model": "hogwarts_saga:block/tapestry_1"
+  },
+  "facing=north,variant=2": {
+   "model": "hogwarts_saga:block/tapestry_2"
+  },
+  "facing=north,variant=3": {
+   "model": "hogwarts_saga:block/tapestry_3"
+  },
+  "facing=north,variant=4": {
+   "model": "hogwarts_saga:block/tapestry_4"
+  },
+  "facing=north,variant=5": {
+   "model": "hogwarts_saga:block/tapestry_5"
+  },
+  "facing=east,variant=0": {
+   "model": "hogwarts_saga:block/tapestry_0",
+   "y": 90
+  },
+  "facing=east,variant=1": {
+   "model": "hogwarts_saga:block/tapestry_1",
+   "y": 90
+  },
+  "facing=east,variant=2": {
+   "model": "hogwarts_saga:block/tapestry_2",
+   "y": 90
+  },
+  "facing=east,variant=3": {
+   "model": "hogwarts_saga:block/tapestry_3",
+   "y": 90
+  },
+  "facing=east,variant=4": {
+   "model": "hogwarts_saga:block/tapestry_4",
+   "y": 90
+  },
+  "facing=east,variant=5": {
+   "model": "hogwarts_saga:block/tapestry_5",
+   "y": 90
+  },
+  "facing=south,variant=0": {
+   "model": "hogwarts_saga:block/tapestry_0",
+   "y": 180
+  },
+  "facing=south,variant=1": {
+   "model": "hogwarts_saga:block/tapestry_1",
+   "y": 180
+  },
+  "facing=south,variant=2": {
+   "model": "hogwarts_saga:block/tapestry_2",
+   "y": 180
+  },
+  "facing=south,variant=3": {
+   "model": "hogwarts_saga:block/tapestry_3",
+   "y": 180
+  },
+  "facing=south,variant=4": {
+   "model": "hogwarts_saga:block/tapestry_4",
+   "y": 180
+  },
+  "facing=south,variant=5": {
+   "model": "hogwarts_saga:block/tapestry_5",
+   "y": 180
+  },
+  "facing=west,variant=0": {
+   "model": "hogwarts_saga:block/tapestry_0",
+   "y": 270
+  },
+  "facing=west,variant=1": {
+   "model": "hogwarts_saga:block/tapestry_1",
+   "y": 270
+  },
+  "facing=west,variant=2": {
+   "model": "hogwarts_saga:block/tapestry_2",
+   "y": 270
+  },
+  "facing=west,variant=3": {
+   "model": "hogwarts_saga:block/tapestry_3",
+   "y": 270
+  },
+  "facing=west,variant=4": {
+   "model": "hogwarts_saga:block/tapestry_4",
+   "y": 270
+  },
+  "facing=west,variant=5": {
+   "model": "hogwarts_saga:block/tapestry_5",
+   "y": 270
+  }
+ }
+}

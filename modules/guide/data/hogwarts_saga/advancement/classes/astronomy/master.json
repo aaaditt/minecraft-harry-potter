@@ -1,0 +1,36 @@
+{
+ "fabric:load_conditions": [
+  {
+   "condition": "fabric:registry_contains",
+   "registry": "minecraft:item",
+   "values": [
+    "hogwarts_saga:star_chart"
+   ]
+  }
+ ],
+ "parent": "hogwarts_saga:classes/astronomy/expert",
+ "display": {
+  "icon": {
+   "id": "hogwarts_saga:star_chart"
+  },
+  "title": {
+   "translate": "advancement.hogwarts_saga.classes.astronomy.master"
+  },
+  "description": {
+   "translate": "advancement.hogwarts_saga.classes.astronomy.master.desc"
+  },
+  "frame": "challenge",
+  "show_toast": true,
+  "announce_to_chat": true
+ },
+ "criteria": {
+  "done": {
+   "trigger": "minecraft:impossible"
+  }
+ },
+ "requirements": [
+  [
+   "done"
+  ]
+ ]
+}

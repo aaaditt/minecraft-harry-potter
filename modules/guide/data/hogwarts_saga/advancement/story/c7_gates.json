@@ -1,0 +1,27 @@
+{
+ "parent": "hogwarts_saga:story/c7_prepare",
+ "display": {
+  "icon": {
+   "id": "minecraft:iron_door"
+  },
+  "title": {
+   "translate": "advancement.hogwarts_saga.story.c7_gates"
+  },
+  "description": {
+   "translate": "advancement.hogwarts_saga.story.c7_gates.desc"
+  },
+  "frame": "task",
+  "show_toast": false,
+  "announce_to_chat": false
+ },
+ "criteria": {
+  "done": {
+   "trigger": "minecraft:impossible"
+  }
+ },
+ "requirements": [
+  [
+   "done"
+  ]
+ ]
+}

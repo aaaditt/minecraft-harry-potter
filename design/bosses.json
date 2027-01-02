@@ -1,0 +1,158 @@
+{
+ "bodies": [
+  {
+   "id": "troll",
+   "size": "3.6 x 1.8",
+   "shape": "FH's troll, broader; club trails on the ground",
+   "colours": "7A8574 A39A7C 4A3C30",
+   "idle": "scratches with the club",
+   "move": "looks at the club it just lost",
+   "voice": "FH troll design, repainted"
+  },
+  {
+   "id": "basilisk",
+   "size": "2.5 x 26",
+   "shape": "13 linked segments that follow a path; blade crest",
+   "colours": "1F3A28 4E7A48 D8D2A8 F2D038",
+   "idle": "slides through its own coils",
+   "move": "rises out of a pipe; after the blinding, milky scars",
+   "voice": "new"
+  },
+  {
+   "id": "dementor",
+   "size": "2.8 x 1.0",
+   "shape": "FH's dementor, longer sleeves, no feet",
+   "colours": "14161C 2B3038 7A8690",
+   "idle": "turns before you do",
+   "move": "breathes in",
+   "voice": "FH dementor, repainted"
+  },
+  {
+   "id": "dragon",
+   "size": "4.2 x 13, wings 18",
+   "shape": "chained neck, torn wing",
+   "colours": "5A3A22 8C5A2E F07A1E 2A1A14",
+   "idle": "tests the chain",
+   "move": "throat glows for the 24 ticks of the tell",
+   "voice": "new"
+  },
+  {
+   "id": "nagini",
+   "size": "1.4 x 9",
+   "shape": "thick patterned rope",
+   "colours": "5C5A32 8A7A48 5A3A5C",
+   "idle": "lies across a doorway",
+   "move": "speaks with somebody's voice, mouth shut",
+   "voice": "new"
+  },
+  {
+   "id": "voldemort",
+   "size": "2.3 x 0.7",
+   "shape": "very narrow, sleeves longer than the arms",
+   "colours": "D9D6CC 141A16 7A1E22",
+   "idle": "feet never quite touch the floor",
+   "move": "in the last phase he walks, and the robe stops moving",
+   "voice": "new"
+  },
+  {
+   "id": "death_eater",
+   "size": "1.9 x 0.6",
+   "shape": "FH's, plus three mask patterns",
+   "colours": "18181C C9C4B4 5A5A66",
+   "idle": "stands too still",
+   "move": "smoke step",
+   "voice": "FH design, repainted"
+  }
+ ],
+ "time": [
+  {
+   "id": "troll",
+   "hp": "120",
+   "props": "70",
+   "open": "0.55",
+   "fixed": "90",
+   "plan": "150"
+  },
+  {
+   "id": "basilisk",
+   "hp": "180",
+   "props": "120",
+   "open": "0.40",
+   "fixed": "170",
+   "plan": "240"
+  },
+  {
+   "id": "nagini",
+   "hp": "240",
+   "props": "48",
+   "open": "0.40",
+   "fixed": "120",
+   "plan": "240"
+  },
+  {
+   "id": "voldemort_final",
+   "hp": "420",
+   "props": "60",
+   "open": "0.35",
+   "fixed": "160",
+   "plan": "390"
+  }
+ ],
+ "gates": [
+  {
+   "boss": "troll",
+   "gate": "stands up again",
+   "ways": "prop:club, prop:chandelier, bolt"
+  },
+  {
+   "boss": "basilisk",
+   "gate": "skin turns bolts in phase 1",
+   "ways": "prop:pipe mouth, bolt, spell:diffindo"
+  },
+  {
+   "boss": "basilisk",
+   "gate": "gaze",
+   "ways": "prop:pools, prop:sneaking"
+  },
+  {
+   "boss": "dementors",
+   "gate": "the Host",
+   "ways": "spell:patronus"
+  },
+  {
+   "boss": "dragon",
+   "gate": "fire",
+   "ways": "prop:rocks, spell:protego"
+  },
+  {
+   "boss": "voldemort_return",
+   "gate": "the chain",
+   "ways": "prop:friend, prop:Bram, spell:relashio"
+  },
+  {
+   "boss": "nagini",
+   "gate": "coils",
+   "ways": "prop:friend, prop:six taps, spell:relashio"
+  },
+  {
+   "boss": "nagini",
+   "gate": "end of the fight",
+   "ways": "item:four_houses:godric_gryffindor_sword"
+  },
+  {
+   "boss": "voldemort_final",
+   "gate": "shield",
+   "ways": "ward, bolt, spell:diffindo, spell:reducto"
+  },
+  {
+   "boss": "voldemort_final",
+   "gate": "fire snake",
+   "ways": "prop:fountains, spell:aguamenti"
+  },
+  {
+   "boss": "voldemort_final",
+   "gate": "end of the fight",
+   "ways": "spell:expelliarmus"
+  }
+ ]
+}

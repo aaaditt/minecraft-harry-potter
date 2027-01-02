@@ -1,0 +1,36 @@
+{
+ "subject": "defence",
+ "room": "lesson.defence.floor",
+ "face": "lesson.defence.wardrobe",
+ "radius": 16,
+ "lanes": 2,
+ "number": 1,
+ "teach": [
+  "protego",
+  "expelliarmus"
+ ],
+ "teach_exceeds": [
+  "desmaius"
+ ],
+ "teach_outstanding": [
+  "impedimenta"
+ ],
+ "rounds": [
+  {
+   "game": "tell",
+   "tells": 6,
+   "window": 36
+  },
+  {
+   "game": "tell",
+   "tells": 8,
+   "window": 28
+  },
+  {
+   "game": "tell",
+   "tells": 8,
+   "window": 22,
+   "gap": 12
+  }
+ ]
+}

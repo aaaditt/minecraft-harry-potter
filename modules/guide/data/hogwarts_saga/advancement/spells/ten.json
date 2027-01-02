@@ -1,0 +1,27 @@
+{
+ "parent": "hogwarts_saga:spells/root",
+ "display": {
+  "icon": {
+   "id": "minecraft:book"
+  },
+  "title": {
+   "translate": "advancement.hogwarts_saga.spells.ten"
+  },
+  "description": {
+   "translate": "advancement.hogwarts_saga.spells.ten.desc"
+  },
+  "frame": "task",
+  "show_toast": true,
+  "announce_to_chat": false
+ },
+ "criteria": {
+  "done": {
+   "trigger": "minecraft:impossible"
+  }
+ },
+ "requirements": [
+  [
+   "done"
+  ]
+ ]
+}

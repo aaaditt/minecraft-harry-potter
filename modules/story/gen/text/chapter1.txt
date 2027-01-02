@@ -1,0 +1,290 @@
+# Texts of chapter 1. Format: gen/text.py. All lines are original.
+task.c1_wand.way = Find the brick wall in the back yard
+task.c1_wand.bricks = Touch the three loose bricks (use)
+task.c1_wand.counter = Go to Ollivander's counter
+task.c1_wand.wand = Let Ollivander find your wand
+task.c1_wand.boxes = Boxes are falling: hit them with your wand (attack)
+label.brick1 = Three loose bricks
+label.box1 = Falling box
+label.box2 = Falling box
+label.box3 = Falling box
+
+[c1_wand.brick1]
+glass/neutral: The brick is warm, as if somebody had just let go of it.
+[c1_wand.open]
+passer/warm: There it goes! Mind your toes, it never folds the same way twice.
+passer/neutral: New ones, are you? Ollivander first. Everything else can wait for a wand.
+[c1_wand.again]
+ollivander/warm: Ah. We have met, that wand and I. You did not wait for the story, and why should you.
+ollivander/neutral: Hold still. Yes. It has got used to you. That takes some people ten years.
+[wand.q1]
+ollivander/warm: A new face. Good. Sit, stand, it does not matter to the wood.
+ollivander/neutral: Tell me: you find a locked box with nobody's name on it. What do you do?
+? Leave it, and ask around whose it is
+? Open it. That is what boxes are for
+? Shake it, listen, and guess
+[wand.q2]
+ollivander/neutral: Hm. Try this one. Just a small wave.
+ollivander/afraid: No! Put it down! That was my best shelf.
+ollivander/neutral: Next question. What wakes you at night?
+? The thought that I forgot somebody
+? Nothing. I sleep like a stone
+? An idea I must write down
+[wand.q3]
+ollivander/neutral: Then perhaps this. Gently, please.
+ollivander/stern: Also no. It has gone for the lamp, and now for my hat.
+ollivander/neutral: Your friend is about to do something foolish. You ...
+? stand next to them, just in case
+? do it first
+? ask what happens if it works
+[wand.q4]
+ollivander/warm: I begin to see. One last question, and answer quickly.
+ollivander/neutral: A wand remembers. What should yours remember about you?
+? That I was kind when it cost something
+? That I did not step back
+? That I kept asking
+[wand.chosen0]
+ollivander/warm: Unicorn hair. It is loyal, and it will notice if you are not.
+[wand.chosen1]
+ollivander/warm: Dragon heartstring. Strong, quick to learn, and quick to be bored. Feed it work.
+[wand.chosen2]
+ollivander/warm: Phoenix feather. Such wands choose late and rarely explain themselves.
+[c1_wand.done]
+ollivander/neutral: Three more boxes saved. You see? It likes you already.
+ollivander/warm: The night train will not wait. Between platforms nine and ten: walk as if you mean it.
+
+task.c1_station.way = Go to King's Cross, to the pillar between nine and ten
+task.c1_station.pillar = Run straight at the pillar
+task.c1_station.seat = Talk to the girl in the first compartment
+task.c1_station.trolley = The trolley is here: buy something, or do not
+task.c1_station.window = Stretch your legs: look out of the window in the corridor
+task.c1_station.hagrid = Talk to Hagrid on the platform
+label.toad = A toad, hiding
+[c1_station.run]
+porter/neutral: That pillar? Solid brick, I leaned on it this morning.
+porter/warm: Still, people run at it every year, and I never have to sweep anybody up.
+[c1_station.ottilie]
+ottilie/warm: Is this seat free? Every other one is full, or has Caspian Rook in it.
+ottilie/neutral: I am Ottilie. Ottilie Finch. I talk when I am nervous. I am always nervous.
+ottilie/afraid: You have not seen a toad? Green, round, looks disappointed. He was here a minute ago.
+[c1_station.caspian]
+caspian/cold: So this is where they put the ones who came with a paper bag for a trunk.
+ottilie/neutral: It is a good bag.
+caspian/neutral: Rook. You will have heard the name. Try to sort well. Or do not.
+[c1_station.trolley]
+trolley/warm: Anything sweet, dears? The frogs jump, the juice does not. First one is on the house.
+? A chocolate frog, please
+? Pumpkin juice, please
+? Nothing, thank you
+[c1_station.window]
+ottilie/neutral: Look, the last village. After that there is only dark and water.
+ottilie/afraid: Did you just ... no. The glass is old. It must be the glass.
+[c1_station.platform]
+hagrid/warm: First-years! First-years to me! Mind the step, and mind the gap under the train!
+[c1_station.toad]
+ottilie/warm: You found him! Under the train! He does that. He likes to be where the noise is.
+[c1_station.hagrid]
+hagrid/warm: There you are. Hagrid. Keeper of the keys, and of anything with too many legs.
+hagrid/neutral: Got your letter signed? Good. Give it here, they want them back this year.
+hagrid/warm: Boats are down by the water. No more than four to a boat, and no hands in the lake.
+[c1_station.hagrid_toad]
+hagrid/warm: A toad finder! That's a good sign, that is. Most folk step over them.
+hagrid/neutral: Got your letter signed? Give it here, they want them back this year.
+hagrid/warm: Boats are down by the water. No more than four to a boat, and no hands in the lake.
+[c1_station.letters]
+crane/neutral: I will take the letters, Hagrid. Thank you. All of them signed? In their own hand?
+hagrid/neutral: Every one, Professor Crane. Funny thing to be careful about.
+crane/warm: I like to know who is coming.
+
+task.c1_crossing.way = Go down to the jetty behind the station
+task.c1_crossing.boat = Grindylows! Knock them off the boats (attack)
+[c1_crossing.start]
+hagrid/warm: Everybody sitting? Off we go, then. They know the way better than I do.
+[c1_crossing.bump]
+ottilie/afraid: Something is under us. Something is under us and it is bigger than the boat.
+hagrid/neutral: That's only the squid. He likes to count you.
+[c1_crossing.grindylows]
+hagrid/stern: Now those are not the squid! Grindylows! Wands out, knock 'em off the side!
+[c1_crossing.castle]
+ottilie/warm: Oh.
+hagrid/warm: Aye. Everybody says that.
+[c1_crossing.land]
+hagrid/neutral: Out you hop. I got the last of them with the oar, no harm done.
+hagrid/warm: Up the stairs and into the Great Hall. Professor McGonagall does not like to wait.
+[c1_crossing.land_won]
+hagrid/warm: Look at that, not one of them got a finger in! Never saw first-years do that.
+hagrid/neutral: Up the stairs and into the Great Hall. Professor McGonagall does not like to wait.
+
+task.c1_sorting.way = Climb the stairs from the boathouse to the Great Hall
+task.c1_sorting.hat = Walk up to the Sorting Hat and talk to it
+task.c1_sorting.dumbledore = The headmaster has stopped at your place: talk to him
+[c1_sorting.again]
+hat/warm: You again! I have sat on that head before. I have not changed my mind, and I can tell that you have not either.
+hat/neutral: Go and sit with your own. The rest of the hall has only just arrived.
+[c1_sorting.caspian]
+mcgonagall/stern: Rook, Caspian.
+hat/neutral: Another Rook. Your father sat here too, and told me what to say. SLYTHERIN!
+caspian/cold: Your turn, Finch. Do not trip. Everybody is watching.
+[c1_sorting.ottilie]
+ottilie/afraid: I have been told where I belong all my life. I did not expect a hat to be nicer about it.
+[sort.toad]
+hat/warm: Well, well. You crawled under a train for somebody else's toad. I felt that from here.
+hat/neutral: Four questions. I know the answers. I ask so that you do.
+? I am ready
+[sort.lake]
+hat/warm: Wet sleeves and a grin. The lake tried you, and got its own knuckles rapped.
+hat/neutral: Four questions. I know the answers. I ask so that you do.
+? I am ready
+[sort.plain]
+hat/warm: Quiet up here. Good. Most heads are like a market on Saturday.
+hat/neutral: Four questions. I know the answers. I ask so that you do.
+? I am ready
+[sort.q1]
+hat/neutral: Two paths in a forest. One has lanterns. One has footprints that stop. Which one?
+? The footprints. Somebody may need me
+? The lanterns, and I bring everybody along
+? Neither yet. Why do they stop?
+? The one that nobody expects me to take
+[sort.q2]
+hat/neutral: You could have one of these for a day.
+? A sword that never breaks
+? A table that is never empty
+? A book that answers back
+? A key that opens anything
+[sort.q3]
+hat/neutral: What would hurt most to hear about yourself?
+? That I was a coward
+? That I was unkind
+? That I was wrong and never noticed
+? That I was ordinary
+[sort.q4]
+hat/warm: And the last one, which counts double, because I say so. Where do you want to sit?
+? With the loud ones. Gryffindor
+? With the kind ones. Hufflepuff
+? With the curious ones. Ravenclaw
+? With the ones who get there. Slytherin
+[sort.gryffindor]
+hat/stern: GRYFFINDOR!
+[sort.hufflepuff]
+hat/stern: HUFFLEPUFF!
+[sort.ravenclaw]
+hat/stern: RAVENCLAW!
+[sort.slytherin]
+hat/stern: SLYTHERIN!
+[c1_sorting.feast]
+dumbledore/warm: Welcome. I had prepared a speech. The potatoes are hot, so I will not give it.
+ottilie/warm: There is a ceiling, and it is raining in it, and nobody is wet!
+[c1_sorting.dumbledore]
+dumbledore/warm: You have eaten. Good. May I ask you something that is none of my business?
+dumbledore/neutral: What were you most afraid of today?
+? That nobody would sit with me
+? The dark water
+? That there had been a mistake, and I must go home
+? Nothing
+[c1_sorting.night]
+dumbledore/neutral: Thank you. I shall remember that. One day you may want it back.
+imogen/stern: Imogen Vale, Head Girl. Bed by ten. I do not say it twice, I only look at you.
+
+task.c1_charms.lesson = Go to Charms, ground floor, and talk to Professor Flitwick
+[c1_charms.flitwick]
+flitwick/warm: Come in, come in! Shoes off if you like, the carpet is soft for a reason.
+flitwick/neutral: Today we make light, and then we make something light. Both are harder than they sound.
+[c1_charms.end]
+flitwick/warm: Floating! And nobody on fire! That is a first lesson I can write home about.
+flitwick/neutral: Professor Crane asked to see you later. First floor. Defence Against the Dark Arts.
+
+task.c1_mirror.way = Visit Professor Crane in the Defence classroom, first floor
+task.c1_mirror.crane = Talk to Professor Crane
+task.c1_mirror.home = Find the door of your common room, and answer it
+task.c1_mirror.bed = Go up to the dormitory and find your bed
+label.door = Common room
+label.bed = Your bed
+[c1_mirror.crane_two]
+crane/warm: You came together. I hoped so. I had a friend here once. It is a large place to be alone in.
+crane/neutral: This belonged to two people. It broke long ago, quite cleanly. One half each.
+crane/warm: It shows you where the other one is. And it keeps pictures, if a moment is worth it.
+[c1_mirror.crane_more]
+crane/warm: So many of you. Good. I had one friend here once, and it was not enough.
+crane/neutral: This mirror broke long ago, into halves. I have cut it further. One piece for each of you.
+crane/warm: It shows you where the others are. And it keeps pictures, if a moment is worth it.
+[c1_mirror.crane_one]
+crane/warm: Come in, both of you. I had a friend here once. It is a large place to be alone in.
+crane/neutral: This mirror broke long ago, quite cleanly. One half for you. One for Miss Finch.
+crane/warm: It shows you where the other one is. And it keeps pictures, if a moment is worth it.
+[c1_mirror.ottilie]
+ottilie/neutral: He gave it away as if it burned him. Did you see that? No? Then I imagined it.
+[half.ottilie]
+ottilie/neutral: Wait. This is yours, really. I only kept it warm.
+ottilie/afraid: It never liked me. You try.
+[home.gryffindor]
+door_gryffindor/stern: Password. No password, no fire, no cushions, no gossip.
+? Caput Draconis?
+? Warm Socks
+? I live here. Let me in
+[home.gryffindor.no]
+door_gryffindor/stern: Certainly not. Think of what your feet wish for on a stone floor.
+[home.gryffindor.open]
+door_gryffindor/warm: Warm Socks it is. Wipe the ones you have.
+[home.hufflepuff]
+door_hufflepuff/neutral: A barrel hums. It wants a rhythm on its lid.
+? One long knock
+? Two short, two long, like a kettle coming to the boil
+? Kick it
+[home.hufflepuff.no]
+door_hufflepuff/neutral: The barrel gurgles. You step back just before the vinegar.
+[home.hufflepuff.open]
+door_hufflepuff/warm: The lid swings open. It smells of toast.
+[home.ravenclaw]
+door_ravenclaw/neutral: I am taken from you before you give me, and you only have me once you have kept me.
+? A secret
+? Your word
+? A coin
+[home.ravenclaw.no]
+door_ravenclaw/neutral: Close, and yet outside. What is given, and kept, at the same time?
+[home.ravenclaw.open]
+door_ravenclaw/warm: Your word. Keep it, and come in.
+[home.slytherin]
+door_slytherin/neutral: The wall is bare. It waits to hear its word.
+? Open
+? Patience
+? Please
+[home.slytherin.no]
+door_slytherin/neutral: Nothing. The wall seems to have more time than you.
+[home.slytherin.open]
+door_slytherin/neutral: Patience. The stones slide apart without a sound.
+[c1_mirror.bed]
+imogen/neutral: Your name is on it. Somebody carved it, badly, with love. Good night.
+[c1_mirror.voice]
+glass/cold: Good evening, {name}.
+glass/cold: Do not be frightened. I have been waiting for somebody to talk to.
+
+task.c1_troll.way = Go to the pumpkin feast in the Great Hall
+task.c1_troll.imogen = Ottilie is missing: talk to Imogen at the doors
+task.c1_troll.trail = Follow the broken doors down to the undercroft
+task.c1_troll.boss = Defeat the troll: float its club, or drop a chandelier on it
+task.c1_troll.ottilie = Talk to Ottilie
+[c1_troll.feast]
+dumbledore/warm: Pumpkins, and a sky with thunder in it. The house-elves have outdone themselves.
+imogen/neutral: One seat is empty. Finch. Has anybody seen Finch?
+[c1_troll.doors]
+filch/afraid: Troll! Troll on the stairs! It came through the door! It came through the WALL!
+mcgonagall/stern: Prefects, take your houses upstairs. Walk. Do not run.
+[c1_troll.imogen]
+imogen/stern: I hold this door. Nobody goes out.
+imogen/neutral: Finch ran down before the pudding. Filch's cat was shut in the undercroft, and it cried.
+imogen/warm: I am going to look at the ceiling now. When I look down again I will count you.
+[c1_troll.glass]
+glass/cold: The left stair, {name}. Follow the broken doors. Quickly, she is small.
+[c1_troll.barred]
+ottilie/afraid: Here! I am behind the bars! I barred the other door, it cannot get out that way!
+ottilie/neutral: The chandeliers! The chains are rusty! Make it stand under one!
+[hint.c1_troll.boss]
+ottilie/afraid: Its club! Lift the club when it swings back, then let go!
+[absent.troll]
+ottilie/warm: It hit its own head on the arch! It is asleep! It is actually snoring!
+[c1_troll.ottilie]
+ottilie/warm: The cat is fine. I am fine. I may sit down for a minute, or for a week.
+ottilie/neutral: How did you know the way? Nobody saw me go.
+[c1_troll.mcgonagall]
+mcgonagall/stern: I have a great many things to say about this. I find I cannot begin.
+mcgonagall/warm: Fifty points. And straight to bed, before I find the beginning.

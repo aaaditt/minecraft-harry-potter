@@ -1,0 +1,19 @@
+{
+ "subject": "astronomy",
+ "room": "anchor:astronomy",
+ "face": "south",
+ "radius": 600,
+ "number": 2,
+ "exam": true,
+ "rounds": [
+  {
+   "game": "dials",
+   "places": [
+    "anchor:library",
+    "anchor:courtyard",
+    "anchor:owlery"
+   ],
+   "limit": 240
+  }
+ ]
+}

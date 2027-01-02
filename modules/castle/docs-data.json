@@ -1,0 +1,855 @@
+{
+ "module": "castle",
+ "name": "Hogwarts",
+ "about": "Hogwarts Castle on its rock above the lake: Great Hall, eight classrooms, library, four common rooms, dungeons, towers and the places nobody talks about.",
+ "locations": [
+  {
+   "id": "arrival",
+   "name": "Hogwarts viaduct, ground floor",
+   "pos": [
+    0,
+    81,
+    110
+   ]
+  },
+  {
+   "id": "courtyard",
+   "name": "Clock Tower Courtyard, ground floor",
+   "pos": [
+    0,
+    81,
+    60
+   ]
+  },
+  {
+   "id": "great_hall",
+   "name": "Great Hall, ground floor",
+   "pos": [
+    40,
+    81,
+    -10
+   ]
+  },
+  {
+   "id": "charms",
+   "name": "Charms classroom, ground floor",
+   "pos": [
+    -45,
+    81,
+    20
+   ]
+  },
+  {
+   "id": "transfiguration",
+   "name": "Transfiguration classroom, ground floor",
+   "pos": [
+    55,
+    81,
+    20
+   ]
+  },
+  {
+   "id": "greenhouse",
+   "name": "Greenhouse, ground level",
+   "pos": [
+    -85,
+    81,
+    60
+   ]
+  },
+  {
+   "id": "dada",
+   "name": "Defence Against the Dark Arts classroom, first floor",
+   "pos": [
+    -45,
+    91,
+    20
+   ]
+  },
+  {
+   "id": "hospital",
+   "name": "Hospital Wing, first floor",
+   "pos": [
+    0,
+    91,
+    10
+   ]
+  },
+  {
+   "id": "potions",
+   "name": "Potions classroom, dungeon",
+   "pos": [
+    -40,
+    71,
+    -30
+   ]
+  },
+  {
+   "id": "library",
+   "name": "Library, first floor",
+   "pos": [
+    45,
+    91,
+    40
+   ]
+  },
+  {
+   "id": "headmaster",
+   "name": "Headmaster's Office, tower room",
+   "pos": [
+    0,
+    121,
+    -70
+   ]
+  },
+  {
+   "id": "gryffindor",
+   "name": "Gryffindor common room, tower room",
+   "pos": [
+    70,
+    111,
+    -60
+   ]
+  },
+  {
+   "id": "ravenclaw",
+   "name": "Ravenclaw common room, tower room",
+   "pos": [
+    -70,
+    111,
+    -60
+   ]
+  },
+  {
+   "id": "slytherin",
+   "name": "Slytherin common room, dungeon",
+   "pos": [
+    -70,
+    66,
+    0
+   ]
+  },
+  {
+   "id": "hufflepuff",
+   "name": "Hufflepuff common room, dungeon",
+   "pos": [
+    70,
+    71,
+    0
+   ]
+  },
+  {
+   "id": "requirement",
+   "name": "Room of Requirement, seventh floor",
+   "pos": [
+    -20,
+    101,
+    -70
+   ]
+  },
+  {
+   "id": "astronomy",
+   "name": "Astronomy Tower, top",
+   "pos": [
+    90,
+    141,
+    0
+   ]
+  },
+  {
+   "id": "kitchens",
+   "name": "Kitchens, dungeon",
+   "pos": [
+    40,
+    71,
+    -10
+   ]
+  },
+  {
+   "id": "owlery",
+   "name": "Owlery, tower room",
+   "pos": [
+    -95,
+    111,
+    20
+   ]
+  },
+  {
+   "id": "chamber",
+   "name": "Chamber of Secrets, under the castle",
+   "pos": [
+    0,
+    30,
+    -20
+   ]
+  }
+ ],
+ "items": [
+  {
+   "id": "hogwarts_saga:armchair_gryffindor",
+   "name": "Gryffindor Armchair"
+  },
+  {
+   "id": "hogwarts_saga:sofa_gryffindor",
+   "name": "Gryffindor Sofa"
+  },
+  {
+   "id": "hogwarts_saga:armchair_hufflepuff",
+   "name": "Hufflepuff Armchair"
+  },
+  {
+   "id": "hogwarts_saga:sofa_hufflepuff",
+   "name": "Hufflepuff Sofa"
+  },
+  {
+   "id": "hogwarts_saga:armchair_ravenclaw",
+   "name": "Ravenclaw Armchair"
+  },
+  {
+   "id": "hogwarts_saga:sofa_ravenclaw",
+   "name": "Ravenclaw Sofa"
+  },
+  {
+   "id": "hogwarts_saga:armchair_slytherin",
+   "name": "Slytherin Armchair"
+  },
+  {
+   "id": "hogwarts_saga:sofa_slytherin",
+   "name": "Slytherin Sofa"
+  },
+  {
+   "id": "hogwarts_saga:chair",
+   "name": "Carved Chair"
+  },
+  {
+   "id": "hogwarts_saga:teacher_chair",
+   "name": "Teacher's Chair"
+  },
+  {
+   "id": "hogwarts_saga:headmaster_throne",
+   "name": "Headmaster's Golden Chair"
+  },
+  {
+   "id": "hogwarts_saga:bench",
+   "name": "Long Bench"
+  },
+  {
+   "id": "hogwarts_saga:stool",
+   "name": "Stool"
+  },
+  {
+   "id": "hogwarts_saga:hall_table",
+   "name": "Great Hall Table"
+  },
+  {
+   "id": "hogwarts_saga:round_table",
+   "name": "Round Table"
+  },
+  {
+   "id": "hogwarts_saga:spindly_table",
+   "name": "Spindle-Legged Table"
+  },
+  {
+   "id": "hogwarts_saga:school_desk",
+   "name": "School Desk"
+  },
+  {
+   "id": "hogwarts_saga:headmaster_desk",
+   "name": "Headmaster's Desk"
+  },
+  {
+   "id": "hogwarts_saga:jar_shelf",
+   "name": "Shelf of Jars"
+  },
+  {
+   "id": "hogwarts_saga:potion_rack",
+   "name": "Potion Rack"
+  },
+  {
+   "id": "hogwarts_saga:blackboard",
+   "name": "Blackboard"
+  },
+  {
+   "id": "hogwarts_saga:notice_board",
+   "name": "Notice Board"
+  },
+  {
+   "id": "hogwarts_saga:glass_cabinet",
+   "name": "Glass Cabinet"
+  },
+  {
+   "id": "hogwarts_saga:trophy_cup",
+   "name": "Trophy Cup"
+  },
+  {
+   "id": "hogwarts_saga:silver_instrument",
+   "name": "Silver Instrument"
+  },
+  {
+   "id": "hogwarts_saga:wardrobe",
+   "name": "Wardrobe"
+  },
+  {
+   "id": "hogwarts_saga:file_drawers",
+   "name": "Filing Drawers"
+  },
+  {
+   "id": "hogwarts_saga:bed_canopy_gryffindor",
+   "name": "Gryffindor Four-Poster Canopy"
+  },
+  {
+   "id": "hogwarts_saga:bed_canopy_hufflepuff",
+   "name": "Hufflepuff Four-Poster Canopy"
+  },
+  {
+   "id": "hogwarts_saga:bed_canopy_ravenclaw",
+   "name": "Ravenclaw Four-Poster Canopy"
+  },
+  {
+   "id": "hogwarts_saga:bed_canopy_slytherin",
+   "name": "Slytherin Four-Poster Canopy"
+  },
+  {
+   "id": "hogwarts_saga:iron_bed_frame",
+   "name": "Hospital Bed Frame"
+  },
+  {
+   "id": "hogwarts_saga:folding_screen",
+   "name": "Folding Screen"
+  },
+  {
+   "id": "hogwarts_saga:window_curtain",
+   "name": "Window Curtain"
+  },
+  {
+   "id": "hogwarts_saga:robe_hook",
+   "name": "Robes on a Hook"
+  },
+  {
+   "id": "hogwarts_saga:place_setting",
+   "name": "Place Setting"
+  },
+  {
+   "id": "hogwarts_saga:platter",
+   "name": "Feast Platter"
+  },
+  {
+   "id": "hogwarts_saga:jug",
+   "name": "Pumpkin Juice Jug"
+  },
+  {
+   "id": "hogwarts_saga:candelabra",
+   "name": "Candelabra"
+  },
+  {
+   "id": "hogwarts_saga:tea_set",
+   "name": "Tea and Biscuits"
+  },
+  {
+   "id": "hogwarts_saga:open_book",
+   "name": "Open Book"
+  },
+  {
+   "id": "hogwarts_saga:book_pile",
+   "name": "Pile of Books"
+  },
+  {
+   "id": "hogwarts_saga:parchment",
+   "name": "Parchment"
+  },
+  {
+   "id": "hogwarts_saga:globe",
+   "name": "Globe"
+  },
+  {
+   "id": "hogwarts_saga:scales",
+   "name": "Brass Scales"
+  },
+  {
+   "id": "hogwarts_saga:crystal_ball",
+   "name": "Crystal Ball"
+  },
+  {
+   "id": "hogwarts_saga:candle_skull",
+   "name": "Skull with a Candle"
+  },
+  {
+   "id": "hogwarts_saga:desk_lamp",
+   "name": "Desk Lamp"
+  },
+  {
+   "id": "hogwarts_saga:flower_vase",
+   "name": "Vase of Flowers"
+  },
+  {
+   "id": "hogwarts_saga:mortar",
+   "name": "Mortar and Knife"
+  },
+  {
+   "id": "hogwarts_saga:chess_board",
+   "name": "Wizard Chess Board"
+  },
+  {
+   "id": "hogwarts_saga:telescope",
+   "name": "Brass Telescope"
+  },
+  {
+   "id": "hogwarts_saga:candle_ring",
+   "name": "Candle Ring"
+  },
+  {
+   "id": "hogwarts_saga:wall_sconce",
+   "name": "Wall Sconce"
+  },
+  {
+   "id": "hogwarts_saga:hanging_lamp",
+   "name": "Hanging Lamp"
+  },
+  {
+   "id": "hogwarts_saga:brazier",
+   "name": "Tall Brazier"
+  },
+  {
+   "id": "hogwarts_saga:wing_plaque",
+   "name": "Carved Wing Sign"
+  },
+  {
+   "id": "hogwarts_saga:stone_bust",
+   "name": "Stone Bust"
+  },
+  {
+   "id": "hogwarts_saga:founder_statue",
+   "name": "Stone Statue"
+  },
+  {
+   "id": "hogwarts_saga:stone_gargoyle",
+   "name": "Stone Gargoyle"
+  },
+  {
+   "id": "hogwarts_saga:balustrade",
+   "name": "Balustrade"
+  },
+  {
+   "id": "hogwarts_saga:sundial",
+   "name": "Sundial"
+  },
+  {
+   "id": "hogwarts_saga:winged_statue",
+   "name": "Winged Statue"
+  },
+  {
+   "id": "hogwarts_saga:chess_piece",
+   "name": "Stone Chess Piece"
+  },
+  {
+   "id": "hogwarts_saga:birdcage",
+   "name": "Brass Cage"
+  },
+  {
+   "id": "hogwarts_saga:golden_perch",
+   "name": "Golden Perch"
+  },
+  {
+   "id": "hogwarts_saga:cushion",
+   "name": "Cushion"
+  },
+  {
+   "id": "hogwarts_saga:house_hourglass",
+   "name": "House Hourglass"
+  },
+  {
+   "id": "hogwarts_saga:house_hourglass_top",
+   "name": "House Hourglass (Top)"
+  },
+  {
+   "id": "hogwarts_saga:orrery",
+   "name": "Orrery"
+  },
+  {
+   "id": "hogwarts_saga:tall_mirror",
+   "name": "Tall Mirror"
+  },
+  {
+   "id": "hogwarts_saga:seven_lock_trunk",
+   "name": "Trunk with Seven Locks"
+  },
+  {
+   "id": "hogwarts_saga:dark_detector",
+   "name": "Dark Detector"
+  },
+  {
+   "id": "hogwarts_saga:dragon_bones",
+   "name": "Dragon Skeleton"
+  },
+  {
+   "id": "hogwarts_saga:bone_pile",
+   "name": "Heap of Bones"
+  },
+  {
+   "id": "hogwarts_saga:serpent_head",
+   "name": "Stone Serpent Head"
+  },
+  {
+   "id": "hogwarts_saga:shed_skin",
+   "name": "Shed Snake Skin"
+  },
+  {
+   "id": "hogwarts_saga:great_barrel",
+   "name": "Great Barrel"
+  },
+  {
+   "id": "hogwarts_saga:pan_rack",
+   "name": "Copper Pans"
+  },
+  {
+   "id": "hogwarts_saga:hanging_herbs",
+   "name": "Hanging Herbs"
+  },
+  {
+   "id": "hogwarts_saga:magic_plant",
+   "name": "Potted Magical Plant"
+  },
+  {
+   "id": "hogwarts_saga:plant_shelf",
+   "name": "Plant Shelf"
+  },
+  {
+   "id": "hogwarts_saga:owl_lectern",
+   "name": "Speaker's Owl Stand"
+  },
+  {
+   "id": "hogwarts_saga:harp",
+   "name": "Harp"
+  },
+  {
+   "id": "hogwarts_saga:kitten_plate",
+   "name": "Kitten Plate"
+  },
+  {
+   "id": "hogwarts_saga:training_dummy",
+   "name": "Training Dummy"
+  },
+  {
+   "id": "hogwarts_saga:fancy_tap",
+   "name": "Ornate Tap"
+  },
+  {
+   "id": "hogwarts_saga:junk_heap",
+   "name": "Heap of Lost Things"
+  },
+  {
+   "id": "hogwarts_saga:old_hat",
+   "name": "Very Old Hat on a Shelf"
+  },
+  {
+   "id": "hogwarts_saga:sword_case",
+   "name": "Sword in a Glass Case"
+  },
+  {
+   "id": "hogwarts_saga:lion_rug",
+   "name": "Lion Skin Rug"
+  },
+  {
+   "id": "hogwarts_saga:barrel_lid",
+   "name": "Barrel-Lid Door"
+  },
+  {
+   "id": "hogwarts_saga:round_stove",
+   "name": "Round Stove"
+  },
+  {
+   "id": "hogwarts_saga:tapestry",
+   "name": "Tapestry"
+  },
+  {
+   "id": "hogwarts_saga:leaded_window",
+   "name": "Leaded Window"
+  },
+  {
+   "id": "hogwarts_saga:lit_window",
+   "name": "Lit Leaded Window"
+  },
+  {
+   "id": "hogwarts_saga:leaded_glass",
+   "name": "Leaded Glass"
+  },
+  {
+   "id": "hogwarts_saga:lit_leaded_glass",
+   "name": "Lit Leaded Glass"
+  },
+  {
+   "id": "hogwarts_saga:great_banner_gryffindor",
+   "name": "Great Gryffindor Banner"
+  },
+  {
+   "id": "hogwarts_saga:great_banner_hufflepuff",
+   "name": "Great Hufflepuff Banner"
+  },
+  {
+   "id": "hogwarts_saga:great_banner_ravenclaw",
+   "name": "Great Ravenclaw Banner"
+  },
+  {
+   "id": "hogwarts_saga:great_banner_slytherin",
+   "name": "Great Slytherin Banner"
+  },
+  {
+   "id": "hogwarts_saga:serpent_sign",
+   "name": "Serpent Sign"
+  },
+  {
+   "id": "hogwarts_saga:window_three",
+   "name": "Pointed Window"
+  },
+  {
+   "id": "hogwarts_saga:window_five",
+   "name": "Wide Pointed Window"
+  },
+  {
+   "id": "hogwarts_saga:window_nine",
+   "name": "Great Hall Window"
+  },
+  {
+   "id": "hogwarts_saga:rose_window",
+   "name": "Rose Window"
+  },
+  {
+   "id": "hogwarts_saga:round_rug",
+   "name": "Round Woven Rug (quarter)"
+  },
+  {
+   "id": "hogwarts_saga:night_ceiling",
+   "name": "Night Ceiling"
+  },
+  {
+   "id": "hogwarts_saga:honey_window",
+   "name": "Round Honey Window"
+  },
+  {
+   "id": "hogwarts_saga:serpent_runner",
+   "name": "Green Runner"
+  },
+  {
+   "id": "hogwarts_saga:giant_chess_piece",
+   "name": "Giant Chess Piece"
+  },
+  {
+   "id": "hogwarts_saga:hammock",
+   "name": "Hammock"
+  },
+  {
+   "id": "hogwarts_saga:mermaid_window",
+   "name": "Mermaid Window"
+  },
+  {
+   "id": "hogwarts_saga:bath_foam",
+   "name": "Bath Foam"
+  },
+  {
+   "id": "hogwarts_saga:stair_runner",
+   "name": "Red Stair Runner"
+  },
+  {
+   "id": "hogwarts_saga:pensieve",
+   "name": "Pensieve"
+  },
+  {
+   "id": "hogwarts_saga:floating_candle",
+   "name": "Floating Candle"
+  },
+  {
+   "id": "hogwarts_saga:enchanted_ceiling",
+   "name": "Enchanted Ceiling"
+  },
+  {
+   "id": "hogwarts_saga:portrait",
+   "name": "Moving Portrait"
+  },
+  {
+   "id": "hogwarts_saga:school_trunk",
+   "name": "School Trunk"
+  },
+  {
+   "id": "hogwarts_saga:house_banner_gryffindor",
+   "name": "Gryffindor Banner"
+  },
+  {
+   "id": "hogwarts_saga:house_banner_hufflepuff",
+   "name": "Hufflepuff Banner"
+  },
+  {
+   "id": "hogwarts_saga:house_banner_ravenclaw",
+   "name": "Ravenclaw Banner"
+  },
+  {
+   "id": "hogwarts_saga:house_banner_slytherin",
+   "name": "Slytherin Banner"
+  }
+ ],
+ "secrets": {
+  "clock_face": [
+   0,
+   111,
+   28
+  ],
+  "fluffy_corridor": [
+   -46,
+   96,
+   -54
+  ],
+  "fourth_mirror": [
+   -36,
+   101,
+   -18
+  ],
+  "giant_chess": [
+   -46,
+   91,
+   -54
+  ],
+  "gregory": [
+   44,
+   81,
+   28
+  ],
+  "half_blood_page": [
+   -46,
+   71,
+   -21
+  ],
+  "headmaster_shelf": [
+   -6,
+   122,
+   -78
+  ],
+  "hourglass_room": [
+   9,
+   81,
+   7
+  ],
+  "kitchen_pear": [
+   40,
+   71,
+   8
+  ],
+  "mirror_room": [
+   -36,
+   121,
+   -18
+  ],
+  "moody_trunk": [
+   -37,
+   91,
+   28
+  ],
+  "one_eyed_witch": [
+   -33,
+   96,
+   -52
+  ],
+  "owl_nest": [
+   -95,
+   118,
+   24
+  ],
+  "prefects_bath": [
+   -31,
+   111,
+   -18
+  ],
+  "restricted_section": [
+   56,
+   81,
+   50
+  ],
+  "snape_cupboard": [
+   -32,
+   71,
+   -29
+  ],
+  "star_dome": [
+   96,
+   141,
+   0
+  ],
+  "statue_alive": [
+   -37,
+   91,
+   -18
+  ],
+  "trophy_room": [
+   20,
+   96,
+   -54
+  ],
+  "vanishing_cabinet": [
+   -31,
+   101,
+   -82
+  ]
+ },
+ "loot": [
+  "hogwarts_saga:castle/caretaker",
+  "hogwarts_saga:castle/clock",
+  "hogwarts_saga:castle/cupboard",
+  "hogwarts_saga:castle/defence",
+  "hogwarts_saga:castle/feathers",
+  "hogwarts_saga:castle/potions",
+  "hogwarts_saga:castle/trophies"
+ ],
+ "doors": {
+  "gryffindor": {
+   "how": "The Fat Lady asks for a password; it changes with every chapter. After midnight she refuses once.",
+   "spoiler_answers": [
+    "Warm Socks",
+    "Sleeping Serpent",
+    "Hot Marmalade",
+    "Burnt Paper",
+    "Paper Tiger",
+    "Carry On",
+    "Hold the Stairs",
+    "Breakfast"
+   ]
+  },
+  "slytherin": {
+   "how": "A bare wall waits for a word; it changes with every chapter.",
+   "spoiler_answers": [
+    "Patience",
+    "Skin",
+    "Stillness",
+    "His last move",
+    "Silence",
+    "Turn round",
+    "Whoever chooses to",
+    "Sorry"
+   ]
+  },
+  "ravenclaw": {
+   "how": "A bronze eagle asks one of twelve riddles.",
+   "spoiler_answers": [
+    "A draught",
+    "Footsteps",
+    "A joke",
+    "In an empty hall",
+    "A sponge",
+    "An egg",
+    "A river",
+    "A cabbage",
+    "Your eyes",
+    "Today",
+    "A gravestone",
+    "A breath"
+   ]
+  },
+  "hufflepuff": {
+   "how": "Knock on a barrel four times: two quick, two slow. A wrong rhythm costs you a splash of vinegar."
+  }
+ },
+ "moving": {
+  "odd_stair": "One doorway at a time is open: second, fourth, fifth, sixth floor, twelve seconds each.",
+  "room_of_requirement": "Walk past the bare wall on the third corridor level three times.",
+  "hourglasses": "The four glasses in the entrance hall show the house points.",
+  "pensieve": "In the Headmaster's Office: shows the chapters you have finished.",
+  "portraits": "Turn their heads after you and sleep at night."
+ }
+}

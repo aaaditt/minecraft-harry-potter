@@ -1,0 +1,19 @@
+{
+ "variants": {
+  "facing=north": {
+   "model": "hogwarts_saga:block/iron_bed_frame"
+  },
+  "facing=east": {
+   "model": "hogwarts_saga:block/iron_bed_frame",
+   "y": 90
+  },
+  "facing=south": {
+   "model": "hogwarts_saga:block/iron_bed_frame",
+   "y": 180
+  },
+  "facing=west": {
+   "model": "hogwarts_saga:block/iron_bed_frame",
+   "y": 270
+  }
+ }
+}
